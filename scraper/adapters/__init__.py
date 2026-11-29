@@ -3,6 +3,7 @@ from . import (  # noqa: F401
     arsmusica,
     boogie_baeren,
     gansamwasser,
+    giesinger_bahnhof,
     glockenbachwerkstatt,
     hepcat,
     ical,

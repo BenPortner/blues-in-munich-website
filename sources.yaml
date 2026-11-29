@@ -14,7 +14,7 @@
 #                          inmuenchen,
 #                          oksanapavlova, rheinpfalz_schwabing, gansamwasser,
 #                          village, hepcat, tollwood, stragula, arsmusica,
-#                          truderinger_kulturkreis, mvp, minnathiel,
+#                          truderinger_kulturkreis, mvp, minnathiel, giesinger_bahnhof,
 #                          muenchen_online (a venue page or category on muenchen-online.de)
 #                 generic WordPress: tribe_events (The Events Calendar REST API)
 #   enabled       false to keep an entry without scraping it
@@ -288,6 +288,15 @@ sources:
     default_type: concert
     filter: blues          # a few concerts a year; the January HaberJazzBand concert is billed as blues, Dixieland and swing
 
+  - id: giesinger-bahnhof
+    name: Kulturzentrum Giesinger Bahnhof
+    kind: venue
+    url: https://giesinger-bahnhof.de/
+    adapter: giesinger_bahnhof   # programme page (its .ics feed stops after 50 events)
+    enabled: true
+    default_type: concert
+    filter: blues          # culture centre, mostly kids' theatre, dance classes, readings; hosts the monthly Stormy Wednesday blues session
+
   - id: minna-thiel
     name: Minna Thiel
     kind: venue
@@ -376,10 +385,6 @@ sources:
 #      checked 2026-11-13: also hosts the "Bluesverschwörung" blues dance night (Thursdays 20:30, every other
 #      week, e.g. Nr. 149 on 19.11., Nr. 150 on 03.12.), which reached the scrape only through SwinginMunich; that
 #      calendar has been empty since 2026-10-22, so the Kongressbar's own page is now the only feed for it.
-#  - Kulturzentrum Giesinger Bahnhof — http://www.giesinger-bahnhof.de (hosts Stormy Wednesday)
-#      skipped on purpose: the program (/programm/) is scrapable, but it is mostly children's theatre,
-#      dance classes and readings; Stormy Wednesday is the only reliably blues event and the
-#      Bernd Bauer Blues Band calendar above already lists it.
 #  - Eventim / rausgegangen / regioactive Jazz & Blues listings — block scrapers (403/timeouts)
 #  - Bandsintown — https://www.bandsintown.com — API only looks up one artist at a time (no city or
 #      genre search), keys are only issued to artists or their teams, and the site's city pages

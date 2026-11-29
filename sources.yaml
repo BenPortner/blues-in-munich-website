@@ -441,3 +441,8 @@ sources:
 #      to an eventim-light shop (403 to scrapers). Easier route: mvp.de lists the venue on its Bayern listing
 #      (/bayern/veranstaltungen/konzert-jazz/, static HTML, ~460 items over ~12 pages of 40), which the mvp
 #      adapter could read with a town filter (Munich area) instead of a new adapter.
+#  - muenchen.de Veranstaltungen, Jazz category (the city portal's event listing) —
+#      https://www.muenchen.de/veranstaltungen/events/jazz.html
+#      found 2026-11-27. Static HTML (~66 listings, title + date in the page). Its only blues listings (Mojo Blues
+#      Band 01.12., Kai Strauss 02.12., Devon Allman Blues Summit 27.03.2027) already come in through IN München
+#      and mvp.de. Low yield.

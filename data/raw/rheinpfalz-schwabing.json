@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-11-28T12:02:30+00:00",
+ "scraped_at": "2026-11-29T12:15:16+00:00",
  "status": {
   "id": "rheinpfalz-schwabing",
   "name": "Rheinpfalz Schwabing",
   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
   "kind": "venue",
   "status": "ok",
-  "found": 16
+  "found": 15
  },
  "events": [
-  {
-   "title": "Jakarta Blues Band",
-   "type": "concert",
-   "start": "2026-11-28T20:00",
-   "end": null,
-   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
-   "venue": "Rheinpfalz Schwabing",
-   "address": "Kurfürstenstraße 35, 80801 München",
-   "description": "Chicago Blues: ein musikalischer Leckerbissen! Es ist leider alles voll, besonders für weiter Gereiste wichtig, bis zum nächsten Mal… Mit höchster Spielfreude zelebriert die Jakarta Blues Band aus dem Münchner Umland alle Facetten des Chicago Blues und widerlegt immer wieder aufs Neue, dass Blues nur für Melancholiker geeignet ist. Die sechs Musiker bieten perfekte handgemachte Musik, bei der man einfach nicht stillhalten kann. Sie leben jede Note, so dass die Kraft und Emotionalität dieser Musik regelmäßig auf die Zuhörer überspringen und jede(r) mitwippt oder tanzt. Dabei ist kaum eine Formation ist so nah dran am Sound der Originale. Kaum ein Gitarrist pflegt den Stil so authentisch wie der Lead-Gitarrist und Sänger der Band, der sich vor allem in die Lines von Otis Rush und B.B. King hineinfuchst wie kein Zweiter und sie als Inspiration für eigene Soli einsetzt. Mit ihrem abwechslungsreichen Programm hat sich die Band in Südbayern mittlerweile einen erstklassigen Ruf erspielt, der ihnen auch Einladungen etwa zu „Jazz am Bichl“ nach Burghausen, „Bayerns Musikhauptstadt“, oder zum Flussfestival auf der Loisach nach Wolfratshausen eingebracht hat. Bitte den Hut nicht vergessen. Weitere Infos: Jakarta Blues Band",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Helmut Schleich",
    "type": "concert",

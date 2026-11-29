@@ -1,43 +1,14 @@
 {
- "scraped_at": "2026-11-28T12:04:48+00:00",
+ "scraped_at": "2026-11-29T12:17:35+00:00",
  "status": {
   "id": "ackermannbogen",
   "name": "Ackermannbogen e.V.",
   "url": "https://ackermannbogen-ev.de/programm-alles",
   "kind": "venue",
   "status": "ok",
-  "found": 12
+  "found": 11
  },
  "events": [
-  {
-   "title": "tanzbar – DIE Party im Ackermannbogen",
-   "type": "social",
-   "start": "2026-11-28T21:00",
-   "end": "2026-11-29T02:00",
-   "url": "https://ackermannbogen-ev.de/programm/tanzbar-die-party-im-ackermannbogen-3/",
-   "venue": "KreativGarage Studio",
-   "address": "Rosa-Aschenbrenner-Bogen 9 / UG, 80797 München",
-   "description": "Guess Who’s Back! Der Dancefloor steht wieder bereit und wir laden ein zur Herbstparty Freut Euch auf unseren bewährten Barbetrieb und tanzbare Musik von unseren DJs. Auf die ersten Gäste wartet wie immer ein Begrüßungsschmankerl. Schon unser Spotify-Profil tanzbar@home besucht oder auf www.tanzbar-dieParty.de einen Song gewünscht? Das tanzbar-Team freut sich auf euch!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "DJ",
-    "Feiern",
-    "Musik",
-    "Nachbarschaft",
-    "Party",
-    "Tanzbar",
-    "Tanzen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "SelberMarkt",
    "type": "concert",

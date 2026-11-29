@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-11-28T12:05:55+00:00",
+ "scraped_at": "2026-11-29T12:18:13+00:00",
  "status": {
   "id": "mvp",
   "name": "mvp.de (Jazz & Blues)",
@@ -9,27 +9,6 @@
   "found": 40
  },
  "events": [
-  {
-   "title": "Münchner Jazzsalon: John Coltrane",
-   "type": "concert",
-   "start": "2026-11-28",
-   "end": null,
-   "url": "https://www.mvp.de/muenchen/veranstaltungen/muenchner-jazzsalon-john-coltrane-muenchen/",
-   "venue": "Deutsches Theater München / Silbersaal",
-   "address": null,
-   "description": "",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Stephan Zinner - Der Teufel, das Mädchen, der Blues und ich",
    "type": "concert",
@@ -836,6 +815,27 @@
    "url": "https://www.mvp.de/muenchen/veranstaltungen/franz-offergeld-blues-rags-swing/",
    "venue": "Schlachthof - Ku(h)bar",
    "address": "Zenettistr. 9, 80337 München",
+   "description": "",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Conny & die Sonntagsfahrer - Musik liegt in der Luft",
+   "type": "concert",
+   "start": "2027-05-30",
+   "end": null,
+   "url": "https://www.mvp.de/bayern/veranstaltungen/conny-die-sonntagsfahrer-musik-liegt-in-der-luft-dachau/",
+   "venue": "Ludwig-Thoma-Haus, Dachau",
+   "address": null,
    "description": "",
    "recurrence": null,
    "dates": [],

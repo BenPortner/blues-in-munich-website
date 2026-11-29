@@ -1,63 +1,14 @@
 {
- "scraped_at": "2026-11-28T12:05:05+00:00",
+ "scraped_at": "2026-11-29T12:17:48+00:00",
  "status": {
   "id": "einewelthaus",
   "name": "EineWeltHaus",
   "url": "https://www.einewelthaus.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 25
+  "found": 23
  },
  "events": [
-  {
-   "title": "Griechisches Extra Virgin Olivenöl kommt wieder nach München - Abholtermin",
-   "type": "concert",
-   "start": "2026-11-28T13:00",
-   "end": "2026-11-28T17:00",
-   "url": "https://www.einewelthaus.de/events/griechisches-extra-virgin-olivenoel-kommt-wieder-nach-muenchen-abholtermin-3/",
-   "venue": "EineWeltHaus München",
-   "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Mit dem Evangelischen Migrationszentrum, dem Sozialforum München und dem EineWeltHaus bringen wir im November 2026 zum zweiten Mal in diesem Jahr das doppelt solidarische MAZI-Olivenöl der Kooperative „Messinis Gea“ aus Südwestpelepones nach München. Sie können direkt über das Formular auf unserer Website bestellen. Wir bitten um Vorbestellung, um die Lieferung nach München besser planen zu können. Das schont Ressourcen. Wir bieten 5-Liter-Kanister zum Preis von 70 € 3-Liter-Beutel zum Preis von 46 € 1-Liter-Flaschen zum Preis von 16 € Je 50 Cent gehen an die Flüchtlingshilfe auf Lesbos und an die solidarische Initiative Perivolarides („Gärtner“) in Thessaloniki. Jetzt hier bestellen! Bestellschluss: 19. November 2026 Abholung: am Samstag, 28. November 2026, von 12:00 bis 16:00 Uhr, im EineWeltHaus Bei der Abholung haben Sie die Möglichkeit, Honig, Oliven und Seifen aus der besetzten Fabrik Vio.Me in Thessaloniki zu erwerben sowie Informationen über die aktuellen politischen und wirtschaftlichen Entwicklungen in Griechenland zu erhalten. Bitte denken Sie daran, dass eine Abholung nur am Samstag, den 28. November, möglich ist und das Öl nicht vor Ort gelagert werden kann.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Benefizveranstaltung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Antojitos Latinoamericanos",
-   "type": "concert",
-   "start": "2026-11-28T20:30",
-   "end": "2026-11-28T23:00",
-   "url": "https://www.einewelthaus.de/events/antojitos-latinoamericanos/",
-   "venue": "EineWeltHaus München",
-   "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Ein Abend voller Geschmack, Musik und lateinamerikanischer Folklore. ❤️ Antojitos stehen für Gerichte, die Teil unseres Alltags sind: auf den Straßen, auf Märkten und am heimischen Esstisch. Beliebte, hausgemachte Küche voller Geschmack und Tradition. Bei Antojitos Latinoamericanos möchten wir diese kulinarische Seite Lateinamerikas mit einem weiteren wichtigen Teil unserer Kultur verbinden: dem Tanz. 🇵🇪 Peru · 🇧🇴 Bolivien · 🇨🇴 Kolumbien · 🇲🇽 Mexiko · 🇪🇨 Ecuador Im Laufe des Abends erwartet euch ein 5-Gänge-Menü, begleitet von traditionellen Tänzen aus jedem der fünf Länder. ❤️ Mit Antojitos Latinoamericanos möchten wir außerdem ein soziales Projekt unterstützen: Ein Teil der Einnahmen kommt Kindern aus der Siedlung AAHH Nueva Esperanza in Chorrillos, Lima (Peru), zugute. Davon werden Schulmaterialien gekauft und im Dezember eine weihnachtliche „Chocolatada“ für die Kinder organisiert. 🎄 🥂 Begrüßungsaperitif inklusive 🌱 Traditionelles oder vegetarisches Menü 🎟️ EARLY BIRD bis 28.10. 30 € · Studierende und Menschen mit Behinderung 25 € Danach: 35 € / ermäßigt 30 €",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Benefizveranstaltung",
-    "Musik & Tanz",
-    "Performance",
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Filmgespräch: \"Können wir mit Geld die Welt verändern? Dialoge über Gerechtigkeit, Mut und Engagement\"",
    "type": "concert",

@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-11-28T12:02:36+00:00",
+ "scraped_at": "2026-11-29T12:15:24+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 67
+  "found": 66
  },
  "events": [
-  {
-   "title": "WOLFGANG SCHMID & FRIENDS",
-   "type": "concert",
-   "start": "2026-11-28T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11709",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Wer jung bleiben will, sollte das Ohr immer am Puls der Zeit behalten, mit Menschen aller Altersgruppen im ständigen Austausch sein und sich darüber hinaus nicht immer nur auf die gleichen Routinen und Rituale verlassen. Wolfgang Schmid, der eben seinen 78. Geburtstag gefeiert hat, gilt als einer der besten und eigenständigsten Bassisten des Kontinents und ist ein verdammt junger Typ. Er mag zwar die Haarfarbe eines weisen Mannes haben, innerlich ist er aber auch heute noch der, der vor juveniler Neugier platzt und seinen Spieltrieb kaum bremsen kann.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "PECORINOS II",
    "type": "concert",

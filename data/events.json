@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:06:17+00:00",
+  "generated_at": "2026-11-29T12:18:33+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -3832,7 +3832,7 @@
       "id": "4e657f549678"
     },
     {
-      "title": "Stephan Zinner - Der Teufel, das Mädchen, der Blues und ich",
+      "title": "Stephan Zinner – Der Teufel, das Mädchen, der Blues und ich",
       "type": "concert",
       "start": "2026-12-01T20:00",
       "end": null,
@@ -4696,7 +4696,7 @@
       "id": "378d8ae70be3"
     },
     {
-      "title": "13. American Bar Night - „Midlife or Crisis?“ & Friends",
+      "title": "13. American Bar Night – „Midlife or Crisis?“ & Friends",
       "type": "concert",
       "start": "2026-12-19T18:00",
       "end": null,
@@ -4823,7 +4823,7 @@
       "id": "5e5edfb8d418"
     },
     {
-      "title": "Willy Michl - Isarindianer-Weihnacht",
+      "title": "Willy Michl – Isarindianer-Weihnacht",
       "type": "concert",
       "start": "2026-12-25T20:00",
       "end": null,
@@ -5158,6 +5158,29 @@
       ],
       "known_artists": [],
       "id": "4ed7f30c5409"
+    },
+    {
+      "title": "Stormy Wednesday",
+      "type": "concert",
+      "start": "2027-01-20T20:00",
+      "end": null,
+      "url": "https://giesinger-bahnhof.de/programm/stormy-wednesday-3-2027-01-20/",
+      "venue": "Kulturzentrum Giesinger Bahnhof",
+      "address": "Giesinger Bahnhofplatz 1, 81539 München",
+      "description": "Die akustische offene Blues Session im Giesinger Bahnhof · open session - keep the Blues alive! Gastgeber der Session ist die Bernd Bauer Blues Band, die den Abend mit einem kleinen Set eröffnen wird. Danach ist die Bühne offen für alle, die alleine oder mit anderen ihre Songs präsentieren oder einfach nur mitspielen wollen. · Eintritt: kein Eintritt - freiwillige Spende für Musiker*innen erwünscht",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Session"
+      ],
+      "categories": [],
+      "source_id": "giesinger-bahnhof",
+      "source_name": "Kulturzentrum Giesinger Bahnhof",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "1697f33faca2"
     },
     {
       "title": "Lost in Bavaria",
@@ -5755,6 +5778,29 @@
       "id": "b0e1c8042be8"
     },
     {
+      "title": "Stormy Wednesday",
+      "type": "concert",
+      "start": "2027-02-17T20:00",
+      "end": null,
+      "url": "https://giesinger-bahnhof.de/programm/stormy-wednesday-3-2027-02-17/",
+      "venue": "Kulturzentrum Giesinger Bahnhof",
+      "address": "Giesinger Bahnhofplatz 1, 81539 München",
+      "description": "Die akustische offene Blues Session im Giesinger Bahnhof · open session - keep the Blues alive! Gastgeber der Session ist die Bernd Bauer Blues Band, die den Abend mit einem kleinen Set eröffnen wird. Danach ist die Bühne offen für alle, die alleine oder mit anderen ihre Songs präsentieren oder einfach nur mitspielen wollen. · Eintritt: kein Eintritt - freiwillige Spende für Musiker*innen erwünscht",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Session"
+      ],
+      "categories": [],
+      "source_id": "giesinger-bahnhof",
+      "source_name": "Kulturzentrum Giesinger Bahnhof",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "74c4c9a55ef1"
+    },
+    {
       "title": "Les Millionnaires",
       "type": "concert",
       "start": "2027-02-17T20:30",
@@ -5782,6 +5828,36 @@
       ],
       "known_artists": [],
       "id": "f43cb8297d55"
+    },
+    {
+      "title": "Hank Davidson & Friends",
+      "type": "concert",
+      "start": "2027-02-19T20:00",
+      "end": null,
+      "url": "https://www.in-muenchen.de/events/hank-davidson-friends.html",
+      "venue": "Sugar Shack",
+      "address": "Atelierstraße 16, 81671 München",
+      "description": "Lagerfeuer, Motorräder und Rock ’n‘ Roll: Hank Davison beschert eine Nacht voller old school Folk Rock und Country Blues. Begleitet wird er von Lewis Glover und Johnny O’Hara, die den Sound perfekt ergänzen. Nach dem Konzert gibt es DJ-Sets, Drinks und eine Midnight-Show.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Folk Rock"
+      ],
+      "categories": [
+        "Konzerte"
+      ],
+      "source_id": "inmuenchen",
+      "source_name": "IN München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [
+        {
+          "name": "Hank Davidson",
+          "url": "https://www.last.fm/music/+noredirect/Hank+Davidson"
+        }
+      ],
+      "known_artists": [],
+      "id": "ca6f9197dcf5"
     },
     {
       "title": "STIFF HIPS",
@@ -6008,6 +6084,36 @@
       "artists": [],
       "known_artists": [],
       "id": "e007cf78261c"
+    },
+    {
+      "title": "Daisychain",
+      "type": "concert",
+      "start": "2027-03-08T20:00",
+      "end": null,
+      "url": "https://www.in-muenchen.de/events/daisychain-backstage-club-2027.html",
+      "venue": "Backstage Club",
+      "address": "Reitknechtstr. 6, 80639 München",
+      "description": "Zwei Leadstimmen, fuzzige Gitarren und eine Mischung aus Bluesrock, Psychedelia und Grunge prägen den Sound der Band.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Rock"
+      ],
+      "categories": [
+        "Konzerte"
+      ],
+      "source_id": "inmuenchen",
+      "source_name": "IN München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [
+        {
+          "name": "DaisyChain",
+          "url": "https://www.last.fm/music/DaisyChain"
+        }
+      ],
+      "known_artists": [],
+      "id": "156fab1abbd3"
     },
     {
       "title": "Robert Finley",
@@ -6994,8 +7100,8 @@
       "url": "https://www.vintage-club.de/",
       "kind": "school",
       "status": "ok",
-      "found": 61,
-      "updated_at": "2026-11-28T12:01:56+00:00",
+      "found": 60,
+      "updated_at": "2026-11-29T12:14:44+00:00",
       "kept": 14
     },
     {
@@ -7005,7 +7111,7 @@
       "kind": "school",
       "status": "ok",
       "found": 112,
-      "updated_at": "2026-11-28T12:02:01+00:00",
+      "updated_at": "2026-11-29T12:14:49+00:00",
       "kept": 14
     },
     {
@@ -7015,7 +7121,7 @@
       "kind": "school",
       "status": "ok",
       "found": 5,
-      "updated_at": "2026-11-28T12:02:06+00:00",
+      "updated_at": "2026-11-29T12:14:53+00:00",
       "kept": 4
     },
     {
@@ -7025,7 +7131,7 @@
       "kind": "school",
       "status": "ok",
       "found": 254,
-      "updated_at": "2026-11-28T12:02:18+00:00",
+      "updated_at": "2026-11-29T12:15:06+00:00",
       "kept": 3
     },
     {
@@ -7035,7 +7141,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 28,
-      "updated_at": "2026-11-28T12:02:25+00:00",
+      "updated_at": "2026-11-29T12:15:12+00:00",
       "kept": 52
     },
     {
@@ -7044,8 +7150,8 @@
       "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
       "kind": "venue",
       "status": "ok",
-      "found": 16,
-      "updated_at": "2026-11-28T12:02:30+00:00",
+      "found": 15,
+      "updated_at": "2026-11-29T12:15:16+00:00",
       "kept": 8
     },
     {
@@ -7055,7 +7161,7 @@
       "kind": "band",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-11-28T12:02:32+00:00",
+      "updated_at": "2026-11-29T12:15:20+00:00",
       "kept": 17
     },
     {
@@ -7064,8 +7170,8 @@
       "url": "https://www.unterfahrt.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 67,
-      "updated_at": "2026-11-28T12:02:36+00:00",
+      "found": 66,
+      "updated_at": "2026-11-29T12:15:24+00:00",
       "kept": 2
     },
     {
@@ -7074,8 +7180,8 @@
       "url": "https://www.jazzbar-vogler.com/",
       "kind": "venue",
       "status": "ok",
-      "found": 10,
-      "updated_at": "2026-11-28T12:02:38+00:00",
+      "found": 9,
+      "updated_at": "2026-11-29T12:15:25+00:00",
       "kept": 0
     },
     {
@@ -7085,7 +7191,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 11,
-      "updated_at": "2026-11-28T12:02:39+00:00",
+      "updated_at": "2026-11-29T12:15:27+00:00",
       "kept": 1
     },
     {
@@ -7095,7 +7201,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 8,
-      "updated_at": "2026-11-28T12:02:40+00:00",
+      "updated_at": "2026-11-29T12:15:27+00:00",
       "kept": 0
     },
     {
@@ -7105,7 +7211,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 35,
-      "updated_at": "2026-11-28T12:02:43+00:00",
+      "updated_at": "2026-11-29T12:15:30+00:00",
       "kept": 6
     },
     {
@@ -7115,7 +7221,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-11-28T12:02:45+00:00",
+      "updated_at": "2026-11-29T12:15:34+00:00",
       "kept": 26
     },
     {
@@ -7124,8 +7230,8 @@
       "url": "https://www.tollwood.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 92,
-      "updated_at": "2026-11-28T12:04:42+00:00",
+      "found": 90,
+      "updated_at": "2026-11-29T12:17:30+00:00",
       "kept": 9
     },
     {
@@ -7135,7 +7241,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 30,
-      "updated_at": "2026-11-28T12:04:42+00:00",
+      "updated_at": "2026-11-29T12:17:30+00:00",
       "kept": 4
     },
     {
@@ -7144,8 +7250,8 @@
       "url": "https://ackermannbogen-ev.de/programm-alles",
       "kind": "venue",
       "status": "ok",
-      "found": 12,
-      "updated_at": "2026-11-28T12:04:48+00:00",
+      "found": 11,
+      "updated_at": "2026-11-29T12:17:35+00:00",
       "kept": 0
     },
     {
@@ -7155,7 +7261,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 48,
-      "updated_at": "2026-11-28T12:04:50+00:00",
+      "updated_at": "2026-11-29T12:17:37+00:00",
       "kept": 7
     },
     {
@@ -7165,7 +7271,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 12,
-      "updated_at": "2026-11-28T12:04:51+00:00",
+      "updated_at": "2026-11-29T12:17:38+00:00",
       "kept": 2
     },
     {
@@ -7175,7 +7281,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 5,
-      "updated_at": "2026-11-28T12:04:54+00:00",
+      "updated_at": "2026-11-29T12:17:39+00:00",
       "kept": 0
     },
     {
@@ -7185,7 +7291,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-11-28T12:04:58+00:00",
+      "updated_at": "2026-11-29T12:17:43+00:00",
       "kept": 0
     },
     {
@@ -7195,7 +7301,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-11-28T12:05:00+00:00",
+      "updated_at": "2026-11-29T12:17:44+00:00",
       "kept": 0
     },
     {
@@ -7204,8 +7310,8 @@
       "url": "https://www.einewelthaus.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 25,
-      "updated_at": "2026-11-28T12:05:05+00:00",
+      "found": 23,
+      "updated_at": "2026-11-29T12:17:48+00:00",
       "kept": 1
     },
     {
@@ -7215,8 +7321,28 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-11-28T12:05:05+00:00",
+      "updated_at": "2026-11-29T12:17:49+00:00",
       "kept": 1
+    },
+    {
+      "id": "giesinger-bahnhof",
+      "name": "Kulturzentrum Giesinger Bahnhof",
+      "url": "https://giesinger-bahnhof.de/",
+      "kind": "venue",
+      "status": "ok",
+      "found": 144,
+      "updated_at": "2026-11-29T12:17:51+00:00",
+      "kept": 2
+    },
+    {
+      "id": "minna-thiel",
+      "name": "Minna Thiel",
+      "url": "https://minnathiel.de/",
+      "kind": "venue",
+      "status": "ok",
+      "found": 2,
+      "updated_at": "2026-11-29T12:17:52+00:00",
+      "kept": 0
     },
     {
       "id": "swinginmunich",
@@ -7234,9 +7360,9 @@
       "url": "https://www.in-muenchen.de/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 150,
-      "updated_at": "2026-11-28T12:05:46+00:00",
-      "kept": 77
+      "found": 148,
+      "updated_at": "2026-11-29T12:18:05+00:00",
+      "kept": 79
     },
     {
       "id": "mvp",
@@ -7245,7 +7371,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-11-28T12:05:55+00:00",
+      "updated_at": "2026-11-29T12:18:13+00:00",
       "kept": 5
     },
     {
@@ -7254,8 +7380,8 @@
       "url": "https://www.muenchen-online.de/jazz/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 199,
-      "updated_at": "2026-11-28T12:06:16+00:00",
+      "found": 190,
+      "updated_at": "2026-11-29T12:18:33+00:00",
       "kept": 6
     },
     {
@@ -7265,7 +7391,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-11-28T12:06:16+00:00",
+      "updated_at": "2026-11-29T12:18:33+00:00",
       "kept": 0
     },
     {
@@ -7275,7 +7401,7 @@
       "kind": "manual",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-11-28T12:06:16+00:00",
+      "updated_at": "2026-11-29T12:18:33+00:00",
       "kept": 0
     }
   ]

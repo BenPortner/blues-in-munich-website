@@ -1,60 +1,14 @@
 {
- "scraped_at": "2026-11-28T12:04:42+00:00",
+ "scraped_at": "2026-11-29T12:17:30+00:00",
  "status": {
   "id": "tollwood",
   "name": "Tollwood",
   "url": "https://www.tollwood.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 92
+  "found": 90
  },
  "events": [
-  {
-   "title": "Bud’n’Cellar",
-   "type": "concert",
-   "start": "2026-11-28T16:00",
-   "end": "2026-11-28T18:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/budncellar/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Oldies, Hits & Country Bud ’n’ Cellar, das sind fünf Freunde aus allen Teilen Bayerns, die zusammengefunden haben, um endlich die Musik zu machen, von der sie immer geträumt haben. 70er, Country, Charts and a little bit of Jazz. Die fünf Musiker aus Leidenschaft kombinieren feinsten dreistimmigen Gesang mit ihrer einnehmenden guten Laune. Das Repertoire reicht von AC/DC über Fleetwood Mac und Toto bis hin zu Chris Stapleton.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Oldies, Hits & Country"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "EZ Pieces",
-   "type": "concert",
-   "start": "2026-11-28T19:30",
-   "end": "2026-11-28T22:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/ez-pieces-2/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Pop, Rock, House, Latin & Soul Dance, dance, dance! Die Band ez-pieces bringt Party-Stimmung und pure Lebensfreude direkt in den Hexenkessel. Die charismatische Sängerin Nathalie führt die Zuhörer mit ihrer unverwechselbaren Stimme durch Jahrzehnte der Musikgeschichte. Begleitet von ihrer Band zelebriert sie Musik in all ihren Facetten.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Pop, Rock, House, Latin & Soul"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Jazz Kids",
    "type": "concert",

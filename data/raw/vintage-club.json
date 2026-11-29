@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-11-28T12:01:56+00:00",
+ "scraped_at": "2026-11-29T12:14:44+00:00",
  "status": {
   "id": "vintage-club",
   "name": "Vintage Club",
   "url": "https://www.vintage-club.de/",
   "kind": "school",
   "status": "ok",
-  "found": 61
+  "found": 60
  },
  "events": [
   {
@@ -1344,27 +1344,6 @@
    "tags": [
     "course block"
    ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "🎉 15 Jahre Vintage Club – Jubiläumsparty 🎉",
-   "type": "social",
-   "start": "2026-11-28",
-   "end": null,
-   "url": "https://www.vintage-club.de/parties.aspx",
-   "venue": "Vintage Club",
-   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
-   "description": "15 Jahre Vintage Club – das feiern wir mit euch! Seit 15 Jahren ist der Vintage Club unser Zuhause für Swing, Boogie und Rock'n'Roll: unzählige Partys, Kurse und Übungssessions – und vor allem eine Community, die immer wieder zusammenkommt. Dieses Jubiläum möchten wir mit allen feiern, die den Club zu dem gemacht haben, was er ist: mit euch! 🕗 20:00 – 24:00 Uhr 🎵 DJs aus 15 Jahren Vintage Club 🎟 Eintritt frei! Kommt vorbei, werft euch in Schale und feiert mit uns unser Jubiläum! Bringt gute Laune und eure Tanzschuhe mit – wir freuen uns auf einen unvergesslichen Abend mit euch! 💃🕺 ✨ Extra-Bonus: Wer im Vintage-Look der 20er- bis 50er-Jahre erscheint, bekommt ein Glas Prosecco spendiert! 🥂 --------------------",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
    "categories": [],
    "source_id": "",
    "source_name": "",

@@ -14,7 +14,7 @@
 #                          inmuenchen,
 #                          oksanapavlova, rheinpfalz_schwabing, gansamwasser,
 #                          village, hepcat, tollwood, stragula, arsmusica,
-#                          truderinger_kulturkreis, mvp,
+#                          truderinger_kulturkreis, mvp, minnathiel,
 #                          muenchen_online (a venue page or category on muenchen-online.de)
 #                 generic WordPress: tribe_events (The Events Calendar REST API)
 #   enabled       false to keep an entry without scraping it
@@ -287,6 +287,15 @@ sources:
     enabled: true
     default_type: concert
     filter: blues          # a few concerts a year; the January HaberJazzBand concert is billed as blues, Dixieland and swing
+
+  - id: minna-thiel
+    name: Minna Thiel
+    kind: venue
+    url: https://minnathiel.de/
+    adapter: minnathiel    # programme page; empty of concerts in winter (quiz nights, Eisstockschießen)
+    enabled: true
+    default_type: concert
+    filter: blues          # bar with free summer gigs in an old rail bus (Schienenbuskonzerte) and open air; now and then soul/blues acts
 
   # --- Aggregators ---------------------------------------------------------
   - id: swinginmunich

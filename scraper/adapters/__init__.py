@@ -10,6 +10,7 @@ from . import (  # noqa: F401
     jsonld,
     manual,
     mfgigcal,
+    minnathiel,
     muenchen_online,
     misterbs,
     mvp,

@@ -14,7 +14,7 @@
 #                          inmuenchen,
 #                          oksanapavlova, rheinpfalz_schwabing, gansamwasser,
 #                          village, hepcat, tollwood, stragula, arsmusica,
-#                          truderinger_kulturkreis, mvp, minnathiel, giesinger_bahnhof,
+#                          truderinger_kulturkreis, mvp, minnathiel, giesinger_bahnhof, rockthatswing,
 #                          muenchen_online (a venue page or category on muenchen-online.de)
 #                 generic WordPress: tribe_events (The Events Calendar REST API)
 #   enabled       false to keep an entry without scraping it
@@ -87,6 +87,15 @@ sources:
     enabled: true
     default_type: class
     filter: blues_title    # swing school in Augsburg; the weekly swing social lists blues among its styles
+
+  - id: rock-that-swing
+    name: Rock That Swing Festival
+    kind: school
+    url: https://rockthatswing.com/
+    adapter: rockthatswing   # annual February swing festival; its dance camp's blues classes, one event per day
+    enabled: true
+    default_type: workshop
+    filter: none           # the adapter keeps only the classes the schedule files under Blues
 
   # --- Venues & bands (concerts, sessions) ----------------------------------
   - id: glockenbachwerkstatt
@@ -434,11 +443,6 @@ sources:
 #      https://www.roody-giesing.de/programm
 #      found 2026-11-06. Wix site, but the event links are in the HTML. No blues among the upcoming dates
 #      (indie, DJ sets); only worth an adapter if blues acts return. Some gigs are on IN München.
-#  - Rock That Swing Festival (annual swing dance festival, Deutsches Theater; Blues among its workshop styles) —
-#      https://www.rockthatswing.com/
-#      found 2026-11-13. One event a year (20th edition 04.–08.02.2027); the programme is not out yet and blues is
-#      a minor track next to Lindy Hop and Boogie. Static site; better as a manual_events.yaml entry once the
-#      blues classes or blues ball are announced.
 #  - Weilachmühle Kleinkunstbühne (Altomünster/Thalhausen, ~45 km NW; mostly Bavarian cabaret, now and then a
 #      blues act) — https://www.weilachmuehle.de/veranstaltungen.php
 #      found 2026-11-21. Upcoming: Oliver Mally & Peter Schneider "Blues & Songs" (06.02.2027, 20:00), Zwoa Bier

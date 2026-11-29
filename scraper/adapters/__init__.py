@@ -17,6 +17,7 @@ from . import (  # noqa: F401
     mvp,
     oksanapavlova,
     rheinpfalz_schwabing,
+    rockthatswing,
     stragula,
     swinginmunich,
     ticketmaster,

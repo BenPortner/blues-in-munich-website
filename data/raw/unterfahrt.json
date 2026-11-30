@@ -1,58 +1,14 @@
 {
- "scraped_at": "2026-11-29T12:15:24+00:00",
+ "scraped_at": "2026-11-30T14:04:26+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 66
+  "found": 64
  },
  "events": [
-  {
-   "title": "PECORINOS II",
-   "type": "concert",
-   "start": "2026-11-29T15:00",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=15121",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Wenn irgendwo Käse gestohlen wird, auf wen fällt dann immer der erste Verdacht? Genau, auf Mäuse! Aber manchmal sind sie unschuldig – so unschuldig wie die Pecorinos. Doch trotzdem ist der gefürchtete Kater-Kommissar der musikalischen Mäuse-Bande immer dicht auf den Fersen. Im neuen Musical verschlägt es die Pecorinos von Paris über Süd-Frankreich bis nach Rio de Janeiro. Die Ereignisse in der Stadt der Liebe und beim großen Karneval lassen so manches Mäuseherz höher schlagen! Ob sie auch diesmal wieder dem Kater-Kommissar entwischen?",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Jazz for Kids"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "JAM SESSION",
-   "type": "concert",
-   "start": "2026-11-29T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11710",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Für unsere November-Sessions übernimmt die Bassistin Ida Koch die Verantwortung. Inspirierte Einsteiger sind wie immer herzlich willkommen. Gerade erst wurde die junge Musikerin mit dem wohl dotierten BMW Young Artist Jazz Award prämiert. In der Begründung der Jury heißt es: Die Bassistin Ida Koch überzeugt durch musikalische Vielseitigkeit, klangliche Sensibilität und einen ausgeprägten Gestaltungswillen...Die Auszeichnung ist die folgerichtige Würdigung ihres großen Talents und ihrer leidenschaftlichen Hingabe.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "MUNICH COMPOSERS COLLECTIVE",
    "type": "concert",

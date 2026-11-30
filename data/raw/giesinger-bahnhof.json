@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-11-29T12:17:51+00:00",
+ "scraped_at": "2026-11-30T14:06:52+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 144
+  "found": 143
  },
  "events": [
   {
@@ -22,52 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Indischer Tanz für Kinder und Erwachsene",
-   "type": "class",
-   "start": "2026-11-29T11:00",
-   "end": "2026-11-29T12:00",
-   "url": "https://giesinger-bahnhof.de/programm/indischer-tanz-fuer-kinder-und-erwachsene-5-2026-10-18-2026-10-25-2026-11-01-2026-11-08-2026-11-15-2026-11-22-2026-11-29/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Mittwochs von 17.00 – 18.00 Uhr Sonntags von 11 – 12 Uhr · Bharatanatyam ist eine alte und klassische indische Tanzform. Wenn Ihr oder Eure Kinder interessiert sind, fragt nach einer Probestunde! · Eintritt: Teilnahmekosten bei Veranstalterin erfragen",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Kurs"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Kasperl & der Christbaumdieb",
-   "type": "concert",
-   "start": "2026-11-29T11:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/bayrischer-kasperl-mit-weihnachtsgeschichte/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Für Menschen von 3 - 99 Jahren | Chiemsee Kasperltheater · Kasperl-Spaß für die ganze Familie: Das Chiemsee Kasperltheater, Träger des Siegels „Regionale Vielfalt der Mundarttheater in Deutschland“, kommt zu uns. · Eintritt: Vorverkauf: Kinder (2–14 Jahre): 10 € Familienkarte (4 Personen): 40 € Erwachsene: 12 € Tageskasse: Alle Personen ab 2 Jahren: 13 € Tickets sind vor Ort erhältlich. Kinder unter 2 Jahren, die auf dem Schoß eines Erwachsenen sitzen, zahlen keinen Eintritt. Frühbucher-Tickets sind bis 5 Werktage vor der Veranstaltung online erhältlich. Keine telefonische Reservierung: Tickets können ausschließlich online oder vor Ort gekauft werden. Kein Umtausch oder Rückgabe: Falls du verhindert bist, gib die Tickets an Freunde oder Familie weiter. An der Tageskasse ist nur Barzahlung möglich! Bitte Kleingeld mitbringen. Achtung: Die ermäßigten Frühbucher-Tickets gibt es nur im Vorverkauf – sichere dir deine Karten rechtzeitig. Karten sind auch 30 Minuten vor der Vorstellung (ohne Anmeldung) an der Tageskasse verfügbar. Bezahlung im Vorverkauf nur mit Vorkasse: Bitte mit \"Sofort-Überweisung\" bezahlen. Amazon Pay oder Pay Pal sind nicht möglich!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "EIN BAIRISCHES KASPERLSPIEL"
    ],
    "categories": [],
    "source_id": "",
@@ -687,6 +641,29 @@
    "dates": [],
    "tags": [
     "Kurs"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Journaling Club",
+   "type": "workshop",
+   "start": "2026-12-13T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Workshop"
    ],
    "categories": [],
    "source_id": "",

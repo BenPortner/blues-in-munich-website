@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-11-29T12:14:49+00:00",
+ "scraped_at": "2026-11-30T14:03:48+00:00",
  "status": {
   "id": "boogie-baeren",
   "name": "Boogie-Bären München",
   "url": "https://www.boogie-baeren.de/",
   "kind": "school",
   "status": "ok",
-  "found": 112
+  "found": 113
  },
  "events": [
-  {
-   "title": "Social Dance Sunday",
-   "type": "social",
-   "start": "2026-11-29",
-   "end": null,
-   "url": "https://www.boogie-baeren.de/eventleser/social-dance-sunday-2",
-   "venue": null,
-   "address": null,
-   "description": "Social Dance am Sonntag",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Extern"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Turnier: World Cup Finale",
    "type": "social",
@@ -240,29 +217,6 @@
    "id": ""
   },
   {
-   "title": "X-Mas Übungsabend 2026",
-   "type": "social",
-   "start": "2026-12-24",
-   "end": null,
-   "url": "https://www.boogie-baeren.de/eventleser/x-mas-uebungsabend-2026",
-   "venue": "Boogie-Bären Vereinsheim",
-   "address": "Gneisenaustraße 16, 80992 München",
-   "description": "",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Übungsabend"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "West Coast Swing Party",
    "type": "social",
    "start": "2026-12-26",
@@ -378,6 +332,29 @@
    "id": ""
   },
   {
+   "title": "Halb-Akro und Highlight-Figuren Workshop",
+   "type": "workshop",
+   "start": "2027-01-16",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/Halb-Akro_Highlight-Figuren_16012027",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Halb-Akro und Highlight-Figuren Workshop mit Maria und Marcus Veranstaltungsort: Boogie-Bären Vereinsheim",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Workshop"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Turnier: World Cup Boogie-Woogie Wuppertal, Deutschland",
    "type": "social",
    "start": "2027-01-17",
@@ -459,6 +436,29 @@
    "dates": [],
    "tags": [
     "Übungsabend"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Halb-Akro und Highlight-Figuren Workshop",
+   "type": "workshop",
+   "start": "2027-02-13",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/Halb-Akro_Highlight-Figuren_13022027",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Halb-Akro und Highlight-Figuren Workshop mit Maria und Marcus Veranstaltungsort: Boogie-Bären Vereinsheim",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Workshop"
    ],
    "categories": [],
    "source_id": "",
@@ -712,6 +712,29 @@
    "dates": [],
    "tags": [
     "Turnier"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Season of the Switch Festival",
+   "type": "concert",
+   "start": "2027-09-10",
+   "end": "2027-09-12",
+   "url": "https://www.boogie-baeren.de/eventleser/season-of-the-switch-munich-september-2027",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Join 'Season of the Switch 2027' - the second edition of our lindy hop switch festival in Munich! 10. - 12. September 2027",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Vereinsheim"
    ],
    "categories": [],
    "source_id": "",

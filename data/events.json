@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:18:33+00:00",
+  "generated_at": "2026-11-30T14:07:23+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -4200,32 +4200,6 @@
       "id": "9f60d71ff80b"
     },
     {
-      "title": "Tricia & Band",
-      "type": "concert",
-      "start": "2026-12-05T15:00",
-      "end": null,
-      "url": "https://www.muenchen-online.de/veranstaltung/tricia-band-486841",
-      "venue": "Kulturcafé Gans woanders",
-      "address": null,
-      "description": "",
-      "recurrence": null,
-      "dates": [],
-      "tags": [],
-      "categories": [],
-      "source_id": "muenchen-online-jazz",
-      "source_name": "muenchen-online.de (Jazz & Co.)",
-      "school_name": null,
-      "school_url": null,
-      "artists": [
-        {
-          "name": "Tricia",
-          "url": "https://www.last.fm/music/Tricia"
-        }
-      ],
-      "known_artists": [],
-      "id": "e0800a450a70"
-    },
-    {
       "title": "Bernd Bauer Blues Band: Live-Konzert im Märchenbazar",
       "type": "concert",
       "start": "2026-12-07T19:30",
@@ -4461,27 +4435,6 @@
       ],
       "known_artists": [],
       "id": "0ee3b78f0ab0"
-    },
-    {
-      "title": "Malis Swing Connection",
-      "type": "concert",
-      "start": "2026-12-13T15:00",
-      "end": null,
-      "url": "https://www.muenchen-online.de/veranstaltung/malis-swing-connection-486896",
-      "venue": "Kulturcafé Gans woanders",
-      "address": null,
-      "description": "",
-      "recurrence": null,
-      "dates": [],
-      "tags": [],
-      "categories": [],
-      "source_id": "muenchen-online-jazz",
-      "source_name": "muenchen-online.de (Jazz & Co.)",
-      "school_name": null,
-      "school_url": null,
-      "artists": [],
-      "known_artists": [],
-      "id": "0d54c47ab617"
     },
     {
       "title": "SoulSalad",
@@ -5508,6 +5461,48 @@
       "id": "1a696fd208cd"
     },
     {
+      "title": "Rock That Swing Festival: Blues classes",
+      "type": "workshop",
+      "start": "2027-02-04T11:00",
+      "end": "2027-02-04T15:30",
+      "url": "https://rockthatswing.com/mobileschedule",
+      "venue": "Rock That Swing Festival dance camp",
+      "address": "Check-in: CVJM, Landwehrstr. 13, 80336 München",
+      "description": "11:00–12:00 Blues All Levels: Connection, Communication & Conversation (Adamo & Vicci) · 12:30–13:30 Blues All Levels: Close Embrace (Fabien & Lisa) · 14:30–15:30 Blues All Levels: Turns, Technique & Transitions (Adamo & Vicci) · Dance camp pass required.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "rock-that-swing",
+      "source_name": "Rock That Swing Festival",
+      "school_name": "Rock That Swing Festival",
+      "school_url": "https://rockthatswing.com/",
+      "artists": [],
+      "known_artists": [],
+      "id": "575d85852d91"
+    },
+    {
+      "title": "Rock That Swing Festival: Blues classes",
+      "type": "workshop",
+      "start": "2027-02-05T16:00",
+      "end": "2027-02-05T17:00",
+      "url": "https://rockthatswing.com/mobileschedule",
+      "venue": "Rock That Swing Festival dance camp",
+      "address": "Check-in: CVJM, Landwehrstr. 13, 80336 München",
+      "description": "16:00–17:00 Blues Beginner: Smooth Blues (Hunter & Karine) · 16:00–17:00 Blues Intermediate+: Slow Blues – Feel The Groove (Gas & Alba) · Dance camp pass required.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "rock-that-swing",
+      "source_name": "Rock That Swing Festival",
+      "school_name": "Rock That Swing Festival",
+      "school_url": "https://rockthatswing.com/",
+      "artists": [],
+      "known_artists": [],
+      "id": "89c6ef584d0b"
+    },
+    {
       "title": "Jared James Nichols",
       "type": "concert",
       "start": "2027-02-05T20:00",
@@ -5561,6 +5556,27 @@
       "id": "4ee7124a1426"
     },
     {
+      "title": "Rock That Swing Festival: Blues classes",
+      "type": "workshop",
+      "start": "2027-02-06T16:00",
+      "end": "2027-02-06T17:00",
+      "url": "https://rockthatswing.com/mobileschedule",
+      "venue": "Rock That Swing Festival dance camp",
+      "address": "Check-in: CVJM, Landwehrstr. 13, 80336 München",
+      "description": "16:00–17:00 Blues Beginner: Savoy Blues – Discover The Sweet Stuff (Gas & Alba) · 16:00–17:00 Blues Intermediate+: Take Me To The Ballroom (Adamo & Vicci) · Dance camp pass required.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "rock-that-swing",
+      "source_name": "Rock That Swing Festival",
+      "school_name": "Rock That Swing Festival",
+      "school_url": "https://rockthatswing.com/",
+      "artists": [],
+      "known_artists": [],
+      "id": "32cd16dc25d0"
+    },
+    {
       "title": "Johnny & The Yooahoos",
       "type": "concert",
       "start": "2027-02-06T20:00",
@@ -5589,6 +5605,27 @@
       ],
       "known_artists": [],
       "id": "77d8a5116d55"
+    },
+    {
+      "title": "Rock That Swing Festival: Blues classes",
+      "type": "workshop",
+      "start": "2027-02-07T11:00",
+      "end": "2027-02-07T17:00",
+      "url": "https://rockthatswing.com/mobileschedule",
+      "venue": "Rock That Swing Festival dance camp",
+      "address": "Check-in: CVJM, Landwehrstr. 13, 80336 München",
+      "description": "11:00–12:00 Blues Intermediate+: Funky Blues (Fabien & Lisa) · 12:30–13:30 Blues Intermediate+: Level Up Your Ballroomin' (Adamo & Vicci) · 14:30–15:30 Blues Intermediate+: When The Blues Speeds Up (Gas & Alba) · 16:00–17:00 Blues Intermediate+: Jook Joint Party (Adamo & Vicci) · Dance camp pass required.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "rock-that-swing",
+      "source_name": "Rock That Swing Festival",
+      "school_name": "Rock That Swing Festival",
+      "school_url": "https://rockthatswing.com/",
+      "artists": [],
+      "known_artists": [],
+      "id": "78abc45c2662"
     },
     {
       "title": "Blues Briederchen® - Blues Brothers Tribute",
@@ -7100,8 +7137,8 @@
       "url": "https://www.vintage-club.de/",
       "kind": "school",
       "status": "ok",
-      "found": 60,
-      "updated_at": "2026-11-29T12:14:44+00:00",
+      "found": 59,
+      "updated_at": "2026-11-30T14:03:43+00:00",
       "kept": 14
     },
     {
@@ -7110,8 +7147,8 @@
       "url": "https://www.boogie-baeren.de/",
       "kind": "school",
       "status": "ok",
-      "found": 112,
-      "updated_at": "2026-11-29T12:14:49+00:00",
+      "found": 113,
+      "updated_at": "2026-11-30T14:03:48+00:00",
       "kept": 14
     },
     {
@@ -7121,7 +7158,7 @@
       "kind": "school",
       "status": "ok",
       "found": 5,
-      "updated_at": "2026-11-29T12:14:53+00:00",
+      "updated_at": "2026-11-30T14:03:53+00:00",
       "kept": 4
     },
     {
@@ -7130,9 +7167,19 @@
       "url": "https://hepcatclub.com/",
       "kind": "school",
       "status": "ok",
-      "found": 254,
-      "updated_at": "2026-11-29T12:15:06+00:00",
+      "found": 255,
+      "updated_at": "2026-11-30T14:04:06+00:00",
       "kept": 3
+    },
+    {
+      "id": "rock-that-swing",
+      "name": "Rock That Swing Festival",
+      "url": "https://rockthatswing.com/",
+      "kind": "school",
+      "status": "ok",
+      "found": 4,
+      "updated_at": "2026-11-30T14:04:08+00:00",
+      "kept": 4
     },
     {
       "id": "glockenbachwerkstatt",
@@ -7141,7 +7188,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 28,
-      "updated_at": "2026-11-29T12:15:12+00:00",
+      "updated_at": "2026-11-30T14:04:14+00:00",
       "kept": 52
     },
     {
@@ -7151,7 +7198,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 15,
-      "updated_at": "2026-11-29T12:15:16+00:00",
+      "updated_at": "2026-11-30T14:04:20+00:00",
       "kept": 8
     },
     {
@@ -7161,7 +7208,7 @@
       "kind": "band",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-11-29T12:15:20+00:00",
+      "updated_at": "2026-11-30T14:04:22+00:00",
       "kept": 17
     },
     {
@@ -7170,8 +7217,8 @@
       "url": "https://www.unterfahrt.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 66,
-      "updated_at": "2026-11-29T12:15:24+00:00",
+      "found": 64,
+      "updated_at": "2026-11-30T14:04:26+00:00",
       "kept": 2
     },
     {
@@ -7181,7 +7228,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-11-29T12:15:25+00:00",
+      "updated_at": "2026-11-30T14:04:28+00:00",
       "kept": 0
     },
     {
@@ -7191,7 +7238,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 11,
-      "updated_at": "2026-11-29T12:15:27+00:00",
+      "updated_at": "2026-11-30T14:04:30+00:00",
       "kept": 1
     },
     {
@@ -7201,7 +7248,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 8,
-      "updated_at": "2026-11-29T12:15:27+00:00",
+      "updated_at": "2026-11-30T14:04:31+00:00",
       "kept": 0
     },
     {
@@ -7211,7 +7258,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 35,
-      "updated_at": "2026-11-29T12:15:30+00:00",
+      "updated_at": "2026-11-30T14:04:34+00:00",
       "kept": 6
     },
     {
@@ -7221,7 +7268,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-11-29T12:15:34+00:00",
+      "updated_at": "2026-11-30T14:04:37+00:00",
       "kept": 26
     },
     {
@@ -7230,8 +7277,8 @@
       "url": "https://www.tollwood.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 90,
-      "updated_at": "2026-11-29T12:17:30+00:00",
+      "found": 87,
+      "updated_at": "2026-11-30T14:06:28+00:00",
       "kept": 9
     },
     {
@@ -7241,7 +7288,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 30,
-      "updated_at": "2026-11-29T12:17:30+00:00",
+      "updated_at": "2026-11-30T14:06:28+00:00",
       "kept": 4
     },
     {
@@ -7251,7 +7298,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 11,
-      "updated_at": "2026-11-29T12:17:35+00:00",
+      "updated_at": "2026-11-30T14:06:34+00:00",
       "kept": 0
     },
     {
@@ -7261,7 +7308,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 48,
-      "updated_at": "2026-11-29T12:17:37+00:00",
+      "updated_at": "2026-11-30T14:06:36+00:00",
       "kept": 7
     },
     {
@@ -7271,7 +7318,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 12,
-      "updated_at": "2026-11-29T12:17:38+00:00",
+      "updated_at": "2026-11-30T14:06:37+00:00",
       "kept": 2
     },
     {
@@ -7280,8 +7327,8 @@
       "url": "https://www.ubo9.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 5,
-      "updated_at": "2026-11-29T12:17:39+00:00",
+      "found": 18,
+      "updated_at": "2026-11-30T14:06:39+00:00",
       "kept": 0
     },
     {
@@ -7291,7 +7338,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-11-29T12:17:43+00:00",
+      "updated_at": "2026-11-30T14:06:43+00:00",
       "kept": 0
     },
     {
@@ -7301,7 +7348,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-11-29T12:17:44+00:00",
+      "updated_at": "2026-11-30T14:06:44+00:00",
       "kept": 0
     },
     {
@@ -7311,7 +7358,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 23,
-      "updated_at": "2026-11-29T12:17:48+00:00",
+      "updated_at": "2026-11-30T14:06:49+00:00",
       "kept": 1
     },
     {
@@ -7321,7 +7368,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-11-29T12:17:49+00:00",
+      "updated_at": "2026-11-30T14:06:50+00:00",
       "kept": 1
     },
     {
@@ -7330,8 +7377,8 @@
       "url": "https://giesinger-bahnhof.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 144,
-      "updated_at": "2026-11-29T12:17:51+00:00",
+      "found": 143,
+      "updated_at": "2026-11-30T14:06:52+00:00",
       "kept": 2
     },
     {
@@ -7341,7 +7388,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 2,
-      "updated_at": "2026-11-29T12:17:52+00:00",
+      "updated_at": "2026-11-30T14:06:53+00:00",
       "kept": 0
     },
     {
@@ -7360,8 +7407,8 @@
       "url": "https://www.in-muenchen.de/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 148,
-      "updated_at": "2026-11-29T12:18:05+00:00",
+      "found": 149,
+      "updated_at": "2026-11-30T14:07:09+00:00",
       "kept": 79
     },
     {
@@ -7371,7 +7418,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-11-29T12:18:13+00:00",
+      "updated_at": "2026-11-30T14:07:18+00:00",
       "kept": 5
     },
     {
@@ -7380,9 +7427,9 @@
       "url": "https://www.muenchen-online.de/jazz/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 190,
-      "updated_at": "2026-11-29T12:18:33+00:00",
-      "kept": 6
+      "found": 13,
+      "updated_at": "2026-11-30T14:07:22+00:00",
+      "kept": 4
     },
     {
       "id": "ticketmaster",
@@ -7391,7 +7438,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-11-29T12:18:33+00:00",
+      "updated_at": "2026-11-30T14:07:22+00:00",
       "kept": 0
     },
     {
@@ -7401,7 +7448,7 @@
       "kind": "manual",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-11-29T12:18:33+00:00",
+      "updated_at": "2026-11-30T14:07:22+00:00",
       "kept": 0
     }
   ]

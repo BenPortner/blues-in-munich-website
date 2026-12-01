@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-11-30T14:06:37+00:00",
+ "scraped_at": "2026-12-01T21:42:10+00:00",
  "status": {
   "id": "ars-musica",
   "name": "ars musica e.V.",
   "url": "https://www.ars-musica-muenchen.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 12
+  "found": 13
  },
  "events": [
   {
@@ -114,6 +114,29 @@
    "dates": [],
    "tags": [
     "Flamenco"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Eine musikalische Reise von Amsterdam nach Athen",
+   "type": "concert",
+   "start": "2027-01-22T19:30",
+   "end": null,
+   "url": "https://www.ars-musica-muenchen.de/event_details.php?id=2598&title=Eine%20musikalische%20Reise%20von%20Amsterdam%20nach%20Athen",
+   "venue": "Musikladen ars musica",
+   "address": "Lindwurmstraße 201, 80337 München",
+   "description": "Schönste Melodien von bekannten Komponisten im Duett oder Solo gesungen von Ingrid Zacharias, Alt und Jussi Järvenpää - Bariton.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Klassische Musik"
    ],
    "categories": [],
    "source_id": "",

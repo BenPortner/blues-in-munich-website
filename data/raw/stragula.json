@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-11-30T14:06:28+00:00",
+ "scraped_at": "2026-12-01T21:41:59+00:00",
  "status": {
   "id": "stragula",
   "name": "Stragula",
@@ -9,27 +9,6 @@
   "found": 30
  },
  "events": [
-  {
-   "title": "Austria Project Pur",
-   "type": "concert",
-   "start": "2026-11-28T20:00",
-   "end": null,
-   "url": "https://stragula.de/events.html#:~:text=Austria%20Project%20Pur",
-   "venue": "Stragula",
-   "address": "Bergmannstr. 66, 80339 München",
-   "description": "Seit nunmehr über 20 Jahren leben Austria Project ihr Faible für den ewig zeitlosen Austropop. Ob Ambros, Fendrich, STS, Danzer, Cornelius oder Seiler & Speer. Die Band verleiht den Songs dabei immer wieder frische Gewänder und die ins Ohr gehenden Eigenkompositionen nehmen das Publikum mit auf die große Austropop-Reise. Ganz egal ob beim Großevent vor 1000 Zuhörern oder vor 100 Besuchern in der Kneipe, Austria Project definiert ganz einfach „leiwand und live“. Aufgrund vieler Anfragen an die Band Austria Project bezüglich Akustik-Gigs, haben Per Dallabrida, Oliver Jordan und Thomas Vogel, Ende 2012 beschlossen ein Unplugged-Trio auf die Beine zu stellen. Gesagt getan, sie haben Austro-Pop Nummern ein Akustik-Gewand verpasst, die Songs mit tragenden Backing Vocals verfeinert und das Programm um neue eigene Songs bereichert. Es wartet gespannt auf Zuhörerschaft. Austria Pur ..... Musik Pur .... Genuss Pur !!! Wir freuen uns auf Euch! · Eintritt: Frei (Hutspende)",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Die Band Noch Ohne Namen",
    "type": "concert",
@@ -606,6 +585,27 @@
    "venue": "Stragula",
    "address": "Bergmannstr. 66, 80339 München",
    "description": "Seit 2013 stehen die ROCKBITS für handgemachten Rock’n’Roll mit Leidenschaft, Spielfreude und jeder Menge Bühnenerfahrung. Fünf Musiker – Schlagzeug, Bass, Gitarre und Keyboard – lassen die großen Klassiker aus über 60 Jahren Musikgeschichte wieder aufleben. Mit Songs von Tom Petty & The Heartbreakers, E.L.O., CCR, den Beatles, Elvis Presley, Johnny Cash, Carl Perkins und vielen anderen bringen sie das Publikum zum Mitsingen, Tanzen und Feiern. Jedes Konzert ist eine musikalische Zeitreise – energiegeladen, authentisch und immer mit einem Augenzwinkern präsentiert. Die Bandmitglieder sind erfahrene Musiker, die seit Jahrzehnten auf den Bühnen zuhause sind und wissen, wie man das Publikum begeistert. ROCKBITRS - Die Band für Ihr Event Ob Rock’n’Roll- oder Rockabilly-Party, Stadtfest, Betriebsfeier, Tanzabend oder Open-Air-Konzert – die ROCKBITSsorgen für Stimmung und beste Unterhaltung! Mit einem Repertoire von über vier Stunden Live-Musik und einer charmant-professionellen Bühnenpräsenz sind sie der Garant für einen unvergesslichen Abend voller Rhythmus, Energie und guter Laune. · Eintritt: Frei (Hutspende)",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Austria Project Pur",
+   "type": "concert",
+   "start": "2027-11-06T20:00",
+   "end": null,
+   "url": "https://stragula.de/events.html#:~:text=Austria%20Project%20Pur",
+   "venue": "Stragula",
+   "address": "Bergmannstr. 66, 80339 München",
+   "description": "Seit nunmehr über 20 Jahren leben Austria Project ihr Faible für den ewig zeitlosen Austropop. Ob Ambros, Fendrich, STS, Danzer, Cornelius oder Seiler & Speer. Die Band verleiht den Songs dabei immer wieder frische Gewänder und die ins Ohr gehenden Eigenkompositionen nehmen das Publikum mit auf die große Austropop-Reise. Ganz egal ob beim Großevent vor 1000 Zuhörern oder vor 100 Besuchern in der Kneipe, Austria Project definiert ganz einfach „leiwand und live“. Aufgrund vieler Anfragen an die Band Austria Project bezüglich Akustik-Gigs, haben Per Dallabrida, Oliver Jordan und Thomas Vogel, Ende 2012 beschlossen ein Unplugged-Trio auf die Beine zu stellen. Gesagt getan, sie haben Austro-Pop Nummern ein Akustik-Gewand verpasst, die Songs mit tragenden Backing Vocals verfeinert und das Programm um neue eigene Songs bereichert. Es wartet gespannt auf Zuhörerschaft. Austria Pur ..... Musik Pur .... Genuss Pur !!! Wir freuen uns auf Euch! · Eintritt: Frei (Hutspende)",
    "recurrence": null,
    "dates": [],
    "tags": [],

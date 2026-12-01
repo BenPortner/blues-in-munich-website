@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-11-30T14:04:20+00:00",
+ "scraped_at": "2026-12-01T21:39:48+00:00",
  "status": {
   "id": "rheinpfalz-schwabing",
   "name": "Rheinpfalz Schwabing",
   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
   "kind": "venue",
   "status": "ok",
-  "found": 15
+  "found": 16
  },
  "events": [
   {
@@ -102,6 +102,27 @@
    "venue": "Rheinpfalz Schwabing",
    "address": "Kurfürstenstraße 35, 80801 München",
    "description": "Black Patti – das sind Peter Crow C. und Ferdinand „Jelly Roll“ Kraemer. Seit über 10 Jahren sind die zwei Blues & Roots Musiker auf internationalen Bühnen und Festivals gemeinsam unterwegs. Zweistimmig, handgemacht und unzensiert erzählt das mehrfach prämierte Duo in seinen Songs Geschichten, die das Leben schreibt. Musikalisch orientiert sich Black Patti an der einzigartigen Mischung der vor dem zweiten Weltkrieg in den USA entstandenen, ländlichen Stile. Mit ihrem äußerst abwechslungsreichen Repertoire präsentieren die Süddeutschen filigran-kunstvolle und berührende Roots-Musik: zwischen tiefschwarzem Delta Blues, federndem Ragtime und beseelten Spirituals. Ihre Musik bewegte den weltberühmten Illustrator, Gründervater der Underground Comix Szene und Prewar-Blues Spezialisten Robert Crumb. Er gestaltete das Cover Artwork zum aktuellen Album „Satan’s Funeral“ (2021). Peter Crow C. – Gitarre, Gesang, Mundharmonika Ferdinand „Jelly Roll“ Kraemer – Gitarre, Gesang, Mandoline Presse: „Eine Münchner Band mit einem Original-Cover von Robert Crumb ist eine kleine Sensation“ Eintritt: 15,00 – 20,00 Euro, die Band dankt, sie sind es wert.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Ten Dollar Jazzband",
+   "type": "concert",
+   "start": "2026-12-12T20:00",
+   "end": null,
+   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
+   "venue": "Rheinpfalz Schwabing",
+   "address": "Kurfürstenstraße 35, 80801 München",
+   "description": "Dixieland at its best, einfach unglaublich gut… Es wird immer ein wunderbarer Abend, wenn diese grandiose Dixieland-Band in der Rheinpfalz aufspielt. Gute Stimmung mit viel Humor garantiert. Dauerbrenner wie „All of me“, „Shake that thing“ werden von grandiosen Musikern hervorragend gespielt. Endlich hat das Warten nach einer kleinen Pause ein Ende. Wir freuen uns auf Euch und die Band, der Hut natürlich auch. Die Red. Norbert Möller (tp, voc.) Markus Krämer (tr) Tino Rossmann (p) Torsten Plagenz (cl) Hannes Maxfeldt (sax) Dieter Eckermann (bj) Christoph Möhle (tb) Jochen Mayer (dr) und ganz wichtig: Helmut Hertl (banjo) spezial guest: Hannes Braun (pos) Die Besetzung kann variieren.",
    "recurrence": null,
    "dates": [],
    "tags": [],

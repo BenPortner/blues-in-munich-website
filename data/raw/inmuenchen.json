@@ -1,14 +1,65 @@
 {
- "scraped_at": "2026-11-30T14:07:09+00:00",
+ "scraped_at": "2026-12-01T21:42:35+00:00",
  "status": {
   "id": "inmuenchen",
   "name": "IN München",
   "url": "https://www.in-muenchen.de/",
   "kind": "aggregator",
   "status": "ok",
-  "found": 149
+  "found": 148
  },
  "events": [
+  {
+   "title": "Munich meets America",
+   "type": "concert",
+   "start": "2026-12-11T18:00",
+   "end": "2026-12-11T23:30",
+   "url": "https://www.in-muenchen.de/events/munich-meets-america.html",
+   "venue": "Amerikahaus",
+   "address": "Karolinenplatz 3, 80333 München",
+   "description": "Fünf Bands aus München und der Region spielen Folk-Rock, Indie-Folk, Blues und Grunge mit Wurzeln in der US-Musikgeschichte.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Americana, Folk, Rock"
+   ],
+   "categories": [
+    "Festivals",
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Das frühe Frauen-Neujahrs-Fest",
+   "type": "concert",
+   "start": "2027-01-05T18:00",
+   "end": "2027-01-05T23:00",
+   "url": "https://www.in-muenchen.de/events/das-fruehe-frauen-neujahrs-fest-mint-club.html",
+   "venue": "Mint Club",
+   "address": "Leopoldstraße 25, 80802 München",
+   "description": "Zum Jahresbeginn gibt es eine Frauenparty mit Love Angel, Kennenlernbändchen und Welcome-Shot. Für die Musik sorgt ein DJ aus Köln.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Party"
+   ],
+   "categories": [
+    "Party"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
   {
    "title": "Fluss Festival Wolfratshausen",
    "type": "concert",
@@ -1721,7 +1772,7 @@
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Indie Rock"
+    "Indie-Rock"
    ],
    "categories": [
     "Konzerte"
@@ -2096,7 +2147,7 @@
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Indie Rock"
+    "Indie-Rock"
    ],
    "categories": [
     "Konzerte"
@@ -3311,8 +3362,8 @@
   {
    "title": "Poetenstammtisch „Bühne Frei!“",
    "type": "concert",
-   "start": "2026-11-30T20:00",
-   "end": "2026-11-30T22:30",
+   "start": "2027-01-25T20:00",
+   "end": "2027-01-25T22:30",
    "url": "https://www.in-muenchen.de/events/poetenstammtisch-buhne-frei.html",
    "venue": "Fraunhofer Theater",
    "address": "Fraunhoferstr. 9, 80469 München",
@@ -3370,7 +3421,7 @@
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Indie Rock"
+    "Indie-Rock"
    ],
    "categories": [
     "Konzerte"
@@ -3417,31 +3468,6 @@
    "venue": "Muffatwerk / Ampere",
    "address": "Zellstraße 4, 81667 München",
    "description": "Die Show vereint den amerikanischen Blues-Spirit mit einer All-Star-Besetzung. Devon Allman, Jimmy Hall, Bernard Allison und Claudette King bringen ihre einzigartigen Stile und Geschichten auf die Bühne. Die Atmosphäre ist eine Mischung aus tief groovendem Blues, Southern Soul und gitarrengetriebenem Rock.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Blues"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Stephan Zinner – Der Teufel, das Mädchen, der Blues und ich",
-   "type": "concert",
-   "start": "2026-12-01T20:00",
-   "end": null,
-   "url": "https://www.in-muenchen.de/events/stephan-zinner-der-teufel-das-madchen-der-blues-und-ich-schlachthof.html",
-   "venue": "Schlachthof",
-   "address": "Zenettistraße 9, 80337 München",
-   "description": "Stephan Zinner begibt sich auf eine musikalische Reise zu den Wurzeln des Blues, die er nicht nur im Mississippi-Delta, sondern auch in Trostberg in Oberbayern findet. Mit Gitarre und der Unterstützung von Peter Pichler präsentiert er eine Mischung aus Blues, Gospel und Tanz.",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -3659,31 +3685,6 @@
    "id": ""
   },
   {
-   "title": "Jodeln beim Wirt",
-   "type": "concert",
-   "start": "2026-12-01T19:00",
-   "end": null,
-   "url": "https://www.in-muenchen.de/events/jodeln-beim-wirt.html",
-   "venue": "Fraunhofer Theater",
-   "address": "Fraunhoferstr. 9, 80469 München",
-   "description": "Jodeln beim Wirt lädt zum geselligen Beisammensein ein. Erfahrene Leiter bringen mehrstimmige Jodler mit. Offenes Singen und Wunschjodler sind möglich. Jeden 1. Dienstag im Monat.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Volksmusik-Veranstaltung"
-   ],
-   "categories": [
-    "Bildung & Vorträge"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "The Dead Daisies",
    "type": "concert",
    "start": "2027-03-17T20:00",
@@ -3696,31 +3697,6 @@
    "dates": [],
    "tags": [
     "Hard Rock"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Jazz Kids",
-   "type": "concert",
-   "start": "2026-12-01T19:00",
-   "end": "2026-12-01T21:30",
-   "url": "https://www.in-muenchen.de/events/jazz-kids.html",
-   "venue": "Wirtshaus zum Isartal",
-   "address": "Brudermühlstr. 2, 81371 München",
-   "description": "Die erfahrenen Musiker von JAZZ KIDS präsentieren authentischen New Orleans Jazz und Blues. Seit Jahrzehnten erobern sie Münchens Bühnen und verzaubern das Publikum mit emotionalem Sound.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Jazz"
    ],
    "categories": [
     "Konzerte"

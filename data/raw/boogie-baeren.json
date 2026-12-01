@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-11-30T14:03:48+00:00",
+ "scraped_at": "2026-12-01T21:39:23+00:00",
  "status": {
   "id": "boogie-baeren",
   "name": "Boogie-Bären München",
   "url": "https://www.boogie-baeren.de/",
   "kind": "school",
   "status": "ok",
-  "found": 113
+  "found": 114
  },
  "events": [
   {
@@ -202,6 +202,29 @@
    "venue": "Boogie-Bären Vereinsheim",
    "address": "Gneisenaustraße 16, 80992 München",
    "description": "Matinee für Boogie und Discofox",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Übungsabend"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "X-Mas Übungsabend 2026",
+   "type": "social",
+   "start": "2026-12-24",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/x-mas-uebungsabend-2026",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "",
    "recurrence": null,
    "dates": [],
    "tags": [

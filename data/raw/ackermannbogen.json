@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-11-30T14:06:34+00:00",
+ "scraped_at": "2026-12-01T21:42:07+00:00",
  "status": {
   "id": "ackermannbogen",
   "name": "Ackermannbogen e.V.",
   "url": "https://ackermannbogen-ev.de/programm-alles",
   "kind": "venue",
   "status": "ok",
-  "found": 11
+  "found": 12
  },
  "events": [
   {
@@ -216,6 +216,38 @@
     "KulturCafé",
     "München",
     "Seniorenveranstaltung"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "KulturCafé für Senior:innen",
+   "type": "concert",
+   "start": "2027-02-15T15:00",
+   "end": "2027-02-15T17:00",
+   "url": "https://ackermannbogen-ev.de/programm/kulturcafe-fuer-seniorinnen-23/",
+   "venue": "Domicil Seniorencentrum - Festsaal (ehem. Cafeteria)",
+   "address": null,
+   "description": "Kaffee & Kuchen und dazu ein kulturelles Schmankerl. Genießen Sie musikalische Darbietungen, Lesungen, gemeinsames Singen, Vorträge etc. in einem gemütlichen Rahmen. DIVEN Nachmittag Die Diven des letzten Jahrhunderts: Marlene Dietrich, Zarah Leander, Hildegard Knef, auch Edith Piaf und Juliette Greco fehlen nicht. Franziska Ball lässt sie erklingen begleitet vom Jazzpianisten Nino Stübinger.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Diven",
+    "Edith Piaf",
+    "Franziska Ball",
+    "Hildegard Knef",
+    "Jazzmusik",
+    "Juliette Gréco",
+    "KulturCafé",
+    "Marlene Dietrich",
+    "Senioren",
+    "Zarah Leander"
    ],
    "categories": [],
    "source_id": "",

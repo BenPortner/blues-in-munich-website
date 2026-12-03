@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-01T21:42:20+00:00",
+ "scraped_at": "2026-12-03T02:48:21+00:00",
  "status": {
   "id": "einewelthaus",
   "name": "EineWeltHaus",
   "url": "https://www.einewelthaus.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 21
+  "found": 20
  },
  "events": [
   {
@@ -22,29 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Das Weltsozialforum im Cotonou - Bericht und Perspektiven",
-   "type": "concert",
-   "start": "2026-12-02T20:00",
-   "end": "2026-12-02T23:00",
-   "url": "https://www.einewelthaus.de/events/das-weltsozialforum-im-cotonou-bericht-und-perspektiven/",
-   "venue": "EineWeltHaus München",
-   "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Internationalismus und die Bemühungen um globale Gerechtigkeit stehen angesichts von Krisen, Kriegen und erstarkendem autoritärem Nationalismus vor großen Herausforderungen. Trotz widriger Umstände hat das Weltsozialforum 2026 in Cotonou, der Hauptstadt von Benin, der Zivilgesellschaft aus verschiedenen Teilen der Welt ermöglicht, sich zu verständigen, erfolgreiche Strategien zu diskutieren und Bemühungen für globale Solidarität zu stärken. Selina und Adrian erzählen von der Idee, dem Ablauf und zentralen Themen des Forums. Zudem teilen Selina und Adrian Impulse für Zivilgesellschaft in Deutschland, die auf dem Weltsozialforum in Cotonou entstanden sind. Selina Wiredu ist Referentin für afrikapolitische Lobbyarbeit bei Misereor. Adrian Schlegel ist Vorstand von WEED - Weltwirtschaft, Ökologie und Entwicklung e.V. und arbeitet kritisch zum Weltwirtschaftsforum. Die beiden waren Teil der deutschsprachigen Vernetzung zum Weltsozialforum 2026 und haben am Forum in Cotonou teilgenommen.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Vortrag und Diskussion"
    ],
    "categories": [],
    "source_id": "",

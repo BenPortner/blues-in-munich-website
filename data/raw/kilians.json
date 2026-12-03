@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-01T21:39:58+00:00",
+ "scraped_at": "2026-12-03T02:45:56+00:00",
  "status": {
   "id": "kilians",
   "name": "Kilians Irish Pub",
@@ -9,27 +9,6 @@
   "found": 8
  },
  "events": [
-  {
-   "title": "The Porter Lads",
-   "type": "concert",
-   "start": "2026-12-02T21:00",
-   "end": "2026-12-03T00:30",
-   "url": "https://reservierung.heyrosi.de/event/kilians-irish-pub/the-porter-lads-kopie-2",
-   "venue": "Kilians Irish Pub",
-   "address": "Frauenplatz 11, 80331 München",
-   "description": "Blues & Booze",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Buck Roger and the Sidetrackers",
    "type": "concert",
@@ -165,6 +144,27 @@
    "venue": "Kilians Irish Pub",
    "address": "Frauenplatz 11, 80331 München",
    "description": "Die Band die bei AC/DC anfängt und bei ZZ-Top noch lange nicht aufhört!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Combo Monaco",
+   "type": "concert",
+   "start": "2026-12-12T21:00",
+   "end": "2026-12-13T00:30",
+   "url": "https://reservierung.heyrosi.de/event/kilians-irish-pub/combo-monaco",
+   "venue": "Kilians Irish Pub",
+   "address": "Frauenplatz 11, 80331 München",
+   "description": "Von erdigem Rock'n'Roll und Blues über Rock, Pop und Soul bis zu aktuellen Party-Hits",
    "recurrence": null,
    "dates": [],
    "tags": [],

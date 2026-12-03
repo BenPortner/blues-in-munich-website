@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-01T21:42:09+00:00",
+ "scraped_at": "2026-12-03T02:48:07+00:00",
  "status": {
   "id": "pasinger-fabrik",
   "name": "Pasinger Fabrik",
   "url": "https://www.pasinger-fabrik.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 48
+  "found": 47
  },
  "events": [
-  {
-   "title": "Amelie Scheffels Quartett",
-   "type": "concert",
-   "start": "2026-12-02T20:00",
-   "end": "2026-12-02T22:00",
-   "url": "https://pasinger-fabrik.de/veranstaltung/amelie-scheffels-quartett/",
-   "venue": "Pasinger Fabrik – Kleine Bühne",
-   "address": "August-Exter-Str. 1, 81245 München",
-   "description": "Mit Amelie Scheffels stellt sich eine junge Münchner Sängerin vor, die ihre Leidenschaft, den Jazzgesang, lebt. Sie intoniert gefühlvolle Balladen, bei denen ihrem Publikum das Herz übergeht und sie singt wagemutige Scat-Soli, wie wir sie vom Bop und Swing kennen. Amelie legt besonderen Wert auf warme Sounds und innovative Klänge, die sich in ihrer Musik widerspiegeln. Ihre Kompositionen zeichnen sich durch eine klare Struktur und starke melodische Linien aus, während die Improvisationen der Musiker Raum für kreative Entfaltung lassen. · Eintritt: 18€ – 22€",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Weihnachten? Ja, bitte!",
    "type": "concert",

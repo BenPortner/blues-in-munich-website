@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-01T21:42:23+00:00",
+ "scraped_at": "2026-12-03T02:48:24+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 186
+  "found": 204
  },
  "events": [
   {
@@ -22,121 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Bailongo",
-   "type": "concert",
-   "start": "2026-12-01T20:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/bailongo-2-2026-01-06-2026-02-03-2026-03-03-2026-04-07-2026-05-05-2026-06-02-2026-07-07-2026-08-04-2026-09-01-2026-10-06-2026-11-03-2026-12-01/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "mit Theresa Faus und Rupert Feiner · \"Bailongo\" ist eine Milonga, ein traditioneller argentinischer Tango-Tanzabend. Einmal im Monat treffen sich Tango-Tänzer zum Tanzen jenseits von Show und Glitzer. · Eintritt: 10€ Ermäßigung möglich, ein Hinweis genügt!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Sterntaler",
-   "type": "concert",
-   "start": "2026-12-02T10:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/sterntaler/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Erzählung nach den Gebrüdern Grimm | für Groß und Klein ab 3 Jahren · Märchen aus dem Koffer ist eine Reihe zu den Märchen der Gebrüder Grimm. Im Laufe des Jahres werden verschiedene Märchen gespielt: Froschkönig, Rapunzel, Tischlein deck dich und Sterntaler. Wir freuen uns auf Eure Premienbesuche. · Eintritt: Kind aus Kindertageseinrichtungen 4,50 Euro | Pädagogische Begleitungen frei | Kinder & Erwachsene (ohne Gruppe) je 6 Euro nur Barzahlung an der Veranstaltungskasse",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Märchen aus dem Koffer | Premiere"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Kompania Omniglotti München",
-   "type": "concert",
-   "start": "2026-12-02T16:15",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/kompania-omniglotti-muenchen-2026-12-02/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Kindertheater-Gruppe in Slowakisch und Tschechisch · Kompánia Omniglotti Mníchov je unikátny detský divadelný projekt slovákov v zahraničí na vysokej umeleckej a kvalitatívnej úrovni pod taktovkou profesionálneho režiséra a pedagóga Tatiany Timkovej. Die Omniglotti Munich Company ist ein einzigartiges Kindertheaterprojekt von Auslandsslowaken auf hohem künstlerischem und qualitativem Niveau unter der Leitung der professionellen Regisseurin und Pädagogin Tatiana Timková.  · Eintritt: Information zu Kursgebühren bei Veranstalterin",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Theater"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Kathak Beginner Class",
-   "type": "class",
-   "start": "2026-12-02T18:00",
-   "end": "2026-12-02T20:00",
-   "url": "https://giesinger-bahnhof.de/programm/kathak-beginner-class-2-2026-01-07-2026-01-14-2026-01-21-2026-01-28-2026-02-04-2026-02-11-2026-02-18-2026-02-25-2026-03-04-2026-03-11-2026-03-18-2026-03-25-2026-04-01-2026-04-08-2026-04-25-2026-12-02/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Indischer Tanz mit Anisha Subramaniam · Kathak is an Indian classical dance meant to enhance your grace and stamina . You can also understand rhythm and use song and dance to express your emotions . The dance involves complex footwork and swift spins to make a beautiful picture to the audience · Eintritt: Kontakt über die Website: https://www.kathakraagagermany.com/",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Dialogcafé",
-   "type": "concert",
-   "start": "2026-12-02T18:30",
-   "end": "2026-12-02T19:30",
-   "url": "https://giesinger-bahnhof.de/programm/dialogcafe-2-2026-01-21-2026-01-28-2026-02-04-2026-02-11-2026-02-18-2026-02-25-2026-03-04-2026-03-11-2026-03-18-2026-03-25-2026-04-01-2026-04-08-2026-04-15-2026-04-22-2026-04-29-2026-05-25-2026-12-02/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Offen für Alle! Kommt einfach vorbei. Wir freuen uns auf Euch. · Das Dialogcafé ist",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Offener Treff"
    ],
    "categories": [],
    "source_id": "",
@@ -229,29 +114,6 @@
    "dates": [],
    "tags": [
     "Improtheater"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "DORF-SCHRECK – Comedy zwischen Big City und Kaff",
-   "type": "concert",
-   "start": "2026-12-05T19:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/dorf-schreck-comedy-zwischen-big-city-und-kaff/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Martina nimmt ihr Publikum mit auf eine herrlich absurde Reise vom Medienalltag aufs Land. Mit viel Humor, Selbstironie und vollem Körpereinsatz erzählt sie von Neuanfängen, gescheiterten Träumen und den Tücken des Älterwerdens. Ein mitreißender Comedy-Abend zum Lachen, Mitfühlen und Wiedererkennen. · Eintritt: nach unserem Ticketmodell",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Comedy"
    ],
    "categories": [],
    "source_id": "",
@@ -1158,14 +1020,14 @@
    "id": ""
   },
   {
-   "title": "presented Hector & Rositha und Lunsentrio",
+   "title": "presented Suzie Trio | Hector & Rositha | Salewski Parlamenti",
    "type": "concert",
    "start": "2026-12-28T20:00",
    "end": null,
    "url": "https://giesinger-bahnhof.de/programm/presented-hector-rositha-und-lunsentrio/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Wieder FINAL COUNTDOWN mit Echokammer · Eintritt: 15€ nur Abendkasse",
+   "description": "Wieder FINAL COUNTDOWN mit Echokammer · Eintritt: 18€ nur Abendkasse",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -1181,14 +1043,14 @@
    "id": ""
   },
   {
-   "title": "presented Schnecken im Hochbeet und Salewski Parlamenti",
+   "title": "presented Fehlzeiten | Schnecken im Hochbeet | Lunsentrio",
    "type": "concert",
    "start": "2026-12-29T20:00",
    "end": null,
    "url": "https://giesinger-bahnhof.de/programm/presented-schnecken-im-hochbeet-und-salewski-parlamenti/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Wieder FINAL COUNTDOWN mit Echokammer · Eintritt: 15€ nur Abendkasse",
+   "description": "Wieder FINAL COUNTDOWN mit Echokammer · Eintritt: 18€ nur Abendkasse",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -1257,7 +1119,7 @@
    "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-3-2027-01-01/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an!  Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
+   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an! Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -1319,6 +1181,29 @@
    "id": ""
   },
   {
+   "title": "Kompania Omniglotti München",
+   "type": "concert",
+   "start": "2027-01-06T16:15",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/kompania-omniglotti-muenchen-3-2027-01-06/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Kindertheater-Gruppe in Slowakisch und Tschechisch · Kompánia Omniglotti Mníchov je unikátny detský divadelný projekt slovákov v zahraničí na vysokej umeleckej a kvalitatívnej úrovni pod taktovkou profesionálneho režiséra a pedagóga Tatiany Timkovej. Die Omniglotti Munich Company ist ein einzigartiges Kindertheaterprojekt von Auslandsslowaken auf hohem künstlerischem und qualitativem Niveau unter der Leitung der professionellen Regisseurin und Pädagogin Tatiana Timková.  · Eintritt: Information zu Kursgebühren bei Veranstalterin",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Theater"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Mafia – Spielgruppe | «Мафия»",
    "type": "concert",
    "start": "2027-01-08T18:00",
@@ -1326,7 +1211,7 @@
    "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-3-2027-01-08/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an!  Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
+   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an! Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -1457,6 +1342,29 @@
    "id": ""
   },
   {
+   "title": "Schmuckwerkstatt",
+   "type": "workshop",
+   "start": "2027-01-11T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/schmuckwerkstatt-2027-01-11/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Hast du eine Idee für ein Schmuckstück aus Perlen, Draht , Schnur oder ähnlichem? Komm vorbei und bastle gemeinsam in gemütlicher Runde an deinem persönlichen Kunstwerk. Hier findest Du keinen DIY-Workshop für deine \"Me-Time\", sondern Raum für Gemeinschaft.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Workshop"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Sitzung des Bezirksausschuss Obergiesing-Fasangarten",
    "type": "concert",
    "start": "2027-01-12T19:30",
@@ -1468,6 +1376,29 @@
    "recurrence": null,
    "dates": [],
    "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Kompania Omniglotti München",
+   "type": "concert",
+   "start": "2027-01-13T16:15",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/kompania-omniglotti-muenchen-3-2027-01-13/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Kindertheater-Gruppe in Slowakisch und Tschechisch · Kompánia Omniglotti Mníchov je unikátny detský divadelný projekt slovákov v zahraničí na vysokej umeleckej a kvalitatívnej úrovni pod taktovkou profesionálneho režiséra a pedagóga Tatiany Timkovej. Die Omniglotti Munich Company ist ein einzigartiges Kindertheaterprojekt von Auslandsslowaken auf hohem künstlerischem und qualitativem Niveau unter der Leitung der professionellen Regisseurin und Pädagogin Tatiana Timková.  · Eintritt: Information zu Kursgebühren bei Veranstalterin",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Theater"
+   ],
    "categories": [],
    "source_id": "",
    "source_name": "",
@@ -1577,7 +1508,7 @@
    "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-3-2027-01-15/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an!  Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
+   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an! Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -1708,6 +1639,29 @@
    "id": ""
   },
   {
+   "title": "Journaling Club",
+   "type": "workshop",
+   "start": "2027-01-17T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Workshop"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Salon Cubano",
    "type": "concert",
    "start": "2027-01-17T17:00",
@@ -1743,6 +1697,52 @@
    "dates": [],
    "tags": [
     "Offenes Treffen"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Munich Ukulele Collective",
+   "type": "concert",
+   "start": "2027-01-19T19:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/munich-ukulele-collective-3-2027-01-19/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Strum-and-Sing-Party · Kommt vorbei um mitzusingen und mitzuspielen!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Musik"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Kompania Omniglotti München",
+   "type": "concert",
+   "start": "2027-01-20T16:15",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/kompania-omniglotti-muenchen-3-2027-01-20/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Kindertheater-Gruppe in Slowakisch und Tschechisch · Kompánia Omniglotti Mníchov je unikátny detský divadelný projekt slovákov v zahraničí na vysokej umeleckej a kvalitatívnej úrovni pod taktovkou profesionálneho režiséra a pedagóga Tatiany Timkovej. Die Omniglotti Munich Company ist ein einzigartiges Kindertheaterprojekt von Auslandsslowaken auf hohem künstlerischem und qualitativem Niveau unter der Leitung der professionellen Regisseurin und Pädagogin Tatiana Timková.  · Eintritt: Information zu Kursgebühren bei Veranstalterin",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Theater"
    ],
    "categories": [],
    "source_id": "",
@@ -1853,7 +1853,7 @@
    "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-3-2027-01-22/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an!  Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
+   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an! Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -1982,6 +1982,29 @@
    "id": ""
   },
   {
+   "title": "Schmuckwerkstatt",
+   "type": "workshop",
+   "start": "2027-01-25T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/schmuckwerkstatt-2027-01-25/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Hast du eine Idee für ein Schmuckstück aus Perlen, Draht , Schnur oder ähnlichem? Komm vorbei und bastle gemeinsam in gemütlicher Runde an deinem persönlichen Kunstwerk. Hier findest Du keinen DIY-Workshop für deine \"Me-Time\", sondern Raum für Gemeinschaft.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Workshop"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Lyrik – Prosa – Du",
    "type": "concert",
    "start": "2027-01-25T18:30",
@@ -2017,6 +2040,29 @@
    "dates": [],
    "tags": [
     "Jazz Session"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Kompania Omniglotti München",
+   "type": "concert",
+   "start": "2027-01-27T16:15",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/kompania-omniglotti-muenchen-3-2027-01-27/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Kindertheater-Gruppe in Slowakisch und Tschechisch · Kompánia Omniglotti Mníchov je unikátny detský divadelný projekt slovákov v zahraničí na vysokej umeleckej a kvalitatívnej úrovni pod taktovkou profesionálneho režiséra a pedagóga Tatiany Timkovej. Die Omniglotti Munich Company ist ein einzigartiges Kindertheaterprojekt von Auslandsslowaken auf hohem künstlerischem und qualitativem Niveau unter der Leitung der professionellen Regisseurin und Pädagogin Tatiana Timková.  · Eintritt: Information zu Kursgebühren bei Veranstalterin",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Theater"
    ],
    "categories": [],
    "source_id": "",
@@ -2143,6 +2189,29 @@
    "id": ""
   },
   {
+   "title": "Gitarre und Singen",
+   "type": "concert",
+   "start": "2027-01-29T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/gitarre-und-singen/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Gemütlicher Gitarrenabend im Open-Mic-Format · Eintritt: 7 Euro Abendkasse",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Open Mic"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "El Milongón La 143 – Tango Argentino im Kulturzentrum Giesinger Bahnhof",
    "type": "concert",
    "start": "2027-01-29T18:00",
@@ -2173,7 +2242,7 @@
    "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-3-2027-01-29/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an!  Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
+   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an! Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -2350,6 +2419,29 @@
    "id": ""
   },
   {
+   "title": "Kompania Omniglotti München",
+   "type": "concert",
+   "start": "2027-02-03T16:15",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/kompania-omniglotti-muenchen-3-2027-02-03/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Kindertheater-Gruppe in Slowakisch und Tschechisch · Kompánia Omniglotti Mníchov je unikátny detský divadelný projekt slovákov v zahraničí na vysokej umeleckej a kvalitatívnej úrovni pod taktovkou profesionálneho režiséra a pedagóga Tatiany Timkovej. Die Omniglotti Munich Company ist ein einzigartiges Kindertheaterprojekt von Auslandsslowaken auf hohem künstlerischem und qualitativem Niveau unter der Leitung der professionellen Regisseurin und Pädagogin Tatiana Timková.  · Eintritt: Information zu Kursgebühren bei Veranstalterin",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Theater"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Kathak Beginner Class",
    "type": "class",
    "start": "2027-02-03T18:00",
@@ -2403,7 +2495,7 @@
    "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-3-2027-02-05/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an!  Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
+   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an! Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -2580,6 +2672,52 @@
    "id": ""
   },
   {
+   "title": "Schmuckwerkstatt",
+   "type": "workshop",
+   "start": "2027-02-08T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/schmuckwerkstatt-2027-02-08/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Hast du eine Idee für ein Schmuckstück aus Perlen, Draht , Schnur oder ähnlichem? Komm vorbei und bastle gemeinsam in gemütlicher Runde an deinem persönlichen Kunstwerk. Hier findest Du keinen DIY-Workshop für deine \"Me-Time\", sondern Raum für Gemeinschaft.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Workshop"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Kompania Omniglotti München",
+   "type": "concert",
+   "start": "2027-02-10T16:15",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/kompania-omniglotti-muenchen-3-2027-02-10/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Kindertheater-Gruppe in Slowakisch und Tschechisch · Kompánia Omniglotti Mníchov je unikátny detský divadelný projekt slovákov v zahraničí na vysokej umeleckej a kvalitatívnej úrovni pod taktovkou profesionálneho režiséra a pedagóga Tatiany Timkovej. Die Omniglotti Munich Company ist ein einzigartiges Kindertheaterprojekt von Auslandsslowaken auf hohem künstlerischem und qualitativem Niveau unter der Leitung der professionellen Regisseurin und Pädagogin Tatiana Timková.  · Eintritt: Information zu Kursgebühren bei Veranstalterin",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Theater"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Kathak Beginner Class",
    "type": "class",
    "start": "2027-02-10T18:00",
@@ -2656,7 +2794,7 @@
    "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-3-2027-02-12/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an!  Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
+   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an! Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -2856,6 +2994,29 @@
    "id": ""
   },
   {
+   "title": "Munich Ukulele Collective",
+   "type": "concert",
+   "start": "2027-02-16T19:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/munich-ukulele-collective-3-2027-02-16/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Strum-and-Sing-Party · Kommt vorbei um mitzusingen und mitzuspielen!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Musik"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Sitzung des Bezirksausschuss Obergiesing-Fasangarten",
    "type": "concert",
    "start": "2027-02-16T19:30",
@@ -2867,6 +3028,29 @@
    "recurrence": null,
    "dates": [],
    "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Kompania Omniglotti München",
+   "type": "concert",
+   "start": "2027-02-17T16:15",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/kompania-omniglotti-muenchen-3-2027-02-17/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Kindertheater-Gruppe in Slowakisch und Tschechisch · Kompánia Omniglotti Mníchov je unikátny detský divadelný projekt slovákov v zahraničí na vysokej umeleckej a kvalitatívnej úrovni pod taktovkou profesionálneho režiséra a pedagóga Tatiany Timkovej. Die Omniglotti Munich Company ist ein einzigartiges Kindertheaterprojekt von Auslandsslowaken auf hohem künstlerischem und qualitativem Niveau unter der Leitung der professionellen Regisseurin und Pädagogin Tatiana Timková.  · Eintritt: Information zu Kursgebühren bei Veranstalterin",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Theater"
+   ],
    "categories": [],
    "source_id": "",
    "source_name": "",
@@ -2953,7 +3137,7 @@
    "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-3-2027-02-19/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an!  Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
+   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an! Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -3027,6 +3211,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Schmuckwerkstatt",
+   "type": "workshop",
+   "start": "2027-02-22T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/schmuckwerkstatt-2027-02-22/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Hast du eine Idee für ein Schmuckstück aus Perlen, Draht , Schnur oder ähnlichem? Komm vorbei und bastle gemeinsam in gemütlicher Runde an deinem persönlichen Kunstwerk. Hier findest Du keinen DIY-Workshop für deine \"Me-Time\", sondern Raum für Gemeinschaft.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Workshop"
    ],
    "categories": [],
    "source_id": "",
@@ -3119,6 +3326,29 @@
    "dates": [],
    "tags": [
     "Kinderkonzert"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Kompania Omniglotti München",
+   "type": "concert",
+   "start": "2027-02-24T16:15",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/kompania-omniglotti-muenchen-3-2027-02-24/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Kindertheater-Gruppe in Slowakisch und Tschechisch · Kompánia Omniglotti Mníchov je unikátny detský divadelný projekt slovákov v zahraničí na vysokej umeleckej a kvalitatívnej úrovni pod taktovkou profesionálneho režiséra a pedagóga Tatiany Timkovej. Die Omniglotti Munich Company ist ein einzigartiges Kindertheaterprojekt von Auslandsslowaken auf hohem künstlerischem und qualitativem Niveau unter der Leitung der professionellen Regisseurin und Pädagogin Tatiana Timková.  · Eintritt: Information zu Kursgebühren bei Veranstalterin",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Theater"
    ],
    "categories": [],
    "source_id": "",
@@ -3298,7 +3528,7 @@
    "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-3-2027-02-26/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an!  Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
+   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an! Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -3429,6 +3659,29 @@
    "id": ""
   },
   {
+   "title": "Kompania Omniglotti München",
+   "type": "concert",
+   "start": "2027-03-03T16:15",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/kompania-omniglotti-muenchen-3-2027-03-03/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Kindertheater-Gruppe in Slowakisch und Tschechisch · Kompánia Omniglotti Mníchov je unikátny detský divadelný projekt slovákov v zahraničí na vysokej umeleckej a kvalitatívnej úrovni pod taktovkou profesionálneho režiséra a pedagóga Tatiany Timkovej. Die Omniglotti Munich Company ist ein einzigartiges Kindertheaterprojekt von Auslandsslowaken auf hohem künstlerischem und qualitativem Niveau unter der Leitung der professionellen Regisseurin und Pädagogin Tatiana Timková.  · Eintritt: Information zu Kursgebühren bei Veranstalterin",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Theater"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Kathak Beginner Class",
    "type": "class",
    "start": "2027-03-03T18:00",
@@ -3482,7 +3735,7 @@
    "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-3-2027-03-05/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an!  Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
+   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an! Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -3613,6 +3866,29 @@
    "id": ""
   },
   {
+   "title": "Schmuckwerkstatt",
+   "type": "workshop",
+   "start": "2027-03-08T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/schmuckwerkstatt-2027-03-08/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Hast du eine Idee für ein Schmuckstück aus Perlen, Draht , Schnur oder ähnlichem? Komm vorbei und bastle gemeinsam in gemütlicher Runde an deinem persönlichen Kunstwerk. Hier findest Du keinen DIY-Workshop für deine \"Me-Time\", sondern Raum für Gemeinschaft.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Workshop"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Sitzung des Bezirksausschuss Obergiesing-Fasangarten",
    "type": "concert",
    "start": "2027-03-09T19:30",
@@ -3624,6 +3900,29 @@
    "recurrence": null,
    "dates": [],
    "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Kompania Omniglotti München",
+   "type": "concert",
+   "start": "2027-03-10T16:15",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/kompania-omniglotti-muenchen-3-2027-03-10/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Kindertheater-Gruppe in Slowakisch und Tschechisch · Kompánia Omniglotti Mníchov je unikátny detský divadelný projekt slovákov v zahraničí na vysokej umeleckej a kvalitatívnej úrovni pod taktovkou profesionálneho režiséra a pedagóga Tatiany Timkovej. Die Omniglotti Munich Company ist ein einzigartiges Kindertheaterprojekt von Auslandsslowaken auf hohem künstlerischem und qualitativem Niveau unter der Leitung der professionellen Regisseurin und Pädagogin Tatiana Timková.  · Eintritt: Information zu Kursgebühren bei Veranstalterin",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Theater"
+   ],
    "categories": [],
    "source_id": "",
    "source_name": "",
@@ -3710,7 +4009,7 @@
    "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-3-2027-03-12/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an!  Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
+   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an! Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -3818,6 +4117,52 @@
    "id": ""
   },
   {
+   "title": "Munich Ukulele Collective",
+   "type": "concert",
+   "start": "2027-03-16T19:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/munich-ukulele-collective-3-2027-03-16/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Strum-and-Sing-Party · Kommt vorbei um mitzusingen und mitzuspielen!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Musik"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Kompania Omniglotti München",
+   "type": "concert",
+   "start": "2027-03-17T16:15",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/kompania-omniglotti-muenchen-3-2027-03-17/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Kindertheater-Gruppe in Slowakisch und Tschechisch · Kompánia Omniglotti Mníchov je unikátny detský divadelný projekt slovákov v zahraničí na vysokej umeleckej a kvalitatívnej úrovni pod taktovkou profesionálneho režiséra a pedagóga Tatiany Timkovej. Die Omniglotti Munich Company ist ein einzigartiges Kindertheaterprojekt von Auslandsslowaken auf hohem künstlerischem und qualitativem Niveau unter der Leitung der professionellen Regisseurin und Pädagogin Tatiana Timková.  · Eintritt: Information zu Kursgebühren bei Veranstalterin",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Theater"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Kathak Beginner Class",
    "type": "class",
    "start": "2027-03-17T18:00",
@@ -3894,7 +4239,7 @@
    "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-3-2027-03-19/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an!  Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
+   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an! Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -3979,6 +4324,29 @@
    "id": ""
   },
   {
+   "title": "Schmuckwerkstatt",
+   "type": "workshop",
+   "start": "2027-03-22T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/schmuckwerkstatt-2027-03-22/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Hast du eine Idee für ein Schmuckstück aus Perlen, Draht , Schnur oder ähnlichem? Komm vorbei und bastle gemeinsam in gemütlicher Runde an deinem persönlichen Kunstwerk. Hier findest Du keinen DIY-Workshop für deine \"Me-Time\", sondern Raum für Gemeinschaft.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Workshop"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Lyrik – Prosa – Du",
    "type": "concert",
    "start": "2027-03-22T18:30",
@@ -4014,6 +4382,29 @@
    "dates": [],
    "tags": [
     "Jazz Session"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Kompania Omniglotti München",
+   "type": "concert",
+   "start": "2027-03-24T16:15",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/kompania-omniglotti-muenchen-3-2027-03-24/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Kindertheater-Gruppe in Slowakisch und Tschechisch · Kompánia Omniglotti Mníchov je unikátny detský divadelný projekt slovákov v zahraničí na vysokej umeleckej a kvalitatívnej úrovni pod taktovkou profesionálneho režiséra a pedagóga Tatiany Timkovej. Die Omniglotti Munich Company ist ein einzigartiges Kindertheaterprojekt von Auslandsslowaken auf hohem künstlerischem und qualitativem Niveau unter der Leitung der professionellen Regisseurin und Pädagogin Tatiana Timková.  · Eintritt: Information zu Kursgebühren bei Veranstalterin",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Theater"
    ],
    "categories": [],
    "source_id": "",
@@ -4147,7 +4538,7 @@
    "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-3-2027-03-26/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an!  Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
+   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an! Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -4221,6 +4612,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Kompania Omniglotti München",
+   "type": "concert",
+   "start": "2027-03-31T16:15",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/kompania-omniglotti-muenchen-3-2027-03-31/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Kindertheater-Gruppe in Slowakisch und Tschechisch · Kompánia Omniglotti Mníchov je unikátny detský divadelný projekt slovákov v zahraničí na vysokej umeleckej a kvalitatívnej úrovni pod taktovkou profesionálneho režiséra a pedagóga Tatiany Timkovej. Die Omniglotti Munich Company ist ein einzigartiges Kindertheaterprojekt von Auslandsslowaken auf hohem künstlerischem und qualitativem Niveau unter der Leitung der professionellen Regisseurin und Pädagogin Tatiana Timková.  · Eintritt: Information zu Kursgebühren bei Veranstalterin",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Theater"
    ],
    "categories": [],
    "source_id": "",

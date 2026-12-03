@@ -1,56 +1,14 @@
 {
- "scraped_at": "2026-12-01T21:39:54+00:00",
+ "scraped_at": "2026-12-03T02:45:52+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 70
+  "found": 68
  },
  "events": [
-  {
-   "title": "CARO KELLEY AND THE SUN KINGS",
-   "type": "concert",
-   "start": "2026-12-01T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11712",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Beatles-Songs sind allesamt Kleinode, sind Klassiker, an denen sich nichts verbessern lässt. Allerdings laden die Evergreens der Fab Four mit einprägsamen Melodien und pfiffigen Harmoniefolgen dazu ein, musikalisch mit ihnen zu spielen. Die Sun Kings, eine Münchner Allstar-Truppe um Sängerin Caro Kelley, nahm die unausgesprochene Offerte der Liverpooler an. Das Quintett versteht sich also nicht als Cover-Band, nutzt Soul, Funk sowie satte Grooves, um Beatles-Nummern eine etwas ungewohnte aber plausible neue Farbe zu verleihen.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "BEN VAN GELDER",
-   "type": "concert",
-   "start": "2026-12-02T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11713",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Obwohl es viele Menschen immer noch glauben: die Erde ist keine Scheibe. Davon geht auch der niederländische Saxofonist Ben van Gelder aus, der sein neuestes Projekt The Whole Wide World is Round nannte. Er beschreibt mit der dazugehörigen Musik nicht etwa die Form unseres Planeten. Sie ist als Hommage an das North Sea Jazz Festival gedacht, das seine fünfzigste Ausgabe feierte. Schon van Gelders Eltern waren häufig auf der Großveranstaltung zugegen.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "AMINA FIGAROVA SEXTET",
    "type": "concert",
@@ -289,7 +247,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=16660",
    "venue": "Einstein Kultur",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Dieses Konzert findet in der Halle 4 des Einstein statt. Zum glanzvollen Jahresfinale der Reihe Swing Manouche verleiht das Maria Pascual/ Hugo Guezbar Quartet klassischem Pariser Gypsy Swing eine charmante Note katalanischen Flairs. Bei ihnen hört es sich so an, als ob diese funkelnde, elegante Verbindung schon immer eine sanfte Notwendigkeit gewesen sei.",
+   "description": "Sold out. Dieses Konzert findet in der Halle 4 des Einstein statt. Zum glanzvollen Jahresfinale der Reihe Swing Manouche verleiht das Maria Pascual/ Hugo Guezbar Quartet klassischem Pariser Gypsy Swing eine charmante Note katalanischen Flairs. Bei ihnen hört es sich so an, als ob diese funkelnde, elegante Verbindung schon immer eine sanfte Notwendigkeit gewesen sei.",
    "recurrence": null,
    "dates": [],
    "tags": [

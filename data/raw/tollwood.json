@@ -1,106 +1,14 @@
 {
- "scraped_at": "2026-12-01T21:41:59+00:00",
+ "scraped_at": "2026-12-03T02:47:55+00:00",
  "status": {
   "id": "tollwood",
   "name": "Tollwood",
   "url": "https://www.tollwood.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 85
+  "found": 81
  },
  "events": [
-  {
-   "title": "Lila Sterila",
-   "type": "concert",
-   "start": "2026-12-01T16:30",
-   "end": "2026-12-01T18:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/lila-sterila/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Ska & NDW – Eigenes & Covers aus den 80ern In den 80er Jahren war Lila Sterila aus der Münchner Clubszene kaum wegzudenken. Mit Songs wie „Da kommt der Wahnsinn“, „Pilot“ und „Hawaii“ erlangte die Band Kultstatus und stand sogar in der legendären Alabama-Halle auf der Bühne. Dann wurde es 25 Jahre lang still um die Musiker. 2009 feierte Lila Sterila ihr Comeback – unter anderem auf dem Tollwood. Seitdem ist die Band immer wieder live zu erleben und bringt ein Stück Münchner Musikgeschichte zurück auf die Bühne.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Ska & NDW – Eigenes & Covers aus den 80ern"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Bluekilla",
-   "type": "concert",
-   "start": "2026-12-01T19:30",
-   "end": "2026-12-01T22:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/bluekilla-4/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Pure Ska since 1985 Bluekilla ist aus dem Genre Ska nicht mehr wegzudenken. Seit mittlerweile 40 Jahren begeistern die neun Bluekillas in nahezu unveränderter Besetzung ganz Europa und Australien. Die neun Musiker vermischen mitreißende Ska-Beats mit coolen Reggae-Rythmen, Jazz und Punk und garnieren das musikalische Gesamtpaket mit fetzigen Bläsersätzen.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Pure Ska since 1985"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "History Lane",
-   "type": "concert",
-   "start": "2026-12-02T16:30",
-   "end": "2026-12-02T18:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/history-lane/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "seltene Rock- & Pop-Perlen Zeitlose Klassiker, die nicht auf jeder Coverband-Playlist stehen: History Lane widmet sich den musikalischen Perlen der Rock- und Popgeschichte. Auf dem Programm stehen Songs von Supertramp, Alan Parsons Project, Eagles, Toto und Hall & Oates. Mit ihrem mehrstimmigen Gesang und einem Gespür für große Melodien verleiht die fünfköpfige Band den Klassikern ihren eigenen Klang.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "seltene Rock- & Pop-Perlen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Austria Project",
-   "type": "concert",
-   "start": "2026-12-02T19:30",
-   "end": "2026-12-02T22:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/austria-project-3/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Austropop & Alpenrock Seit mehr als 20 Jahren lebt Austria Project nunmehr die Leidenschaft für den ewig zeitlosen Austropop. Ob Wolfgang Ambros, Rainhard Fendrich, STS, Georg Danzer, Peter Cornelius, Ostbahn Kurti oder Seiler & Speer: Sänger Per Dallabrida zaubert sie mit seiner Stimme und seinem unnachahmlichen Schmäh alle auf die Bühne. Die Band verleiht den Songs dabei immer wieder eine Frischzellenkur, und auch die Eigenkompositionen, die direkt ins Ohr gehen, nehmen das Publikum mit auf die große Austropop-Reise.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Austropop & Alpenrock"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Roberto y La Picasón",
    "type": "concert",

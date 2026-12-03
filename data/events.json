@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:42:49+00:00",
+  "generated_at": "2026-12-03T02:48:50+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -3742,62 +3742,6 @@
       "id": "f8f97b7af139"
     },
     {
-      "title": "Blues Open Level",
-      "type": "class",
-      "start": "2026-11-03T20:45",
-      "end": "2026-11-03T22:15",
-      "url": "https://www.boogie-baeren.de/training",
-      "venue": "Boogie-Bären Vereinsheim (Obergeschoss)",
-      "address": "Gneisenaustraße 16, 80992 München",
-      "description": "Teachers: verschiedene. Club training for members: register for the cycle (02.11.–20.12.2026). Newcomers can try classes during the first 3 weeks of a cycle.",
-      "recurrence": "Tuesdays 20:45–22:15",
-      "dates": [
-        "2026-11-03",
-        "2026-11-10",
-        "2026-11-17",
-        "2026-11-24",
-        "2026-12-01",
-        "2026-12-08",
-        "2026-12-15"
-      ],
-      "tags": [
-        "course block"
-      ],
-      "categories": [],
-      "source_id": "boogie-baeren",
-      "source_name": "Boogie-Bären München",
-      "school_name": "Boogie-Bären München",
-      "school_url": "https://www.boogie-baeren.de/",
-      "artists": [],
-      "known_artists": [],
-      "id": "736bb6181162"
-    },
-    {
-      "title": "Blues 2 mit Clara",
-      "type": "class",
-      "start": "2026-12-01T19:35",
-      "end": "2026-12-01T20:35",
-      "url": "https://hepcatclub.com/",
-      "venue": "Hep Cat Club",
-      "address": "Viktoriastraße 3b, 86150 Augsburg",
-      "description": "",
-      "recurrence": "Tuesdays 19:35–20:35",
-      "dates": [
-        "2026-12-01",
-        "2026-12-08",
-        "2026-12-15"
-      ],
-      "tags": [],
-      "categories": [],
-      "source_id": "hepcat-club",
-      "source_name": "Hep Cat Club",
-      "school_name": "Hep Cat Club",
-      "school_url": "https://hepcatclub.com/",
-      "artists": [],
-      "known_artists": [],
-      "id": "332b11a83313"
-    },
-    {
       "title": "Mojo Blues Band",
       "type": "concert",
       "start": "2026-12-01T20:00",
@@ -3852,62 +3796,6 @@
       ],
       "known_artists": [],
       "id": "e9b50dfb002a"
-    },
-    {
-      "title": "Solo Blues · alle Level",
-      "type": "class",
-      "start": "2026-11-18T17:30",
-      "end": "2026-11-18T18:30",
-      "url": "https://www.vintage-club.de/classes.aspx",
-      "venue": "Vintage Club (VC Studio 2)",
-      "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
-      "description": "Keine Vorkenntnisse erforderlich. Erlerne die Grundlagen, wesentliche Schritte und Figuren, um dich auf der Tanzfläche sicher und wohl zu fühlen. In diesem Level werden die verschiedenen Blues-Tänze erkundet, die zu verschiedenen Musikstilen getanzt werden können. Advance registration by email required.",
-      "recurrence": "Wednesdays 17:30–18:30",
-      "dates": [
-        "2026-11-18",
-        "2026-11-25",
-        "2026-12-02",
-        "2026-12-09"
-      ],
-      "tags": [
-        "course block"
-      ],
-      "categories": [],
-      "source_id": "vintage-club",
-      "source_name": "Vintage Club",
-      "school_name": "Vintage Club",
-      "school_url": "https://www.vintage-club.de/",
-      "artists": [],
-      "known_artists": [],
-      "id": "9297c866acc6"
-    },
-    {
-      "title": "Blues · alle Level",
-      "type": "class",
-      "start": "2026-11-18T18:45",
-      "end": "2026-11-18T19:45",
-      "url": "https://www.vintage-club.de/classes.aspx",
-      "venue": "Vintage Club (VC Studio 2)",
-      "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
-      "description": "Keine Vorkenntnisse erforderlich. Erlerne die Grundlagen, wesentliche Schritte und Figuren, um dich auf der Tanzfläche sicher und wohl zu fühlen. In diesem Level werden die verschiedenen Blues-Tänze erkundet, die zu verschiedenen Musikstilen getanzt werden können.",
-      "recurrence": "Wednesdays 18:45–19:45",
-      "dates": [
-        "2026-11-18",
-        "2026-11-25",
-        "2026-12-02",
-        "2026-12-09"
-      ],
-      "tags": [
-        "course block"
-      ],
-      "categories": [],
-      "source_id": "vintage-club",
-      "source_name": "Vintage Club",
-      "school_name": "Vintage Club",
-      "school_url": "https://www.vintage-club.de/",
-      "artists": [],
-      "known_artists": [],
-      "id": "0bbea59d456a"
     },
     {
       "title": "Kai Strauss & The Electric Blues All Stars",
@@ -4213,6 +4101,118 @@
       "id": "852d5a086710"
     },
     {
+      "title": "Blues Open Level",
+      "type": "class",
+      "start": "2026-11-03T20:45",
+      "end": "2026-11-03T22:15",
+      "url": "https://www.boogie-baeren.de/training",
+      "venue": "Boogie-Bären Vereinsheim (Obergeschoss)",
+      "address": "Gneisenaustraße 16, 80992 München",
+      "description": "Teachers: verschiedene. Club training for members: register for the cycle (02.11.–20.12.2026). Newcomers can try classes during the first 3 weeks of a cycle.",
+      "recurrence": "Tuesdays 20:45–22:15",
+      "dates": [
+        "2026-11-03",
+        "2026-11-10",
+        "2026-11-17",
+        "2026-11-24",
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15"
+      ],
+      "tags": [
+        "course block"
+      ],
+      "categories": [],
+      "source_id": "boogie-baeren",
+      "source_name": "Boogie-Bären München",
+      "school_name": "Boogie-Bären München",
+      "school_url": "https://www.boogie-baeren.de/",
+      "artists": [],
+      "known_artists": [],
+      "id": "736bb6181162"
+    },
+    {
+      "title": "Blues 2 mit Clara",
+      "type": "class",
+      "start": "2026-12-01T19:35",
+      "end": "2026-12-01T20:35",
+      "url": "https://hepcatclub.com/",
+      "venue": "Hep Cat Club",
+      "address": "Viktoriastraße 3b, 86150 Augsburg",
+      "description": "",
+      "recurrence": "Tuesdays 19:35–20:35",
+      "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15"
+      ],
+      "tags": [],
+      "categories": [],
+      "source_id": "hepcat-club",
+      "source_name": "Hep Cat Club",
+      "school_name": "Hep Cat Club",
+      "school_url": "https://hepcatclub.com/",
+      "artists": [],
+      "known_artists": [],
+      "id": "332b11a83313"
+    },
+    {
+      "title": "Solo Blues · alle Level",
+      "type": "class",
+      "start": "2026-11-18T17:30",
+      "end": "2026-11-18T18:30",
+      "url": "https://www.vintage-club.de/classes.aspx",
+      "venue": "Vintage Club (VC Studio 2)",
+      "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+      "description": "Keine Vorkenntnisse erforderlich. Erlerne die Grundlagen, wesentliche Schritte und Figuren, um dich auf der Tanzfläche sicher und wohl zu fühlen. In diesem Level werden die verschiedenen Blues-Tänze erkundet, die zu verschiedenen Musikstilen getanzt werden können. Advance registration by email required.",
+      "recurrence": "Wednesdays 17:30–18:30",
+      "dates": [
+        "2026-11-18",
+        "2026-11-25",
+        "2026-12-02",
+        "2026-12-09"
+      ],
+      "tags": [
+        "course block"
+      ],
+      "categories": [],
+      "source_id": "vintage-club",
+      "source_name": "Vintage Club",
+      "school_name": "Vintage Club",
+      "school_url": "https://www.vintage-club.de/",
+      "artists": [],
+      "known_artists": [],
+      "id": "9297c866acc6"
+    },
+    {
+      "title": "Blues · alle Level",
+      "type": "class",
+      "start": "2026-11-18T18:45",
+      "end": "2026-11-18T19:45",
+      "url": "https://www.vintage-club.de/classes.aspx",
+      "venue": "Vintage Club (VC Studio 2)",
+      "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+      "description": "Keine Vorkenntnisse erforderlich. Erlerne die Grundlagen, wesentliche Schritte und Figuren, um dich auf der Tanzfläche sicher und wohl zu fühlen. In diesem Level werden die verschiedenen Blues-Tänze erkundet, die zu verschiedenen Musikstilen getanzt werden können.",
+      "recurrence": "Wednesdays 18:45–19:45",
+      "dates": [
+        "2026-11-18",
+        "2026-11-25",
+        "2026-12-02",
+        "2026-12-09"
+      ],
+      "tags": [
+        "course block"
+      ],
+      "categories": [],
+      "source_id": "vintage-club",
+      "source_name": "Vintage Club",
+      "school_name": "Vintage Club",
+      "school_url": "https://www.vintage-club.de/",
+      "artists": [],
+      "known_artists": [],
+      "id": "0bbea59d456a"
+    },
+    {
       "title": "Kozmic Blue",
       "type": "concert",
       "start": "2026-12-09T19:30",
@@ -4307,7 +4307,7 @@
       "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
       "venue": "Rheinpfalz Schwabing",
       "address": "Kurfürstenstraße 35, 80801 München",
-      "description": "Black Patti – das sind Peter Crow C. und Ferdinand „Jelly Roll“ Kraemer. Seit über 10 Jahren sind die zwei Blues & Roots Musiker auf internationalen Bühnen und Festivals gemeinsam unterwegs. Zweistimmig, handgemacht und unzensiert erzählt das mehrfach prämierte Duo in seinen Songs Geschichten, die das Leben schreibt. Musikalisch orientiert sich Black Patti an der einzigartigen Mischung der vor dem zweiten Weltkrieg in den USA entstandenen, ländlichen Stile. Mit ihrem äußerst abwechslungsreichen Repertoire präsentieren die Süddeutschen filigran-kunstvolle und berührende Roots-Musik: zwischen ti",
+      "description": "Black Patti – das sind Peter Crow C. und Ferdinand „Jelly Roll“ Kraemer. Seit über 10 Jahren sind die zwei Blues & Roots Musiker auf internationalen Bühnen und Festivals gemeinsam unterwegs. Zweistimmig, handgemacht und unzensiert, so erzählt das mehrfach prämierte Duo in seinen Songs Geschichten, die das Leben schreibt. Musikalisch orientiert sich Black Patti an der einzigartigen Mischung, der vor dem zweiten Weltkrieg in den USA entstandenen, ländlichen Stile. Mit ihrem äußerst abwechslungsreichen Repertoire präsentieren die Süddeutschen filigran-kunstvolle und berührende Roots-Musik: zwisch",
       "recurrence": null,
       "dates": [],
       "tags": [],
@@ -7208,7 +7208,7 @@
       "kind": "school",
       "status": "ok",
       "found": 59,
-      "updated_at": "2026-12-01T21:39:18+00:00",
+      "updated_at": "2026-12-03T02:45:11+00:00",
       "kept": 14
     },
     {
@@ -7217,8 +7217,8 @@
       "url": "https://www.boogie-baeren.de/",
       "kind": "school",
       "status": "ok",
-      "found": 114,
-      "updated_at": "2026-12-01T21:39:23+00:00",
+      "found": 112,
+      "updated_at": "2026-12-03T02:45:16+00:00",
       "kept": 14
     },
     {
@@ -7228,7 +7228,7 @@
       "kind": "school",
       "status": "ok",
       "found": 5,
-      "updated_at": "2026-12-01T21:39:28+00:00",
+      "updated_at": "2026-12-03T02:45:21+00:00",
       "kept": 4
     },
     {
@@ -7238,7 +7238,7 @@
       "kind": "school",
       "status": "ok",
       "found": 217,
-      "updated_at": "2026-12-01T21:39:32+00:00",
+      "updated_at": "2026-12-03T02:45:33+00:00",
       "kept": 4
     },
     {
@@ -7248,7 +7248,7 @@
       "kind": "school",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-01T21:39:34+00:00",
+      "updated_at": "2026-12-03T02:45:35+00:00",
       "kept": 4
     },
     {
@@ -7257,8 +7257,8 @@
       "url": "https://www.glockenbachwerkstatt.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 29,
-      "updated_at": "2026-12-01T21:39:39+00:00",
+      "found": 28,
+      "updated_at": "2026-12-03T02:45:41+00:00",
       "kept": 53
     },
     {
@@ -7267,8 +7267,8 @@
       "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
       "kind": "venue",
       "status": "ok",
-      "found": 16,
-      "updated_at": "2026-12-01T21:39:48+00:00",
+      "found": 15,
+      "updated_at": "2026-12-03T02:45:46+00:00",
       "kept": 8
     },
     {
@@ -7278,7 +7278,7 @@
       "kind": "band",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-01T21:39:51+00:00",
+      "updated_at": "2026-12-03T02:45:48+00:00",
       "kept": 17
     },
     {
@@ -7287,8 +7287,8 @@
       "url": "https://www.unterfahrt.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 70,
-      "updated_at": "2026-12-01T21:39:54+00:00",
+      "found": 68,
+      "updated_at": "2026-12-03T02:45:52+00:00",
       "kept": 2
     },
     {
@@ -7298,7 +7298,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-12-01T21:39:56+00:00",
+      "updated_at": "2026-12-03T02:45:54+00:00",
       "kept": 0
     },
     {
@@ -7308,7 +7308,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 7,
-      "updated_at": "2026-12-01T21:39:58+00:00",
+      "updated_at": "2026-12-03T02:45:56+00:00",
       "kept": 1
     },
     {
@@ -7318,7 +7318,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 8,
-      "updated_at": "2026-12-01T21:39:58+00:00",
+      "updated_at": "2026-12-03T02:45:56+00:00",
       "kept": 0
     },
     {
@@ -7328,7 +7328,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 35,
-      "updated_at": "2026-12-01T21:40:01+00:00",
+      "updated_at": "2026-12-03T02:45:59+00:00",
       "kept": 6
     },
     {
@@ -7338,7 +7338,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-12-01T21:40:05+00:00",
+      "updated_at": "2026-12-03T02:46:03+00:00",
       "kept": 26
     },
     {
@@ -7347,8 +7347,8 @@
       "url": "https://www.tollwood.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 85,
-      "updated_at": "2026-12-01T21:41:59+00:00",
+      "found": 81,
+      "updated_at": "2026-12-03T02:47:55+00:00",
       "kept": 9
     },
     {
@@ -7357,8 +7357,8 @@
       "url": "https://stragula.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 30,
-      "updated_at": "2026-12-01T21:41:59+00:00",
+      "found": 31,
+      "updated_at": "2026-12-03T02:47:56+00:00",
       "kept": 4
     },
     {
@@ -7367,8 +7367,8 @@
       "url": "https://ackermannbogen-ev.de/programm-alles",
       "kind": "venue",
       "status": "ok",
-      "found": 12,
-      "updated_at": "2026-12-01T21:42:07+00:00",
+      "found": 28,
+      "updated_at": "2026-12-03T02:48:04+00:00",
       "kept": 0
     },
     {
@@ -7377,8 +7377,8 @@
       "url": "https://www.pasinger-fabrik.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 48,
-      "updated_at": "2026-12-01T21:42:09+00:00",
+      "found": 47,
+      "updated_at": "2026-12-03T02:48:07+00:00",
       "kept": 7
     },
     {
@@ -7388,7 +7388,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 13,
-      "updated_at": "2026-12-01T21:42:10+00:00",
+      "updated_at": "2026-12-03T02:48:08+00:00",
       "kept": 2
     },
     {
@@ -7398,7 +7398,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 18,
-      "updated_at": "2026-12-01T21:42:13+00:00",
+      "updated_at": "2026-12-03T02:48:11+00:00",
       "kept": 0
     },
     {
@@ -7408,7 +7408,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-12-01T21:42:14+00:00",
+      "updated_at": "2026-12-03T02:48:13+00:00",
       "kept": 0
     },
     {
@@ -7418,7 +7418,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-01T21:42:15+00:00",
+      "updated_at": "2026-12-03T02:48:15+00:00",
       "kept": 0
     },
     {
@@ -7427,8 +7427,8 @@
       "url": "https://www.einewelthaus.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 21,
-      "updated_at": "2026-12-01T21:42:20+00:00",
+      "found": 20,
+      "updated_at": "2026-12-03T02:48:21+00:00",
       "kept": 1
     },
     {
@@ -7438,7 +7438,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-01T21:42:21+00:00",
+      "updated_at": "2026-12-03T02:48:22+00:00",
       "kept": 1
     },
     {
@@ -7447,8 +7447,8 @@
       "url": "https://giesinger-bahnhof.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 186,
-      "updated_at": "2026-12-01T21:42:23+00:00",
+      "found": 204,
+      "updated_at": "2026-12-03T02:48:24+00:00",
       "kept": 3
     },
     {
@@ -7458,7 +7458,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 2,
-      "updated_at": "2026-12-01T21:42:24+00:00",
+      "updated_at": "2026-12-03T02:48:26+00:00",
       "kept": 0
     },
     {
@@ -7477,8 +7477,8 @@
       "url": "https://www.in-muenchen.de/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 148,
-      "updated_at": "2026-12-01T21:42:35+00:00",
+      "found": 150,
+      "updated_at": "2026-12-03T02:48:38+00:00",
       "kept": 78
     },
     {
@@ -7488,7 +7488,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-12-01T21:42:44+00:00",
+      "updated_at": "2026-12-03T02:48:46+00:00",
       "kept": 6
     },
     {
@@ -7498,7 +7498,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 13,
-      "updated_at": "2026-12-01T21:42:48+00:00",
+      "updated_at": "2026-12-03T02:48:49+00:00",
       "kept": 4
     },
     {
@@ -7508,7 +7508,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-01T21:42:49+00:00",
+      "updated_at": "2026-12-03T02:48:49+00:00",
       "kept": 0
     },
     {
@@ -7518,7 +7518,7 @@
       "kind": "manual",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-01T21:42:49+00:00",
+      "updated_at": "2026-12-03T02:48:49+00:00",
       "kept": 0
     }
   ]

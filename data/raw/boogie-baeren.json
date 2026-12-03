@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-01T21:39:23+00:00",
+ "scraped_at": "2026-12-03T02:45:16+00:00",
  "status": {
   "id": "boogie-baeren",
   "name": "Boogie-Bären München",
   "url": "https://www.boogie-baeren.de/",
   "kind": "school",
   "status": "ok",
-  "found": 114
+  "found": 112
  },
  "events": [
   {
@@ -355,29 +355,6 @@
    "id": ""
   },
   {
-   "title": "Halb-Akro und Highlight-Figuren Workshop",
-   "type": "workshop",
-   "start": "2027-01-16",
-   "end": null,
-   "url": "https://www.boogie-baeren.de/eventleser/Halb-Akro_Highlight-Figuren_16012027",
-   "venue": "Boogie-Bären Vereinsheim",
-   "address": "Gneisenaustraße 16, 80992 München",
-   "description": "Halb-Akro und Highlight-Figuren Workshop mit Maria und Marcus Veranstaltungsort: Boogie-Bären Vereinsheim",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Workshop"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Turnier: World Cup Boogie-Woogie Wuppertal, Deutschland",
    "type": "social",
    "start": "2027-01-17",
@@ -459,29 +436,6 @@
    "dates": [],
    "tags": [
     "Übungsabend"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Halb-Akro und Highlight-Figuren Workshop",
-   "type": "workshop",
-   "start": "2027-02-13",
-   "end": null,
-   "url": "https://www.boogie-baeren.de/eventleser/Halb-Akro_Highlight-Figuren_13022027",
-   "venue": "Boogie-Bären Vereinsheim",
-   "address": "Gneisenaustraße 16, 80992 München",
-   "description": "Halb-Akro und Highlight-Figuren Workshop mit Maria und Marcus Veranstaltungsort: Boogie-Bären Vereinsheim",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Workshop"
    ],
    "categories": [],
    "source_id": "",

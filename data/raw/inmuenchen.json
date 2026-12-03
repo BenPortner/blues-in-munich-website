@@ -1,14 +1,114 @@
 {
- "scraped_at": "2026-12-01T21:42:35+00:00",
+ "scraped_at": "2026-12-03T02:48:38+00:00",
  "status": {
   "id": "inmuenchen",
   "name": "IN München",
   "url": "https://www.in-muenchen.de/",
   "kind": "aggregator",
   "status": "ok",
-  "found": 148
+  "found": 150
  },
  "events": [
+  {
+   "title": "Schwabinger Blues Nacht",
+   "type": "concert",
+   "start": "2026-12-18T20:00",
+   "end": "2026-12-18T23:00",
+   "url": "https://www.in-muenchen.de/events/schwabinger-blues-nacht-rheinpfalz-2026.html",
+   "venue": "Rheinpfalz Schwabing",
+   "address": "Kurfürstenstraße 35, 80801 München",
+   "description": "Ein Abend mit Münchner Bluesmusikern, im Mittelpunkt die Band Back to Zero.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Blues"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Torsten Goods, Dennis Chambers & Brian Charette",
+   "type": "concert",
+   "start": "2027-03-10T20:00",
+   "end": "2027-03-10T22:30",
+   "url": "https://www.in-muenchen.de/events/torsten-goods-dennis-chambers-brian-charette-jazz-beyond.html",
+   "venue": "Bayerischer Hof Night Club",
+   "address": "Promenadeplatz 2-6, 80333 München",
+   "description": "Ein neues Jazz-Orgel-Trio stellt auf seiner Europatournee das gemeinsame Album „State of Mind“ vor.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Soul-Jazz"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Mira Cardui",
+   "type": "concert",
+   "start": "2027-03-12T20:00",
+   "end": "2027-03-12T22:30",
+   "url": "https://www.in-muenchen.de/events/mira-cardui-kulturhaus-neuperlach-2027.html",
+   "venue": "Kulturhaus Neuperlach – KulturBunt",
+   "address": "Albert-Schweitzer-Straße 62, 81735 München",
+   "description": "Mit Stimme und Gitarre erzählt die Musikerin zwischen Pop, Chanson und Jazz vom Leben mit all seinen Höhen und Tiefen.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Pop, Chanson und Jazz"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Hard Days Night Bigband",
+   "type": "concert",
+   "start": "2027-03-01T20:30",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/hard-days-night-bigband-unterfahrt-2027.html",
+   "venue": "Jazzclub Unterfahrt",
+   "address": "Einsteinstr. 42, 81675 München",
+   "description": "Zwölf Bigband-Stücke in zwölf Tonarten: Ein Kompositionszyklus rund um den Blues kommt unter Leitung seines Komponisten zurück auf die Bühne.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Bigband-Jazz"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
   {
    "title": "Munich meets America",
    "type": "concert",
@@ -1636,31 +1736,6 @@
    "id": ""
   },
   {
-   "title": "Mojo Blues Band",
-   "type": "concert",
-   "start": "2026-12-01T20:00",
-   "end": "2026-12-01T22:30",
-   "url": "https://www.in-muenchen.de/events/mojo-blues-band-jazz-beyond.html",
-   "venue": "Bayerischer Hof Night Club",
-   "address": "Promenadeplatz 2-6, 80333 München",
-   "description": "Chicago-Blues mit Humor: Die Wiener Band spielt seit 1977 handgemachten Blues.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Blues"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Vlado Grizelj Quartett",
    "type": "concert",
    "start": "2026-12-17T20:00",
@@ -2742,7 +2817,7 @@
    "start": "2027-02-05T20:00",
    "end": null,
    "url": "https://www.in-muenchen.de/events/heiner-lauterbach-like-a-hobo.html",
-   "venue": "CAVALLUNA Park / Showpalast",
+   "venue": "Showpalast München",
    "address": "Hans-Jensen-Weg 3, 80939 München",
    "description": "Heiner Lauterbach präsentiert eine Show, die die Großen der US-Literatur mit den großen Musikern des Landes zusammenbringt. Eine faszinierende Mischung aus Spoken Word und Musik entsteht, die die literarischen und musikalischen Wurzeln Amerikas beleuchtet.",
    "recurrence": null,
@@ -3597,31 +3672,6 @@
    "dates": [],
    "tags": [
     "Jazz"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Kai Strauss & The Electric Blues All Stars",
-   "type": "concert",
-   "start": "2026-12-02T20:00",
-   "end": null,
-   "url": "https://www.in-muenchen.de/events/kai-strauss-the-electric-blues-all-stars-backstage-club.html",
-   "venue": "Bayerischer Hof Night Club",
-   "address": "Promenadeplatz 2-6, 80333 München",
-   "description": "Kai Strauss, bekannt für seine kraftvolle Gitarre und Gesang, präsentiert mit seiner internationalen Band The Electric Blues All Stars einen zeitgenössischen Sound, der Blues mit Funk und Soul verbindet.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Blues"
    ],
    "categories": [
     "Konzerte"

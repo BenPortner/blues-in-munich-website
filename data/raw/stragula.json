@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-01T21:41:59+00:00",
+ "scraped_at": "2026-12-03T02:47:56+00:00",
  "status": {
   "id": "stragula",
   "name": "Stragula",
   "url": "https://stragula.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 30
+  "found": 31
  },
  "events": [
   {
@@ -459,6 +459,27 @@
    "venue": "Stragula",
    "address": "Bergmannstr. 66, 80339 München",
    "description": "Die Born Again Rockers sind eine wahre Hommage an den klassischen Rock, dessen Einfluss und Energie sie mit jeder Note zum Leben erwecken. Mit einer unerschütterlichen Leidenschaft für den Rock’n’Roll der letzten Jahrzehnte lassen die Born Again Rockers die besten Klassiker der Rockgeschichte in neuem Glanz erstrahlen authentisch, kraftvoll und mit einer erfrischend modernen Note. Sie bringt die Essenz des Rock zurück auf die Bühne und lässt das Erbe von Legenden wie AC/DC, Deep Purple und The Rolling Stones weiterleben. · Eintritt: Frei (Hutspende)",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "GEH5 – Improvisationstheater",
+   "type": "concert",
+   "start": "2027-05-22T20:00",
+   "end": null,
+   "url": "https://stragula.de/events.html#:~:text=GEH5%20%E2%80%93%20Improvisationstheater",
+   "venue": "Stragula",
+   "address": "Bergmannstr. 66, 80339 München",
+   "description": "GEH5 – Improvisationstheater im Stragula! Es erwartet Euch ein besonderer Abend voller Geschichten im Zeichen der 10 zum Lachen, Staunen, Mitfiebern und Begeistern. Geschichten, die es zuvor noch nie gab und niemals wieder geben wird. Sie entstehen unmittelbar und spontan direkt vor Euren Augen. Ohne, dass wir sie vorher einstudiert und den Text gelernt haben. Einfach inspiriert durch Eure Vorgaben, die wir uns von Euch geben lassen. Lasst Euch überraschen und verbringt einen wunderbar kurzweiligen, amüsanten und unvergesslichen Abend mit uns im Stragula. Und genießt dabei Köstliches aus der Küche und von der Bar. Wir freuen uns sehr auf Euch!!! · Eintritt: 10 Euro Kinder bis 14 Jahre frei",
    "recurrence": null,
    "dates": [],
    "tags": [],

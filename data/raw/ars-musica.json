@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-03T02:48:08+00:00",
+ "scraped_at": "2026-12-04T04:40:41+00:00",
  "status": {
   "id": "ars-musica",
   "name": "ars musica e.V.",
   "url": "https://www.ars-musica-muenchen.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 13
+  "found": 12
  },
  "events": [
-  {
-   "title": "Delta X - \"Lux Fabula\"",
-   "type": "concert",
-   "start": "2026-12-03T19:30",
-   "end": null,
-   "url": "https://www.ars-musica-muenchen.de/event_details.php?id=2580&title=Delta%20X%20-%20%26quot%3BLux%20Fabula%26quot%3B",
-   "venue": "Salettl im Tannengarten",
-   "address": "Pfeuferstr. 32, 81377 München",
-   "description": "\"Zwei Künstler mit Leidenschaft für die Weltmusik, die keine Grenzen kennt“ (SZ) Das Duo verbindet Generationen und musikalische Welten in einer einzigartigen Performance, die klassische Virtuosität und moderne Klangwelten vereint; ein Programm, das sowohl traditionelle als auch zeitgenössische Musikliebhaber begeistert.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Gitarrenkonzert"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Sigi Finkel & Zoltan Migovics - Puszta",
    "type": "concert",

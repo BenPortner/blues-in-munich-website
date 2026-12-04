@@ -1,14 +1,189 @@
 {
- "scraped_at": "2026-12-03T02:48:38+00:00",
+ "scraped_at": "2026-12-04T04:41:10+00:00",
  "status": {
   "id": "inmuenchen",
   "name": "IN München",
   "url": "https://www.in-muenchen.de/",
   "kind": "aggregator",
   "status": "ok",
-  "found": 150
+  "found": 154
  },
  "events": [
+  {
+   "title": "The Devils",
+   "type": "concert",
+   "start": "2027-04-29T20:30",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/the-devils-glockenbachwerkstatt-2027.html",
+   "venue": "Glockenbachwerkstatt",
+   "address": "Blumenstraße 7, 80331 München",
+   "description": "Das neapolitanische Duo spielt rauen Rock ’n‘ Roll mit Blues- und Soul-Einflüssen.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Rock 'n' Roll"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Zither-Manä",
+   "type": "concert",
+   "start": "2027-04-07T20:30",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/zither-maenae-glockenbachwerkstatt-2027.html",
+   "venue": "Glockenbachwerkstatt",
+   "address": "Blumenstraße 7, 80331 München",
+   "description": "Der Zitherspieler und Musik-Kabarettist feiert seinen 80. Geburtstag mit einem Soloprogramm.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Neue Volksmusik, Musik-Kabarett"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Zur Brache + Knast",
+   "type": "concert",
+   "start": "2027-04-01T20:00",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/zur-brache-knast-glockenbachwerkstatt-2027.html",
+   "venue": "Glockenbachwerkstatt",
+   "address": "Blumenstraße 7, 80331 München",
+   "description": "Zwei Bands bringen Post-Punk, Shoegaze und psychedelischen Fuzz auf die Bühne, dazu gibt es einen Support.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Post-Punk, Garage"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Les Millionnaires",
+   "type": "concert",
+   "start": "2027-02-17T20:30",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/les-millionnaires-glockenbachwerkstatt-2027.html",
+   "venue": "Glockenbachwerkstatt",
+   "address": "Blumenstraße 7, 80331 München",
+   "description": "Das Duo spielt minimalistischen Chanson-Punk auf Französisch, Deutsch und Bayerisch.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Chanson Punk"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Schorsch Hampel",
+   "type": "concert",
+   "start": "2027-02-10T20:30",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/schorsch-hampel-glockenbachwerkstatt-2027.html",
+   "venue": "Glockenbachwerkstatt",
+   "address": "Blumenstraße 7, 80331 München",
+   "description": "Der Musiker singt Blues in bairischer Mundart und bringt bairische Fassungen von Songs seiner Vorbilder mit.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Blues in bairischer Mundart"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Muddy What?",
+   "type": "concert",
+   "start": "2027-02-03T20:30",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/muddy-what-glockenbachwerkstatt-2027.html",
+   "venue": "Glockenbachwerkstatt",
+   "address": "Blumenstraße 7, 80331 München",
+   "description": "Das Münchner Geschwistertrio verbindet Blues, Rock, Funk und Roots zu einem modernen Sound und sucht die Nähe zum Publikum.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "New Blues"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lowdown",
+   "type": "concert",
+   "start": "2027-01-27T20:30",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/lowdown-glockenbachwerkstatt-2027.html",
+   "venue": "Glockenbachwerkstatt",
+   "address": "Blumenstraße 7, 80331 München",
+   "description": "Eine Band spielt Country Blues, Ragtime und Delta Blues im Stil der 1930er Jahre.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Blues"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
   {
    "title": "Schwabinger Blues Nacht",
    "type": "concert",
@@ -1290,31 +1465,6 @@
    "id": ""
   },
   {
-   "title": "Zither-Manä – 46 Jahre – Der ganz normale Wahnsinn",
-   "type": "concert",
-   "start": "2026-12-03T19:00",
-   "end": null,
-   "url": "https://www.in-muenchen.de/events/zither-mana-46-jahre-der-ganz-normale-wahnsinn.html",
-   "venue": "Kultur im Oberbräu Holzkirchen",
-   "address": "Marktplatz 18A, 83607 Holzkirchen",
-   "description": "Der Erfinder des Zither-Rock spielt Volksmusik, Blues und Pink Floyd auf der Zither und kommentiert dazu kabarettistisch die Lage der Welt.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Musikkabarett"
-   ],
-   "categories": [
-    "Kabarett / Comedy"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Everlast",
    "type": "concert",
    "start": "2027-02-04T20:00",
@@ -2311,31 +2461,6 @@
    "id": ""
   },
   {
-   "title": "British Musical Duo",
-   "type": "concert",
-   "start": "2026-12-03T20:00",
-   "end": "2026-12-03T22:00",
-   "url": "https://www.in-muenchen.de/events/british-musical-duo.html",
-   "venue": "Galli Theater",
-   "address": "in der Amalienpassage 86, 80799 München",
-   "description": "Ein Programm voller Leidenschaft und schwarzem Humor präsentiert eingespieltes britisches Duo. Ihr Repertoire umfasst sowohl ungewöhnliche Songs als auch klassische Standards von Fats Waller, Harold Arlen, Cole Porter, Bacharach & David, The Beatles und Stevie Wonder. Die Musik entführt in eine Welt voller Emotionen und witziger Nuancen.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Jazz"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Spider Murphy Gang",
    "type": "concert",
    "start": "2027-03-27T20:00",
@@ -2927,31 +3052,6 @@
    ],
    "categories": [
     "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Mathias Kellner – Can you BOARISCH, please?",
-   "type": "concert",
-   "start": "2026-12-07T20:00",
-   "end": null,
-   "url": "https://www.in-muenchen.de/events/mathias-kellner.html",
-   "venue": "Lustspielhaus",
-   "address": "Occamstr. 8, 80802 München",
-   "description": "Mathias Kellner, bekannter bayerischer Liedermacher, präsentiert sein neues Programm ‚Can you BOARISCH, please?!‘. Eine Reise durch den Alltag mit Songs und bayrischen Übersetzungen von Musikklassikern.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Kabarett-Liederabend"
-   ],
-   "categories": [
-    "Kabarett / Comedy"
    ],
    "source_id": "",
    "source_name": "",

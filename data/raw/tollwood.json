@@ -1,60 +1,14 @@
 {
- "scraped_at": "2026-12-03T02:47:55+00:00",
+ "scraped_at": "2026-12-04T04:40:08+00:00",
  "status": {
   "id": "tollwood",
   "name": "Tollwood",
   "url": "https://www.tollwood.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 81
+  "found": 79
  },
  "events": [
-  {
-   "title": "Roberto y La Picasón",
-   "type": "concert",
-   "start": "2026-12-03T16:30",
-   "end": "2026-12-03T18:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/roberto-y-la-picason-2/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Son, Chacha & Latin Roberto y La Picasón verwandeln jedes Konzert in einen Karneval wie er in Havanna typisch ist: Voller überschäumender Freude und ungeahnter Gefühle inmitten von Klängen, wie man sie vor allem im Osten der Insel kennt. Angereichert mit der scherzhaften Schelmenhaftigkeit und gefärbt von einer echten karibischen Atmosphäre bringen sie das Publikum zum Tanzen.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Son, Chacha & Latin"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Son Compadre",
-   "type": "concert",
-   "start": "2026-12-03T19:30",
-   "end": "2026-12-03T22:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/son-compadre-3/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Salsa & Son Cubano Relaxtes Kuba-Feeling im Münchner Olympiapark. Son Compadre lassen den Sommer mit heißen afrokaribischen und lateinamerikanischen Rhythmen leben. Sie verzaubern alle mit dem Flair und der Lebensfreude der Karibik.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Salsa & Son Cubano"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Chris Aron & The Croakers",
    "type": "concert",

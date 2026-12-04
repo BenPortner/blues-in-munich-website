@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-03T02:48:21+00:00",
+ "scraped_at": "2026-12-04T04:40:55+00:00",
  "status": {
   "id": "einewelthaus",
   "name": "EineWeltHaus",
   "url": "https://www.einewelthaus.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 20
+  "found": 23
  },
  "events": [
   {
@@ -22,6 +22,29 @@
    "dates": [],
    "tags": [
     "Ausstellung"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Englische Stand-up-Comedy – Love Bombing",
+   "type": "concert",
+   "start": "2026-12-04T20:30",
+   "end": null,
+   "url": "https://www.einewelthaus.de/events/englische-stand-up-comedy-love-bombing/",
+   "venue": "EineWeltHaus München",
+   "address": "Schwanthalerstr. 80, München, 80336",
+   "description": "Award winning standup comedian Sid Singh has spent the last seven years doing comedy in Europe and raising money for asylum seekers in America. But with the world increasingly falling apart, this year he finally got so burnt out that he moved to Barcelona and did the dumbest thing you can do: he went on a date with his stalker. You are not prepared for what happens next. And trust me: whatever you think happens, it’s much dumber. 'Funniest stand up at the (Edinburgh) Fringe!' -BW Art 'A joke heavy show with sharp topical gags and clever political observations. The show becomes a call to arms. Brilliant!' -On The Mic 'Sid Singh might be his generation’s Jon Stewart' -Madrid Con Comedy Tickets: https://ticketsmart.ai/events/sid-singh-love-bombing-munich",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Stand-Up Comedy"
    ],
    "categories": [],
    "source_id": "",
@@ -263,6 +286,29 @@
    "id": ""
   },
   {
+   "title": "Die KI-Gefahr - Worin besteht die eigentlich?",
+   "type": "concert",
+   "start": "2026-12-17T20:30",
+   "end": "2026-12-17T23:00",
+   "url": "https://www.einewelthaus.de/events/die-ki-gefahr-worin-besteht-die-eigentlich/",
+   "venue": "EineWeltHaus München",
+   "address": "Schwanthalerstr. 80, München, 80336",
+   "description": "Manche der wichtigsten Macher der KI, z.B. OpenAI-Chef Sam Altman, warnen inzwischen vor den Gefahren ihres Treibens: „Die Entwicklung übermenschlicher Maschinenintelligenz ist wahrscheinlich die größte Bedrohung für das Fortbestehen der Menschheit.“ Wir haben deshalb den Dialog mit dem Gefähr der aufgenommen: „AK Gegenargumente: Ist es treffend, dich als LLM (Large Language Model) als eine hochgradig nichtlineare Funktion zu beschreiben? \"ChatGPT: Ja. Man kann mich als eine hochgradig nichtlineare Funktion beschreiben, die Eingabesequenzen von Tokens auf Wahrscheinlichkeitsverteilungen über Ausgabetokens abbildet.“ Was? So ein Mathequatsch soll die Menschheit auslöschen? Das glauben wir keine Sekunde. Wenn eine Matheformel gefährlich wird, dann, weil sie in dieser, der besten aller Welten, von der herrschenden Klasse für ihre geschäftlichen Zwecke und Machtinteressen verwendet wird.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Diskussionsveranstaltung"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Silvesterparty",
    "type": "social",
    "start": "2026-12-31T22:00",
@@ -275,6 +321,29 @@
    "dates": [],
    "tags": [
     "Party"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Englische Stand-up-Comedy – The American Apology Tour",
+   "type": "concert",
+   "start": "2027-01-29T21:30",
+   "end": null,
+   "url": "https://www.einewelthaus.de/events/englische-stand-up-comedy-the-american-apology-tour/",
+   "venue": "EineWeltHaus München",
+   "address": "Schwanthalerstr. 80, München, 80336",
+   "description": "New country. New culture. New dog. Same confused American. Sold out across five countries — Germany, Denmark, Austria, Switzerland and Luxembourg. Now Munich, one night only. I know it's a risk to see a comedian you don't know. So here's what the people who took that chance said: \"I was cracking up the entire time. If this tour is your way of apologizing, apology fully accepted.\" — Maria, Frankfurt \"Two full hours of nonstop laughter and amazing vibes.\" — Yepakh, Dresden \"Highly recommend to US expats, Germans, or honestly anyone who has ever tried to navigate cultural differences without losing their mind.\" — Lukas, Berlin \"The price was surprisingly low. I would have paid more.\" — Andreia, Luxembourg Sold-out shows so far in Cologne, Frankfurt, Dresden, Nuremberg and Heidelberg. From a small town in America to a Berlin apartment with a German wife and a very needy dog, this is a personal, punchy show about getting lost — literally and emotionally — in a new country. No German, no volume control, no national pride. Pat Moore digs into the strange, funny and occasionally humiliating business of being an American trying to adapt to life in Germany. From Cross-cultural relationships, to German Bureaucracy, and Dog-related trauma. It's for anyone who's ever moved abroad, dated across cultures, or wanted a personal apology from an American. Tickets: https://www.patmoorecomedy.com/events/munich-the-american-apology-tour-english-stand-up-comedytm_source=share&amp;utm_medium=copy&amp;utm_campaign=event-share",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Stand-Up Comedy"
    ],
    "categories": [],
    "source_id": "",

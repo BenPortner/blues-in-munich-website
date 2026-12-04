@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-03T02:45:54+00:00",
+ "scraped_at": "2026-12-04T04:38:15+00:00",
  "status": {
   "id": "jazzbar-vogler",
   "name": "Jazzbar Vogler",
@@ -9,27 +9,6 @@
   "found": 9
  },
  "events": [
-  {
-   "title": "Anna Leman Quartet",
-   "type": "concert",
-   "start": "2026-12-03T19:30",
-   "end": null,
-   "url": "https://www.muenchen-online.de/veranstaltung/anna-leman-quartet-488077",
-   "venue": "Jazzbar Vogler",
-   "address": "Rumfordstr. 17, 80469 München",
-   "description": "",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Gregor Hübner Quartet",
    "type": "concert",
@@ -183,6 +162,27 @@
    "start": "2026-12-15T19:30",
    "end": null,
    "url": "https://www.muenchen-online.de/veranstaltung/tracey-adele-cooper-trio-488085",
+   "venue": "Jazzbar Vogler",
+   "address": "Rumfordstr. 17, 80469 München",
+   "description": "",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Andrea Hermenau & Till Martin",
+   "type": "concert",
+   "start": "2026-12-16T19:30",
+   "end": null,
+   "url": "https://www.muenchen-online.de/veranstaltung/andrea-hermenau-till-martin-488086",
    "venue": "Jazzbar Vogler",
    "address": "Rumfordstr. 17, 80469 München",
    "description": "",

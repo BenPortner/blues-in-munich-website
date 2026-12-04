@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-03T02:48:13+00:00",
+ "scraped_at": "2026-12-04T04:40:46+00:00",
  "status": {
   "id": "kunst-in-sendling",
   "name": "Kunst in Sendling e.V.",
   "url": "https://www.kunst-in-sendling.com/",
   "kind": "venue",
   "status": "ok",
-  "found": 9
+  "found": 8
  },
  "events": [
-  {
-   "title": "Vernissage – MASKIERTE & VERSCHLEIERTE",
-   "type": "other",
-   "start": "2026-12-03T19:00",
-   "end": "2026-12-03T21:00",
-   "url": "https://www.kunst-in-sendling.com/event/vernissage-maskierte-verschleierte/",
-   "venue": "Sendlinger Kulturschmiede",
-   "address": "Daiserstraße 22, 81371 München",
-   "description": "Eröffnung der Ausstellung „MASKIERTE & VERSCHLEIERTE“. Mit Eleonora Bourmistrov, Carl Nissen und Gerhard Wolfrum. Einführung: Dr. Annemarie Menke In der Ausstellung werden Ideen des Verbergens und Undurchsichtig-Machens sowohl symbolisch / metaphorisch wie auch gesellschaftlich-kulturell und kritisch im Zusammenhang mit Vorstellungen von Freiheit, Identität, Grenzüberschreitung und Anderssein erforscht und künstlerisch umgesetzt. Gefördert vom Kulturreferat der Landeshauptstadt München. Pressemitteilung als PDF öffnen Flyer Rückseite:",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "MASKIERTE & VERSCHLEIERTE",
    "type": "concert",

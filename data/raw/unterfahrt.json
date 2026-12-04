@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-03T02:45:52+00:00",
+ "scraped_at": "2026-12-04T04:38:13+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
@@ -9,29 +9,6 @@
   "found": 68
  },
  "events": [
-  {
-   "title": "AMINA FIGAROVA SEXTET",
-   "type": "concert",
-   "start": "2026-12-03T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11714",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Aserbaidschan und Kuba. Zwischen diesen beiden Ländern soll es eine musikalische Verbindung geben? Schwer vorstellbar. Doch die Pianistin und Komponistin Amina Figarova spürte sie bereits in ihrer Jugend in Baku auf, merkte schnell, wie sehr pulsierende afro-karibische Rhythmen Einfluss genommen hatten auf das, was heimische Formationen so trieben. Jetzt erfüllte sich die Wahl-New Yorkerin einen Traum und landete mit vertrauten Instrumentalisten auf dem derzeit so gebeutelten mittelamerikanischen Eiland, um mit einheimischen Musikern regen Austausch zu betreiben und das Album aufzunehmen, das sie jetzt vorstellt: Flying High Above.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Album Präsentation"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "MIA KNOP JACOBSEN",
    "type": "concert",
@@ -270,7 +247,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11723",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Für San2 ist eigentlich jedes Konzert wie ein Heimspiel, doch in der Unterfahrt ganz besonders - und das Publikum liebt es! Wenn der charismatische Sänger mit seiner musikalisch hochkarätig besetzten Soul Patrol die Bühne betritt, springt eines sofort über: Seele. Als langjähriger Hohner Botschafter zählt er nicht nur auf der Bluesharp zur absoluten Oberliga, seine Bühnenshow ist pure Leidenschaft und hat inzwischen Kultstatus - jeder Ton wird hier zelebriert und in Körpersprache übersetzt. Mit seiner nicht weniger strahlenden Soul Patrol ist der smarte Entertainer kaum zu schlagen. Was San2 da treibt, löst in allen Ecken Europas seit Jahren große Begeisterung aus.",
+   "description": "Sold out. Für San2 ist eigentlich jedes Konzert wie ein Heimspiel, doch in der Unterfahrt ganz besonders - und das Publikum liebt es! Wenn der charismatische Sänger mit seiner musikalisch hochkarätig besetzten Soul Patrol die Bühne betritt, springt eines sofort über: Seele. Als langjähriger Hohner Botschafter zählt er nicht nur auf der Bluesharp zur absoluten Oberliga, seine Bühnenshow ist pure Leidenschaft und hat inzwischen Kultstatus - jeder Ton wird hier zelebriert und in Körpersprache übersetzt. Mit seiner nicht weniger strahlenden Soul Patrol ist der smarte Entertainer kaum zu schlagen. Was San2 da treibt, löst in allen Ecken Europas seit Jahren große Begeisterung aus.",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -566,7 +543,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11737",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Einfaches kann so raffiniert sein und alles andere simpel. Blues ist Musik mit Haltung, die den direkten Weg zur Seele sucht und die Wahrheiten des Lebens unverblümt, ungeschönt und knarzig rau an- und ausspricht. Voller Leidenschaft und Inbrunst erzählt der Gitarrist und Sänger Al Jones in seinen Songs vom nicht immer einfachen Verhältnis zwischen Männern und Frauen, von Siegen und Niederlagen, von den Dingen, die uns umtreiben im täglichen Sein. Jede und Jeder mag sich wiedererkennen in dem, was dieser Blues-Heroe in seinen Texten auslebt.",
+   "description": "Sold out. Einfaches kann so raffiniert sein und alles andere simpel. Blues ist Musik mit Haltung, die den direkten Weg zur Seele sucht und die Wahrheiten des Lebens unverblümt, ungeschönt und knarzig rau an- und ausspricht. Voller Leidenschaft und Inbrunst erzählt der Gitarrist und Sänger Al Jones in seinen Songs vom nicht immer einfachen Verhältnis zwischen Männern und Frauen, von Siegen und Niederlagen, von den Dingen, die uns umtreiben im täglichen Sein. Jede und Jeder mag sich wiedererkennen in dem, was dieser Blues-Heroe in seinen Texten auslebt.",
    "recurrence": null,
    "dates": [],
    "tags": [],
@@ -979,6 +956,29 @@
    "recurrence": null,
    "dates": [],
    "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "JOYEUX ANNIVERSAIRE, DJANGO!",
+   "type": "concert",
+   "start": "2027-01-23T20:00",
+   "end": null,
+   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=16668",
+   "venue": "Einstein Kultur",
+   "address": "Einsteinstraße 42, 81675 München",
+   "description": "Dieses Konzert der Reihe Swing Manouche findet in der Halle 4 des Einstein statt. Es muss ja nicht immer ein runder Geburtstag sein - das Event „Joyeux Anniversaire, Django!“ feiert den 117. Ehrentag eines Mannes, der wie niemand sonst geprägt hat, was wir heute unter Gipsy Jazz oder Swing Manouche verstehen. Eine französisch-italienisch-deutsche Allstar-Truppe lässt zur ungeraden Jubiläums-Sause die Korken knallen und die Saiten glühen. Joscho Stephan, Elias Prinz, Giangiacomo Rosso, Aurore Voiliqué, Timothée Weeger und Julia Hornung führen lauter Originale von Django Reinhardt auf, Arrangements, mit denen der belgische Gitarren-Virtuose berühmt wurde.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Einstein Kultur"
+   ],
    "categories": [],
    "source_id": "",
    "source_name": "",

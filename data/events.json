@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:48:50+00:00",
+  "generated_at": "2026-12-04T04:41:36+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -4080,6 +4080,32 @@
       "id": "9f60d71ff80b"
     },
     {
+      "title": "Tricia & Band",
+      "type": "concert",
+      "start": "2026-12-05T15:00",
+      "end": null,
+      "url": "https://www.muenchen-online.de/veranstaltung/tricia-band-486841",
+      "venue": "Kulturcafé Gans woanders",
+      "address": null,
+      "description": "",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "muenchen-online-jazz",
+      "source_name": "muenchen-online.de (Jazz & Co.)",
+      "school_name": null,
+      "school_url": null,
+      "artists": [
+        {
+          "name": "Tricia",
+          "url": "https://www.last.fm/music/Tricia"
+        }
+      ],
+      "known_artists": [],
+      "id": "e0800a450a70"
+    },
+    {
       "title": "Bernd Bauer Blues Band: Live-Konzert im Märchenbazar",
       "type": "concert",
       "start": "2026-12-07T19:30",
@@ -4407,7 +4433,7 @@
       "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11723",
       "venue": "Jazzclub Unterfahrt",
       "address": "Einsteinstraße 42, 81675 München",
-      "description": "Für San2 ist eigentlich jedes Konzert wie ein Heimspiel, doch in der Unterfahrt ganz besonders - und das Publikum liebt es! Wenn der charismatische Sänger mit seiner musikalisch hochkarätig besetzten Soul Patrol die Bühne betritt, springt eines sofort über: Seele. Als langjähriger Hohner Botschafter zählt er nicht nur auf der Bluesharp zur absoluten Oberliga, seine Bühnenshow ist pure Leidenschaft und hat inzwischen Kultstatus - jeder Ton wird hier zelebriert und in Körpersprache übersetzt. Mit seiner nicht weniger strahlenden Soul Patrol ist der smarte Entertainer kaum zu schlagen. Was San2 d",
+      "description": "Sold out. Für San2 ist eigentlich jedes Konzert wie ein Heimspiel, doch in der Unterfahrt ganz besonders - und das Publikum liebt es! Wenn der charismatische Sänger mit seiner musikalisch hochkarätig besetzten Soul Patrol die Bühne betritt, springt eines sofort über: Seele. Als langjähriger Hohner Botschafter zählt er nicht nur auf der Bluesharp zur absoluten Oberliga, seine Bühnenshow ist pure Leidenschaft und hat inzwischen Kultstatus - jeder Ton wird hier zelebriert und in Körpersprache übersetzt. Mit seiner nicht weniger strahlenden Soul Patrol ist der smarte Entertainer kaum zu schlagen. ",
       "recurrence": null,
       "dates": [],
       "tags": [
@@ -4427,6 +4453,27 @@
       ],
       "known_artists": [],
       "id": "0ee3b78f0ab0"
+    },
+    {
+      "title": "Malis Swing Connection",
+      "type": "concert",
+      "start": "2026-12-13T15:00",
+      "end": null,
+      "url": "https://www.muenchen-online.de/veranstaltung/malis-swing-connection-486896",
+      "venue": "Kulturcafé Gans woanders",
+      "address": null,
+      "description": "",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "muenchen-online-jazz",
+      "source_name": "muenchen-online.de (Jazz & Co.)",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "0d54c47ab617"
     },
     {
       "title": "SoulSalad",
@@ -4828,7 +4875,7 @@
       "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11737",
       "venue": "Jazzclub Unterfahrt",
       "address": "Einsteinstraße 42, 81675 München",
-      "description": "Einfaches kann so raffiniert sein und alles andere simpel. Blues ist Musik mit Haltung, die den direkten Weg zur Seele sucht und die Wahrheiten des Lebens unverblümt, ungeschönt und knarzig rau an- und ausspricht. Voller Leidenschaft und Inbrunst erzählt der Gitarrist und Sänger Al Jones in seinen Songs vom nicht immer einfachen Verhältnis zwischen Männern und Frauen, von Siegen und Niederlagen, von den Dingen, die uns umtreiben im täglichen Sein. Jede und Jeder mag sich wiedererkennen in dem, was dieser Blues-Heroe in seinen Texten auslebt.",
+      "description": "Sold out. Einfaches kann so raffiniert sein und alles andere simpel. Blues ist Musik mit Haltung, die den direkten Weg zur Seele sucht und die Wahrheiten des Lebens unverblümt, ungeschönt und knarzig rau an- und ausspricht. Voller Leidenschaft und Inbrunst erzählt der Gitarrist und Sänger Al Jones in seinen Songs vom nicht immer einfachen Verhältnis zwischen Männern und Frauen, von Siegen und Niederlagen, von den Dingen, die uns umtreiben im täglichen Sein. Jede und Jeder mag sich wiedererkennen in dem, was dieser Blues-Heroe in seinen Texten auslebt.",
       "recurrence": null,
       "dates": [],
       "tags": [],
@@ -5176,6 +5223,27 @@
       ],
       "known_artists": [],
       "id": "22d7b353aef7"
+    },
+    {
+      "title": "Malis Swing Connection",
+      "type": "concert",
+      "start": "2027-01-23T20:00",
+      "end": null,
+      "url": "https://www.muenchen-online.de/veranstaltung/malis-swing-connection-488034",
+      "venue": "Seidlvilla",
+      "address": null,
+      "description": "",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "muenchen-online-jazz",
+      "source_name": "muenchen-online.de (Jazz & Co.)",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "b08a0612b92c"
     },
     {
       "title": "UNDER ATTIC",
@@ -7208,7 +7276,7 @@
       "kind": "school",
       "status": "ok",
       "found": 59,
-      "updated_at": "2026-12-03T02:45:11+00:00",
+      "updated_at": "2026-12-04T04:37:21+00:00",
       "kept": 14
     },
     {
@@ -7218,7 +7286,7 @@
       "kind": "school",
       "status": "ok",
       "found": 112,
-      "updated_at": "2026-12-03T02:45:16+00:00",
+      "updated_at": "2026-12-04T04:37:26+00:00",
       "kept": 14
     },
     {
@@ -7228,7 +7296,7 @@
       "kind": "school",
       "status": "ok",
       "found": 5,
-      "updated_at": "2026-12-03T02:45:21+00:00",
+      "updated_at": "2026-12-04T04:37:30+00:00",
       "kept": 4
     },
     {
@@ -7238,7 +7306,7 @@
       "kind": "school",
       "status": "ok",
       "found": 217,
-      "updated_at": "2026-12-03T02:45:33+00:00",
+      "updated_at": "2026-12-04T04:37:42+00:00",
       "kept": 4
     },
     {
@@ -7248,7 +7316,7 @@
       "kind": "school",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-03T02:45:35+00:00",
+      "updated_at": "2026-12-04T04:37:44+00:00",
       "kept": 4
     },
     {
@@ -7258,7 +7326,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 28,
-      "updated_at": "2026-12-03T02:45:41+00:00",
+      "updated_at": "2026-12-04T04:37:50+00:00",
       "kept": 53
     },
     {
@@ -7268,7 +7336,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 15,
-      "updated_at": "2026-12-03T02:45:46+00:00",
+      "updated_at": "2026-12-04T04:38:05+00:00",
       "kept": 8
     },
     {
@@ -7278,7 +7346,7 @@
       "kind": "band",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-03T02:45:48+00:00",
+      "updated_at": "2026-12-04T04:38:09+00:00",
       "kept": 17
     },
     {
@@ -7288,7 +7356,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 68,
-      "updated_at": "2026-12-03T02:45:52+00:00",
+      "updated_at": "2026-12-04T04:38:13+00:00",
       "kept": 2
     },
     {
@@ -7298,7 +7366,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-12-03T02:45:54+00:00",
+      "updated_at": "2026-12-04T04:38:15+00:00",
       "kept": 0
     },
     {
@@ -7308,7 +7376,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 7,
-      "updated_at": "2026-12-03T02:45:56+00:00",
+      "updated_at": "2026-12-04T04:38:17+00:00",
       "kept": 1
     },
     {
@@ -7318,7 +7386,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 8,
-      "updated_at": "2026-12-03T02:45:56+00:00",
+      "updated_at": "2026-12-04T04:38:17+00:00",
       "kept": 0
     },
     {
@@ -7328,7 +7396,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 35,
-      "updated_at": "2026-12-03T02:45:59+00:00",
+      "updated_at": "2026-12-04T04:38:21+00:00",
       "kept": 6
     },
     {
@@ -7337,8 +7405,8 @@
       "url": "https://www.village-habach.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 40,
-      "updated_at": "2026-12-03T02:46:03+00:00",
+      "found": 39,
+      "updated_at": "2026-12-04T04:38:24+00:00",
       "kept": 26
     },
     {
@@ -7347,8 +7415,8 @@
       "url": "https://www.tollwood.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 81,
-      "updated_at": "2026-12-03T02:47:55+00:00",
+      "found": 79,
+      "updated_at": "2026-12-04T04:40:08+00:00",
       "kept": 9
     },
     {
@@ -7358,7 +7426,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 31,
-      "updated_at": "2026-12-03T02:47:56+00:00",
+      "updated_at": "2026-12-04T04:40:09+00:00",
       "kept": 4
     },
     {
@@ -7368,7 +7436,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 28,
-      "updated_at": "2026-12-03T02:48:04+00:00",
+      "updated_at": "2026-12-04T04:40:38+00:00",
       "kept": 0
     },
     {
@@ -7378,7 +7446,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 47,
-      "updated_at": "2026-12-03T02:48:07+00:00",
+      "updated_at": "2026-12-04T04:40:40+00:00",
       "kept": 7
     },
     {
@@ -7387,8 +7455,8 @@
       "url": "https://www.ars-musica-muenchen.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 13,
-      "updated_at": "2026-12-03T02:48:08+00:00",
+      "found": 12,
+      "updated_at": "2026-12-04T04:40:41+00:00",
       "kept": 2
     },
     {
@@ -7398,7 +7466,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 18,
-      "updated_at": "2026-12-03T02:48:11+00:00",
+      "updated_at": "2026-12-04T04:40:44+00:00",
       "kept": 0
     },
     {
@@ -7407,8 +7475,8 @@
       "url": "https://www.kunst-in-sendling.com/",
       "kind": "venue",
       "status": "ok",
-      "found": 9,
-      "updated_at": "2026-12-03T02:48:13+00:00",
+      "found": 8,
+      "updated_at": "2026-12-04T04:40:46+00:00",
       "kept": 0
     },
     {
@@ -7418,7 +7486,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-03T02:48:15+00:00",
+      "updated_at": "2026-12-04T04:40:49+00:00",
       "kept": 0
     },
     {
@@ -7427,8 +7495,8 @@
       "url": "https://www.einewelthaus.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 20,
-      "updated_at": "2026-12-03T02:48:21+00:00",
+      "found": 23,
+      "updated_at": "2026-12-04T04:40:55+00:00",
       "kept": 1
     },
     {
@@ -7438,7 +7506,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-03T02:48:22+00:00",
+      "updated_at": "2026-12-04T04:40:55+00:00",
       "kept": 1
     },
     {
@@ -7447,8 +7515,8 @@
       "url": "https://giesinger-bahnhof.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 204,
-      "updated_at": "2026-12-03T02:48:24+00:00",
+      "found": 203,
+      "updated_at": "2026-12-04T04:40:57+00:00",
       "kept": 3
     },
     {
@@ -7458,7 +7526,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 2,
-      "updated_at": "2026-12-03T02:48:26+00:00",
+      "updated_at": "2026-12-04T04:40:58+00:00",
       "kept": 0
     },
     {
@@ -7477,8 +7545,8 @@
       "url": "https://www.in-muenchen.de/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 150,
-      "updated_at": "2026-12-03T02:48:38+00:00",
+      "found": 154,
+      "updated_at": "2026-12-04T04:41:10+00:00",
       "kept": 78
     },
     {
@@ -7488,7 +7556,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-12-03T02:48:46+00:00",
+      "updated_at": "2026-12-04T04:41:18+00:00",
       "kept": 6
     },
     {
@@ -7497,9 +7565,9 @@
       "url": "https://www.muenchen-online.de/jazz/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 13,
-      "updated_at": "2026-12-03T02:48:49+00:00",
-      "kept": 4
+      "found": 197,
+      "updated_at": "2026-12-04T04:41:35+00:00",
+      "kept": 7
     },
     {
       "id": "ticketmaster",
@@ -7508,7 +7576,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-03T02:48:49+00:00",
+      "updated_at": "2026-12-04T04:41:36+00:00",
       "kept": 0
     },
     {
@@ -7518,7 +7586,7 @@
       "kind": "manual",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-03T02:48:49+00:00",
+      "updated_at": "2026-12-04T04:41:36+00:00",
       "kept": 0
     }
   ]

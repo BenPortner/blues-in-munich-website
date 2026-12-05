@@ -1,38 +1,14 @@
 {
- "scraped_at": "2026-12-04T04:38:13+00:00",
+ "scraped_at": "2026-12-05T12:18:56+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 68
+  "found": 67
  },
  "events": [
-  {
-   "title": "MIA KNOP JACOBSEN",
-   "type": "concert",
-   "start": "2026-12-04T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11715",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Was für ein Kompliment: nicht selten wird die Dänin Mia Knop Jakobsen als eine Art nordische Schwester von Joni Mitchell und Kate Bush beschrieben. Diese Einschätzung sagt viel aus über ihr Songwriting, ihre Haltung, den Tiefgang ihrer Texte aus und die charismatische Art, das eigene Material zu interpretieren. Auf unwiderstehliche Art verwebt die in Potsdam aufgewachsene Künstlerin Pop, Jazz und Elemente der elektronischen Musik. Bei uns stellt sie unter anderem die Songs ihres vierten Albums Closer vor, die sie mit den Gitarristen Jeppe Holst und Raphael Jesus Braga auf die Bühne bringt.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Vocal Jazz",
-    "Album Präsentation"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "GOŁOS X JASINSKA",
    "type": "concert",
@@ -386,7 +362,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11728",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Wie poetisch. Ein koreanisches Musik-Magazin urteilte so über das Gespann Tania Giannouli und Nils Petter Molvær: Ihre Musik lädt den Zuhörer dazu ein, von der Ewigkeit zu träumen...Eigentlich kommen die Zwei aus verschiedenen Welten. Doch gemeinsam erschließen sie sich ein neues Universum, erschaffen sie faszinierende Klanglandschaften und eine raue, aber auch unwirklich schöne Natur, die das Publikum mit gespitzten Ohren und geschärften Sinnen durchmessen kann.",
+   "description": "Sold out. Wie poetisch. Ein koreanisches Musik-Magazin urteilte so über das Gespann Tania Giannouli und Nils Petter Molvær: Ihre Musik lädt den Zuhörer dazu ein, von der Ewigkeit zu träumen...Eigentlich kommen die Zwei aus verschiedenen Welten. Doch gemeinsam erschließen sie sich ein neues Universum, erschaffen sie faszinierende Klanglandschaften und eine raue, aber auch unwirklich schöne Natur, die das Publikum mit gespitzten Ohren und geschärften Sinnen durchmessen kann.",
    "recurrence": null,
    "dates": [],
    "tags": [],
@@ -430,7 +406,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11730",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Es hat sich bewährt, dass uns die Sängerin Lisa Wahlandt auf das bevorstehende Fest der Liebe einstimmt. Vier Tage vor Heilig Abend versüßt uns Lisa das Warten aufs Christkind mit Weihnachtsliedern, Christmas Songs und solchen, die es werden sollen. In ihrem herzerwärmenden, aber auch von manchem Zwinkern durchsetzten, Programm finden sich Cindy Laupers magisch-verträumtes Lied December Child und eine himmlische Zimtstern-Variante von AC/DCs Highway to Hell.",
+   "description": "Sold out. Es hat sich bewährt, dass uns die Sängerin Lisa Wahlandt auf das bevorstehende Fest der Liebe einstimmt. Vier Tage vor Heilig Abend versüßt uns Lisa das Warten aufs Christkind mit Weihnachtsliedern, Christmas Songs und solchen, die es werden sollen. In ihrem herzerwärmenden, aber auch von manchem Zwinkern durchsetzten, Programm finden sich Cindy Laupers magisch-verträumtes Lied December Child und eine himmlische Zimtstern-Variante von AC/DCs Highway to Hell.",
    "recurrence": null,
    "dates": [],
    "tags": [

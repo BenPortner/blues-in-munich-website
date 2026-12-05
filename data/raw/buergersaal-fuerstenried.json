@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-04T04:40:49+00:00",
+ "scraped_at": "2026-12-05T12:21:05+00:00",
  "status": {
   "id": "buergersaal-fuerstenried",
   "name": "Bürgersaal Fürstenried",
   "url": "https://www.buergersaal-fuerstenried.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 3
+  "found": 4
  },
  "events": [
   {
@@ -76,6 +76,32 @@
     "Musik",
     "Rolf Ludwig Schön",
     "Singen"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Tanzkonzert am Abend vor Silvester",
+   "type": "concert",
+   "start": "2026-12-30T19:00",
+   "end": "2026-12-30T22:00",
+   "url": "https://buergersaal-fuerstenried.de/event/tanzkonzert-am-abend-vor-silvester/",
+   "venue": "Bürgersaal Fürstenried",
+   "address": "Züricher Str. 35, 81476 München",
+   "description": "Als Alternative zum teuren Silvester-Stress Die Evergreen Serenaders & Friends spielen und singen flotte Tanzmusik der 30er bis 70er Jahre Bandbesetzung Altsax, Tenorsax, Piano, Kontrabass, Schlagzeug Eintritt: 10 € Einlass ab 18:30 Uhr Beginn: 19:00 Uhr Ende: ca. 22:00 Uhr Bewirtung ohne Konsumzwang durch das Bürgersaal-Restaurant Information und Reservierungen: Tel. 089 /793 44 99 www.evergreen-serenaders. de",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Bürgersaal",
+    "Evergreen Serenaders",
+    "Tanzabend",
+    "Tanzen"
    ],
    "categories": [],
    "source_id": "",

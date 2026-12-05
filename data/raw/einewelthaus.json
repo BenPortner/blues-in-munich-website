@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-04T04:40:55+00:00",
+ "scraped_at": "2026-12-05T12:21:08+00:00",
  "status": {
   "id": "einewelthaus",
   "name": "EineWeltHaus",
   "url": "https://www.einewelthaus.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 23
+  "found": 22
  },
  "events": [
   {
@@ -22,52 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Englische Stand-up-Comedy – Love Bombing",
-   "type": "concert",
-   "start": "2026-12-04T20:30",
-   "end": null,
-   "url": "https://www.einewelthaus.de/events/englische-stand-up-comedy-love-bombing/",
-   "venue": "EineWeltHaus München",
-   "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Award winning standup comedian Sid Singh has spent the last seven years doing comedy in Europe and raising money for asylum seekers in America. But with the world increasingly falling apart, this year he finally got so burnt out that he moved to Barcelona and did the dumbest thing you can do: he went on a date with his stalker. You are not prepared for what happens next. And trust me: whatever you think happens, it’s much dumber. 'Funniest stand up at the (Edinburgh) Fringe!' -BW Art 'A joke heavy show with sharp topical gags and clever political observations. The show becomes a call to arms. Brilliant!' -On The Mic 'Sid Singh might be his generation’s Jon Stewart' -Madrid Con Comedy Tickets: https://ticketsmart.ai/events/sid-singh-love-bombing-munich",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Stand-Up Comedy"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Guitars come together: Weihnachts-Special",
-   "type": "concert",
-   "start": "2026-12-04T21:00",
-   "end": "2026-12-04T23:00",
-   "url": "https://www.einewelthaus.de/events/guitars-come-together-weihnachts-special-2/",
-   "venue": "EineWeltHaus München",
-   "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Pack Deine Gitarre ein und mach mit! Gemeinsam musizieren macht Freude und verbindet Menschen. Komm mit Deiner Gitarre und wir spielen als große Gruppe Weihnachtslieder und wer mag, singt mit. Texte und Akkorde werden auf Leinwand projiziert. Die Veranstaltung wird moderiert und angeleitet. Jede*r kann mitmachen, jedes Level, kein vorheriges Üben notwendig! Auch Ukulelen und Sänger*innen ohne Gitarre sind herzlich willkommen! Wir freuen uns auf Dich. Weitere Informationen findest Du auf unserer Homepage: www.guitars-come-together.de",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Konzert"
    ],
    "categories": [],
    "source_id": "",
@@ -180,6 +134,30 @@
    "dates": [],
    "tags": [
     "Vortrag und Diskussion"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Mit Menschenrechten unsere Zukunft gestalten - 60 Jahre Menschenrechtspakte & 40 Jahre FIAN Deutschland e.V.",
+   "type": "concert",
+   "start": "2026-12-10T20:30",
+   "end": null,
+   "url": "https://www.einewelthaus.de/events/mit-menschenrechten-unsere-zukunft-gestalten-60-jahre-menschenrechtspakte-40-jahre-fian-deutschland-e-v/",
+   "venue": "Weltwirtschaft im EineWeltHaus",
+   "address": "Schwanthalerstraße 80, München",
+   "description": "Vor 60 Jahren, am 16. Dezember 1966, verabschiedeten die Vereinten Nationen die beiden zentralen internationalen Menschenrechtspakte: den Pakt über bürgerliche und politische Rechte (BPR) sowie den Pakt über wirtschaftliche, soziale und kulturelle Rechte (WSK). Sie bilden bis heute eine wesentliche Grundlage für den internationalen Schutz der Menschenrechte. An diesem Abend liegt unser Fokus auf den WSK-Rechten, insbesondere dem Recht auf Nahrung. Die internationale Menschenrechtsorganisation FIAN (FoodFirst Informations- und Aktionsnetzwerk) feiert in diesem Jahr ihr 40-jähriges Bestehen. FIAN München und das Nord Süd Forum München laden aus diesem Anlass zu einer Jubiläumsfeier ein. „Roter Staub für weißes Gold: Der wahre Preis für unser Aluminium“: Film zum Bauxitabbau in Guinea und den Folgen, anschließend kurzes Gespräch Amatheon – Gewalt und Vertreibung bei einem deutschen Agrarinvestor: Gespräch mit der Journalistin Kathrin Hartmann, die zu einem FIAN-Fall in Sambia recherchiert hat. Im Anschluss findet eine kurze Führung statt durch die FIAN-Wanderausstellung „Mit Menschenrechten unsere Zukunft gestalten“. Die Ausstellung veranschaulicht, wie Menschenrechte konkret dazu beitragen, eine gerechte und lebenswerte Zukunft zu schaffen – für heutige und kommende Generationen. Anhand ausgewählter Beispiele aus der Fallarbeit von FIAN wird deutlich, wie die Folgen von Rohstoffabbau und Klimakrise die Lebensgrundlagen von Menschen weltweit gefährden. Gleichzeitig zeigt die Ausstellung, warum die Stärkung der Menschenrechte auch in Deutschland von zentraler Bedeutung ist. Wir freuen uns gemeinsam ins Gespräch zu kommen und den Einsatz für Menschenrechte und Solidarität zu würdigen. Für Getränke und Snacks ist gesorgt.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Austausch",
+    "Filmgespräch"
    ],
    "categories": [],
    "source_id": "",

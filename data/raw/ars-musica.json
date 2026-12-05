@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-04T04:40:41+00:00",
+ "scraped_at": "2026-12-05T12:20:59+00:00",
  "status": {
   "id": "ars-musica",
   "name": "ars musica e.V.",
@@ -9,29 +9,6 @@
   "found": 12
  },
  "events": [
-  {
-   "title": "Sigi Finkel & Zoltan Migovics - Puszta",
-   "type": "concert",
-   "start": "2026-12-04T19:30",
-   "end": null,
-   "url": "https://www.ars-musica-muenchen.de/event_details.php?id=2592&title=Sigi%20Finkel%20%26amp%3B%20Zoltan%20Migovics%20-%20Puszta",
-   "venue": "LUISE Kulturzentrum",
-   "address": "Ruppertstraße 5, 80337 München",
-   "description": "Balkan & Jazz – eine neue Variante dieses Themas präsentieren Sigi Finkel und Zoltan Migovics mit ihrem Duo.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Balkan & Jazz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "‚Same Old Story‘ - Vinylpräsentation",
    "type": "concert",
@@ -160,6 +137,29 @@
    "dates": [],
    "tags": [
     "Konzertreihe Migration - München - Musik"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Colores del Flamenco",
+   "type": "concert",
+   "start": "2027-03-04T19:30",
+   "end": null,
+   "url": "https://www.ars-musica-muenchen.de/event_details.php?id=2599&title=Colores%20del%20Flamenco",
+   "venue": "Salettl im Tannengarten",
+   "address": "Pfeuferstr. 32, 81377 München",
+   "description": "„Colores del Flamenco“, die Farben des Flamenco.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Flamenco"
    ],
    "categories": [],
    "source_id": "",

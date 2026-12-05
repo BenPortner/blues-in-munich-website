@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-04T04:40:57+00:00",
+ "scraped_at": "2026-12-05T12:21:11+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
@@ -22,75 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Mission Zimtstern",
-   "type": "concert",
-   "start": "2026-12-04T10:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/mission-zimtstern-2/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Willkommen im goldenen Buch des Nikolaus · Ein Vorweihnachts-Abenteuer mit Paul Polarbär, Rudi Rentier, Nepomuk-Zuckerbäcker und der Weihnachtshexe Befana. · Eintritt: nach unserem Ticketmodell",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Kindertheater"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Mafia – Spielgruppe | «Мафия»",
-   "type": "concert",
-   "start": "2026-12-04T18:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-2-2026-01-02-2026-01-09-2026-01-16-2026-01-23-2026-01-30-2026-02-06-2026-02-13-2026-02-20-2026-02-27-2026-03-06-2026-03-13-2026-03-20-202-27-2026-12-04/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an!  Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Spieletreff"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Los, Paul!",
-   "type": "concert",
-   "start": "2026-12-04T20:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/los-paul-2-2026-01-02-2026-02-06-2026-03-06-2026-04-03-2026-05-01-2026-06-05-2026-07-03-2026-08-07-2026-09-04-2026-10-02-2026-11-06-2026-12-04/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Los, Paul! Improvisationstheater gibt es einmal im Monat am Freitag. Am ersten Freitag im Monat . · Eintritt: Eintritt 12€ ermäßigt 10€",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Improtheater"
    ],
    "categories": [],
    "source_id": "",
@@ -515,7 +446,7 @@
   },
   {
    "title": "Journaling Club",
-   "type": "workshop",
+   "type": "concert",
    "start": "2026-12-13T17:00",
    "end": null,
    "url": "https://giesinger-bahnhof.de/programm/journaling-club/",
@@ -525,7 +456,7 @@
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Workshop"
+    "Mitmachen"
    ],
    "categories": [],
    "source_id": "",
@@ -1234,7 +1165,7 @@
    "url": "https://giesinger-bahnhof.de/programm/bharatanatyam-class-2027-01-10/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser | new students are welcome to join at any time",
+   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser 50 Euro/Month| new students are welcome to join at any time",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -1600,7 +1531,7 @@
    "url": "https://giesinger-bahnhof.de/programm/bharatanatyam-class-2027-01-17/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser | new students are welcome to join at any time",
+   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser 50 Euro/Month| new students are welcome to join at any time",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -1640,7 +1571,7 @@
   },
   {
    "title": "Journaling Club",
-   "type": "workshop",
+   "type": "concert",
    "start": "2027-01-17T17:00",
    "end": null,
    "url": "https://giesinger-bahnhof.de/programm/journaling-club-2/",
@@ -1650,7 +1581,7 @@
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Workshop"
+    "Mitmachen"
    ],
    "categories": [],
    "source_id": "",
@@ -1800,6 +1731,29 @@
    "id": ""
   },
   {
+   "title": "Giesinger BahnhofBrettl",
+   "type": "concert",
+   "start": "2027-01-21T19:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/6063-2027-01-21/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Neue Stars und bekannte Sterne | Jeden Monat anders · Musik, Kabarett, Zauberei, Geschichten, Poetry, Comedy und manchmal auch Dinge, mit denen niemand gerechnet hat: Das Bahnhofbrettl ist die gemischte Bühne des Giesinger Bahnhofs für alle, die ihr Talent zeigen oder etwas Neues ausprobieren möchten. · Eintritt: nach unserem Ticketmodell",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Gemischte Bühne"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Ideenwerkstatt Giesing",
    "type": "concert",
    "start": "2027-01-22T16:00",
@@ -1920,7 +1874,7 @@
    "url": "https://giesinger-bahnhof.de/programm/bharatanatyam-class-2027-01-24/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser | new students are welcome to join at any time",
+   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser 50 Euro/Month| new students are welcome to join at any time",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -2166,29 +2120,6 @@
    "id": ""
   },
   {
-   "title": "El Milongón La 143 – Tango Argentino im Kulturzentrum Giesinger Bahnhof",
-   "type": "concert",
-   "start": "2027-01-29T18:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/el-milongon-la-143-tango-argentino-im-kulturzentrum-giesinger-bahnhof/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Wenn du Lust auf eine richtig schöne, entspannte Milonga hast, bist du im Kulturzentrum Giesinger Bahnhof genau richtig. · Eintritt: Workshop: 30 € Milonga: 10 € Kombi-Ticket (Workshop & Milonga): 35 € Studierenden-Special (mit gültigem Ausweis) : Workshop 25 € | Milonga 8 € | Kombi-Ticket 30 €",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Mafia – Spielgruppe | «Мафия»",
    "type": "concert",
    "start": "2027-01-29T18:00",
@@ -2224,6 +2155,29 @@
    "dates": [],
    "tags": [
     "Open Mic"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "El Milongón La 143 – Tango Argentino im Kulturzentrum Giesinger Bahnhof",
+   "type": "concert",
+   "start": "2027-01-29T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/el-milongon-la-143-tango-argentino-im-kulturzentrum-giesinger-bahnhof/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Wenn du Lust auf eine richtig schöne, entspannte Milonga hast, bist du im Kulturzentrum Giesinger Bahnhof genau richtig. · Eintritt: Workshop: 30 € Milonga: 10 € Kombi-Ticket (Workshop & Milonga): 35 € Studierenden-Special (mit gültigem Ausweis) : Workshop 25 € | Milonga 8 € | Kombi-Ticket 30 €",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Tanz"
    ],
    "categories": [],
    "source_id": "",
@@ -2311,7 +2265,7 @@
    "url": "https://giesinger-bahnhof.de/programm/bharatanatyam-class-2027-01-31/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser | new students are welcome to join at any time",
+   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser 50 Euro/Month| new students are welcome to join at any time",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -2610,7 +2564,7 @@
    "url": "https://giesinger-bahnhof.de/programm/bharatanatyam-class-2027-02-07/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser | new students are welcome to join at any time",
+   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser 50 Euro/Month| new students are welcome to join at any time",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -2886,7 +2840,7 @@
    "url": "https://giesinger-bahnhof.de/programm/bharatanatyam-class-2027-02-14/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser | new students are welcome to join at any time",
+   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser 50 Euro/Month| new students are welcome to join at any time",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -3107,6 +3061,29 @@
    "id": ""
   },
   {
+   "title": "Giesinger BahnhofBrettl",
+   "type": "concert",
+   "start": "2027-02-18T19:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/6063-2027-02-18/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Neue Stars und bekannte Sterne | Jeden Monat anders · Musik, Kabarett, Zauberei, Geschichten, Poetry, Comedy und manchmal auch Dinge, mit denen niemand gerechnet hat: Das Bahnhofbrettl ist die gemischte Bühne des Giesinger Bahnhofs für alle, die ihr Talent zeigen oder etwas Neues ausprobieren möchten. · Eintritt: nach unserem Ticketmodell",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Gemischte Bühne"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Mafia – Spielgruppe | «Мафия»",
    "type": "concert",
    "start": "2027-02-19T18:00",
@@ -3160,7 +3137,7 @@
    "url": "https://giesinger-bahnhof.de/programm/bharatanatyam-class-2027-02-21/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser | new students are welcome to join at any time",
+   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser 50 Euro/Month| new students are welcome to join at any time",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -3551,7 +3528,7 @@
    "url": "https://giesinger-bahnhof.de/programm/bharatanatyam-class-2027-02-28/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser | new students are welcome to join at any time",
+   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser 50 Euro/Month| new students are welcome to join at any time",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -3781,7 +3758,7 @@
    "url": "https://giesinger-bahnhof.de/programm/bharatanatyam-class-2027-03-07/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser | new students are welcome to join at any time",
+   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser 50 Euro/Month| new students are welcome to join at any time",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -4032,7 +4009,7 @@
    "url": "https://giesinger-bahnhof.de/programm/bharatanatyam-class-2027-03-14/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser | new students are welcome to join at any time",
+   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser 50 Euro/Month| new students are welcome to join at any time",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -4209,6 +4186,29 @@
    "id": ""
   },
   {
+   "title": "Giesinger BahnhofBrettl",
+   "type": "concert",
+   "start": "2027-03-18T19:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/6063-2027-03-18/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Neue Stars und bekannte Sterne | Jeden Monat anders · Musik, Kabarett, Zauberei, Geschichten, Poetry, Comedy und manchmal auch Dinge, mit denen niemand gerechnet hat: Das Bahnhofbrettl ist die gemischte Bühne des Giesinger Bahnhofs für alle, die ihr Talent zeigen oder etwas Neues ausprobieren möchten. · Eintritt: nach unserem Ticketmodell",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Gemischte Bühne"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Mafia – Spielgruppe | «Мафия»",
    "type": "concert",
    "start": "2027-03-19T18:00",
@@ -4262,7 +4262,7 @@
    "url": "https://giesinger-bahnhof.de/programm/bharatanatyam-class-2027-03-21/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser | new students are welcome to join at any time",
+   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser 50 Euro/Month| new students are welcome to join at any time",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -4561,7 +4561,7 @@
    "url": "https://giesinger-bahnhof.de/programm/bharatanatyam-class-2027-03-28/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser | new students are welcome to join at any time",
+   "description": "indian dance for children & adults · Bharatanatyam is one of the oldest classical dance traditions of India. If you or your children are interested in discovering this unique art form, feel free to ask about a trial class! · Eintritt: Participation fees are available on request from the organiser 50 Euro/Month| new students are welcome to join at any time",
    "recurrence": null,
    "dates": [],
    "tags": [

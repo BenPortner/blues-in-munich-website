@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-04T04:40:40+00:00",
+ "scraped_at": "2026-12-05T12:20:58+00:00",
  "status": {
   "id": "pasinger-fabrik",
   "name": "Pasinger Fabrik",
@@ -9,27 +9,6 @@
   "found": 47
  },
  "events": [
-  {
-   "title": "Weihnachten? Ja, bitte!",
-   "type": "concert",
-   "start": "2026-12-04T19:00",
-   "end": "2026-12-04T21:00",
-   "url": "https://pasinger-fabrik.de/veranstaltung/weihnachten-ja-bitte-4/",
-   "venue": "Pasinger Fabrik – Kleine Bühne",
-   "address": "August-Exter-Str. 1, 81245 München",
-   "description": "Karin Krug und die Familie Barritt präsentieren ihr inzwischen zur Pasinger Tradition gewordenes Weihnachtsprogramm mit Texten und Musik, die das Fest der Liebe feiern. · Eintritt: 16€ – 20€",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Pars Momentum",
    "type": "concert",
@@ -648,6 +627,27 @@
    "venue": "Pasinger Fabrik – BAR",
    "address": "August-Exter-Str. 1, 81245 München",
    "description": "Jam Session der Neuen Jazzschool München e.V. und ihrer Berufsfachschule für Musik München Fachrichtung Rock – Pop – Jazz Ein Bandworkshop der Berufsfachschule für Musik eröffnet den Jam-Abend. Im Anschluss sind wieder alle herzlich zum Einsteigen eingeladen – besonders diejenigen, die sich bei anderen Sessions der Stadt noch nicht auf die Bühne getraut haben. · Eintritt: Kostenlos",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Jonny Mahoro – Akustik Tour 2027",
+   "type": "concert",
+   "start": "2027-03-06T20:00",
+   "end": "2027-03-06T22:00",
+   "url": "https://pasinger-fabrik.de/veranstaltung/jonny-mahoro-akustik-tour-2027/",
+   "venue": "Pasinger Fabrik – Kleine Bühne",
+   "address": "August-Exter-Str. 1, 81245 München",
+   "description": "Nach einem ereignisreichen Festivalsommer und seiner bisher größten Tour im Herbst 2026 schlägt Jonny Mahoro im Frühjahr 2027 leisere Töne an. Im Rahmen seiner Akustik Tour kommt Jonny im März für vier exklusive Konzerte nach Hamburg, Köln, Berlin und München – und präsentiert seine Musik von einer ganz besonderen, persönlichen Seite. Reduzierte Arrangements, ehrliche Emotionen und eine Stimme, die unter die Haut geht: Jonny Mahoro schafft mit seiner Akustik Tour Raum für die Geschichten hinter seinen Songs. Ohne große Produktion, dafür mit umso mehr Nähe und Gefühl, bekommen seine tiefgehenden Texte und die unverkennbare Mischung aus Pop, Indie und RnB eine ganz neue Intensität. Seine Songs erzählen vom Suchen und Finden, vom Zweifeln und Wachsen, von zwischenmenschlichen Beziehungen und den kleinen wie großen Herausforderungen des Erwachsenwerdens. Dabei schafft Jonny auch live einen emotionalen Safespace – einen Ort zum Mitfühlen, Loslassen und Zusammenkommen. Nach viralen Hits wie „Zwischenphase“, seiner erfolgreichen EP „Innenleben“ und seinem kürzlich veröffentlichtem Debutalbum „Nichts ist für immer“ lädt Jonny Mahoro sein Publikum 2027 dazu ein, seine Musik noch einmal ganz neu zu erleben. Vier besondere Abende, die ganz im Zeichen der Musik und der Verbindung zwischen Künstler und Publikum stehen. · Eintritt: 30€ – 38€",
    "recurrence": null,
    "dates": [],
    "tags": [],

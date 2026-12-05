@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-04T04:40:46+00:00",
+ "scraped_at": "2026-12-05T12:21:03+00:00",
  "status": {
   "id": "kunst-in-sendling",
   "name": "Kunst in Sendling e.V.",
   "url": "https://www.kunst-in-sendling.com/",
   "kind": "venue",
   "status": "ok",
-  "found": 8
+  "found": 7
  },
  "events": [
-  {
-   "title": "MASKIERTE & VERSCHLEIERTE",
-   "type": "concert",
-   "start": "2026-12-04T17:00",
-   "end": "2027-01-14T20:00",
-   "url": "https://www.kunst-in-sendling.com/event/maskierte-verschleierte/",
-   "venue": "Sendlinger Kulturschmiede",
-   "address": "Daiserstraße 22, 81371 München",
-   "description": "Ausstellung mit Eleonora Bourmistrov, Carl Nissen und Gerhard Wolfrum. In der Ausstellung werden Ideen des Verbergens und Undurchsichtig-Machens sowohl symbolisch / metaphorisch wie auch gesellschaftlich-kulturell und kritisch im Zusammenhang mit Vorstellungen von Freiheit, Identität, Grenzüberschreitung und Anderssein erforscht und künstlerisch umgesetzt. Öffnungszeiten: 04.12.2026–14.01.2027, Mi–Do und Sa–So, 17–20 Uhr. Beteiligte Positionen: „VIELLEICHT EIN NICHTS“ – Eleonora Bourmistrov; „HINTER DEN VORHÄNGEN“ – Carl Nissen; „DOPPELGESICHTER“ – Gerhard Wolfrum. Gefördert vom Kulturreferat der Landeshauptstadt München. Pressemitteilung als PDF öffnen Weitere Informationen zur Ausstellung",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Entdecke deine innere Kraft! – Kreativer Workshop für Kinder",
    "type": "workshop",

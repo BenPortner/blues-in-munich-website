@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-04T04:38:17+00:00",
+ "scraped_at": "2026-12-05T12:19:00+00:00",
  "status": {
   "id": "kilians",
   "name": "Kilians Irish Pub",
@@ -9,27 +9,6 @@
   "found": 8
  },
  "events": [
-  {
-   "title": "Triple X",
-   "type": "concert",
-   "start": "2026-12-04T21:00",
-   "end": "2026-12-05T00:30",
-   "url": "https://reservierung.heyrosi.de/event/kilians-irish-pub/triple-x",
-   "venue": "Kilians Irish Pub",
-   "address": "Frauenplatz 11, 80331 München",
-   "description": "Rock & Pop Covers from the 70s 'til the 90s",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Groove Necessities",
    "type": "concert",
@@ -165,6 +144,27 @@
    "venue": "Kilians Irish Pub",
    "address": "Frauenplatz 11, 80331 München",
    "description": "Pop-, Funk-, Rock- und Soul-Hits der 80er, 90er und 2000er Jahre",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "DiPaTi",
+   "type": "concert",
+   "start": "2026-12-16T21:00",
+   "end": "2026-12-17T00:30",
+   "url": "https://reservierung.heyrosi.de/event/kilians-irish-pub/dipati-kopie",
+   "venue": "Kilians Irish Pub",
+   "address": "Frauenplatz 11, 80331 München",
+   "description": "Dieter, Paul & Titus with Folk, Pop & Rock Classics",
    "recurrence": null,
    "dates": [],
    "tags": [],

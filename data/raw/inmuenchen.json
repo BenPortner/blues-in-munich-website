@@ -1,14 +1,64 @@
 {
- "scraped_at": "2026-12-04T04:41:10+00:00",
+ "scraped_at": "2026-12-05T12:21:26+00:00",
  "status": {
   "id": "inmuenchen",
   "name": "IN München",
   "url": "https://www.in-muenchen.de/",
   "kind": "aggregator",
   "status": "ok",
-  "found": 154
+  "found": 150
  },
  "events": [
+  {
+   "title": "So Not Seventy",
+   "type": "concert",
+   "start": "2027-11-12T20:00",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/so-not-seventy.html",
+   "venue": "Feierwerk München / Feierwerk Kranhalle",
+   "address": "Hansastraße 39-41, 81373 München",
+   "description": "Die Münchner Band verbindet melodische Riffs, harte Breaks und eine bluesige Note zu Post-Hardcore mit politischer Haltung.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Post-Hardcore, Rock"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Asaf Avidan",
+   "type": "concert",
+   "start": "2027-06-26T20:00",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/asaf-avidan-dachau-2027.html",
+   "venue": "RATHAUSPLATZ DACHAU",
+   "address": "Konrad-Adenauer-Str. 2-6, 85221 Dachau",
+   "description": "Der Sänger mit der unverwechselbaren Stimme kommt mit Band zum Open Air nach Dachau, mit alten und neuen Songs.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Folk, Blues, Pop"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
   {
    "title": "The Devils",
    "type": "concert",
@@ -538,31 +588,6 @@
    "id": ""
   },
   {
-   "title": "Munich Rhythm and Blues Band",
-   "type": "concert",
-   "start": "2026-12-04T20:00",
-   "end": "2026-12-04T23:00",
-   "url": "https://www.in-muenchen.de/events/munich-rhythm-and-blues-band-rheinpfalz.html",
-   "venue": "Rheinpfalz Schwabing",
-   "address": "Kurfürstenstraße 35, 80801 München",
-   "description": "Funk, Soul, Blues, Rock und Jazz mit Songs von Etta James bis Johnny Cash stehen auf dem Programm.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Blues"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Eight Cylinder Bigband",
    "type": "concert",
    "start": "2027-02-15T20:30",
@@ -625,31 +650,6 @@
    "dates": [],
    "tags": [
     "Blues & Jazz"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "11. Gautinger Bluesnacht",
-   "type": "concert",
-   "start": "2026-12-04T19:30",
-   "end": null,
-   "url": "https://www.in-muenchen.de/events/11-gautinger-bluesnacht.html",
-   "venue": "bosco Bürger- und Kulturhaus",
-   "address": "Oberer Kirchenweg 1, 82131 Gauting",
-   "description": "Zwei Bluesacts teilen sich die Bühne: ein Duo aus Mundharmonika und Gitarre sowie eine Soul-Band um den Sänger San2.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Blues"
    ],
    "categories": [
     "Konzerte"
@@ -1688,31 +1688,6 @@
    "id": ""
   },
   {
-   "title": "Raygun Rebels & Träsh",
-   "type": "concert",
-   "start": "2026-12-04T20:00",
-   "end": null,
-   "url": "https://www.in-muenchen.de/events/raygun-rebels-trash.html",
-   "venue": "Sugar Shack",
-   "address": "Atelierstraße 16, 81671 München",
-   "description": "Eine explosive Bühnenshow mit griffigen Gitarrenriffs und ohrwurmtauglichen Hooklines erwartet das Publikum. Die Raygun Rebels und special Guest TRÄSH versprechen eine wilde Rockparty mit Heavyrock und Old School Charme. Die beiden Musikerinnen von TRÄSH präsentieren ihre unkonventionellen Songs und arbeiten an einer innovativen Hologramm-Show.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Heavyrock"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "ZZ COP",
    "type": "concert",
    "start": "2026-12-11T20:00",
@@ -1776,31 +1751,6 @@
    "tags": [],
    "categories": [
     "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Das „frühe“ Frauenfest",
-   "type": "concert",
-   "start": "2026-12-04T18:00",
-   "end": "2026-12-04T23:00",
-   "url": "https://www.in-muenchen.de/events/das-fruhe-frauenfest-mint-club.html",
-   "venue": "Mint Club",
-   "address": "Leopoldstraße 25, 80802 München",
-   "description": "In entspannter Atmosphäre direkt am U-Bahn-Halt Giselastraße laden DJane Eléni und DJ Blues zum „frühen“ Frauenfest ein. Von 18 bis 23 Uhr stehen Abschalten, Tanzen und Genießen im Vordergrund. Das Motto „come together – talk & dance“ fördert den persönlichen Austausch in einer Zeit, die oft von virtuellen Begegnungen bestimmt wird.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Elektronische Musik"
-   ],
-   "categories": [
-    "Party"
    ],
    "source_id": "",
    "source_name": "",
@@ -2737,31 +2687,6 @@
    "id": ""
   },
   {
-   "title": "The Ukelites",
-   "type": "concert",
-   "start": "2026-12-04T20:00",
-   "end": null,
-   "url": "https://www.in-muenchen.de/events/the-ukelites-allacher-schiessstatte.html",
-   "venue": "Allacher Schießstätte",
-   "address": "Servetstr. 1, 80999 München",
-   "description": "Das Münchner Quartett um die Ukulele spielende Sängerin Miri Hein präsentiert eine Reise durch Jazz, Swing, Rhythm’n’Blues, Country, Pop und exotische Klassiker. Die ungewöhnliche Instrumentierung mit Ukulele, Ukulele-Bass, Saxophon und Steel Guitar verleiht jedem Stück eine frische Note. Der Schlagzeuger mit Jazz-Besen sorgt für Tanzstimmung.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Jazz"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Efeu",
    "type": "concert",
    "start": "2026-12-05T20:00",
@@ -3235,31 +3160,6 @@
    "id": ""
   },
   {
-   "title": "Henry Heggen & Titus Vollmer + San2 & His Soul Patrol",
-   "type": "concert",
-   "start": "2026-12-04T19:30",
-   "end": null,
-   "url": "https://www.in-muenchen.de/events/henry-heggen-titus-vollmer-san2-his-soul-patrol.html",
-   "venue": "bosco Bürger- und Kulturhaus",
-   "address": "Oberer Kirchenweg 1, 82131 Gauting",
-   "description": "In der 11. Gautinger Bluesnacht begeistern Henry Heggen und Titus Vollmer mit erstklassigem Mundharmonika-Sound und herausragender Bluesstimme. Gemeinsam mit San2 und seiner Soul Patrol entführen sie das Publikum in eine Welt voller Blues und Soul. Die Bühnenshow von San2, bekannter Hohner Botschafter, ist eine leidenschaftliche Darbietung, bei der jeder Ton zelebriert wird.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Blues"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Axel Zwingenberger",
    "type": "concert",
    "start": "2027-10-13T20:00",
@@ -3712,7 +3612,7 @@
   {
    "title": "Bin I Kini?! – Der Prinzregenten-Blues",
    "type": "concert",
-   "start": "2026-12-04T20:00",
+   "start": "2026-12-05T20:00",
    "end": null,
    "url": "https://www.in-muenchen.de/events/prinzregenten-blues-iberl-buhne.html",
    "venue": "Iberl Bühne",

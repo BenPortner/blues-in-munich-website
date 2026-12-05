@@ -1,60 +1,14 @@
 {
- "scraped_at": "2026-12-04T04:40:08+00:00",
+ "scraped_at": "2026-12-05T12:20:50+00:00",
  "status": {
   "id": "tollwood",
   "name": "Tollwood",
   "url": "https://www.tollwood.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 79
+  "found": 77
  },
  "events": [
-  {
-   "title": "Chris Aron & The Croakers",
-   "type": "concert",
-   "start": "2026-12-04T16:00",
-   "end": "2026-12-04T18:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/chris-aron-the-croakers-2/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Rockabilly Chris Aron & The Croakers repräsentieren echten Rock ’n‘ Roll, direkt aus dem Herzen der Szene. Ihre ersten Aufnahmen entstanden 2005 bei den legendären Sun Records in Memphis, und seitdem haben sie mit Größen wie Wanda Jackson, den Bill Haley Comets und Linda Gail Lewis getourt. Mit Songs wie „Red Light“, „If I Could“ sowie aktuellen Titeln wie „Not The Only Girl“ und „Oh Yeah Baby“ kombinieren sie Rockabilly, Country, Pop und Rhythm & Blues zu einem authentischen und mitreißenden Sound.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Rockabilly"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Elvis Presley-Special mit Evan King",
-   "type": "concert",
-   "start": "2026-12-04T19:30",
-   "end": "2026-12-04T22:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/elvis-presley-special-mit-evan-king/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Best of Elvis aus den 50s & frühen 60s",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Best of Elvis aus den 50s & frühen 60s"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Totus Gaudeo",
    "type": "concert",

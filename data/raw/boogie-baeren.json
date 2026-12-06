@@ -1,60 +1,14 @@
 {
- "scraped_at": "2026-12-05T12:18:18+00:00",
+ "scraped_at": "2026-12-06T12:16:17+00:00",
  "status": {
   "id": "boogie-baeren",
   "name": "Boogie-Bären München",
   "url": "https://www.boogie-baeren.de/",
   "kind": "school",
   "status": "ok",
-  "found": 72
+  "found": 70
  },
  "events": [
-  {
-   "title": "Turnier: World Cup Finale",
-   "type": "social",
-   "start": "2026-12-05",
-   "end": null,
-   "url": "https://www.boogie-baeren.de/eventleser/turnier-world-cup-finale-3",
-   "venue": "Boogie-Bären Vereinsheim",
-   "address": "Gneisenaustraße 16, 80992 München",
-   "description": "",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Turnier"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Boogie-Bären Weihnachtsfeier 2026",
-   "type": "social",
-   "start": "2026-12-05",
-   "end": null,
-   "url": "https://www.boogie-baeren.de/eventleser/weihnachtsfeier-2026",
-   "venue": "Boogie-Bären Vereinsheim",
-   "address": "Gneisenaustraße 16, 80992 München",
-   "description": "Save The Date",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Vereinsheim"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "ZAP Balboa",
    "type": "social",

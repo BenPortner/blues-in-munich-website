@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:21:48+00:00",
+  "generated_at": "2026-12-06T12:19:49+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -7302,8 +7302,8 @@
       "url": "https://www.vintage-club.de/",
       "kind": "school",
       "status": "ok",
-      "found": 59,
-      "updated_at": "2026-12-05T12:18:13+00:00",
+      "found": 58,
+      "updated_at": "2026-12-06T12:16:13+00:00",
       "kept": 14
     },
     {
@@ -7312,8 +7312,8 @@
       "url": "https://www.boogie-baeren.de/",
       "kind": "school",
       "status": "ok",
-      "found": 72,
-      "updated_at": "2026-12-05T12:18:18+00:00",
+      "found": 70,
+      "updated_at": "2026-12-06T12:16:17+00:00",
       "kept": 14
     },
     {
@@ -7323,7 +7323,7 @@
       "kind": "school",
       "status": "ok",
       "found": 5,
-      "updated_at": "2026-12-05T12:18:22+00:00",
+      "updated_at": "2026-12-06T12:16:21+00:00",
       "kept": 4
     },
     {
@@ -7333,7 +7333,7 @@
       "kind": "school",
       "status": "ok",
       "found": 217,
-      "updated_at": "2026-12-05T12:18:36+00:00",
+      "updated_at": "2026-12-06T12:16:35+00:00",
       "kept": 4
     },
     {
@@ -7343,7 +7343,7 @@
       "kind": "school",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-05T12:18:38+00:00",
+      "updated_at": "2026-12-06T12:16:36+00:00",
       "kept": 4
     },
     {
@@ -7352,8 +7352,8 @@
       "url": "https://www.glockenbachwerkstatt.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 28,
-      "updated_at": "2026-12-05T12:18:45+00:00",
+      "found": 27,
+      "updated_at": "2026-12-06T12:16:42+00:00",
       "kept": 53
     },
     {
@@ -7362,8 +7362,8 @@
       "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
       "kind": "venue",
       "status": "ok",
-      "found": 14,
-      "updated_at": "2026-12-05T12:18:49+00:00",
+      "found": 13,
+      "updated_at": "2026-12-06T12:16:47+00:00",
       "kept": 8
     },
     {
@@ -7373,7 +7373,7 @@
       "kind": "band",
       "status": "ok",
       "found": 2,
-      "updated_at": "2026-12-05T12:18:52+00:00",
+      "updated_at": "2026-12-06T12:16:49+00:00",
       "kept": 16
     },
     {
@@ -7382,8 +7382,8 @@
       "url": "https://www.unterfahrt.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 67,
-      "updated_at": "2026-12-05T12:18:56+00:00",
+      "found": 65,
+      "updated_at": "2026-12-06T12:16:53+00:00",
       "kept": 2
     },
     {
@@ -7393,7 +7393,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-12-05T12:18:58+00:00",
+      "updated_at": "2026-12-06T12:16:55+00:00",
       "kept": 0
     },
     {
@@ -7403,7 +7403,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 7,
-      "updated_at": "2026-12-05T12:19:00+00:00",
+      "updated_at": "2026-12-06T12:16:57+00:00",
       "kept": 1
     },
     {
@@ -7413,7 +7413,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 8,
-      "updated_at": "2026-12-05T12:19:00+00:00",
+      "updated_at": "2026-12-06T12:16:57+00:00",
       "kept": 0
     },
     {
@@ -7423,7 +7423,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 35,
-      "updated_at": "2026-12-05T12:19:04+00:00",
+      "updated_at": "2026-12-06T12:17:01+00:00",
       "kept": 7
     },
     {
@@ -7433,7 +7433,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 38,
-      "updated_at": "2026-12-05T12:19:07+00:00",
+      "updated_at": "2026-12-06T12:17:03+00:00",
       "kept": 26
     },
     {
@@ -7442,8 +7442,8 @@
       "url": "https://www.tollwood.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 77,
-      "updated_at": "2026-12-05T12:20:50+00:00",
+      "found": 75,
+      "updated_at": "2026-12-06T12:18:45+00:00",
       "kept": 9
     },
     {
@@ -7453,7 +7453,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 31,
-      "updated_at": "2026-12-05T12:20:50+00:00",
+      "updated_at": "2026-12-06T12:18:46+00:00",
       "kept": 4
     },
     {
@@ -7463,7 +7463,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 28,
-      "updated_at": "2026-12-05T12:20:56+00:00",
+      "updated_at": "2026-12-06T12:18:53+00:00",
       "kept": 0
     },
     {
@@ -7473,7 +7473,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 47,
-      "updated_at": "2026-12-05T12:20:58+00:00",
+      "updated_at": "2026-12-06T12:18:55+00:00",
       "kept": 7
     },
     {
@@ -7482,8 +7482,8 @@
       "url": "https://www.ars-musica-muenchen.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 12,
-      "updated_at": "2026-12-05T12:20:59+00:00",
+      "found": 13,
+      "updated_at": "2026-12-06T12:18:56+00:00",
       "kept": 2
     },
     {
@@ -7493,7 +7493,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 18,
-      "updated_at": "2026-12-05T12:21:01+00:00",
+      "updated_at": "2026-12-06T12:18:58+00:00",
       "kept": 0
     },
     {
@@ -7503,7 +7503,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 7,
-      "updated_at": "2026-12-05T12:21:03+00:00",
+      "updated_at": "2026-12-06T12:19:00+00:00",
       "kept": 0
     },
     {
@@ -7513,7 +7513,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-05T12:21:05+00:00",
+      "updated_at": "2026-12-06T12:19:01+00:00",
       "kept": 0
     },
     {
@@ -7522,8 +7522,8 @@
       "url": "https://www.einewelthaus.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 22,
-      "updated_at": "2026-12-05T12:21:08+00:00",
+      "found": 20,
+      "updated_at": "2026-12-06T12:19:09+00:00",
       "kept": 1
     },
     {
@@ -7533,7 +7533,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-05T12:21:09+00:00",
+      "updated_at": "2026-12-06T12:19:10+00:00",
       "kept": 1
     },
     {
@@ -7543,7 +7543,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 203,
-      "updated_at": "2026-12-05T12:21:11+00:00",
+      "updated_at": "2026-12-06T12:19:11+00:00",
       "kept": 3
     },
     {
@@ -7553,7 +7553,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 2,
-      "updated_at": "2026-12-05T12:21:13+00:00",
+      "updated_at": "2026-12-06T12:19:13+00:00",
       "kept": 0
     },
     {
@@ -7572,8 +7572,8 @@
       "url": "https://www.in-muenchen.de/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 150,
-      "updated_at": "2026-12-05T12:21:26+00:00",
+      "found": 149,
+      "updated_at": "2026-12-06T12:19:26+00:00",
       "kept": 79
     },
     {
@@ -7583,7 +7583,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-12-05T12:21:31+00:00",
+      "updated_at": "2026-12-06T12:19:32+00:00",
       "kept": 6
     },
     {
@@ -7592,8 +7592,8 @@
       "url": "https://www.muenchen-online.de/jazz/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 198,
-      "updated_at": "2026-12-05T12:21:48+00:00",
+      "found": 192,
+      "updated_at": "2026-12-06T12:19:48+00:00",
       "kept": 7
     },
     {
@@ -7603,7 +7603,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-05T12:21:48+00:00",
+      "updated_at": "2026-12-06T12:19:48+00:00",
       "kept": 0
     },
     {
@@ -7613,7 +7613,7 @@
       "kind": "manual",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-05T12:21:48+00:00",
+      "updated_at": "2026-12-06T12:19:48+00:00",
       "kept": 0
     }
   ]

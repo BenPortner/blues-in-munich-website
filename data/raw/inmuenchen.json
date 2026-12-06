@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-05T12:21:26+00:00",
+ "scraped_at": "2026-12-06T12:19:26+00:00",
  "status": {
   "id": "inmuenchen",
   "name": "IN München",
   "url": "https://www.in-muenchen.de/",
   "kind": "aggregator",
   "status": "ok",
-  "found": 150
+  "found": 149
  },
  "events": [
   {
@@ -1947,7 +1947,7 @@
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Indie-Rock"
+    "Indie Rock"
    ],
    "categories": [
     "Konzerte"
@@ -2322,7 +2322,7 @@
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Indie-Rock"
+    "Indie Rock"
    ],
    "categories": [
     "Konzerte"
@@ -2674,31 +2674,6 @@
    "dates": [],
    "tags": [
     "Blues"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Efeu",
-   "type": "concert",
-   "start": "2026-12-05T20:00",
-   "end": null,
-   "url": "https://www.in-muenchen.de/events/efeu.html",
-   "venue": "Milla",
-   "address": "Holzstraße 28, 80469 München",
-   "description": "Die ‚Ich glaub es geht schon wieder los‘ Tour bringt die Band Efeu zurück auf die Bühne. Mit dabei haben sie neue Songs und bekannte Hits in frischen Arrangements. Tanzbarer Pop trift auf frische Ideen, „was kostet die Welt?“, „hier sind wir!“ und extreme Coolness.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Pop"
    ],
    "categories": [
     "Konzerte"
@@ -3496,7 +3471,7 @@
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Indie-Rock"
+    "Indie Rock"
    ],
    "categories": [
     "Konzerte"
@@ -3612,7 +3587,7 @@
   {
    "title": "Bin I Kini?! – Der Prinzregenten-Blues",
    "type": "concert",
-   "start": "2026-12-05T20:00",
+   "start": "2026-12-06T14:00",
    "end": null,
    "url": "https://www.in-muenchen.de/events/prinzregenten-blues-iberl-buhne.html",
    "venue": "Iberl Bühne",

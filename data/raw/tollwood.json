@@ -1,60 +1,14 @@
 {
- "scraped_at": "2026-12-05T12:20:50+00:00",
+ "scraped_at": "2026-12-06T12:18:45+00:00",
  "status": {
   "id": "tollwood",
   "name": "Tollwood",
   "url": "https://www.tollwood.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 77
+  "found": 75
  },
  "events": [
-  {
-   "title": "Totus Gaudeo",
-   "type": "concert",
-   "start": "2026-12-05T16:00",
-   "end": "2026-12-05T18:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/totus-gaudeo-4/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Akustischer Mittelalter-Folk Die akustische Mittelalter-Rockband Totus Gaudeo nimmt das Publikum mit auf eine musikalische Reise in längst vergangene Zeiten. Ihre eigenen, rhythmischen Kompositionen laden zum ekstatischen Tanz oder zum Träumen ein. „Sakrisch guad“ und stets mit einem Augenzwinkern begeistert die Band mit mehrstimmig dargebotenen deutschen Texten. Ihr „ExtraVagantenFolk“ hat schon auf dem Kaltenberger Rittertunier zum frohlockenden Mitsingen verführt.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Akustischer Mittelalter-Folk"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Just Duty Free",
-   "type": "concert",
-   "start": "2026-12-05T19:30",
-   "end": "2026-12-05T22:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/just-duty-free-3/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Hits der letzten fünf Dekaden bis heute Die fünf leidenschaftlichen Musiker von Just Duty Free rocken gemeinsam seit 2008 die Bühne. Inspiriert von Rock-Legenden ist ihr einzigartiger Stil erkennbar an mehrstimmigen Gesang und dreckigen Gitarrensongs. Neben einer vielfältigen Auswahl an Covern aus Rock und Pop wie Queen, ACDC, Red Hot Chilli Peppers oder Linkin Park bringen sie ihre eigenen Songs in das Andechser Zelt.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Hits der letzten fünf Dekaden bis heute"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "The Hot Stuff Jazzband",
    "type": "concert",

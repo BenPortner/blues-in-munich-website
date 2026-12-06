@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-05T12:20:59+00:00",
+ "scraped_at": "2026-12-06T12:18:56+00:00",
  "status": {
   "id": "ars-musica",
   "name": "ars musica e.V.",
   "url": "https://www.ars-musica-muenchen.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 12
+  "found": 13
  },
  "events": [
   {
@@ -114,6 +114,29 @@
    "dates": [],
    "tags": [
     "Loop Kunst"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Die Kühnemann - Es ist viel los",
+   "type": "concert",
+   "start": "2027-02-26T19:30",
+   "end": null,
+   "url": "https://www.ars-musica-muenchen.de/event_details.php?id=2600&title=Die%20K%C3%BChnemann%20-%20Es%20ist%20viel%20los",
+   "venue": "Musikladen ars musica",
+   "address": "Lindwurmstraße 201, 80337 München",
+   "description": "Es ist so viel los, dass es schwierig ist den Überblick zu behalten.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Alternative Liedermacherei - rockig - poppig - chansoneske"
    ],
    "categories": [],
    "source_id": "",

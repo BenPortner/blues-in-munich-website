@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-05T12:21:08+00:00",
+ "scraped_at": "2026-12-06T12:19:09+00:00",
  "status": {
   "id": "einewelthaus",
   "name": "EineWeltHaus",
   "url": "https://www.einewelthaus.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 22
+  "found": 20
  },
  "events": [
   {
@@ -22,51 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "2. Löwen-Shogi Cup",
-   "type": "concert",
-   "start": "2026-12-05T10:30",
-   "end": "2026-12-05T19:00",
-   "url": "https://www.einewelthaus.de/events/2-loewen-shogi-cup/",
-   "venue": "EineWeltHaus",
-   "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Schedule Player List",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Zahiyat",
-   "type": "concert",
-   "start": "2026-12-05T20:00",
-   "end": null,
-   "url": "https://www.einewelthaus.de/events/zahiyat/",
-   "venue": null,
-   "address": null,
-   "description": "Duration of the film: 50 min – to be followed by a Q&amp;A session Language: Arabic with English subtitles Entrance: Donation-based with the purpose of building a playground in the women's village About the film: By shedding light on the lives of three women from the village of Al-Babiliya in the South of Lebanon, the short film, Zahiyat, seeks to remind us of the role women play in shaping our identity, values, social bonds, and relationship with the land. The filmmaker begins with memories of her grandmother, Zahiyyah, which lead her to discover her grandmother’s three friends: a poet, a traditional elegy reciter, and a woman who runs the village's bakery. Through conversations with these women, the film explores their experiences and perspectives on traditions, values, colonialism, occupation, and the transformations of life from the past to the present. This short film pays tribute to the memory of the filmmaker’s grandmother and to all the women of the South of Lebanon who remain deeply rooted in their land. Registration link: To help us plan, we’d love to know how many people are joining. Please register using the following link: https://forms.gle/f9Sn9UdcRDrK6ePr9",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Film",
-    "Vortrag und Diskussion"
    ],
    "categories": [],
    "source_id": "",

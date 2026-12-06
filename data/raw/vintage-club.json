@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-05T12:18:13+00:00",
+ "scraped_at": "2026-12-06T12:16:13+00:00",
  "status": {
   "id": "vintage-club",
   "name": "Vintage Club",
   "url": "https://www.vintage-club.de/",
   "kind": "school",
   "status": "ok",
-  "found": 59
+  "found": 58
  },
  "events": [
   {
@@ -1344,27 +1344,6 @@
    "tags": [
     "course block"
    ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "🎄 Vintage Club Weihnachtsfeier 🎄",
-   "type": "social",
-   "start": "2026-12-05",
-   "end": null,
-   "url": "https://www.vintage-club.de/parties.aspx",
-   "venue": "Vintage Club",
-   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
-   "description": "Feiert mit uns die swingige Adventszeit bei Glühwein, Lebkuchen und bester Musik! Auf unserer großen Tanzfläche sorgen unsere DJs Marcus Koch und Mani Stürzer für eine Mischung aus Swing, Rock und vorweihnachtlichen Klängen – lasst euch musikalisch verwöhnen! 🕗 20:00 – 24:00 Uhr 🎵 DJs Marcus Koch und Mani Stürzer 🎟 Eintritt: 10 Euro --------------------",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
    "categories": [],
    "source_id": "",
    "source_name": "",

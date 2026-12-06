@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-05T12:18:49+00:00",
+ "scraped_at": "2026-12-06T12:16:47+00:00",
  "status": {
   "id": "rheinpfalz-schwabing",
   "name": "Rheinpfalz Schwabing",
   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
   "kind": "venue",
   "status": "ok",
-  "found": 14
+  "found": 13
  },
  "events": [
-  {
-   "title": "Skillgang",
-   "type": "concert",
-   "start": "2026-12-05T20:00",
-   "end": null,
-   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
-   "venue": "Rheinpfalz Schwabing",
-   "address": "Kurfürstenstraße 35, 80801 München",
-   "description": "Die Musiker dieser Wahnsinnscombo – kernige Burschen aus dem Voralpenland – spielen seit Jahren in diversen Formationen. Endlich haben sie den Weg von den Bergen zu uns gefunden, wurde ja auch höchste Zeit. Diese Band ist weiß Gott breit aufgestellt. Das Programm reicht von diversen Oldies bis zu bayerischen Einlagen (z.B.Ambros), durchaus auch mal kombiniert in neuem Gewand. Die Band produziert vielseitige Klangteppiche, macht Stimmung und ist irgendwie überirdisch. Bitte an den Hut denken… Mia gfrein uns ganz sakrisch Michael Würmseer – Bass Gerhard Weber – Guitar weitere Besetzung folgt",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Rainer Sander Swing Wing",
    "type": "concert",

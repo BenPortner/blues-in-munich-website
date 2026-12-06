@@ -1,60 +1,14 @@
 {
- "scraped_at": "2026-12-05T12:18:56+00:00",
+ "scraped_at": "2026-12-06T12:16:53+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 67
+  "found": 65
  },
  "events": [
-  {
-   "title": "GOŁOS X JASINSKA",
-   "type": "concert",
-   "start": "2026-12-05T20:00",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=14385",
-   "venue": "Einstein Kultur",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Dieses Konzert der Reihe UNHEARD findet in der Halle 4 des Einstein statt. Selten genug kommt es vor, dass Zwei sich dieselbe Vision teilen. Die Pianistin/ Synthesizer-Spielerin Emilia Gołos und die Sängerin Zuza Jasinska aber merkten schnell, dass sie eine deckungsgleiche Vorstellung von Musik hatten. Das polnische Duo legt Wert darauf, Vertrautes mit Unbekanntem zu kontrastierten, Song-Formen experimenteller Freiheit gegenüber zu stellen, Tonalität und Atonalität, akustische und elektronische Klangwelten miteinander zu vereinen, Jazz und Folklore, Singer-Songwriter-Ästhetik und Avantgarde zu amalgamieren.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Einstein Kultur"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "FIONA GROND & LUCA ZAMBITO",
-   "type": "concert",
-   "start": "2026-12-05T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11716",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Zeit bewegt sich nicht nur in eine Richtung. In Wellen scheint sie mal voran zu rauschen, aber sie spült auch Erinnerungen, Lebensphasen hoch, wogt hin und her zwischen damals, heute, morgen. Darum scheint es auf Time Waves, dem ersten gemeinsamen Album der Sängerin Fiona Grond und des Pianisten Luca Zambito zu gehen. In den Texten werden gesellschaftliche Fragen gestellt, Lebenslinien nachgezogen, Themen wie Herkunft und Liebe ver- und behandelt. Die intimen Zeilen werden sanft von musikalischen Wellen getragen, die an Jazz- und Singer-Songwriter-Gefilde schwappen.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Album Präsentation"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "JAM SESSION",
    "type": "concert",

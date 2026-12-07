@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-06T12:16:47+00:00",
+ "scraped_at": "2026-12-07T13:54:34+00:00",
  "status": {
   "id": "rheinpfalz-schwabing",
   "name": "Rheinpfalz Schwabing",
@@ -59,7 +59,7 @@
    "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
    "venue": "Rheinpfalz Schwabing",
    "address": "Kurfürstenstraße 35, 80801 München",
-   "description": "Dixieland at its best, einfach unglaublich gut… Es wird immer ein wunderbarer Abend, wenn diese grandiose Dixieland-Band in der Rheinpfalz aufspielt. Gute Stimmung mit viel Humor garantiert. Dauerbrenner wie „All of me“, „Shake that thing“ werden von grandiosen Musikern hervorragend gespielt. Endlich hat das Warten nach einer kleinen Pause ein Ende. Wir freuen uns auf Euch und die Band, der Hut natürlich auch. Die Red. Norbert Möller (tp, voc.) Markus Krämer (tr) Tino Rossmann (p) Torsten Plagenz (cl) Hannes Maxfeldt (sax) Dieter Eckermann (bj) Christoph Möhle (tb) Jochen Mayer (dr) und ganz wichtig: Helmut Hertl (banjo) spezial guest: Hannes Braun (pos) Die Besetzung kann variieren.",
+   "description": "H allo liebe Jazzfans, dass wir am 12.12. wieder in der RHEINPFALZ auftreten, wird Euch nicht überraschen. Doch zusätzlich zu unserem musikalischen Präsent erwartet Euch dieses Mal eine ganz besondere Überraschung. Lasst Euch das nicht entgehen! Wir freuen uns drauf, Eure TenDollarJazzBand … Dixieland at its best, einfach unglaublich gut… Es wird immer ein wunderbarer Abend, wenn diese grandiose Dixieland-Band in der Rheinpfalz aufspielt. Gute Stimmung mit viel Humor garantiert. Dauerbrenner wie „All of me“, „Shake that thing“ werden von grandiosen Musikern hervorragend gespielt. Endlich hat das Warten nach einer kleinen Pause ein Ende. Wir freuen uns auf Euch und die Band, der Hut natürlich auch. Die Red. Norbert Möller (tp, voc.) Markus Krämer (tr) Tino Rossmann (p) Torsten Plagenz (cl) Hannes Maxfeldt (sax) Dieter Eckermann (bj) Christoph Möhle (tb) Jochen Mayer (dr) und ganz wichtig: Helmut Hertl (banjo) spezial guest: Hannes Braun (pos) Die Besetzung kann variieren.",
    "recurrence": null,
    "dates": [],
    "tags": [],
@@ -136,14 +136,14 @@
    "id": ""
   },
   {
-   "title": "Silvester: Bitte noch etwas Geduld",
+   "title": "Die Kapelle",
    "type": "concert",
    "start": "2026-12-31T20:00",
    "end": null,
    "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
    "venue": "Rheinpfalz Schwabing",
    "address": "Kurfürstenstraße 35, 80801 München",
-   "description": "Wir wissen noch nicht, ob und was wir machen …",
+   "description": "Es ist gar nicht so leicht, so eine „Combo“ für Silvester an Land zu ziehen, aber wir ham’s geschafft. Eintritt 30,00 – 40,00 €, allerdings mit einem anständigen Willkommensdrink. Bitte Reservierungen unbedingt an rheinpfalz71@web.de, gerne mit Telefon-Nr., wir rufen zurück; Gute Laune, entspannte Atmosphäre, Wahnsinns-Muusii, so lassen wir uns ins neue Jahr tragen… Fetzige Classicrock-Formation mit dem großartigen Münchner Szene-Gitarristen Landy Landinger. Es gibt kein Keyboard. Dafür zwei rotzige Gitarren – irre! Bass, Schlagzeug – tight! Eine erdig raue Rockstimme – mächtig! Geschmeidige Auswahl: Rockige „kapellenversionen“ von AC/DC, über Deep Purple bis Led Zeppelin. Bitte frühzeitig kommen, wenn voll ist, ist voll… Besetzung: Ernst Harwalik – voc Landy Landinger – git Gerd Hofer – git Andi Kerker, bass Herbert Sänger – drums, vocals Das wird eine Sause, die Jungs verdienen einen vollen Hut!Genaueres folgt",
    "recurrence": null,
    "dates": [],
    "tags": [],
@@ -264,7 +264,7 @@
   {
    "title": "Claus Koch",
    "type": "concert",
-   "start": "2027-04-16T20:00",
+   "start": "2027-02-05T20:00",
    "end": null,
    "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
    "venue": "Rheinpfalz Schwabing",

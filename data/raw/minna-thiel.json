@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-06T12:19:13+00:00",
+ "scraped_at": "2026-12-07T13:56:59+00:00",
  "status": {
   "id": "minna-thiel",
   "name": "Minna Thiel",
   "url": "https://minnathiel.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 2
+  "found": 1
  },
  "events": [
-  {
-   "title": "Musik Quiz Night",
-   "type": "concert",
-   "start": "2026-12-03T19:30",
-   "end": "2026-12-03T22:00",
-   "url": "https://minnathiel.de/programm/#:~:text=Musik%20Quiz%20Night",
-   "venue": "Minna Thiel",
-   "address": "Bernd-Eichinger-Platz 1, 80333 München",
-   "description": "An alle Musikfans und Ohrwurm-Sammler*innen: Der Schienenbus der Minna Thiel wird zur Bühne für unser Musikquiz! Euch erwartet ein bunter Mix aus kniffligen Fragen zu verschiedenen Musikgenres, legendären Lyrics und spannenden Schätzrunden. Wer erkennt den Song schon nach drei Sekunden? Wer kennt die Künstler*innen hinter den Hits? Und wer weiß, wie der Refrain weitergeht, wenn plötzlich die Musik stoppt? Egal ob Schlager, Rock-Hymnen, Pop-Hits, Klassik oder aktuelle Charts: Wir spielen alles und ihr erkennt (hoffentlich) alles. Also schnappt euch euer Team (2-6 Personen) und lasst uns sehen, wer das meiste musikalische Wissen mitbringt. Auf das Gewinner-Team wartet am Ende ein grammyverdächtiger Preis! Wir freuen uns auf einen lustigen Abend mit euch und jeder Menge guter Musik in unserem gemütlichen Schienenbus! Anmeldung/Reservierung: Holt euch hier ein Gratis Ticket und sichert euch so euren Platz.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Pub Quiz Night – München Edition",
    "type": "concert",

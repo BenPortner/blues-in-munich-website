@@ -1,83 +1,14 @@
 {
- "scraped_at": "2026-12-06T12:18:45+00:00",
+ "scraped_at": "2026-12-07T13:56:34+00:00",
  "status": {
   "id": "tollwood",
   "name": "Tollwood",
   "url": "https://www.tollwood.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 75
+  "found": 72
  },
  "events": [
-  {
-   "title": "The Hot Stuff Jazzband",
-   "type": "concert",
-   "start": "2026-12-06T12:00",
-   "end": "2026-12-06T14:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/the-hot-stuff-jazzband-3/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Jazz im Oberstübchen, Swingin‘ Entertainment Hot Stuff aus Jazz und Swing spielt die Mini-Big Band um Heinz Dauhrer, Butch Kellem, John Brunton, Eric Steven und Hermann Roth. Auffällig sind bei ihrem Auftritt die dynamischen Big Band-artigen Riffs und Call-and-Response-Improvisation zwischen Trompete und Posaune. Zu ihrem Repertoire zählen neben Jazzklassikern und Songs aus den 30ern auch funkige und karibische Rhythmen aus den 70er Jahren. Mit dabei haben sie außerdem Interpretationen auserwählter Songs aus bekannten Walt Disney Filmen.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Jazz im Oberstübchen, Swingin‘ Entertainment"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Green & Blue",
-   "type": "concert",
-   "start": "2026-12-06T15:30",
-   "end": "2026-12-06T17:30",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/green-blue/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Irish & Scottish Folk feat. The Paul Daly Band & Die KleinstePipeBand Bekannte Folk-Melodien, selten gespielte Stücke und eigene Songs von Paul Daly – das Repertoire der Paul Daly Band ist vielseitig. Die international besetzte Münchner Band spielt seit rund 20 Jahren zusammen und hat in dieser Zeit acht CDs veröffentlicht. Von kleinen Irish Pubs bis zu großen Konzerthallen hat die Band bereits die unterschiedlichsten Bühnen erlebt. Dabei bleibt sie der irischen und internationalen Folk-Musik treu, ohne auf musikalische Überraschungen zu verzichten.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Irish & Scottish Folk feat. The Paul Daly Band & Die KleinstePipeBand"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Benefizkonzert: Dieter Reiter Band & Isarrider feat. Roland Hefter",
-   "type": "concert",
-   "start": "2026-12-06T19:00",
-   "end": "2026-12-06T21:30",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/benefizkonzert-dieter-reiter-band-isarrider-feat-roland-hefter/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Benefiz zugunsten des Helferschwein e.V. „I mog München in der Weihnachtszeit“ heißt es wieder am 6. Dezember. Münches ehemaliger Oberbürgermeister Dieter Reiter und Roland Hefter laden zusammen mit der Band Isar Rider zum Konzert für den guten Zweck ein. Der Erlös des Abends kommt dem Verein Helferschwein e. V. zugute. Der Verein unterstützt Menschen in München, die v unverschuldet in Not geraten sind. Münchner Lebensgefühl trifft bei diesem Konzert auf vorweihnachtliche Stimmung und handgemachte Live-Musik.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Benefiz zugunsten des Helferschwein e.V."
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Ailekis und der Bär",
    "type": "concert",

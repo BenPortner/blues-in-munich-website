@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-06T12:19:09+00:00",
+ "scraped_at": "2026-12-07T13:56:55+00:00",
  "status": {
   "id": "einewelthaus",
   "name": "EineWeltHaus",
   "url": "https://www.einewelthaus.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 20
+  "found": 19
  },
  "events": [
   {
@@ -22,50 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "2. Löwen-Shogi Cup",
-   "type": "concert",
-   "start": "2026-12-06T10:00",
-   "end": "2026-12-06T14:00",
-   "url": "https://www.einewelthaus.de/events/2-loewen-shogi-cup-2/",
-   "venue": "EineWeltHaus",
-   "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Schedule Player List",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Künstlertreffen des REALTRAUM e. V. (Diskussion über eigene Literatur &amp; bildende Kunst)",
-   "type": "concert",
-   "start": "2026-12-06T17:30",
-   "end": "2026-12-06T19:00",
-   "url": "https://www.einewelthaus.de/events/kuenstlertreffen-des-realtraum-e-v-diskussion-ueber-eigene-literatur-bildende-kunst/",
-   "venue": "EineWeltHaus München",
-   "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Die Künstlertreffen des Vereins REALTRAUM e. V. sind ein offenes Forum für Literatur, Bildende Kunst und Musik. Mitglieder und Gäste stellen ihre aktuellen Werke vor und erhalten konstruktive Rückmeldungen. Im Mittelpunkt steht die gemeinsame Diskussion über das eigene künstlerische Werk – sei es ein Text, ein Bild oder ein Musikstück. Die Moderator*innen achten darauf, dass die Rückmeldungen auf literarische bzw. künstlerische Aspekte bezogen bleiben. Damit die Treffen gut strukturiert ablaufen können, ist eine Anmeldung per E-Mail sinnvoll. Zusätzlich zu den Treffen im EineWeltHaus finden auch Treffen per Videokonferenz statt. Alle Informationen finden Sie auf der Website des Vereins: https://www.realtraum-muenchen.de",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Diskussionsveranstaltung"
    ],
    "categories": [],
    "source_id": "",
@@ -255,6 +211,27 @@
    "tags": [
     "Party"
    ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "dieBÜHNE: New Year, Old Mistakes – 2027 wird improvisiert",
+   "type": "concert",
+   "start": "2027-01-14T21:00",
+   "end": null,
+   "url": "https://www.einewelthaus.de/events/diebuehne-new-year-old-mistakes-2027-wird-improvisiert/",
+   "venue": "EineWeltHaus München",
+   "address": "Schwanthalerstr. 80, München, 80336",
+   "description": "Am Donnerstag, 14. Januar 2027, um 20 Uhr bringen fünf Münchner Improtheatergruppen im EineWeltHaus München ihre guten Vorsätze auf die Bühne. Was daraus wird, entscheidet sich erst vor Ort. Aus den Zurufen des Publikums entstehen spontane Szenen über alte Gewohnheiten, große Pläne und die kleinen Katastrophen dazwischen. Wer z.B. 2027 endlich öfter Nein sagen, weniger am Handy hängen oder vernünftiger einkaufen wollte, kann an diesem Abend erst mal zuschauen, wie andere daran scheitern. Und vielleicht wird ja ausgerechnet der erste Fehler des Abends die beste Szene. Der Abend wird in deutscher und englischer Sprache sein. Mit dabei sind: Les Bavards Rois Eine 2009 in München gegründete französischsprachige Improvisationstheatergruppe. Mit rund 20 Mitgliedern und ganz unterschiedlichen Improvisationserfahrungen bringt die Truppe spontane Geschichten auf die Bühne. Dabei stehen vor allem die Freude am Spielen, Kreativität, gegenseitiges Zuhören und ein wertschätzendes Miteinander im Mittelpunkt. Mit vier bis fünf Aufführungen pro Jahr bereichert die Gruppe das französischsprachige Kulturleben in München! Southbound Impro Southbound Impro spielt seit 2020 im Münchner Kulturzentrum LUISE. Eure Zurufe werden auf der Bühne zu spontanen Szenen mit schrägen Figuren und unerwarteten Wendungen. Gemeinsam mit euch taucht die Gruppe ins Rabbit Hole ihres selbst erfundenen Wikipedias ein, wo jeder Querverweis tiefer ins Absurde führt. Rice Cookie Improv eine internationale Improvisationstheater-Community, die Personen aller Erfahrungsstufen von Impro durch Workshops, Jams und Shows zusammenbringt. Im Mittelpunkt stehen Kreativität, Begegnung und ein offenes Miteinander – ein Raum, in dem Menschen gemeinsam improvisieren, neue Geschichten entstehen lassen und die Freude am spontanen Theater entdecken können. ImprovSTAR Der Stein trügt",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
    "categories": [],
    "source_id": "",
    "source_name": "",

@@ -1,14 +1,64 @@
 {
- "scraped_at": "2026-12-06T12:19:26+00:00",
+ "scraped_at": "2026-12-07T13:57:10+00:00",
  "status": {
   "id": "inmuenchen",
   "name": "IN München",
   "url": "https://www.in-muenchen.de/",
   "kind": "aggregator",
   "status": "ok",
-  "found": 149
+  "found": 150
  },
  "events": [
+  {
+   "title": "Schorsch Hampel – Neuhausen Blues",
+   "type": "concert",
+   "start": "2027-03-19T20:00",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/schorsch-hampel-neuhausen-blues-fraunhofer.html",
+   "venue": "Fraunhofer Theater",
+   "address": "Fraunhoferstr. 9, 80469 München",
+   "description": "In acht Episoden geht es um einen Buben, der in den Sechzigerjahren in Neuhausen aufwächst und fast nur Musik im Kopf hat, begleitet von Musik und Nachrichten aus jener Zeit.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Musikalische Erzählung"
+   ],
+   "categories": [
+    "Shows"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Spui’maNovas",
+   "type": "concert",
+   "start": "2027-01-16T20:00",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/spuimanovas-fraunhofer-2027.html",
+   "venue": "Fraunhofer Theater",
+   "address": "Fraunhoferstr. 9, 80469 München",
+   "description": "Die Musikerfamilie verbindet bayerische Traditionals und Eigenes mit E-Gitarre, Dudelsack, Drehleier und Bandoneon zu tanzbaren Grooves.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Bavarian Grooves"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
   {
    "title": "So Not Seventy",
    "type": "concert",
@@ -3385,31 +3435,6 @@
    "id": ""
   },
   {
-   "title": "Ledisi",
-   "type": "concert",
-   "start": "2026-12-06T18:00",
-   "end": "2026-12-06T19:15",
-   "url": "https://www.in-muenchen.de/events/ledisi.html",
-   "venue": "Bergson Kunstkraftwerk / Bergson Elektra Tonquartier",
-   "address": "Am Bergson Kunstkraftwerk 2, 81245 München",
-   "description": "Ledisi präsentiert im Bergson München mit dem Album „For Dinah“ ihre Hommage an die große Sängerin Dinah Washington. Die Grammy-Gewinnerin würdigt ihre musikalische Heldin und verbindet dabei gefühlvolle Klänge mit einer starken Botschaft über Repräsentation und Widerstandsfähigkeit.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "R&B"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Poetenstammtisch „Bühne Frei!“",
    "type": "concert",
    "start": "2027-01-25T20:00",
@@ -3587,7 +3612,7 @@
   {
    "title": "Bin I Kini?! – Der Prinzregenten-Blues",
    "type": "concert",
-   "start": "2026-12-06T14:00",
+   "start": "2026-12-09T20:00",
    "end": null,
    "url": "https://www.in-muenchen.de/events/prinzregenten-blues-iberl-buhne.html",
    "venue": "Iberl Bühne",

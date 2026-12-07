@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-06T12:19:11+00:00",
+ "scraped_at": "2026-12-07T13:56:58+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 203
+  "found": 200
  },
  "events": [
   {
@@ -22,75 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Indischer Tanz für Kinder und Erwachsene",
-   "type": "class",
-   "start": "2026-12-06T11:00",
-   "end": "2026-12-06T12:00",
-   "url": "https://giesinger-bahnhof.de/programm/indischer-tanz-fuer-kinder-und-erwachsene-5-2026-10-18-2026-10-25-2026-11-01-2026-11-08-2026-11-15-2026-11-22-2026-11-29-2026-12-06/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Mittwochs von 17.00 – 18.00 Uhr Sonntags von 11 – 12 Uhr · Bharatanatyam ist eine alte und klassische indische Tanzform. Wenn Ihr oder Eure Kinder interessiert sind, fragt nach einer Probestunde! · Eintritt: Teilnahmekosten bei Veranstalterin erfragen",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Kurs"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Obergiesinger Spieletreff",
-   "type": "concert",
-   "start": "2026-12-06T14:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/obergiesinger-spieletreff-2-2026-02-01-2026-03-01-2026-04-05-2026-05-03-2026-06-07-2026-07-05-2026-08-02-2026-09-06-2026-10-04-2026-11-01-2026-12-06/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Kommt vorbei! · Ein offener Spieletreff für jeden der Spaß an Brett- und Kartenspielen hat!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Spieletreff"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Salon Cubano",
-   "type": "concert",
-   "start": "2026-12-06T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-4-2026-12-06/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
    ],
    "categories": [],
    "source_id": "",
@@ -245,7 +176,7 @@
    "url": "https://giesinger-bahnhof.de/programm/die-bunte-winterfahrt-mit-elisa-von-wallis/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Kinder von 3-8 Jahren · Das Duo Tobias Eichhorn (Gitarre, Klarinette & Gesang) und Elisa von Wallis (Kontrabass, Klavier & Gesang) nimmt kleine und große Kinder von 3 bis 8 Jahren mit auf eine bunte Winterreise – voller Musik, Bewegung und kleinen Geschichten. · Eintritt: 5 Euro pro Person Kind / Erwachsene",
+   "description": "Kinder von 3-8 Jahren · Das Duo Tobias Eichhorn (Gitarre, Klarinette & Gesang) und Fine Rehm-Brandl (Ukulele, Klavier & Gesang) (Kontrabass, Klavier & Gesang) nimmt kleine und große Kinder von 3 bis 8 Jahren mit auf eine bunte Winterreise – voller Musik, Bewegung und kleinen Geschichten. · Eintritt: 5 Euro pro Person Kind / Erwachsene",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -268,7 +199,7 @@
    "url": "https://giesinger-bahnhof.de/programm/die-bunte-winterfahrt-2/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Kinder von 3-8 Jahren · Das Duo Tobias Eichhorn (Gitarre, Klarinette & Gesang) und Elisa von Wallis (Kontrabass, Klavier & Gesang) nimmt kleine und große Kinder von 3 bis 8 Jahren mit auf eine bunte Winterreise – voller Musik, Bewegung und kleinen Geschichten. · Eintritt: 5 Euro pro Person Kind / Erwachsene",
+   "description": "Kinder von 3-8 Jahren · Das Duo Tobias Eichhorn (Gitarre, Klarinette & Gesang) und Fine Rehm-Brandl (Ukulele, Klavier & Gesang) nimmt kleine und große Kinder von 3 bis 8 Jahren mit auf eine bunte Winterreise – voller Musik, Bewegung und kleinen Geschichten. · Eintritt: 5 Euro pro Person Kind / Erwachsene",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -422,29 +353,6 @@
    "id": ""
   },
   {
-   "title": "Salon Cubano",
-   "type": "concert",
-   "start": "2026-12-13T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-4-2026-12-13/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Journaling Club",
    "type": "concert",
    "start": "2026-12-13T17:00",
@@ -457,6 +365,29 @@
    "dates": [],
    "tags": [
     "Mitmachen"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Salon Cubano",
+   "type": "concert",
+   "start": "2026-12-13T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-4-2026-12-13/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Tanz"
    ],
    "categories": [],
    "source_id": "",
@@ -1547,29 +1478,6 @@
    "id": ""
   },
   {
-   "title": "Salon Cubano",
-   "type": "concert",
-   "start": "2027-01-17T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-3-2027-01-17/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Journaling Club",
    "type": "concert",
    "start": "2027-01-17T17:00",
@@ -1582,6 +1490,29 @@
    "dates": [],
    "tags": [
     "Mitmachen"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Salon Cubano",
+   "type": "concert",
+   "start": "2027-01-17T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-3-2027-01-17/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Tanz"
    ],
    "categories": [],
    "source_id": "",

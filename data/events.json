@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:19:49+00:00",
+  "generated_at": "2026-12-07T13:57:32+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -5227,27 +5227,6 @@
       "id": "22d7b353aef7"
     },
     {
-      "title": "Malis Swing Connection",
-      "type": "concert",
-      "start": "2027-01-23T20:00",
-      "end": null,
-      "url": "https://www.muenchen-online.de/veranstaltung/malis-swing-connection-488034",
-      "venue": "Seidlvilla",
-      "address": null,
-      "description": "",
-      "recurrence": null,
-      "dates": [],
-      "tags": [],
-      "categories": [],
-      "source_id": "muenchen-online-jazz",
-      "source_name": "muenchen-online.de (Jazz & Co.)",
-      "school_name": null,
-      "school_url": null,
-      "artists": [],
-      "known_artists": [],
-      "id": "b08a0612b92c"
-    },
-    {
       "title": "UNDER ATTIC",
       "type": "concert",
       "start": "2027-01-23T20:15",
@@ -6392,6 +6371,31 @@
       "id": "d01e098cceaf"
     },
     {
+      "title": "Schorsch Hampel – Neuhausen Blues",
+      "type": "other",
+      "start": "2027-03-19T20:00",
+      "end": null,
+      "url": "https://www.in-muenchen.de/events/schorsch-hampel-neuhausen-blues-fraunhofer.html",
+      "venue": "Fraunhofer Theater",
+      "address": "Fraunhoferstr. 9, 80469 München",
+      "description": "In acht Episoden geht es um einen Buben, der in den Sechzigerjahren in Neuhausen aufwächst und fast nur Musik im Kopf hat, begleitet von Musik und Nachrichten aus jener Zeit.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Musikalische Erzählung"
+      ],
+      "categories": [
+        "Shows"
+      ],
+      "source_id": "inmuenchen",
+      "source_name": "IN München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "de7f134ceff5"
+    },
+    {
       "title": "Günter Grünwald & Rad Gumbo",
       "type": "other",
       "start": "2027-03-21T19:30",
@@ -7302,8 +7306,8 @@
       "url": "https://www.vintage-club.de/",
       "kind": "school",
       "status": "ok",
-      "found": 58,
-      "updated_at": "2026-12-06T12:16:13+00:00",
+      "found": 57,
+      "updated_at": "2026-12-07T13:53:59+00:00",
       "kept": 14
     },
     {
@@ -7312,8 +7316,8 @@
       "url": "https://www.boogie-baeren.de/",
       "kind": "school",
       "status": "ok",
-      "found": 70,
-      "updated_at": "2026-12-06T12:16:17+00:00",
+      "found": 72,
+      "updated_at": "2026-12-07T13:54:04+00:00",
       "kept": 14
     },
     {
@@ -7323,7 +7327,7 @@
       "kind": "school",
       "status": "ok",
       "found": 5,
-      "updated_at": "2026-12-06T12:16:21+00:00",
+      "updated_at": "2026-12-07T13:54:09+00:00",
       "kept": 4
     },
     {
@@ -7333,7 +7337,7 @@
       "kind": "school",
       "status": "ok",
       "found": 217,
-      "updated_at": "2026-12-06T12:16:35+00:00",
+      "updated_at": "2026-12-07T13:54:22+00:00",
       "kept": 4
     },
     {
@@ -7343,7 +7347,7 @@
       "kind": "school",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-06T12:16:36+00:00",
+      "updated_at": "2026-12-07T13:54:24+00:00",
       "kept": 4
     },
     {
@@ -7352,8 +7356,8 @@
       "url": "https://www.glockenbachwerkstatt.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 27,
-      "updated_at": "2026-12-06T12:16:42+00:00",
+      "found": 28,
+      "updated_at": "2026-12-07T13:54:30+00:00",
       "kept": 53
     },
     {
@@ -7363,7 +7367,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 13,
-      "updated_at": "2026-12-06T12:16:47+00:00",
+      "updated_at": "2026-12-07T13:54:34+00:00",
       "kept": 8
     },
     {
@@ -7373,7 +7377,7 @@
       "kind": "band",
       "status": "ok",
       "found": 2,
-      "updated_at": "2026-12-06T12:16:49+00:00",
+      "updated_at": "2026-12-07T13:54:38+00:00",
       "kept": 16
     },
     {
@@ -7382,8 +7386,8 @@
       "url": "https://www.unterfahrt.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 65,
-      "updated_at": "2026-12-06T12:16:53+00:00",
+      "found": 64,
+      "updated_at": "2026-12-07T13:54:41+00:00",
       "kept": 2
     },
     {
@@ -7393,7 +7397,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-12-06T12:16:55+00:00",
+      "updated_at": "2026-12-07T13:54:43+00:00",
       "kept": 0
     },
     {
@@ -7403,7 +7407,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 7,
-      "updated_at": "2026-12-06T12:16:57+00:00",
+      "updated_at": "2026-12-07T13:54:44+00:00",
       "kept": 1
     },
     {
@@ -7413,7 +7417,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 8,
-      "updated_at": "2026-12-06T12:16:57+00:00",
+      "updated_at": "2026-12-07T13:54:45+00:00",
       "kept": 0
     },
     {
@@ -7423,7 +7427,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 35,
-      "updated_at": "2026-12-06T12:17:01+00:00",
+      "updated_at": "2026-12-07T13:54:48+00:00",
       "kept": 7
     },
     {
@@ -7433,7 +7437,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 38,
-      "updated_at": "2026-12-06T12:17:03+00:00",
+      "updated_at": "2026-12-07T13:54:51+00:00",
       "kept": 26
     },
     {
@@ -7442,8 +7446,8 @@
       "url": "https://www.tollwood.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 75,
-      "updated_at": "2026-12-06T12:18:45+00:00",
+      "found": 72,
+      "updated_at": "2026-12-07T13:56:34+00:00",
       "kept": 9
     },
     {
@@ -7453,7 +7457,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 31,
-      "updated_at": "2026-12-06T12:18:46+00:00",
+      "updated_at": "2026-12-07T13:56:35+00:00",
       "kept": 4
     },
     {
@@ -7462,8 +7466,8 @@
       "url": "https://ackermannbogen-ev.de/programm-alles",
       "kind": "venue",
       "status": "ok",
-      "found": 28,
-      "updated_at": "2026-12-06T12:18:53+00:00",
+      "found": 27,
+      "updated_at": "2026-12-07T13:56:41+00:00",
       "kept": 0
     },
     {
@@ -7472,8 +7476,8 @@
       "url": "https://www.pasinger-fabrik.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 47,
-      "updated_at": "2026-12-06T12:18:55+00:00",
+      "found": 46,
+      "updated_at": "2026-12-07T13:56:42+00:00",
       "kept": 7
     },
     {
@@ -7483,7 +7487,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 13,
-      "updated_at": "2026-12-06T12:18:56+00:00",
+      "updated_at": "2026-12-07T13:56:43+00:00",
       "kept": 2
     },
     {
@@ -7492,8 +7496,8 @@
       "url": "https://www.ubo9.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 18,
-      "updated_at": "2026-12-06T12:18:58+00:00",
+      "found": 16,
+      "updated_at": "2026-12-07T13:56:46+00:00",
       "kept": 0
     },
     {
@@ -7503,7 +7507,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 7,
-      "updated_at": "2026-12-06T12:19:00+00:00",
+      "updated_at": "2026-12-07T13:56:47+00:00",
       "kept": 0
     },
     {
@@ -7513,7 +7517,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-06T12:19:01+00:00",
+      "updated_at": "2026-12-07T13:56:50+00:00",
       "kept": 0
     },
     {
@@ -7522,8 +7526,8 @@
       "url": "https://www.einewelthaus.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 20,
-      "updated_at": "2026-12-06T12:19:09+00:00",
+      "found": 19,
+      "updated_at": "2026-12-07T13:56:55+00:00",
       "kept": 1
     },
     {
@@ -7533,7 +7537,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-06T12:19:10+00:00",
+      "updated_at": "2026-12-07T13:56:56+00:00",
       "kept": 1
     },
     {
@@ -7542,8 +7546,8 @@
       "url": "https://giesinger-bahnhof.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 203,
-      "updated_at": "2026-12-06T12:19:11+00:00",
+      "found": 200,
+      "updated_at": "2026-12-07T13:56:58+00:00",
       "kept": 3
     },
     {
@@ -7552,8 +7556,8 @@
       "url": "https://minnathiel.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 2,
-      "updated_at": "2026-12-06T12:19:13+00:00",
+      "found": 1,
+      "updated_at": "2026-12-07T13:56:59+00:00",
       "kept": 0
     },
     {
@@ -7572,9 +7576,9 @@
       "url": "https://www.in-muenchen.de/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 149,
-      "updated_at": "2026-12-06T12:19:26+00:00",
-      "kept": 79
+      "found": 150,
+      "updated_at": "2026-12-07T13:57:10+00:00",
+      "kept": 80
     },
     {
       "id": "mvp",
@@ -7583,7 +7587,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-12-06T12:19:32+00:00",
+      "updated_at": "2026-12-07T13:57:16+00:00",
       "kept": 6
     },
     {
@@ -7593,8 +7597,8 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 192,
-      "updated_at": "2026-12-06T12:19:48+00:00",
-      "kept": 7
+      "updated_at": "2026-12-07T13:57:32+00:00",
+      "kept": 6
     },
     {
       "id": "ticketmaster",
@@ -7603,7 +7607,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-06T12:19:48+00:00",
+      "updated_at": "2026-12-07T13:57:32+00:00",
       "kept": 0
     },
     {
@@ -7613,7 +7617,7 @@
       "kind": "manual",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-06T12:19:48+00:00",
+      "updated_at": "2026-12-07T13:57:32+00:00",
       "kept": 0
     }
   ]

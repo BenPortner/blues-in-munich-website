@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-06T12:16:42+00:00",
+ "scraped_at": "2026-12-07T13:54:30+00:00",
  "status": {
   "id": "glockenbachwerkstatt",
   "name": "Glockenbachwerkstatt – Fish'n Blues",
   "url": "https://www.glockenbachwerkstatt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 27
+  "found": 28
  },
  "events": [
   {
@@ -452,6 +452,30 @@
    "dates": [],
    "tags": [
     "Konzert",
+    "Session"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "yavaş habibi",
+   "type": "concert",
+   "start": "2027-01-23T18:00",
+   "end": null,
+   "url": "https://www.glockenbachwerkstatt.de/events/yavas-habibi-jan-27/",
+   "venue": "Glockenbachwerkstatt",
+   "address": "Blumenstraße 7, 80331 München",
+   "description": "10-20€",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "DJ",
     "Session"
    ],
    "categories": [],

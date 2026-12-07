@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-06T12:18:55+00:00",
+ "scraped_at": "2026-12-07T13:56:42+00:00",
  "status": {
   "id": "pasinger-fabrik",
   "name": "Pasinger Fabrik",
   "url": "https://www.pasinger-fabrik.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 47
+  "found": 46
  },
  "events": [
-  {
-   "title": "Pars Momentum",
-   "type": "concert",
-   "start": "2026-12-06T18:00",
-   "end": "2026-12-06T20:00",
-   "url": "https://pasinger-fabrik.de/veranstaltung/pars-momentum/",
-   "venue": "Pasinger Fabrik – Kleine Bühne",
-   "address": "August-Exter-Str. 1, 81245 München",
-   "description": "Münchner Gitarrenkonzerte 2026 Zwei Musiker, ein einzigartiger Klangkosmos. Mit Gitarre und Cello verbinden Christian Heidenbauer und Christof Unterberger Minimal Music, Neoklassik sowie elektronische und akustische Elemente zu einer fesselnden Klangreise. Ihr Programm ist vielseitig, experimentell, interaktiv und pures Gefühl. Ihre Performance ist ein faszinierendes Zusammenspiel zweier Künstler, die sich blind verstehen. Sie sind virtuose Klangpoeten mit einer Vorliebe für unkonventionelle Sounds. E-Gitarre mit Schwamm und Geigenbogen, Cello mit Gitarren Effektpedalen, eine Nylongitarre wird wird zum Synthesizer. Aber ihre secretsauce ist Improvisation. Manche Stücke entstehen direkt auf der Bühne. So verkörpert der Name des Duos ihr musikalisches Konzept: Pars Momentum – Im Augenblick des Moments. · Eintritt: 16€ – 20€",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "JAM SESSION",
    "type": "concert",

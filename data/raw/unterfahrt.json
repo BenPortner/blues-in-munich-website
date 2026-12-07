@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-06T12:16:53+00:00",
+ "scraped_at": "2026-12-07T13:54:41+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 65
+  "found": 64
  },
  "events": [
-  {
-   "title": "JAM SESSION",
-   "type": "concert",
-   "start": "2026-12-06T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11717",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Im Dezember übernimmt die Posaunistin Marie Kuhar die musikalische Verantwortung für unsere beliebten Jam Sessions. Inspirierte Einsteiger:innen sind wie immer herzlichst willkommen. Unwirkliche Bilder, die im Kopf der gebürtigen Weilheimerin entstehen, aber auch selbst geschriebene Poeme dienen Marie Kuhar als Inspiration für Kompositionen, die sich stets über stilistische Grenzen hinwegsetzen und die Balance zwischen Notiertem und Improvisiertem wahren. Im letzten Jahr wurde sie mit dem BMW Young Artist Jazz Award ausgezeichnet.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "EBE-JAZZ BIG BAND",
    "type": "concert",

@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-07T13:56:35+00:00",
+ "scraped_at": "2026-12-08T14:44:44+00:00",
  "status": {
   "id": "stragula",
   "name": "Stragula",
   "url": "https://stragula.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 31
+  "found": 32
  },
  "events": [
   {
@@ -522,6 +522,27 @@
    "venue": "Stragula",
    "address": "Bergmannstr. 66, 80339 München",
    "description": "Erleben Sie die Energie der Musik mit RHYTHM DELUXE Pop, Funk, Soul - manchmal auch rockig - aus den späten 60ern bis heute. Wir spielen eine Mischung aus Pop, Funk, Soul und Rock. Von Titeln von James Brown, Stevie Wonder, Commitments, Kool & The Gang bis zu Police, Toto, Michael Jackson uvm. Bei uns bleibt niemand auf den Sitzen. · Eintritt: Frei(Hutspende)",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Blues Control",
+   "type": "concert",
+   "start": "2027-09-25T20:00",
+   "end": null,
+   "url": "https://stragula.de/events.html#:~:text=Blues%20Control",
+   "venue": "Stragula",
+   "address": "Bergmannstr. 66, 80339 München",
+   "description": "Christian Meidinger Er ist der Gründer dieser Band. Seit über 30 Jahren ist er bereits auf den Blues Bühnen unterwegs. Begonnen hat alles mit seiner ersten Band Exit Blues und im September 2001 hat er sich dann mit Blues Control seinen Traum eines eigenen Blues Rock Trios erfüllt. Günter Tille Günter ist der ruhende Pol in der Band. Auch er hat bereits 40 Jahre Bühnenerfahrung. In mehreren Formationen aus dem Rock Cover Bereich war er schon viele Jahre erfolgreich unterwegs. Mit seinem ausgefeilten Bassspiel hält er den Grundsound des Power Trios zusammen. Andi Gmeinwieser Andi kommt musikalisch eher aus der härteren Richtung. Durch den Einstieg bei Blues Control hat er seine Liebe zum Blues entdeckt. Mit seiner tighten und groovigen Spielweise hat er einen entscheidenden Anteil am Sound der Band. · Eintritt: Frei (Hutspende)",
    "recurrence": null,
    "dates": [],
    "tags": [],

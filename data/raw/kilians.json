@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-07T13:54:45+00:00",
+ "scraped_at": "2026-12-08T14:43:06+00:00",
  "status": {
   "id": "kilians",
   "name": "Kilians Irish Pub",
@@ -9,27 +9,6 @@
   "found": 8
  },
  "events": [
-  {
-   "title": "David Gaffney",
-   "type": "concert",
-   "start": "2026-12-07T21:00",
-   "end": "2026-12-08T00:30",
-   "url": "https://reservierung.heyrosi.de/event/kilians-irish-pub/david-gaffney",
-   "venue": "Kilians Irish Pub",
-   "address": "Frauenplatz 11, 80331 München",
-   "description": "Singer-Songwriter with an Impressive Repertoire of Formidable Songs",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Declan Rynne",
    "type": "concert",
@@ -165,6 +144,27 @@
    "venue": "Kilians Irish Pub",
    "address": "Frauenplatz 11, 80331 München",
    "description": "Play finest Bavarian Acoustic Reggae Folk Music",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Slick Side City",
+   "type": "concert",
+   "start": "2026-12-18T21:00",
+   "end": "2026-12-19T00:30",
+   "url": "https://reservierung.heyrosi.de/event/kilians-irish-pub/slick-side-city",
+   "venue": "Kilians Irish Pub",
+   "address": "Frauenplatz 11, 80331 München",
+   "description": "Munich based Band which plays High Energy Rock and Soul Covers from Lenny Kravitz to Red Hot Chili Peppers and Kings of Leon",
    "recurrence": null,
    "dates": [],
    "tags": [],

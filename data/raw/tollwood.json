@@ -1,106 +1,14 @@
 {
- "scraped_at": "2026-12-07T13:56:34+00:00",
+ "scraped_at": "2026-12-08T14:44:44+00:00",
  "status": {
   "id": "tollwood",
   "name": "Tollwood",
   "url": "https://www.tollwood.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 72
+  "found": 68
  },
  "events": [
-  {
-   "title": "Ailekis und der Bär",
-   "type": "concert",
-   "start": "2026-12-07T16:30",
-   "end": "2026-12-07T18:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/ailekis-und-der-baer/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Indie-Pop meets Swing, Jazz, Country, Rock & Soul Mal leicht und schwebend, mal kraftvoll und direkt. Ailekis und der BÄR mit Band bewegen sich zwischen Indie-Pop, Swing, Jazz und Soul. Im Mittelpunkt steht die ausdrucksstarke Stimme von Ailekis, begleitet von einer Band, die mit Groove und Feingefühl die unterschiedlichen musikalischen Einflüsse verbindet. 2026 gewann die Formation den Bandwettbewerb „Soundcheck in Giesing“ in München. Wie das live klingt, zeigt die Band beim Tollwood Winterfestival.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Indie-Pop meets Swing, Jazz, Country, Rock & Soul"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Alphornbläser vom Olympiapark",
-   "type": "concert",
-   "start": "2026-12-07T18:00",
-   "end": "2026-12-07T18:30",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/alphornblaeser-vom-olympiapark/202612071800/",
-   "venue": "Tollwood – Cube",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Alle Termine Nicht auf den Bergen, aber in der Höhe über dem Festival tönen aus drei Alphörnern neben alpenländischen Klängen auch Polka, Walzer und konzertante Musik.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Alle Termine"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Alphornbläser vom Olympiapark",
-   "type": "concert",
-   "start": "2026-12-07T19:30",
-   "end": "2026-12-07T20:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/alphornblaeser-vom-olympiapark/202612071930/",
-   "venue": "Tollwood – Cube",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Alle Termine Nicht auf den Bergen, aber in der Höhe über dem Festival tönen aus drei Alphörnern neben alpenländischen Klängen auch Polka, Walzer und konzertante Musik.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Alle Termine"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Schein",
-   "type": "concert",
-   "start": "2026-12-07T19:30",
-   "end": "2026-12-07T22:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/schein/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Funk-Rock Nach 14 Jahren Pause ist die Band zurück: Schein ist eine Funk-Rock-Band aus Freising bei München. Gegründet 1999, geprägt von Bläser-Power, treibender Rhythmus-Fraktion und deutschen Texten zwischen Haltung und Augenzwinkern. Über 300 Konzerte im In- und Ausland, „Münchner Band des Jahres“, Austrian Newcomer Award – und vor allem: eine Band, deren Mittelpunkt immer die Bühne war. Funk bedeutet für Schein nicht Disco-Glanz, sondern Schweiß, Druck und Live-Momente.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Funk-Rock"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Go Local Day: Sophia Zoe",
    "type": "concert",

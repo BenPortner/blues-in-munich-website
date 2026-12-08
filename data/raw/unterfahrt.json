@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-07T13:54:41+00:00",
+ "scraped_at": "2026-12-08T14:43:01+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 64
+  "found": 65
  },
  "events": [
-  {
-   "title": "EBE-JAZZ BIG BAND",
-   "type": "concert",
-   "start": "2026-12-07T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11718",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "An Abwechslung mangelt es nie wenn die EBE-Jazz Big Band unter der Leitung des Trompeters Mathias Engl aufspielt: die 20köpfige Ebersberger Truppe punktet mit knalligem Funk, federndem Swing, pointiertem Hardbop und hat so manche prachtvoll ausgestaltete Ballade im Repertoire, die so richtig unter die Haut geht. Big Band-Tradition geht in diesem Orchester mit modernen Ansätzen einher.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Bigband Night"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "ETHAN IVERSON / GREG OSBY",
    "type": "concert",
@@ -295,7 +272,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11728",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Sold out. Wie poetisch. Ein koreanisches Musik-Magazin urteilte so über das Gespann Tania Giannouli und Nils Petter Molvær: Ihre Musik lädt den Zuhörer dazu ein, von der Ewigkeit zu träumen...Eigentlich kommen die Zwei aus verschiedenen Welten. Doch gemeinsam erschließen sie sich ein neues Universum, erschaffen sie faszinierende Klanglandschaften und eine raue, aber auch unwirklich schöne Natur, die das Publikum mit gespitzten Ohren und geschärften Sinnen durchmessen kann.",
+   "description": "Wie poetisch. Ein koreanisches Musik-Magazin urteilte so über das Gespann Tania Giannouli und Nils Petter Molvær: Ihre Musik lädt den Zuhörer dazu ein, von der Ewigkeit zu träumen...Eigentlich kommen die Zwei aus verschiedenen Welten. Doch gemeinsam erschließen sie sich ein neues Universum, erschaffen sie faszinierende Klanglandschaften und eine raue, aber auch unwirklich schöne Natur, die das Publikum mit gespitzten Ohren und geschärften Sinnen durchmessen kann.",
    "recurrence": null,
    "dates": [],
    "tags": [],
@@ -431,7 +408,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11735",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Na, das gibt ja eine schöne Bescherung: nach dem Geschenke-Einkaufs-Marathon, dem Krippenspiel und der Messe ist unsere Christmas Jam Session genau das Richtige, um abzuschalten, aber auch, um die fette Weihnachtsgans, die leergefutterten Plätzchenteller und die schief vorgetragenen Weihnachtslieder unserer Lieben zu verdauen. Zwar wird auch in der Unterfahrt das Fest der Liebe gefeiert, das dann aber ohne allzu viel Pathos und Besinnlichkeit. Mit groovigen, jazzigen und swingenden Nummern lassen wir den Heilig Abend ausklingen. Die diesjährige Session leitet der Schlagzeuger Guido May. Inspirierte Einsteiger sind willkommen. Merry Christmas everyone!",
+   "description": "Sold out. Na, das gibt ja eine schöne Bescherung: nach dem Geschenke-Einkaufs-Marathon, dem Krippenspiel und der Messe ist unsere Christmas Jam Session genau das Richtige, um abzuschalten, aber auch, um die fette Weihnachtsgans, die leergefutterten Plätzchenteller und die schief vorgetragenen Weihnachtslieder unserer Lieben zu verdauen. Zwar wird auch in der Unterfahrt das Fest der Liebe gefeiert, das dann aber ohne allzu viel Pathos und Besinnlichkeit. Mit groovigen, jazzigen und swingenden Nummern lassen wir den Heilig Abend ausklingen. Die diesjährige Session leitet der Schlagzeuger Guido May. Inspirierte Einsteiger sind willkommen. Merry Christmas everyone!",
    "recurrence": null,
    "dates": [],
    "tags": [],
@@ -1186,6 +1163,27 @@
    "id": ""
   },
   {
+   "title": "LISA WULFF QUARTETT",
+   "type": "concert",
+   "start": "2027-02-13T20:30",
+   "end": null,
+   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11056",
+   "venue": "Jazzclub Unterfahrt",
+   "address": "Einsteinstraße 42, 81675 München",
+   "description": "Hand aufs´ Herz ist nicht nur ein Titel, den die Bassistin Lisa Wulff für ihr Mehr-Generationen-Quartett und ihr neues Programm gewählt hat – es ist auch eine Aussage: dass Jazz vielleicht die direkteste und ehrlichste Musik ist. Weil sie für Momentaufnahmen steht, für das Spontane, für die gesamte emotionelle Palette. Mit dem Trompeter Claus Stötter, dem Gitarristen Philipp Schiepek und dem Drummer Valentin Renner spielt Lisa Wulff Musik, die unglaublich facettenreich ist und in der sich eruptive Freiheit und zarte Melancholie, Verletzlichkeit und Stärke gegenüber stehen. Hand auf´s Herz – wie sollte man diesem Quartett widerstehen?",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "GRÉGORY PRIVAT",
    "type": "concert",
    "start": "2027-02-15T19:30",
@@ -1424,6 +1422,27 @@
    "tags": [
     "Women in Jazz"
    ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "CCK & THE FACTOR",
+   "type": "concert",
+   "start": "2027-03-27T20:30",
+   "end": null,
+   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11098",
+   "venue": "Jazzclub Unterfahrt",
+   "address": "Einsteinstraße 42, 81675 München",
+   "description": "Es rollen die Grooves, und die Funken stieben - mit seiner neuen Band CCK & The Factor powert sich der Münchner Pianist, Komponist und Produzent Cornelius Claudio Kreusch total aus und liefert einen pulsierenden hochenergetischen elastischen Mix aus Jazz-Funk, Rock und afrobrasilianischen Rhythmen. Seine neue Musik ist tanzbar und regt trotzdem den Intellekt an. Das New Yorker Magazin Time Out beschrieb den Sound von CCK & The Factor kürzlich als wilden Ritt.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
    "categories": [],
    "source_id": "",
    "source_name": "",

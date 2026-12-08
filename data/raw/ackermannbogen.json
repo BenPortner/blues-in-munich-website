@@ -1,44 +1,14 @@
 {
- "scraped_at": "2026-12-07T13:56:41+00:00",
+ "scraped_at": "2026-12-08T14:44:50+00:00",
  "status": {
   "id": "ackermannbogen",
   "name": "Ackermannbogen e.V.",
   "url": "https://ackermannbogen-ev.de/programm-alles",
   "kind": "venue",
   "status": "ok",
-  "found": 27
+  "found": 26
  },
  "events": [
-  {
-   "title": "SingStunde mit Veronika Lindner",
-   "type": "concert",
-   "start": "2026-12-07T09:30",
-   "end": "2026-12-07T10:30",
-   "url": "https://ackermannbogen-ev.de/programm/singstunde-mit-veronika-lindner/2026-12-07/",
-   "venue": "EKS 15",
-   "address": "Elisabeth-Kohn-Str. 15, 80797 München",
-   "description": "Singen mit Herz und Schwung Veronika Lindner bringt als erfahrene Singleiterin Menschen mit ihrer offenen und lebendigen Art zum Mitsingen und Mitfühlen. Ihre Singstunden sind geprägt von Leichtigkeit, Freude und einem starken Gemeinschaftsgefühl. Gesungen wird querbeet: von Volksliedern über Kanons bis hin zu Popsongs und internationalen Melodien – ganz ohne musikalische Vorkenntnisse. Gemeinsames Singen macht Spaß, verbindet und setzt Glückshormone frei – eine wohltuende Pause vom Alltag. Bei gutem Wetter im StadtAcker.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "gemeinsam singen",
-    "Musik",
-    "Senioren",
-    "Singen",
-    "Singen ohne Noten",
-    "Singkreis",
-    "Singstunde",
-    "Volkslieder singen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Be My Guest - Baritonia In Miniatura",
    "type": "concert",

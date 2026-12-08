@@ -1,44 +1,23 @@
 {
- "scraped_at": "2026-12-07T13:56:47+00:00",
+ "scraped_at": "2026-12-08T14:45:05+00:00",
  "status": {
   "id": "kunst-in-sendling",
   "name": "Kunst in Sendling e.V.",
   "url": "https://www.kunst-in-sendling.com/",
   "kind": "venue",
   "status": "ok",
-  "found": 7
+  "found": 6
  },
  "events": [
   {
-   "title": "Entdecke deine innere Kraft! – Kreativer Workshop für Kinder",
-   "type": "workshop",
-   "start": "2026-12-07T15:00",
-   "end": "2026-12-07T16:30",
-   "url": "https://www.kunst-in-sendling.com/event/entdecke-deine-innere-kraft-kreativer-workshop-fuer-kinder/",
-   "venue": "Ideenreich Solln",
-   "address": "Bichler Straße 53, 81479 München",
-   "description": "Hände in den Ton und die eigene Stärke spüren: Kinder erkunden spielerisch das Naturmaterial Ton und entdecken bei einer geführten Traumreise ihre innere Kraft. Für Kinder von 8 bis 12 Jahren, in kleiner Gruppe. Kosten: 35 € pro Termin inklusive Material. Anmeldung: myeyes.elke@gmail.com Ein weiterer Termin findet am 14. Dezember 2026 von 15:00 bis 16:30 Uhr statt. · Eintritt: 35€",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "ARCHMUSIK – mit Udo Schindler & Erik Zwang Eriksson",
+   "title": "ARCHMUSIK – mit Udo Schindler & Eric Zwang Eriksson",
    "type": "concert",
    "start": "2026-12-10T20:00",
    "end": "2026-12-10T21:00",
    "url": "https://www.kunst-in-sendling.com/event/archmusik-maskierte-verschleierte/",
    "venue": "Sendlinger Kulturschmiede",
    "address": "Daiserstraße 22, 81371 München",
-   "description": "ARCHMUSIK von Udo Schindler und Erik Zwang Eriksson Synergetisch-konstruktive, improvisierende Klanggestaltung / spirituell-meditatives, grenzüberschreitendes Instant Composing. Mit Saxophon, Klarinette, Kornett und Schlagzeug werden auch andersartige – amelodische und atonale – Klangorte im Sinne von „Maskierte & Verschleierte“ erforscht. www.arch-musik.de",
+   "description": "ARCHMUSIK von Udo Schindler und Eric Zwang Eriksson Synergetisch-konstruktive, improvisierende Klanggestaltung / spirituell-meditatives, grenzüberschreitendes Instant Composing. Mit Saxophon, Klarinette, Kornett und Schlagzeug werden auch andersartige – amelodische und atonale – Klangorte im Sinne von „Maskierte & Verschleierte“ erforscht. www.arch-musik.de",
    "recurrence": null,
    "dates": [],
    "tags": [],

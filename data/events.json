@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:57:32+00:00",
+  "generated_at": "2026-12-08T14:45:55+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -5128,6 +5128,29 @@
       "id": "c2e2efe9ac56"
     },
     {
+      "title": "Blues with Dara & Eylem",
+      "type": "workshop",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "url": "https://www.boogie-baeren.de/eventleser/blues-with-dara-eylem",
+      "venue": "Boogie-Bären Vereinsheim",
+      "address": "Gneisenaustraße 16, 80992 München",
+      "description": "Blues Dance Workshop Veranstaltungsort: Boogie-Bären Vereinsheim",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Workshop"
+      ],
+      "categories": [],
+      "source_id": "boogie-baeren",
+      "source_name": "Boogie-Bären München",
+      "school_name": "Boogie-Bären München",
+      "school_url": "https://www.boogie-baeren.de/",
+      "artists": [],
+      "known_artists": [],
+      "id": "e90881a8b457"
+    },
+    {
       "title": "Jakarta Blues Band",
       "type": "concert",
       "start": "2027-01-16T20:00",
@@ -5225,6 +5248,31 @@
       ],
       "known_artists": [],
       "id": "22d7b353aef7"
+    },
+    {
+      "title": "Malis Swing Connection",
+      "type": "concert",
+      "start": "2027-01-23T20:00",
+      "end": "2027-01-23T21:30",
+      "url": "https://www.in-muenchen.de/events/malis-swing-connection-seidlvilla-2027.html",
+      "venue": "Seidlvilla",
+      "address": "Nikolaiplatz 1B, 80802 München",
+      "description": "Swing- und Jazzklassiker, Bossa Nova, Blues und Balladen in kleiner oder großer Besetzung.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Swing"
+      ],
+      "categories": [
+        "Konzerte"
+      ],
+      "source_id": "inmuenchen",
+      "source_name": "IN München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "a56e8211d3fe"
     },
     {
       "title": "UNDER ATTIC",
@@ -7218,6 +7266,27 @@
       "id": "96e9253fbe47"
     },
     {
+      "title": "Blues Control",
+      "type": "concert",
+      "start": "2027-09-25T20:00",
+      "end": null,
+      "url": "https://stragula.de/events.html#:~:text=Blues%20Control",
+      "venue": "Stragula",
+      "address": "Bergmannstr. 66, 80339 München",
+      "description": "Christian Meidinger Er ist der Gründer dieser Band. Seit über 30 Jahren ist er bereits auf den Blues Bühnen unterwegs. Begonnen hat alles mit seiner ersten Band Exit Blues und im September 2001 hat er sich dann mit Blues Control seinen Traum eines eigenen Blues Rock Trios erfüllt. Günter Tille Günter ist der ruhende Pol in der Band. Auch er hat bereits 40 Jahre Bühnenerfahrung. In mehreren Formationen aus dem Rock Cover Bereich war er schon viele Jahre erfolgreich unterwegs. Mit seinem ausgefeilten Bassspiel hält er den Grundsound des Power Trios zusammen. Andi Gmeinwieser Andi kommt musikalis",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "stragula",
+      "source_name": "Stragula",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "8c2df22e346c"
+    },
+    {
       "title": "Stephan Zinner – Großstadtblues",
       "type": "other",
       "start": "2027-10-06T20:00",
@@ -7307,7 +7376,7 @@
       "kind": "school",
       "status": "ok",
       "found": 57,
-      "updated_at": "2026-12-07T13:53:59+00:00",
+      "updated_at": "2026-12-08T14:42:17+00:00",
       "kept": 14
     },
     {
@@ -7316,9 +7385,9 @@
       "url": "https://www.boogie-baeren.de/",
       "kind": "school",
       "status": "ok",
-      "found": 72,
-      "updated_at": "2026-12-07T13:54:04+00:00",
-      "kept": 14
+      "found": 73,
+      "updated_at": "2026-12-08T14:42:22+00:00",
+      "kept": 15
     },
     {
       "id": "oksana-pavlova",
@@ -7327,7 +7396,7 @@
       "kind": "school",
       "status": "ok",
       "found": 5,
-      "updated_at": "2026-12-07T13:54:09+00:00",
+      "updated_at": "2026-12-08T14:42:27+00:00",
       "kept": 4
     },
     {
@@ -7336,8 +7405,8 @@
       "url": "https://hepcatclub.com/",
       "kind": "school",
       "status": "ok",
-      "found": 217,
-      "updated_at": "2026-12-07T13:54:22+00:00",
+      "found": 234,
+      "updated_at": "2026-12-08T14:42:39+00:00",
       "kept": 4
     },
     {
@@ -7347,7 +7416,7 @@
       "kind": "school",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-07T13:54:24+00:00",
+      "updated_at": "2026-12-08T14:42:41+00:00",
       "kept": 4
     },
     {
@@ -7357,7 +7426,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 28,
-      "updated_at": "2026-12-07T13:54:30+00:00",
+      "updated_at": "2026-12-08T14:42:47+00:00",
       "kept": 53
     },
     {
@@ -7367,7 +7436,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 13,
-      "updated_at": "2026-12-07T13:54:34+00:00",
+      "updated_at": "2026-12-08T14:42:55+00:00",
       "kept": 8
     },
     {
@@ -7376,8 +7445,8 @@
       "url": "https://berndbauerbluesband.de/",
       "kind": "band",
       "status": "ok",
-      "found": 2,
-      "updated_at": "2026-12-07T13:54:38+00:00",
+      "found": 1,
+      "updated_at": "2026-12-08T14:42:57+00:00",
       "kept": 16
     },
     {
@@ -7386,8 +7455,8 @@
       "url": "https://www.unterfahrt.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 64,
-      "updated_at": "2026-12-07T13:54:41+00:00",
+      "found": 65,
+      "updated_at": "2026-12-08T14:43:01+00:00",
       "kept": 2
     },
     {
@@ -7397,7 +7466,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-12-07T13:54:43+00:00",
+      "updated_at": "2026-12-08T14:43:04+00:00",
       "kept": 0
     },
     {
@@ -7407,7 +7476,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 7,
-      "updated_at": "2026-12-07T13:54:44+00:00",
+      "updated_at": "2026-12-08T14:43:05+00:00",
       "kept": 1
     },
     {
@@ -7417,7 +7486,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 8,
-      "updated_at": "2026-12-07T13:54:45+00:00",
+      "updated_at": "2026-12-08T14:43:06+00:00",
       "kept": 0
     },
     {
@@ -7427,7 +7496,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 35,
-      "updated_at": "2026-12-07T13:54:48+00:00",
+      "updated_at": "2026-12-08T14:43:09+00:00",
       "kept": 7
     },
     {
@@ -7437,7 +7506,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 38,
-      "updated_at": "2026-12-07T13:54:51+00:00",
+      "updated_at": "2026-12-08T14:43:12+00:00",
       "kept": 26
     },
     {
@@ -7446,8 +7515,8 @@
       "url": "https://www.tollwood.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 72,
-      "updated_at": "2026-12-07T13:56:34+00:00",
+      "found": 68,
+      "updated_at": "2026-12-08T14:44:44+00:00",
       "kept": 9
     },
     {
@@ -7456,9 +7525,9 @@
       "url": "https://stragula.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 31,
-      "updated_at": "2026-12-07T13:56:35+00:00",
-      "kept": 4
+      "found": 32,
+      "updated_at": "2026-12-08T14:44:44+00:00",
+      "kept": 5
     },
     {
       "id": "ackermannbogen",
@@ -7466,8 +7535,8 @@
       "url": "https://ackermannbogen-ev.de/programm-alles",
       "kind": "venue",
       "status": "ok",
-      "found": 27,
-      "updated_at": "2026-12-07T13:56:41+00:00",
+      "found": 26,
+      "updated_at": "2026-12-08T14:44:50+00:00",
       "kept": 0
     },
     {
@@ -7477,7 +7546,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 46,
-      "updated_at": "2026-12-07T13:56:42+00:00",
+      "updated_at": "2026-12-08T14:44:52+00:00",
       "kept": 7
     },
     {
@@ -7487,7 +7556,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 13,
-      "updated_at": "2026-12-07T13:56:43+00:00",
+      "updated_at": "2026-12-08T14:44:53+00:00",
       "kept": 2
     },
     {
@@ -7497,7 +7566,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 16,
-      "updated_at": "2026-12-07T13:56:46+00:00",
+      "updated_at": "2026-12-08T14:44:56+00:00",
       "kept": 0
     },
     {
@@ -7506,8 +7575,8 @@
       "url": "https://www.kunst-in-sendling.com/",
       "kind": "venue",
       "status": "ok",
-      "found": 7,
-      "updated_at": "2026-12-07T13:56:47+00:00",
+      "found": 6,
+      "updated_at": "2026-12-08T14:45:05+00:00",
       "kept": 0
     },
     {
@@ -7517,7 +7586,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-07T13:56:50+00:00",
+      "updated_at": "2026-12-08T14:45:06+00:00",
       "kept": 0
     },
     {
@@ -7527,7 +7596,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 19,
-      "updated_at": "2026-12-07T13:56:55+00:00",
+      "updated_at": "2026-12-08T14:45:11+00:00",
       "kept": 1
     },
     {
@@ -7537,7 +7606,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-07T13:56:56+00:00",
+      "updated_at": "2026-12-08T14:45:12+00:00",
       "kept": 1
     },
     {
@@ -7547,7 +7616,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 200,
-      "updated_at": "2026-12-07T13:56:58+00:00",
+      "updated_at": "2026-12-08T14:45:14+00:00",
       "kept": 3
     },
     {
@@ -7557,7 +7626,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-07T13:56:59+00:00",
+      "updated_at": "2026-12-08T14:45:16+00:00",
       "kept": 0
     },
     {
@@ -7576,9 +7645,9 @@
       "url": "https://www.in-muenchen.de/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 150,
-      "updated_at": "2026-12-07T13:57:10+00:00",
-      "kept": 80
+      "found": 151,
+      "updated_at": "2026-12-08T14:45:32+00:00",
+      "kept": 81
     },
     {
       "id": "mvp",
@@ -7587,7 +7656,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-12-07T13:57:16+00:00",
+      "updated_at": "2026-12-08T14:45:37+00:00",
       "kept": 6
     },
     {
@@ -7596,8 +7665,8 @@
       "url": "https://www.muenchen-online.de/jazz/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 192,
-      "updated_at": "2026-12-07T13:57:32+00:00",
+      "found": 188,
+      "updated_at": "2026-12-08T14:45:54+00:00",
       "kept": 6
     },
     {
@@ -7607,7 +7676,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-07T13:57:32+00:00",
+      "updated_at": "2026-12-08T14:45:55+00:00",
       "kept": 0
     },
     {
@@ -7617,7 +7686,7 @@
       "kind": "manual",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-07T13:57:32+00:00",
+      "updated_at": "2026-12-08T14:45:55+00:00",
       "kept": 0
     }
   ]

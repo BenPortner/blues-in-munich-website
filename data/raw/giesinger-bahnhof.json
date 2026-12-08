@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-07T13:56:58+00:00",
+ "scraped_at": "2026-12-08T14:45:14+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
@@ -22,52 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Giesinger Handarbeitsrunde",
-   "type": "concert",
-   "start": "2026-12-07T16:00",
-   "end": "2026-12-07T18:00",
-   "url": "https://giesinger-bahnhof.de/programm/giesinger-handarbeitsrunde-2026-12-07/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Die Handarbeitsrunde geht auch nach dem Bundesfreiwilligendienst weiter. Unsere Ehrenamtliche Dorothea ist für Euch da!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Gemütliches Treffen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "louise.1809",
-   "type": "concert",
-   "start": "2026-12-07T19:30",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/louise-1809/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Krieg, Flucht, ein hoch verschuldeter Vater – 1809 ist das Schicksalsjahr für die Komponistin und Gesangslehrerin Louise Reichardt: Sie verlässt gegen den Willen ihres Vaters das Elternhaus und macht sich in Hamburg als Musikdozentin selbstständig. · Eintritt: Tickets online kaufen: Regulär: 20,00 € zzgl. 0,68 € Servicegebühr SchülerInnen, Studierende & Kunstschaffende: 15,00 € zzgl. 0,57 € Servicegebühr Abendkasse (ab 18:45 Uhr): Regulär 23,00 € SchülerInnen, Studierende & Kunstschaffende 18,00 €",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Theater"
    ],
    "categories": [],
    "source_id": "",
@@ -353,29 +307,6 @@
    "id": ""
   },
   {
-   "title": "Journaling Club",
-   "type": "concert",
-   "start": "2026-12-13T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/journaling-club/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Mitmachen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Salon Cubano",
    "type": "concert",
    "start": "2026-12-13T17:00",
@@ -388,6 +319,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Journaling Club",
+   "type": "concert",
+   "start": "2026-12-13T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Mitmachen"
    ],
    "categories": [],
    "source_id": "",
@@ -825,6 +779,52 @@
    "dates": [],
    "tags": [
     "Offener Treff"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Kasperl und das verirrte Christkind",
+   "type": "concert",
+   "start": "2026-12-24T11:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/kasperl-und-das-verirrte-christkind/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Für Menschen von 3 - 99 Jahren | Chiemsee Kasperltheater · Kasperl-Spaß für die ganze Familie: Das Chiemsee Kasperltheater, Träger des Siegels „Regionale Vielfalt der Mundarttheater in Deutschland“, kommt zu uns. · Eintritt: Vorverkauf: Kinder (2–14 Jahre): 10 € Familienkarte (4 Personen): 40 € Erwachsene: 12 € Tageskasse: Alle Personen ab 2 Jahren: 13 € Tickets sind vor Ort erhältlich. Kinder unter 2 Jahren, die auf dem Schoß eines Erwachsenen sitzen, zahlen keinen Eintritt. Frühbucher-Tickets sind bis 5 Werktage vor der Veranstaltung online erhältlich. Keine telefonische Reservierung:",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "EIN BAIRISCHES KASPERLSPIEL"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Kasperl und das verirrte Christkind",
+   "type": "concert",
+   "start": "2026-12-24T12:45",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/kasperl-und-das-verirrte-christkind-2/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Für Menschen von 3 - 99 Jahren | Chiemsee Kasperltheater · Kasperl-Spaß für die ganze Familie: Das Chiemsee Kasperltheater, Träger des Siegels „Regionale Vielfalt der Mundarttheater in Deutschland“, kommt zu uns. · Eintritt: Vorverkauf: Kinder (2–14 Jahre): 10 € Familienkarte (4 Personen): 40 € Erwachsene: 12 € Tageskasse: Alle Personen ab 2 Jahren: 13 € Tickets sind vor Ort erhältlich. Kinder unter 2 Jahren, die auf dem Schoß eines Erwachsenen sitzen, zahlen keinen Eintritt. Frühbucher-Tickets sind bis 5 Werktage vor der Veranstaltung online erhältlich. Keine telefonische Reservierung:",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "EIN BAIRISCHES KASPERLSPIEL"
    ],
    "categories": [],
    "source_id": "",
@@ -1478,29 +1478,6 @@
    "id": ""
   },
   {
-   "title": "Journaling Club",
-   "type": "concert",
-   "start": "2027-01-17T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Mitmachen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Salon Cubano",
    "type": "concert",
    "start": "2027-01-17T17:00",
@@ -1513,6 +1490,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Journaling Club",
+   "type": "concert",
+   "start": "2027-01-17T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Mitmachen"
    ],
    "categories": [],
    "source_id": "",
@@ -2051,29 +2051,6 @@
    "id": ""
   },
   {
-   "title": "Mafia – Spielgruppe | «Мафия»",
-   "type": "concert",
-   "start": "2027-01-29T18:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-3-2027-01-29/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an! Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Spieletreff"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Gitarre und Singen",
    "type": "concert",
    "start": "2027-01-29T18:00",
@@ -2086,6 +2063,29 @@
    "dates": [],
    "tags": [
     "Open Mic"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Mafia – Spielgruppe | «Мафия»",
+   "type": "concert",
+   "start": "2027-01-29T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-3-2027-01-29/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an! Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Spieletreff"
    ],
    "categories": [],
    "source_id": "",

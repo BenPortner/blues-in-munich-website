@@ -1,14 +1,114 @@
 {
- "scraped_at": "2026-12-08T14:45:32+00:00",
+ "scraped_at": "2026-12-09T17:07:41+00:00",
  "status": {
   "id": "inmuenchen",
   "name": "IN München",
   "url": "https://www.in-muenchen.de/",
   "kind": "aggregator",
   "status": "ok",
-  "found": 151
+  "found": 155
  },
  "events": [
+  {
+   "title": "Kool G Rap",
+   "type": "concert",
+   "start": "2027-03-19T20:00",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/kool-g-rap-ampere-2027.html",
+   "venue": "Muffatwerk / Ampere",
+   "address": "Zellstraße 4, 81667 München",
+   "description": "Die New Yorker Rap-Legende feiert ihr 40-jähriges Karrierejubiläum mit einer Europatour.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Hip-Hop"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Vinicio Capossela",
+   "type": "concert",
+   "start": "2027-10-23T20:00",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/vinicio-capossela-prinzregententheater-2027.html",
+   "venue": "Prinzregententheater",
+   "address": "Prinzregentenplatz 12, 81675 München",
+   "description": "Der italienische Liedermacher verbindet das Autorenlied mit Tarantella, Blues und Rock.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Cantautore"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Slowly Slowly",
+   "type": "concert",
+   "start": "2027-03-07T20:00",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/slowly-slowly-feierwerk-2027.html",
+   "venue": "Feierwerk München / Feierwerk Kranhalle",
+   "address": "Hansastraße 39-41, 81373 München",
+   "description": "Das australische Trio bringt Songs zwischen Indie-Rock und Pop-Punk mit, darunter Stücke vom kommenden sechsten Album.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Indie-Rock, Pop-Punk"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Jodeln beim Wirt",
+   "type": "concert",
+   "start": "2027-01-05T19:00",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/jodeln-beim-wirt.html",
+   "venue": "Fraunhofer Theater",
+   "address": "Fraunhoferstr. 9, 80469 München",
+   "description": "Jodeln beim Wirt lädt zum geselligen Beisammensein ein. Erfahrene Leiter bringen mehrstimmige Jodler mit. Offenes Singen und Wunschjodler sind möglich. Jeden 1. Dienstag im Monat.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Volksmusik-Veranstaltung"
+   ],
+   "categories": [
+    "Bildung & Vorträge"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
   {
    "title": "Malis Swing Connection",
    "type": "concert",
@@ -396,7 +496,7 @@
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Bigband-Jazz"
+    "Bigband Jazz"
    ],
    "categories": [
     "Konzerte"
@@ -524,7 +624,7 @@
    "recurrence": null,
    "dates": [],
    "tags": [
-    "HipHop"
+    "Hiphop"
    ],
    "categories": [
     "Konzerte"
@@ -1190,7 +1290,7 @@
    "id": ""
   },
   {
-   "title": "Martin Schmitt – Schmitt happens",
+   "title": "Martin Schmitt - Schmitt happens",
    "type": "concert",
    "start": "2027-02-19T19:30",
    "end": null,
@@ -1340,7 +1440,7 @@
    "id": ""
   },
   {
-   "title": "Andrea Limmer – Flintenweib",
+   "title": "Andrea Limmer - Flintenweib",
    "type": "concert",
    "start": "2026-12-11T20:00",
    "end": "2026-12-11T22:00",
@@ -1451,7 +1551,7 @@
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Jazz / Funk"
+    "Jazz-Funk"
    ],
    "categories": [
     "Konzerte"
@@ -1515,7 +1615,7 @@
    "id": ""
   },
   {
-   "title": "Werner Meier – Echt?!",
+   "title": "Werner Meier - Echt?!",
    "type": "concert",
    "start": "2027-02-19T20:00",
    "end": null,
@@ -1665,7 +1765,7 @@
    "id": ""
   },
   {
-   "title": "Apollon’s Smile & Friends",
+   "title": "Apollon's Smile & Friends",
    "type": "concert",
    "start": "2027-04-17T20:00",
    "end": null,
@@ -2022,7 +2122,7 @@
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Indie Rock"
+    "Indie-Rock"
    ],
    "categories": [
     "Konzerte"
@@ -2397,7 +2497,7 @@
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Indie Rock"
+    "Indie-Rock"
    ],
    "categories": [
     "Konzerte"
@@ -3521,7 +3621,7 @@
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Indie Rock"
+    "Indie-Rock"
    ],
    "categories": [
     "Konzerte"
@@ -3721,7 +3821,7 @@
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Jam Session"
+    "Jam-Session"
    ],
    "categories": [
     "Konzerte"

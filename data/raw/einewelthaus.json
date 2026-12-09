@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-08T14:45:11+00:00",
+ "scraped_at": "2026-12-09T17:07:22+00:00",
  "status": {
   "id": "einewelthaus",
   "name": "EineWeltHaus",
   "url": "https://www.einewelthaus.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 19
+  "found": 23
  },
  "events": [
   {
@@ -126,6 +126,29 @@
    "id": ""
   },
   {
+   "title": "A night of improv Christmas",
+   "type": "concert",
+   "start": "2026-12-12T21:00",
+   "end": "2026-12-12T23:30",
+   "url": "https://www.einewelthaus.de/events/a-night-of-improv-christmas/",
+   "venue": "EineWeltHaus München",
+   "address": "Schwanthalerstr. 80, München, 80336",
+   "description": "Christmas, Comedy &amp; a Little Beautiful Chaos! Forget the Christmas shopping, escape the cold, and treat yourself to an evening of laughter, surprises and festive magic in the heart of Munich. What happens when Christmas meets a group of improvisers with absolutely no script? There's only one way to find out! Join Rice Cookie Improv for a special Christmas edition of our Night of Improv, featuring three festive treats: Christmas Memories – Heartwarming, funny and unexpected holiday stories inspired by the audience. Festive Comedy Games – Fast-paced improvised comedy, ridiculous situations and plenty of laughter. Think Christmas, but wonderfully unpredictable. Christmas Karl! – Our main event: a completely improvised theatrical adventure inspired by Charles Dickens’ timeless classic, A Christmas Carol. Familiar Christmas magic, unexpected characters and a story that not even our actors know yet! Whether you're a Christmas enthusiast, a secret Grinch, or simply looking for something different to do on a Saturday night, this evening is for you. Bring your friends, bring your date, or come alone and share the laughter with a room full of lovely strangers. Tickets (pay what you want): https://www.eventbrite.de/e/night-of-improv-christmas-special-english-comedy-theatre-tickets-2005395558098",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Improtheater"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Die „Arme Lisa“ und die anderen",
    "type": "concert",
    "start": "2026-12-13T20:00",
@@ -221,6 +244,29 @@
    "id": ""
   },
   {
+   "title": "Wanderreisen mit Michael Kleemann 2027",
+   "type": "concert",
+   "start": "2027-01-14T20:30",
+   "end": "2027-01-14T21:30",
+   "url": "https://www.einewelthaus.de/events/wanderreisen-mit-michael-kleemann-2027/",
+   "venue": "EineWeltHaus München",
+   "address": "Schwanthalerstr. 80, München, 80336",
+   "description": "Michael Kleemann: 3-Insel-Woche: Insel Föhr, Amrum, Hallig Hooge; Vinsch-gau: Waalwege im Naturpark Texelgruppe zur Apfelblüte; Mittelfranken: Hesselberg, Dinkelsbühl, Steinerne Rinne; Insel Usedom: Strände unter weites Hinterland; Vulkaneifel mit Gerolsteiner Dolomiten; Kroatien: Insel Krk Wandern und Baden; Dahner Felsenland; Insel Rügen: Jasmund Nationalpark. Margit Kleemann: Paddeln, Wandern &amp; Radeln im Altmühltal, Insel Amrum auf Wunsch mit kostenloser physiotherapeutischer Begleitung. Referent: Michael Kleemann Anmeldung unter: info@wandern-berg.com, telefonisch 08061/5041 oder 0175/350059 [caption id=\"attachment_23054\" align=\"alignnone\" width=\"300\"] Altmühltal-Mittelfranken[/caption] [caption id=\"attachment_23055\" align=\"alignnone\" width=\"300\"] Vinschgau[/caption] [caption id=\"attachment_23056\" align=\"alignnone\" width=\"300\"] Warei-Eifel-Schalkenmehren[/caption] [caption id=\"attachment_23057\" align=\"alignnone\" width=\"300\"] Warei-Insel-Amrum[/caption]",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Informationsveranstaltung"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "dieBÜHNE: New Year, Old Mistakes – 2027 wird improvisiert",
    "type": "concert",
    "start": "2027-01-14T21:00",
@@ -228,10 +274,56 @@
    "url": "https://www.einewelthaus.de/events/diebuehne-new-year-old-mistakes-2027-wird-improvisiert/",
    "venue": "EineWeltHaus München",
    "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Am Donnerstag, 14. Januar 2027, um 20 Uhr bringen fünf Münchner Improtheatergruppen im EineWeltHaus München ihre guten Vorsätze auf die Bühne. Was daraus wird, entscheidet sich erst vor Ort. Aus den Zurufen des Publikums entstehen spontane Szenen über alte Gewohnheiten, große Pläne und die kleinen Katastrophen dazwischen. Wer z.B. 2027 endlich öfter Nein sagen, weniger am Handy hängen oder vernünftiger einkaufen wollte, kann an diesem Abend erst mal zuschauen, wie andere daran scheitern. Und vielleicht wird ja ausgerechnet der erste Fehler des Abends die beste Szene. Der Abend wird in deutscher und englischer Sprache sein. Mit dabei sind: Les Bavards Rois Eine 2009 in München gegründete französischsprachige Improvisationstheatergruppe. Mit rund 20 Mitgliedern und ganz unterschiedlichen Improvisationserfahrungen bringt die Truppe spontane Geschichten auf die Bühne. Dabei stehen vor allem die Freude am Spielen, Kreativität, gegenseitiges Zuhören und ein wertschätzendes Miteinander im Mittelpunkt. Mit vier bis fünf Aufführungen pro Jahr bereichert die Gruppe das französischsprachige Kulturleben in München! Southbound Impro Southbound Impro spielt seit 2020 im Münchner Kulturzentrum LUISE. Eure Zurufe werden auf der Bühne zu spontanen Szenen mit schrägen Figuren und unerwarteten Wendungen. Gemeinsam mit euch taucht die Gruppe ins Rabbit Hole ihres selbst erfundenen Wikipedias ein, wo jeder Querverweis tiefer ins Absurde führt. Rice Cookie Improv eine internationale Improvisationstheater-Community, die Personen aller Erfahrungsstufen von Impro durch Workshops, Jams und Shows zusammenbringt. Im Mittelpunkt stehen Kreativität, Begegnung und ein offenes Miteinander – ein Raum, in dem Menschen gemeinsam improvisieren, neue Geschichten entstehen lassen und die Freude am spontanen Theater entdecken können. ImprovSTAR Der Stein trügt",
+   "description": "Am Donnerstag, 14. Januar 2027, um 20 Uhr bringen fünf Münchner Improtheatergruppen im EineWeltHaus München ihre guten Vorsätze auf die Bühne. Was daraus wird, entscheidet sich erst vor Ort. Aus den Zurufen des Publikums entstehen spontane Szenen über alte Gewohnheiten, große Pläne und die kleinen Katastrophen dazwischen. Wer z.B. 2027 endlich öfter Nein sagen, weniger am Handy hängen oder vernünftiger einkaufen wollte, kann an diesem Abend erst mal zuschauen, wie andere daran scheitern. Und vielleicht wird ja ausgerechnet der erste Fehler des Abends die beste Szene. Der Abend wird in deutscher und englischer Sprache sein. MIT DABEI SIND: - Les Bavards Rois Eine 2009 in München gegründete französischsprachige Improvisationstheatergruppe. Mit rund 20 Mitgliedern und ganz unterschiedlichen Improvisationserfahrungen bringt die Truppe spontane Geschichten auf die Bühne. Dabei stehen vor allem die Freude am Spielen, Kreativität, gegenseitiges Zuhören und ein wertschätzendes Miteinander im Mittelpunkt. Mit fünf bis acht Aufführungen pro Jahr bereichert die Gruppe das französischsprachige Kulturleben in München! - Southbound Impro Southbound Impro spielt seit 2020 im Münchner Kulturzentrum LUISE. Eure Zurufe werden auf der Bühne zu spontanen Szenen mit schrägen Figuren und unerwarteten Wendungen. Gemeinsam mit euch taucht die Gruppe ins Rabbit Hole ihres selbst erfundenen Wikipedias ein, wo jeder Querverweis tiefer ins Absurde führt. - Rice Cookie Improv eine internationale Improvisationstheater-Community, die Personen aller Erfahrungsstufen von Impro durch Workshops, Jams und Shows zusammenbringt. Im Mittelpunkt stehen Kreativität, Begegnung und ein offenes Miteinander – ein Raum, in dem Menschen gemeinsam improvisieren, neue Geschichten entstehen lassen und die Freude am spontanen Theater entdecken können. - ImprovSTAR - Der Stein trügt",
    "recurrence": null,
    "dates": [],
    "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Filmvorführung: TÖCHTER.LEBEN.FREIHEIT. Von Uli Bez",
+   "type": "concert",
+   "start": "2027-01-20T20:00",
+   "end": "2027-01-20T21:30",
+   "url": "https://www.einewelthaus.de/events/filmvorfuehrung-toechter-leben-freiheit-von-uli-bez/",
+   "venue": "EineWeltHaus München",
+   "address": "Schwanthalerstr. 80, München, 80336",
+   "description": "Im Dokumentarfilm TÖCHTER.LEBEN.FREIHEIT. erzählen sechs Münchner Frauen ihre Lebensgeschichten. Sie kommen aus Chile, Uganda, Palästina, Libanon, Kurdistan und Rumänien. Ihre Biographien und Ausgangslagen könnten nicht unterschiedlicher sein und alle haben in Deutschland gute und schlechte Erfahrungen gesammelt. Sie wollen hier etwas erreichen und sich einbringen. Mehr noch: sie bereichern die hiesige Gesellschaft und machen sie erst zu dem, worauf wir alle stolz sein können und sollen: Unsere Vielfalt und die darin liegende Schönheit. TÖCHTER.LEBEN.FREIHEIT. ist der dritte und letzte Teil der Trilogie über Wandergeschichten von Frauen der Filmemacherin Uli Bez. Anmeldung bei ulrike@bezmedien.com Protagonistinnen: Corina Toledo, Olivia Babirye, Farah Alazaiza, Roula Balhas, Gülistan Tolay, Sevi Mayr Regisseurin: Uli Bez D 2026, 70 Minuten",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Film"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "BAULÄRM: Benefizkonzert für „Ingenieure ohne Grenzen“- 23.01.2027 - München - Kostenfrei!",
+   "type": "concert",
+   "start": "2027-01-23T20:45",
+   "end": null,
+   "url": "https://www.einewelthaus.de/events/baulaerm-benefizkonzert-fuer-ingenieure-ohne-grenzen-23-01-2027-muenchen-kostenfrei/",
+   "venue": "EineWeltHaus München",
+   "address": "Schwanthalerstr. 80, München, 80336",
+   "description": "10 Jahre Baulärm - Jubiläums-Benefizkonzert Am Samstag, den 23. Januar 2027, spielt die mit vielen Kammermitgliedern besetzte Band BAULÄRM anlässlich ihres 10-jährigen Band-Jubiläums ein Benefizkonzert für „Ingenieure ohne Grenzen“ im EineWeltHaus in der Schwanthalerstraße 80 in München. Einlass ist um 19 Uhr, Beginn um 19:45 Uhr. Der Eintritt ist frei - die Band freut sich über eine freiwillige Spende an Ingenieure ohne Grenzen. Die Band BAULÄRM Baulärm, eine Band von Bauingenieur:innen, einem Architekten und einem anderen Menschen mit zum Teil wilder Musikervergangenheit um die Sängerin Dr. March O´Laine, spielt einen wilden Mix an Musik, die alle kennen und die einfach Spaß macht. Dazu gehören Songs von Tina Turner, Wilson Picket, Elvis Presley, Supercharge, The Blues Brothers, Blood Sweat and Tears, James Brown, The Bangels, Lenny Kravitz, Rose Royce, Diane Birch, Lena, Jan Delay, Moop Mama und vielen mehr. Das geht natürlich nur mit grooviger Rhythmusgruppe und fettem Bläsersound! ​Genau richtig zum Feiern, Tanzen und Genießen! In der Band spielen die Kammermitglieder Prof. Dr.-Ing. Martin Mensinger, Prof. Dr. Oliver Fischer, Jakob Forster, Magdalena Fuchs M.Sc., Dr.-Ing. Marjolaine Pfaffinger und Dipl.-Ing.Univ. Christian Wendlandt. Besetzung: Gesang: Marjolaine Pfaffinger (D/F) – Lässt mit ihrem zarten Stimmchen Bauarbeiter dahinschmelzen. Falls es laut wird, kann sie aber auch anders. Davon werdet ihr noch was zu hören bekommen!​ Trompete: Sören Faustmann (Schwaben) – Der einzige Massivbauer, der sich auch mit Blech auskennt. Ab und zu muss er auch Songs mit zweifelhaften Lyrics singen.​ Altsaxophon: Magdalena Fuchs (I) - Unsere Ex-Jüngste. Viel besser als unsere jüngste Ex (Upps). Bauingenieurin und Powerhorn aus Südtirol!​ Tenor- und Baritonsaxophon: Christian Wendtland (D) - Bauingenieur mit Sinn für historische Blechlamellenkonstruktionen. Geht das als Holzbläser überhaupt?​ Posaune: Martin Mensinger (D/CH) – Steht auf Blech und schweißt die Band zusammen.​ Klavier: Jakob Forster (D) – Mit der typischen Feinfühligkeit eines Bauingenieurkükens unterwegs - Mercy, Mercy, Mercy!​ Gitarre: Markus Jesinghausen (D) - Armer Kerl. Hat nix mit Bauen am Hut, aber immerhin eine Gitarre in seinen Händen. ​ Bass: Carles Camos (Es) - Spielt, trotz Tunnel(bauer)blick, den Bass mit dem Drive einer U-Bahn ​Schlagzeug: Oliver Fischer (D) – Der einzig wahre Massivhauer unter den Drummern. http://baulärm-band.de/ Das Benefizkonzert ist kostenfrei - um eine Spende für Ingenieure ohne Grenzen e.V. wird gebeten. Ingenieure ohne Grenzen Die gemeinnützig anerkannte private Hilfsorganisation setzt sich aus Studierenden, Absolventen/innen und Ingenieuren/innen mit langjähriger Berufserfahrung zusammen. Mit dem Ziel, die Lebensbedingungen notleidender und benachteiligter Menschen langfristig zu verbessern, führt Ingenieure ohne Grenzen ingenieur-wissenschaftliche Projekte in der Entwicklungszusammenarbeit durch. www.ingenieure-ohne-grenzen.org &nbsp;",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Benefizveranstaltung"
+   ],
    "categories": [],
    "source_id": "",
    "source_name": "",

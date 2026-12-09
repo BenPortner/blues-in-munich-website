@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-08T14:43:01+00:00",
+ "scraped_at": "2026-12-09T17:05:13+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 65
+  "found": 66
  },
  "events": [
-  {
-   "title": "ETHAN IVERSON / GREG OSBY",
-   "type": "concert",
-   "start": "2026-12-08T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11719",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Diese zwei noch jungen Altmeister haben sich viel zu erzählen. Ihr musikalischer Dialog lebt unterschiedlichen Erfahrungswerten, Backgrounds, Vorlieben und Spiel-Philosophien, ebenso von Gemeinsamkeiten sowie einer Risiko-Bereitschaft und Offenheit, die alles möglich macht. Wir freuen uns unbändig auf das Duo des Pianisten Ethan Iverson und des Altsaxofonisten Greg Osby, das viel Spannung und Erkenntnis verspricht.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Highlight"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "STEFANIE BOLTZ TRIO",
    "type": "concert",
@@ -201,7 +178,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11725",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Wenn kraftvolle Bigband-Sounds auf filigrane Klangwelten treffen, entsteht der unverwechselbare Sound der Munich Lab Band. Unter der Leitung der Komponisten und Bandleader Felix Ecke und Vincent Eberle verbindet das Ensemble modernen Jazz mit Einflüssen aus der klassischen Musik und erschafft einen spannenden Klangkosmos voller Energie und musikalischer Freiheit.",
+   "description": "Sold out. Wenn kraftvolle Bigband-Sounds auf filigrane Klangwelten treffen, entsteht der unverwechselbare Sound der Munich Lab Band. Unter der Leitung der Komponisten und Bandleader Felix Ecke und Vincent Eberle verbindet das Ensemble modernen Jazz mit Einflüssen aus der klassischen Musik und erschafft einen spannenden Klangkosmos voller Energie und musikalischer Freiheit.",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -584,6 +561,27 @@
    "tags": [
     "Bigband Night"
    ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "BRÄNDLE • SCHWAGER • MAY",
+   "type": "concert",
+   "start": "2027-01-05T20:30",
+   "end": null,
+   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11017",
+   "venue": "Jazzclub Unterfahrt",
+   "address": "Einsteinstraße 42, 81675 München",
+   "description": "Seit zehn Jahren stehen die drei Musiker Paul Brändle, André Schwager und Guido May gemeinsam auf der Bühne. Im Januar 2027 feiert das Trio sein Bandjubiläum im Jazzclub Unterfahrt. Ihre Musik bewegt sich jenseits stilistischer Grenzen und schöpft aus der Tradition klassischer Hammondtrios. Dabei verbinden die drei Musiker individuelle Handschriften, virtuoses Zusammenspiel und die Freiheit des Augenblicks zu einem unverwechselbaren Sound.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
    "categories": [],
    "source_id": "",
    "source_name": "",
@@ -997,6 +995,27 @@
    "tags": [
     "Album Präsentation"
    ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "PUSCHNIG | SASS | SHILKLOPER",
+   "type": "concert",
+   "start": "2027-01-29T20:30",
+   "end": null,
+   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11041",
+   "venue": "Jazzclub Unterfahrt",
+   "address": "Einsteinstraße 42, 81675 München",
+   "description": "Klagenfurt – New York – Moskau: Die Geburtsorte von Wolfgang Puschnig, Jon Sass und Arkady Shilkloper stehen für ihre internationale Prägung. Alle drei waren Mitglieder des Vienna Art Orchestra. Shilkloper gilt als Pionier moderner Horntechniken und beherrscht eine Vielzahl von Blasinstrumenten. Sass ist ein weltweit gefragter Tubist mit genreübergreifendem Sound. Puschnig zählt zu Europas profiliertesten Saxophonisten und ist bekannt für seine stilistische Offenheit. Mit 3 HORNS starten sie ein neues Trio – virtuos, experimentierfreudig und grenzüberschreitend.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
    "categories": [],
    "source_id": "",
    "source_name": "",

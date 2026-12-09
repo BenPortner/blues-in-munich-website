@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-08T14:44:53+00:00",
+ "scraped_at": "2026-12-09T17:07:04+00:00",
  "status": {
   "id": "ars-musica",
   "name": "ars musica e.V.",
   "url": "https://www.ars-musica-muenchen.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 13
+  "found": 14
  },
  "events": [
   {
@@ -114,6 +114,29 @@
    "dates": [],
    "tags": [
     "Loop Kunst"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Orchestra Mondo",
+   "type": "concert",
+   "start": "2027-02-19T19:30",
+   "end": null,
+   "url": "https://www.ars-musica-muenchen.de/event_details.php?id=2601&title=Orchestra%20Mondo",
+   "venue": "LUISE Kulturzentrum",
+   "address": "Ruppertstraße 5, 80337 München",
+   "description": "Anja Baldauf und ihr Akkordeon, Dennis Wendel und sein Kontrabass, Raffael Müller mit seiner Swing Gitarre und Stefan Baldauf am Schlagzeug.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Tango meets Gypsy"
    ],
    "categories": [],
    "source_id": "",

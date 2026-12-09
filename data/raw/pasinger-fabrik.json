@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-08T14:44:52+00:00",
+ "scraped_at": "2026-12-09T17:07:03+00:00",
  "status": {
   "id": "pasinger-fabrik",
   "name": "Pasinger Fabrik",
   "url": "https://www.pasinger-fabrik.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 46
+  "found": 45
  },
  "events": [
-  {
-   "title": "JAM SESSION",
-   "type": "concert",
-   "start": "2026-12-08T19:30",
-   "end": "2026-12-08T22:00",
-   "url": "https://pasinger-fabrik.de/veranstaltung/jam-session-35/2026-12-08/",
-   "venue": "Pasinger Fabrik – BAR",
-   "address": "August-Exter-Str. 1, 81245 München",
-   "description": "Jam Session der Neuen Jazzschool München e.V. und ihrer Berufsfachschule für Musik München Fachrichtung Rock – Pop – Jazz Spielfreude pur steht im Mittelpunkt der Jazz-Jam-Session-Reihe in Kooperation mit der Neuen Jazzschool München e.V. und ihrer Berufsfachschule für Musik München Fachrichtung Rock-Pop-Jazz. Ein Bandworkshop der Berufsfachschule für Musik eröffnet den Jam-Abend. Im Anschluss sind wieder alle herzlich zum Einsteigen eingeladen – besonders diejenigen, die sich bei anderen Sessions der Stadt noch nicht auf die Bühne getraut haben. · Eintritt: Kostenlos",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Carolyn Breuer & Andrea Hermenau",
    "type": "concert",

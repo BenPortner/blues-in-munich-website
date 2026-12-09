@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-08T14:45:14+00:00",
+ "scraped_at": "2026-12-09T17:07:25+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 200
+  "found": 199
  },
  "events": [
   {
@@ -23,27 +23,6 @@
    "tags": [
     "Ausstellung"
    ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Sitzung des Bezirksausschuss Obergiesing-Fasangarten",
-   "type": "concert",
-   "start": "2026-12-08T19:30",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/sitzung-des-bezirksausschuss-obergiesing-fasangarten-2-2026-01-13-2026-02-10-2026-03-10-2026-04-14-2026-05-12-2026-06-09-2026-07-14-2026-08-11-2026-09-08-2026-10-13-2026-11-10-2026-12-08/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Der Bezirksausschuss 17 tagt monatlich öffentlich in der Gepäckhalle.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
    "categories": [],
    "source_id": "",
    "source_name": "",
@@ -866,7 +845,7 @@
    "url": "https://giesinger-bahnhof.de/programm/presented-hector-rositha-und-lunsentrio/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Wieder FINAL COUNTDOWN mit Echokammer · Eintritt: 18€ nur Abendkasse",
+   "description": "Wieder FINAL COUNTDOWN mit Echokammer · Eintritt: 18 Euro nur Abendkasse",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -889,7 +868,7 @@
    "url": "https://giesinger-bahnhof.de/programm/presented-schnecken-im-hochbeet-und-salewski-parlamenti/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Wieder FINAL COUNTDOWN mit Echokammer · Eintritt: 18€ nur Abendkasse",
+   "description": "Wieder FINAL COUNTDOWN mit Echokammer · Eintritt: 18 Euro nur Abendkasse",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -2051,18 +2030,18 @@
    "id": ""
   },
   {
-   "title": "Gitarre und Singen",
+   "title": "El Milongón La 143 – Tango Argentino im Kulturzentrum Giesinger Bahnhof",
    "type": "concert",
    "start": "2027-01-29T18:00",
    "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/gitarre-und-singen/",
+   "url": "https://giesinger-bahnhof.de/programm/el-milongon-la-143-tango-argentino-im-kulturzentrum-giesinger-bahnhof/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Gemütlicher Gitarrenabend im Open-Mic-Format · Eintritt: 7 Euro Abendkasse",
+   "description": "Wenn du Lust auf eine richtig schöne, entspannte Milonga hast, bist du im Kulturzentrum Giesinger Bahnhof genau richtig. · Eintritt: Workshop: 30 € Milonga: 10 € Kombi-Ticket (Workshop & Milonga): 35 € Studierenden-Special (mit gültigem Ausweis) : Workshop 25 € | Milonga 8 € | Kombi-Ticket 30 €",
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Open Mic"
+    "Tanz"
    ],
    "categories": [],
    "source_id": "",
@@ -2097,18 +2076,18 @@
    "id": ""
   },
   {
-   "title": "El Milongón La 143 – Tango Argentino im Kulturzentrum Giesinger Bahnhof",
+   "title": "Gitarre und Singen",
    "type": "concert",
    "start": "2027-01-29T18:00",
    "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/el-milongon-la-143-tango-argentino-im-kulturzentrum-giesinger-bahnhof/",
+   "url": "https://giesinger-bahnhof.de/programm/gitarre-und-singen/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Wenn du Lust auf eine richtig schöne, entspannte Milonga hast, bist du im Kulturzentrum Giesinger Bahnhof genau richtig. · Eintritt: Workshop: 30 € Milonga: 10 € Kombi-Ticket (Workshop & Milonga): 35 € Studierenden-Special (mit gültigem Ausweis) : Workshop 25 € | Milonga 8 € | Kombi-Ticket 30 €",
+   "description": "Gemütlicher Gitarrenabend im Open-Mic-Format · Eintritt: 7 Euro Abendkasse",
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Tanz"
+    "Open Mic"
    ],
    "categories": [],
    "source_id": "",

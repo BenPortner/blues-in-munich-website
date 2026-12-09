@@ -1,83 +1,14 @@
 {
- "scraped_at": "2026-12-08T14:44:44+00:00",
+ "scraped_at": "2026-12-09T17:06:54+00:00",
  "status": {
   "id": "tollwood",
   "name": "Tollwood",
   "url": "https://www.tollwood.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 68
+  "found": 65
  },
  "events": [
-  {
-   "title": "Go Local Day: Sophia Zoe",
-   "type": "concert",
-   "start": "2026-12-08T16:30",
-   "end": "2026-12-08T17:30",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/go-local-day-sophia-zoe/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Deep and soulful Pop Über 50 Songs hat Sophia Zoe bereits geschrieben – und sie hat noch einiges zu erzählen. Die Münchner Singer-Songwriterin schreibt und produziert ihre Musik selbst. Mit gefühlvollem Soul-Pop, groovigen Rhythmen und ehrlichen Texten setzt sie sich für Selbstbestimmung und den Mut ein, den eigenen Weg zu gehen. Ihr Song „Nature’s Calling“ zeigt ihre persönliche und nachdenkliche Seite. Live verbindet Sophia Zoe mit ihrer Band Soul-Pop mit Einflüssen aus Funk, Jazz und Hip-Hop.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Deep and soulful Pop"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Go Local Day: Noah Juan",
-   "type": "concert",
-   "start": "2026-12-08T18:30",
-   "end": "2026-12-08T19:30",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/go-local-day-noah-juan/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Pop, Rock & Funk Seit 2016 schreibt Noah Juan eigene Songs, mal auf Deutsch, mal auf Englisch. Inzwischen steht der Münchner Musiker mit einer fünfköpfigen Band auf der Bühne. Zwischen „Lass die Zeit vergehn“, „Madness & Badness“ und „Liebe hat viele Gesichter“ zeigt sich seine musikalische Bandbreite: Pop trifft auf Funk, dazu kommen Rockelemente und Einflüsse aus dem Sound der 80er Jahre. Zu seinen musikalischen Vorbildern zählen Prince, Michael Jackson und Bruno Mars.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Pop, Rock & Funk"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Go Local Day: Guvvy",
-   "type": "concert",
-   "start": "2026-12-08T20:30",
-   "end": "2026-12-08T22:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/go-local-day-guvvy/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Psychedelic Boom Pop Verschieden sind die musikalischen Backgrounds – verbindend die Liebe zum 90er-Hip Hop und ungeschlagen die Spielfreude und Leichtigkeit des Trios: Guvvy mischen HipHop, RnB, Indie und Psychedelic – alles ist erlaubt, solange es Spaß macht. Und das macht es mit den drei Münchnern, die sich als gefragte Studio- und Live-Musiker bei Künstler*innen wie Max Mutzke, Joris, Birgit Minichmayr und Tom Gregory einen Namen erspielt haben. Die minimale Besetzung mit maximaler Sound-Ausbeute ist einzigartig: Gitarrist Lukas spielt seine speziell entworfene Hybrid-Gitarre und mischt den Sound von EBass-und E-Gitarre – in einem einzigen Instrument. Als wären des unverkennbaren Grooves von Drummer Chris nicht schon tasty genug, steuert er mit links auch noch die Keyboard-Parts bei. Währenddessen zeigt Sänger Adriano bei Guvvy die ganze Reichweite seiner Stimme. Im Hexenkessel lässt sich nicht nur hören, sondern auch sehen, wie die drei ihren Boom Pop zusammenspielen.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Psychedelic Boom Pop"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Creedence Choogle Rockers",
    "type": "concert",

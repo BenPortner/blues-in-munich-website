@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:45:55+00:00",
+  "generated_at": "2026-12-09T17:08:04+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -4129,62 +4129,6 @@
       "id": "852d5a086710"
     },
     {
-      "title": "Blues Open Level",
-      "type": "class",
-      "start": "2026-11-03T20:45",
-      "end": "2026-11-03T22:15",
-      "url": "https://www.boogie-baeren.de/training",
-      "venue": "Boogie-Bären Vereinsheim (Obergeschoss)",
-      "address": "Gneisenaustraße 16, 80992 München",
-      "description": "Teachers: verschiedene. Club training for members: register for the cycle (02.11.–20.12.2026). Newcomers can try classes during the first 3 weeks of a cycle.",
-      "recurrence": "Tuesdays 20:45–22:15",
-      "dates": [
-        "2026-11-03",
-        "2026-11-10",
-        "2026-11-17",
-        "2026-11-24",
-        "2026-12-01",
-        "2026-12-08",
-        "2026-12-15"
-      ],
-      "tags": [
-        "course block"
-      ],
-      "categories": [],
-      "source_id": "boogie-baeren",
-      "source_name": "Boogie-Bären München",
-      "school_name": "Boogie-Bären München",
-      "school_url": "https://www.boogie-baeren.de/",
-      "artists": [],
-      "known_artists": [],
-      "id": "736bb6181162"
-    },
-    {
-      "title": "Blues 2 mit Clara",
-      "type": "class",
-      "start": "2026-12-01T19:35",
-      "end": "2026-12-01T20:35",
-      "url": "https://hepcatclub.com/",
-      "venue": "Hep Cat Club",
-      "address": "Viktoriastraße 3b, 86150 Augsburg",
-      "description": "",
-      "recurrence": "Tuesdays 19:35–20:35",
-      "dates": [
-        "2026-12-01",
-        "2026-12-08",
-        "2026-12-15"
-      ],
-      "tags": [],
-      "categories": [],
-      "source_id": "hepcat-club",
-      "source_name": "Hep Cat Club",
-      "school_name": "Hep Cat Club",
-      "school_url": "https://hepcatclub.com/",
-      "artists": [],
-      "known_artists": [],
-      "id": "332b11a83313"
-    },
-    {
       "title": "Solo Blues · alle Level",
       "type": "class",
       "start": "2026-11-18T17:30",
@@ -4499,6 +4443,62 @@
       "artists": [],
       "known_artists": [],
       "id": "1c9c19cbe92e"
+    },
+    {
+      "title": "Blues Open Level",
+      "type": "class",
+      "start": "2026-11-03T20:45",
+      "end": "2026-11-03T22:15",
+      "url": "https://www.boogie-baeren.de/training",
+      "venue": "Boogie-Bären Vereinsheim (Obergeschoss)",
+      "address": "Gneisenaustraße 16, 80992 München",
+      "description": "Teachers: verschiedene. Club training for members: register for the cycle (02.11.–20.12.2026). Newcomers can try classes during the first 3 weeks of a cycle.",
+      "recurrence": "Tuesdays 20:45–22:15",
+      "dates": [
+        "2026-11-03",
+        "2026-11-10",
+        "2026-11-17",
+        "2026-11-24",
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15"
+      ],
+      "tags": [
+        "course block"
+      ],
+      "categories": [],
+      "source_id": "boogie-baeren",
+      "source_name": "Boogie-Bären München",
+      "school_name": "Boogie-Bären München",
+      "school_url": "https://www.boogie-baeren.de/",
+      "artists": [],
+      "known_artists": [],
+      "id": "736bb6181162"
+    },
+    {
+      "title": "Blues 2 mit Clara",
+      "type": "class",
+      "start": "2026-12-01T19:35",
+      "end": "2026-12-01T20:35",
+      "url": "https://hepcatclub.com/",
+      "venue": "Hep Cat Club",
+      "address": "Viktoriastraße 3b, 86150 Augsburg",
+      "description": "",
+      "recurrence": "Tuesdays 19:35–20:35",
+      "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15"
+      ],
+      "tags": [],
+      "categories": [],
+      "source_id": "hepcat-club",
+      "source_name": "Hep Cat Club",
+      "school_name": "Hep Cat Club",
+      "school_url": "https://hepcatclub.com/",
+      "artists": [],
+      "known_artists": [],
+      "id": "332b11a83313"
     },
     {
       "title": "Mateo Navarro + Osono",
@@ -5308,7 +5308,7 @@
       "url": "https://www.truderingerkulturkreis.de/",
       "venue": "Kulturzentrum Trudering",
       "address": "Wasserburger Landstraße 32, 81825 München",
-      "description": "D ie Haberjazzband aus München liefert wieder ein wunderschönes Konzert, das im Zeichen von Blues, Dixieland und Swing steht. Mehr auf der Homepage !",
+      "description": "D ie Haberjazzband aus München liefert wieder ein wunderschönes Konzert, das im Zeichen von Blues, Dixieland und Swing steht. Als special guest wird die Sängerin Natalie Elwood erwartet. Mehr auf der HJB- Homepage ! Karten zu 20 € (Kinder/Jugendliche 6 €) siehe Vorbestellung .",
       "recurrence": null,
       "dates": [],
       "tags": [],
@@ -7376,7 +7376,7 @@
       "kind": "school",
       "status": "ok",
       "found": 57,
-      "updated_at": "2026-12-08T14:42:17+00:00",
+      "updated_at": "2026-12-09T17:04:32+00:00",
       "kept": 14
     },
     {
@@ -7386,7 +7386,7 @@
       "kind": "school",
       "status": "ok",
       "found": 73,
-      "updated_at": "2026-12-08T14:42:22+00:00",
+      "updated_at": "2026-12-09T17:04:37+00:00",
       "kept": 15
     },
     {
@@ -7396,7 +7396,7 @@
       "kind": "school",
       "status": "ok",
       "found": 5,
-      "updated_at": "2026-12-08T14:42:27+00:00",
+      "updated_at": "2026-12-09T17:04:41+00:00",
       "kept": 4
     },
     {
@@ -7406,7 +7406,7 @@
       "kind": "school",
       "status": "ok",
       "found": 234,
-      "updated_at": "2026-12-08T14:42:39+00:00",
+      "updated_at": "2026-12-09T17:04:54+00:00",
       "kept": 4
     },
     {
@@ -7416,7 +7416,7 @@
       "kind": "school",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-08T14:42:41+00:00",
+      "updated_at": "2026-12-09T17:04:56+00:00",
       "kept": 4
     },
     {
@@ -7425,8 +7425,8 @@
       "url": "https://www.glockenbachwerkstatt.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 28,
-      "updated_at": "2026-12-08T14:42:47+00:00",
+      "found": 27,
+      "updated_at": "2026-12-09T17:05:02+00:00",
       "kept": 53
     },
     {
@@ -7436,7 +7436,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 13,
-      "updated_at": "2026-12-08T14:42:55+00:00",
+      "updated_at": "2026-12-09T17:05:05+00:00",
       "kept": 8
     },
     {
@@ -7446,7 +7446,7 @@
       "kind": "band",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-08T14:42:57+00:00",
+      "updated_at": "2026-12-09T17:05:09+00:00",
       "kept": 16
     },
     {
@@ -7455,8 +7455,8 @@
       "url": "https://www.unterfahrt.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 65,
-      "updated_at": "2026-12-08T14:43:01+00:00",
+      "found": 66,
+      "updated_at": "2026-12-09T17:05:13+00:00",
       "kept": 2
     },
     {
@@ -7466,7 +7466,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-12-08T14:43:04+00:00",
+      "updated_at": "2026-12-09T17:05:14+00:00",
       "kept": 0
     },
     {
@@ -7476,7 +7476,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 7,
-      "updated_at": "2026-12-08T14:43:05+00:00",
+      "updated_at": "2026-12-09T17:05:16+00:00",
       "kept": 1
     },
     {
@@ -7486,7 +7486,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 8,
-      "updated_at": "2026-12-08T14:43:06+00:00",
+      "updated_at": "2026-12-09T17:05:17+00:00",
       "kept": 0
     },
     {
@@ -7496,7 +7496,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 35,
-      "updated_at": "2026-12-08T14:43:09+00:00",
+      "updated_at": "2026-12-09T17:05:20+00:00",
       "kept": 7
     },
     {
@@ -7506,7 +7506,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 38,
-      "updated_at": "2026-12-08T14:43:12+00:00",
+      "updated_at": "2026-12-09T17:05:22+00:00",
       "kept": 26
     },
     {
@@ -7515,8 +7515,8 @@
       "url": "https://www.tollwood.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 68,
-      "updated_at": "2026-12-08T14:44:44+00:00",
+      "found": 65,
+      "updated_at": "2026-12-09T17:06:54+00:00",
       "kept": 9
     },
     {
@@ -7526,7 +7526,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 32,
-      "updated_at": "2026-12-08T14:44:44+00:00",
+      "updated_at": "2026-12-09T17:06:55+00:00",
       "kept": 5
     },
     {
@@ -7536,7 +7536,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 26,
-      "updated_at": "2026-12-08T14:44:50+00:00",
+      "updated_at": "2026-12-09T17:07:01+00:00",
       "kept": 0
     },
     {
@@ -7545,8 +7545,8 @@
       "url": "https://www.pasinger-fabrik.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 46,
-      "updated_at": "2026-12-08T14:44:52+00:00",
+      "found": 45,
+      "updated_at": "2026-12-09T17:07:03+00:00",
       "kept": 7
     },
     {
@@ -7555,8 +7555,8 @@
       "url": "https://www.ars-musica-muenchen.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 13,
-      "updated_at": "2026-12-08T14:44:53+00:00",
+      "found": 14,
+      "updated_at": "2026-12-09T17:07:04+00:00",
       "kept": 2
     },
     {
@@ -7566,7 +7566,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 16,
-      "updated_at": "2026-12-08T14:44:56+00:00",
+      "updated_at": "2026-12-09T17:07:06+00:00",
       "kept": 0
     },
     {
@@ -7576,7 +7576,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 6,
-      "updated_at": "2026-12-08T14:45:05+00:00",
+      "updated_at": "2026-12-09T17:07:17+00:00",
       "kept": 0
     },
     {
@@ -7586,7 +7586,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-08T14:45:06+00:00",
+      "updated_at": "2026-12-09T17:07:19+00:00",
       "kept": 0
     },
     {
@@ -7595,8 +7595,8 @@
       "url": "https://www.einewelthaus.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 19,
-      "updated_at": "2026-12-08T14:45:11+00:00",
+      "found": 23,
+      "updated_at": "2026-12-09T17:07:22+00:00",
       "kept": 1
     },
     {
@@ -7606,7 +7606,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-08T14:45:12+00:00",
+      "updated_at": "2026-12-09T17:07:23+00:00",
       "kept": 1
     },
     {
@@ -7615,8 +7615,8 @@
       "url": "https://giesinger-bahnhof.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 200,
-      "updated_at": "2026-12-08T14:45:14+00:00",
+      "found": 199,
+      "updated_at": "2026-12-09T17:07:25+00:00",
       "kept": 3
     },
     {
@@ -7626,7 +7626,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-08T14:45:16+00:00",
+      "updated_at": "2026-12-09T17:07:27+00:00",
       "kept": 0
     },
     {
@@ -7645,8 +7645,8 @@
       "url": "https://www.in-muenchen.de/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 151,
-      "updated_at": "2026-12-08T14:45:32+00:00",
+      "found": 155,
+      "updated_at": "2026-12-09T17:07:41+00:00",
       "kept": 81
     },
     {
@@ -7656,7 +7656,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-12-08T14:45:37+00:00",
+      "updated_at": "2026-12-09T17:07:47+00:00",
       "kept": 6
     },
     {
@@ -7665,8 +7665,8 @@
       "url": "https://www.muenchen-online.de/jazz/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 188,
-      "updated_at": "2026-12-08T14:45:54+00:00",
+      "found": 184,
+      "updated_at": "2026-12-09T17:08:04+00:00",
       "kept": 6
     },
     {
@@ -7676,7 +7676,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-08T14:45:55+00:00",
+      "updated_at": "2026-12-09T17:08:04+00:00",
       "kept": 0
     },
     {
@@ -7686,7 +7686,7 @@
       "kind": "manual",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-08T14:45:55+00:00",
+      "updated_at": "2026-12-09T17:08:04+00:00",
       "kept": 0
     }
   ]

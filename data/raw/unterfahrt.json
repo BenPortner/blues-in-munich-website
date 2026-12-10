@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-09T17:05:13+00:00",
+ "scraped_at": "2026-12-10T18:38:08+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
@@ -9,29 +9,6 @@
   "found": 66
  },
  "events": [
-  {
-   "title": "STEFANIE BOLTZ TRIO",
-   "type": "concert",
-   "start": "2026-12-09T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11720",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Der Winter besitzt eine besondere Magie, ist die geheimnisvollste Jahreszeit, die mit Licht und Wärme geizt, uns dafür aber Anderes im Überfluss gönnt. Sie hält unter anderem mythisch-anmutende Geschichten bereit, die sich schon unsere Ahnen erzählten. Für ihr Programm Midwinter Tales ließ sich Stephanie Boltz von den kalten Monaten inspirieren, die uns alle zusammenrücken lassen. Besonders die Wintersonnenwende hat es ihr angetan. Denn ist die erst einmal eingeläutet, werden die Tage länger und der nahende Frühling umweht unsere Sinne. Die Zeit zwischen dem Frost und dem Erwachen der Natur macht sich in ihren Songs bemerkbar.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Vocal Jazz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "JANE MONHEIT",
    "type": "concert",
@@ -1373,6 +1350,27 @@
    "tags": [
     "Einstein Kultur"
    ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "F.E.S. FLAT EARTH SOCIETY ORCHESTRA",
+   "type": "concert",
+   "start": "2027-03-09T20:30",
+   "end": null,
+   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11080",
+   "venue": "Jazzclub Unterfahrt",
+   "address": "Einsteinstraße 42, 81675 München",
+   "description": "Das Flat Earth Society Orchestra (FES) verbindet auf harmonische Weise lebhaften Surrealismus mit ausgefeilter Virtuosität und treibt die Grenzen der belgischen Kreativität zu einem unwiderstehlichen Höhepunkt. Als weltweiter Vertreter dieser einzigartigen belgischen Fantasie hat das FES durch Auftritte rund um den Globus unvergessliche Spuren hinterlassen.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
    "categories": [],
    "source_id": "",
    "source_name": "",

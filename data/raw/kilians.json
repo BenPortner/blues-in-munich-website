@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-09T17:05:17+00:00",
+ "scraped_at": "2026-12-10T18:38:12+00:00",
  "status": {
   "id": "kilians",
   "name": "Kilians Irish Pub",
@@ -9,27 +9,6 @@
   "found": 8
  },
  "events": [
-  {
-   "title": "Declan Rynne",
-   "type": "concert",
-   "start": "2026-12-09T21:00",
-   "end": "2026-12-10T00:30",
-   "url": "https://reservierung.heyrosi.de/event/kilians-irish-pub/declan-rynne-2",
-   "venue": "Kilians Irish Pub",
-   "address": "Frauenplatz 11, 80331 München",
-   "description": "präsentiert sowohl Irish Folk als auch klassische Rocksongs. Mitsingstimmung garantiert!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Harmony Threesome",
    "type": "concert",
@@ -165,6 +144,27 @@
    "venue": "Kilians Irish Pub",
    "address": "Frauenplatz 11, 80331 München",
    "description": "Munich based Band which plays High Energy Rock and Soul Covers from Lenny Kravitz to Red Hot Chili Peppers and Kings of Leon",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "No Rost",
+   "type": "concert",
+   "start": "2026-12-19T21:00",
+   "end": "2026-12-20T00:30",
+   "url": "https://reservierung.heyrosi.de/event/kilians-irish-pub/no-rost-kopie",
+   "venue": "Kilians Irish Pub",
+   "address": "Frauenplatz 11, 80331 München",
+   "description": "geniale Rockparty aus Österreich mit bekannten Rocksongs von Gestern und Heute",
    "recurrence": null,
    "dates": [],
    "tags": [],

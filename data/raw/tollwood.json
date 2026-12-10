@@ -1,60 +1,14 @@
 {
- "scraped_at": "2026-12-09T17:06:54+00:00",
+ "scraped_at": "2026-12-10T18:39:40+00:00",
  "status": {
   "id": "tollwood",
   "name": "Tollwood",
   "url": "https://www.tollwood.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 65
+  "found": 63
  },
  "events": [
-  {
-   "title": "Creedence Choogle Rockers",
-   "type": "concert",
-   "start": "2026-12-09T16:30",
-   "end": "2026-12-09T18:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/creedence-choogle-rockers/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "A Tribute to CCR & John Fogerty Vier CCR-Fans spielen für CCR-Fans. Seit 1998 widmen sich die Creedence Choogle Rockers der Musik von Creedence Clearwater Revival. Neben den großen Hits holen sie auch seltener gespielte Stücke aus den Alben von CCR und John Fogerty auf die Bühne. Zum Swamp Rock des Quartetts gehören Bluesharp, dreistimmiger Gesang und Anklänge an Country und Psychedelic Rock. Und wie beim Original steht auch hier ein Brüderpaar auf der Bühne: Bastian am Bass und Jonas an der Rhythmusgitarre.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "A Tribute to CCR & John Fogerty"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Kozmic Blue",
-   "type": "concert",
-   "start": "2026-12-09T19:30",
-   "end": "2026-12-09T22:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/kozmic-blue/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Kosmischer Blues & Rock Fernab vom Mainstream spielt „Kozmic Blue” ihren ganz eigenen Sound: kosmischen Blues und Rock. Die Kritiken loben „an explosion of emotion” (Dagblaad Apeldoorn, Nederland) und nennen sie “einen der besten Liveacts überhaupt!” (Blues-Road-Germany). Sängerin Maggie Mackenthun gilt als „the queen of scream“ (Village Voice San Francisco, California). Und die Rheinpfalz schreibt begeistert: “Sie hat den Blues, klagt, kratzt, röhrt, swingt sich in opernhafte Sphären empor (…)ein absoluter Hörgenuss”. Gemeinsam mit Gerhard Sagemüller ist der kosmische Blues im Hexenkessel zu hören.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Kosmischer Blues & Rock"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Los Sopranos",
    "type": "concert",
@@ -316,7 +270,7 @@
    "url": "https://www.tollwood.de/veranstaltungen/2026/french-kiss/",
    "venue": "Tollwood – Hexenkessel",
    "address": "Theresienwiese, 80336 München",
-   "description": "Munich Supergroup mit wechselndelnden Musiker*innen und einer fulminanten Mischung aus Pop-, Rock-, Funk- & Soul-Klassikern Münchens sexiest Cover Band!Die Supergroup bringt Songs aus acht Jahrzehnten Musikgeschichte in den Hexenkessel.Die fulminante Mischung aus Pop-, Rock-, Funk- & Soul-Klassikern ist garantiert nicht von der Stange und bringt das Zelt zum Tanzen.",
+   "description": "Munich Supergroup mit wechselndelnden Musiker*innen und einer fulminanten Mischung aus Pop-, Rock-, Funk- & Soul-Klassikern Münchens sexiest Cover Band! Die Supergroup bringt Songs aus acht Jahrzehnten Musikgeschichte in den Hexenkessel. Die fulminante Mischung aus Pop-, Rock-, Funk- & Soul-Klassikern ist garantiert nicht von der Stange und bringt das Zelt zum Tanzen.",
    "recurrence": null,
    "dates": [],
    "tags": [

@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-09T17:06:55+00:00",
+ "scraped_at": "2026-12-10T18:39:41+00:00",
  "status": {
   "id": "stragula",
   "name": "Stragula",
   "url": "https://stragula.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 32
+  "found": 33
  },
  "events": [
   {
@@ -535,6 +535,27 @@
    "id": ""
   },
   {
+   "title": "DBNON",
+   "type": "concert",
+   "start": "2027-09-11T20:00",
+   "end": null,
+   "url": "https://stragula.de/events.html#:~:text=DBNON",
+   "venue": "Stragula",
+   "address": "Bergmannstr. 66, 80339 München",
+   "description": "DBNON aus München - das steht für handgemachten, ehrlichen Classic Rock und bringt Rockklassiker zurück auf die Bühne – roh, kraftvoll und so direkt wie damals, als sie geschrieben wurden. Vier erfahrene Musiker nehmen das Publikum mit auf eine Zeitreise durch die Rockgeschichte – von den 60ern bis in die 90er - Songs von Deep Purple, Cream, Rolling Stones, Kinks, Spencer Davis Group und vielen mehr, die den Zeitgeist der 60er bis 80er Jahre wieder spürbar machen ! Die Rhythmussektion mit Fritz Zehmisch am Bass und Jo G. an den Drums bringt es auf viele Jahre geballte Bühnenerfahrung. Dazu kommt Peter von Tluck an der Gitarre – kompromisslos, ohne Netz und doppelten Boden. Die Frontfrau Sabine Brandhofer reißt das Publikum mit ihrer energiegeladenen Stimme mit. Das Motto der Band : „Let the good times roll and rock the night away!“ · Eintritt: Frei (Hutspende",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Blues Control",
    "type": "concert",
    "start": "2027-09-25T20:00",
@@ -577,14 +598,14 @@
    "id": ""
   },
   {
-   "title": "DBNON",
+   "title": "GEH5 – Improvisationstheater",
    "type": "concert",
    "start": "2027-10-16T20:00",
    "end": null,
-   "url": "https://stragula.de/events.html#:~:text=DBNON",
+   "url": "https://stragula.de/events.html#:~:text=GEH5%20%E2%80%93%20Improvisationstheater",
    "venue": "Stragula",
    "address": "Bergmannstr. 66, 80339 München",
-   "description": "DBNON aus München - das steht für handgemachten, ehrlichen Classic Rock und bringt Rockklassiker zurück auf die Bühne – roh, kraftvoll und so direkt wie damals, als sie geschrieben wurden. Vier erfahrene Musiker nehmen das Publikum mit auf eine Zeitreise durch die Rockgeschichte – von den 60ern bis in die 90er - Songs von Deep Purple, Cream, Rolling Stones, Kinks, Spencer Davis Group und vielen mehr, die den Zeitgeist der 60er bis 80er Jahre wieder spürbar machen ! Die Rhythmussektion mit Fritz Zehmisch am Bass und Jo G. an den Drums bringt es auf viele Jahre geballte Bühnenerfahrung. Dazu kommt Peter von Tluck an der Gitarre – kompromisslos, ohne Netz und doppelten Boden. Die Frontfrau Sabine Brandhofer reißt das Publikum mit ihrer energiegeladenen Stimme mit. Das Motto der Band : „Let the good times roll and rock the night away!“ · Eintritt: Frei (Hutspende",
+   "description": "GEH5 – Improvisationstheater · Eintritt: 10 Kinder bis 14 Jahre frei",
    "recurrence": null,
    "dates": [],
    "tags": [],
@@ -640,11 +661,11 @@
    "id": ""
   },
   {
-   "title": "Austria Project Pur",
+   "title": "Austria Project Pur (1.Konzert)",
    "type": "concert",
    "start": "2027-11-06T20:00",
    "end": null,
-   "url": "https://stragula.de/events.html#:~:text=Austria%20Project%20Pur",
+   "url": "https://stragula.de/events.html#:~:text=Austria%20Project%20Pur%20%281.Konzert%29",
    "venue": "Stragula",
    "address": "Bergmannstr. 66, 80339 München",
    "description": "Seit nunmehr über 20 Jahren leben Austria Project ihr Faible für den ewig zeitlosen Austropop. Ob Ambros, Fendrich, STS, Danzer, Cornelius oder Seiler & Speer. Die Band verleiht den Songs dabei immer wieder frische Gewänder und die ins Ohr gehenden Eigenkompositionen nehmen das Publikum mit auf die große Austropop-Reise. Ganz egal ob beim Großevent vor 1000 Zuhörern oder vor 100 Besuchern in der Kneipe, Austria Project definiert ganz einfach „leiwand und live“. Aufgrund vieler Anfragen an die Band Austria Project bezüglich Akustik-Gigs, haben Per Dallabrida, Oliver Jordan und Thomas Vogel, Ende 2012 beschlossen ein Unplugged-Trio auf die Beine zu stellen. Gesagt getan, sie haben Austro-Pop Nummern ein Akustik-Gewand verpasst, die Songs mit tragenden Backing Vocals verfeinert und das Programm um neue eigene Songs bereichert. Es wartet gespannt auf Zuhörerschaft. Austria Pur ..... Musik Pur .... Genuss Pur !!! Wir freuen uns auf Euch! · Eintritt: Frei (Hutspende)",
@@ -661,14 +682,14 @@
    "id": ""
   },
   {
-   "title": "BÄRENMUCKE",
+   "title": "Austria Project Pur (2.Konzert)",
    "type": "concert",
-   "start": "2027-11-13T19:00",
+   "start": "2027-11-13T20:00",
    "end": null,
-   "url": "https://stragula.de/events.html#:~:text=B%C3%84RENMUCKE",
+   "url": "https://stragula.de/events.html#:~:text=Austria%20Project%20Pur%20%282.Konzert%29",
    "venue": "Stragula",
    "address": "Bergmannstr. 66, 80339 München",
-   "description": "Bärenmucke steht für mitreißende Livemusik und beste Stimmung. Die achtköpfige Band präsentiert bekannte Hits aus Rock, Pop und Soul – von groovigen Klassikern bis zu energiegeladenen Songs, die direkt in die Beine gehen. Mit einem abwechslungsreichen Repertoire, viel Spielfreude und einem satten Bandsound begeistert Bärenmucke ihr Publikum immer wieder aufs Neue. Wo Bärenmucke spielt, bleibt die Tanzfläche selten lange leer. · Eintritt: Frei",
+   "description": "Seit nunmehr über 20 Jahren leben Austria Project ihr Faible für den ewig zeitlosen Austropop. Ob Ambros, Fendrich, STS, Danzer, Cornelius oder Seiler & Speer. Die Band verleiht den Songs dabei immer wieder frische Gewänder und die ins Ohr gehenden Eigenkompositionen nehmen das Publikum mit auf die große Austropop-Reise. Ganz egal ob beim Großevent vor 1000 Zuhörern oder vor 100 Besuchern in der Kneipe, Austria Project definiert ganz einfach „leiwand und live“. Aufgrund vieler Anfragen an die Band Austria Project bezüglich Akustik-Gigs, haben Per Dallabrida, Oliver Jordan und Thomas Vogel, Ende 2012 beschlossen ein Unplugged-Trio auf die Beine zu stellen. Gesagt getan, sie haben Austro-Pop Nummern ein Akustik-Gewand verpasst, die Songs mit tragenden Backing Vocals verfeinert und das Programm um neue eigene Songs bereichert. Es wartet gespannt auf Zuhörerschaft. Austria Pur ..... Musik Pur .... Genuss Pur !!! Wir freuen uns auf Euch! · Eintritt: Eintritt: Frei (Hutspende)",
    "recurrence": null,
    "dates": [],
    "tags": [],

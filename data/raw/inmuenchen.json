@@ -1,14 +1,64 @@
 {
- "scraped_at": "2026-12-09T17:07:41+00:00",
+ "scraped_at": "2026-12-10T18:40:20+00:00",
  "status": {
   "id": "inmuenchen",
   "name": "IN München",
   "url": "https://www.in-muenchen.de/",
   "kind": "aggregator",
   "status": "ok",
-  "found": 155
+  "found": 154
  },
  "events": [
+  {
+   "title": "Giant Sand & The DeSoto Caucus",
+   "type": "concert",
+   "start": "2027-02-26T20:30",
+   "end": "2027-02-26T23:45",
+   "url": "https://www.in-muenchen.de/events/giant-sand-the-desoto-caucus-strom-2027.html",
+   "venue": "Strom",
+   "address": "Lindwurmstr. 88, 80337 München",
+   "description": "Die Band um den Songwriter Howe Gelb aus Tucson verbindet seit drei Jahrzehnten Rock, Country, Blues und Jazz.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Rock"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Der kleine Lord",
+   "type": "concert",
+   "start": "2027-12-10T20:00",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/der-kleine-lord-erding-2027.html",
+   "venue": "Eventforum Erding, ehem. Stadthalle Erding",
+   "address": "ehem. Stadthalle Erding, Alois-Schießl-Platz 1, 85435 Erding",
+   "description": "Ein amerikanischer Junge soll in England zum Grafen erzogen werden und erobert das Herz seines knorrigen Großvaters.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Musical"
+   ],
+   "categories": [
+    "Musicals"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
   {
    "title": "Kool G Rap",
    "type": "concert",
@@ -197,31 +247,6 @@
    "dates": [],
    "tags": [
     "Post-Hardcore, Rock"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Asaf Avidan",
-   "type": "concert",
-   "start": "2027-06-26T20:00",
-   "end": null,
-   "url": "https://www.in-muenchen.de/events/asaf-avidan-dachau-2027.html",
-   "venue": "RATHAUSPLATZ DACHAU",
-   "address": "Konrad-Adenauer-Str. 2-6, 85221 Dachau",
-   "description": "Der Sänger mit der unverwechselbaren Stimme kommt mit Band zum Open Air nach Dachau, mit alten und neuen Songs.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Folk, Blues, Pop"
    ],
    "categories": [
     "Konzerte"
@@ -1290,7 +1315,7 @@
    "id": ""
   },
   {
-   "title": "Martin Schmitt - Schmitt happens",
+   "title": "Martin Schmitt – Schmitt happens",
    "type": "concert",
    "start": "2027-02-19T19:30",
    "end": null,
@@ -1440,7 +1465,7 @@
    "id": ""
   },
   {
-   "title": "Andrea Limmer - Flintenweib",
+   "title": "Andrea Limmer – Flintenweib",
    "type": "concert",
    "start": "2026-12-11T20:00",
    "end": "2026-12-11T22:00",
@@ -1615,7 +1640,7 @@
    "id": ""
   },
   {
-   "title": "Werner Meier - Echt?!",
+   "title": "Werner Meier – Echt?!",
    "type": "concert",
    "start": "2027-02-19T20:00",
    "end": null,
@@ -1765,7 +1790,7 @@
    "id": ""
   },
   {
-   "title": "Apollon's Smile & Friends",
+   "title": "Apollon’s Smile & Friends",
    "type": "concert",
    "start": "2027-04-17T20:00",
    "end": null,
@@ -2023,31 +2048,6 @@
    "dates": [],
    "tags": [
     "Jazz"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Baby Kreuzberg",
-   "type": "concert",
-   "start": "2026-12-09T20:30",
-   "end": null,
-   "url": "https://www.in-muenchen.de/events/baby-kreuzberg.html",
-   "venue": "Glockenbachwerkstatt",
-   "address": "Blumenstraße 7, 80331 München",
-   "description": "Trashiger Country, bluesiger Folk und schmunzelndes Storytelling: Baby Kreuzberg, das Americana-Alter-Ego des Berliner Songwriters Marceese.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Americana"
    ],
    "categories": [
     "Konzerte"
@@ -2661,31 +2661,6 @@
    "id": ""
   },
   {
-   "title": "Die letzten Nächte der Bohème",
-   "type": "concert",
-   "start": "2026-12-09T20:00",
-   "end": "2026-12-09T22:00",
-   "url": "https://www.in-muenchen.de/events/die-letzten-nachte-der-boheme-heppel-ettlich.html",
-   "venue": "Heppel & Ettlich",
-   "address": "Feilitzschstraße 12, 80802 München",
-   "description": "Frank Klötgen und Stefan Erz präsentieren erneut ihre Mixed Show in Schwabing. Die Veranstaltung vereint Kleinkunst, Kabarett, Poetry Slam und Literatur. Zudem ist ein musikalischer Gast aus den Bereichen Blues, Country und Jazz dabei.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Kabarettshow"
-   ],
-   "categories": [
-    "Shows"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Michelle David & The True-Tones",
    "type": "concert",
    "start": "2027-03-07T20:00",
@@ -2969,7 +2944,7 @@
    "url": "https://www.in-muenchen.de/events/stephan-zinner-grossstadtblues-circus-krone.html",
    "venue": "Circus Krone",
    "address": "Marsstr. 43, 80335 München",
-   "description": "Mit Gitarre und pointierten Texten nimmt Stephan Zinner das Publikum auf eine musikalisch-satirische Reise durch den Wahnsinn des modernen Alltags mit. Zwischen Updates, die keiner braucht, und der Sehnsucht nach einem einfacheren Leben zeigt er die Absurditäten unserer Zeit.",
+   "description": "Mit Gitarre und pointierten Texten nimmt der oberbayerische Schauspieler, Kabarettist und Musiker mit auf eine musikalisch-satirische Reise durch den Wahnsinn des modernen Alltags. Zwischen Updates, die keiner braucht, und der Sehnsucht nach einem einfacheren Leben zeigt er die Absurditäten unserer Zeit.",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -3094,7 +3069,7 @@
    "url": "https://www.in-muenchen.de/events/stephan-zinner-grossstadtblues.html",
    "venue": "Lustspielhaus",
    "address": "Occamstr. 8, 80802 München",
-   "description": "Stephan Zinner nimmt sein Publikum auf eine musikalisch-satirische Reise durch den modernen Großstadtalltag mit. Mit Gitarre und pointierten Texten erzählt er vom ewigen Kampf mit Updates, optimierter Freizeit und der Sehnsucht nach einem einfacheren Leben.",
+   "description": "Der oberbayerische Kabarettist, Schauspieler und Musiker nimmt auf eine musikalisch-satirische Reise durch den modernen Großstadtalltag mit. Mit Gitarre und pointierten Texten erzählt er vom ewigen Kampf mit Updates, optimierter Freizeit und der Sehnsucht nach einem einfacheren Leben.",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -3737,7 +3712,7 @@
   {
    "title": "Bin I Kini?! – Der Prinzregenten-Blues",
    "type": "concert",
-   "start": "2026-12-09T20:00",
+   "start": "2026-12-10T20:00",
    "end": null,
    "url": "https://www.in-muenchen.de/events/prinzregenten-blues-iberl-buhne.html",
    "venue": "Iberl Bühne",
@@ -3821,7 +3796,7 @@
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Jam-Session"
+    "Jam Session"
    ],
    "categories": [
     "Konzerte"

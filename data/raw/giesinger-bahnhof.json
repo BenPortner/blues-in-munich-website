@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-09T17:07:25+00:00",
+ "scraped_at": "2026-12-10T18:40:06+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 199
+  "found": 197
  },
  "events": [
   {
@@ -22,75 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Kompania Omniglotti München",
-   "type": "concert",
-   "start": "2026-12-09T16:15",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/kompania-omniglotti-muenchen-2026-12-09/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Kindertheater-Gruppe in Slowakisch und Tschechisch · Kompánia Omniglotti Mníchov je unikátny detský divadelný projekt slovákov v zahraničí na vysokej umeleckej a kvalitatívnej úrovni pod taktovkou profesionálneho režiséra a pedagóga Tatiany Timkovej. Die Omniglotti Munich Company ist ein einzigartiges Kindertheaterprojekt von Auslandsslowaken auf hohem künstlerischem und qualitativem Niveau unter der Leitung der professionellen Regisseurin und Pädagogin Tatiana Timková.  · Eintritt: Information zu Kursgebühren bei Veranstalterin",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Theater"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Kathak Beginner Class",
-   "type": "class",
-   "start": "2026-12-09T18:00",
-   "end": "2026-12-09T20:00",
-   "url": "https://giesinger-bahnhof.de/programm/kathak-beginner-class-2-2026-01-07-2026-01-14-2026-01-21-2026-01-28-2026-02-04-2026-02-11-2026-02-18-2026-02-25-2026-03-04-2026-03-11-2026-03-18-2026-03-25-2026-04-01-2026-04-08-2026-04-02-2026-12-09/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Indischer Tanz mit Anisha Subramaniam · Kathak is an Indian classical dance meant to enhance your grace and stamina . You can also understand rhythm and use song and dance to express your emotions . The dance involves complex footwork and swift spins to make a beautiful picture to the audience · Eintritt: Kontakt über die Website: https://www.kathakraagagermany.com/",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Dialogcafé",
-   "type": "concert",
-   "start": "2026-12-09T18:30",
-   "end": "2026-12-09T19:30",
-   "url": "https://giesinger-bahnhof.de/programm/dialogcafe-2-2026-01-21-2026-01-28-2026-02-04-2026-02-11-2026-02-18-2026-02-25-2026-03-04-2026-03-11-2026-03-18-2026-03-25-2026-04-01-2026-04-08-2026-04-15-2026-04-22-2026-04-29-2026-05-02-2026-12-09/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Offen für Alle! Kommt einfach vorbei. Wir freuen uns auf Euch. · Das Dialogcafé ist",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Offener Treff"
    ],
    "categories": [],
    "source_id": "",
@@ -1319,6 +1250,29 @@
    "id": ""
   },
   {
+   "title": "Hokuspokus aus der Tobis-Wunderwerkstatt",
+   "type": "concert",
+   "start": "2027-01-15T10:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/tobismitmach/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Zauberkunst für Kinder ab 3 Jahre · Zauberei, die stärkt: ToBi macht Kinder zu Heldinnen und Helden der Show und sorgt dabei für verblüffte Gesichter und lautes Gelächter. · Eintritt: nach unserem Ticketmodell",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Mitmachzauberei"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Mafia – Spielgruppe | «Мафия»",
    "type": "concert",
    "start": "2027-01-15T18:00",
@@ -2030,18 +1984,18 @@
    "id": ""
   },
   {
-   "title": "El Milongón La 143 – Tango Argentino im Kulturzentrum Giesinger Bahnhof",
+   "title": "Gitarre und Singen",
    "type": "concert",
    "start": "2027-01-29T18:00",
    "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/el-milongon-la-143-tango-argentino-im-kulturzentrum-giesinger-bahnhof/",
+   "url": "https://giesinger-bahnhof.de/programm/gitarre-und-singen/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Wenn du Lust auf eine richtig schöne, entspannte Milonga hast, bist du im Kulturzentrum Giesinger Bahnhof genau richtig. · Eintritt: Workshop: 30 € Milonga: 10 € Kombi-Ticket (Workshop & Milonga): 35 € Studierenden-Special (mit gültigem Ausweis) : Workshop 25 € | Milonga 8 € | Kombi-Ticket 30 €",
+   "description": "Gemütlicher Gitarrenabend im Open-Mic-Format · Eintritt: 7 Euro Abendkasse",
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Tanz"
+    "Open Mic"
    ],
    "categories": [],
    "source_id": "",
@@ -2076,18 +2030,18 @@
    "id": ""
   },
   {
-   "title": "Gitarre und Singen",
+   "title": "El Milongón La 143 – Tango Argentino im Kulturzentrum Giesinger Bahnhof",
    "type": "concert",
    "start": "2027-01-29T18:00",
    "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/gitarre-und-singen/",
+   "url": "https://giesinger-bahnhof.de/programm/el-milongon-la-143-tango-argentino-im-kulturzentrum-giesinger-bahnhof/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Gemütlicher Gitarrenabend im Open-Mic-Format · Eintritt: 7 Euro Abendkasse",
+   "description": "Wenn du Lust auf eine richtig schöne, entspannte Milonga hast, bist du im Kulturzentrum Giesinger Bahnhof genau richtig. · Eintritt: Workshop: 30 € Milonga: 10 € Kombi-Ticket (Workshop & Milonga): 35 € Studierenden-Special (mit gültigem Ausweis) : Workshop 25 € | Milonga 8 € | Kombi-Ticket 30 €",
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Open Mic"
+    "Tanz"
    ],
    "categories": [],
    "source_id": "",

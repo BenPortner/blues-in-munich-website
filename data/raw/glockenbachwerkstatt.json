@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-09T17:05:02+00:00",
+ "scraped_at": "2026-12-10T18:37:56+00:00",
  "status": {
   "id": "glockenbachwerkstatt",
   "name": "Glockenbachwerkstatt – Fish'n Blues",
@@ -9,30 +9,6 @@
   "found": 27
  },
  "events": [
-  {
-   "title": "Baby Kreuzberg",
-   "type": "concert",
-   "start": "2026-12-09T20:30",
-   "end": null,
-   "url": "https://www.glockenbachwerkstatt.de/events/baby-kreuzberg/",
-   "venue": "Glockenbachwerkstatt",
-   "address": "Blumenstraße 7, 80331 München",
-   "description": "Fisch: 19:00 Uhr · kostenfrei",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Fish'n Blues",
-    "Konzert"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Weihnachtssession",
    "type": "concert",
@@ -210,6 +186,30 @@
    "venue": "Glockenbachwerkstatt",
    "address": "Blumenstraße 7, 80331 München",
    "description": "Fisch 19:00 Uhr · kostenfrei",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Fish'n Blues",
+    "Konzert"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "THE RAMBLERS",
+   "type": "concert",
+   "start": "2027-04-28T20:30",
+   "end": null,
+   "url": "https://www.glockenbachwerkstatt.de/events/the-ramblers/",
+   "venue": "Glockenbachwerkstatt",
+   "address": "Blumenstraße 7, 80331 München",
+   "description": "Fisch: 19:00 Uhr · kostenfrei",
    "recurrence": null,
    "dates": [],
    "tags": [

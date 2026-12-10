@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-09T17:07:03+00:00",
+ "scraped_at": "2026-12-10T18:39:50+00:00",
  "status": {
   "id": "pasinger-fabrik",
   "name": "Pasinger Fabrik",
   "url": "https://www.pasinger-fabrik.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 45
+  "found": 44
  },
  "events": [
-  {
-   "title": "Carolyn Breuer & Andrea Hermenau",
-   "type": "concert",
-   "start": "2026-12-09T20:00",
-   "end": "2026-12-09T22:00",
-   "url": "https://pasinger-fabrik.de/veranstaltung/carolyn-breuer-andrea-hermenau/",
-   "venue": "Pasinger Fabrik – Kleine Bühne",
-   "address": "August-Exter-Str. 1, 81245 München",
-   "description": "Munich Jazz Ladies Meet (In) Pasing Da haben sich zwei sensible, mehrfach prämierte Münchner Power-Frauen zusammengetan: Die Saxofonistin Carolyn Breuer, die mit vielen eigenen Projekten wie „Four Seasons Of Life“ oder „Shoot The Piano Player“ international für Aufsehen sorgte und die Pianistin und Sängerin Andrea Hermenau, die durch Bands wie „Etna“ und „Die Drei Damen“ bekannt wurde, mit ihrem Quintett 2020 für den BMW Jazz Award nominiert war und 2021 den Förderpreis Musik der Stadt München erhielt. Im April 23 veröffentlichten sie ihre erste gemeinsame CD mit dem Titel „Oneironaut“ beim Label Enja-Records und wurden prompt für den Preis der dt. Schallplattenkritik nominiert. Nachdem in den letzten krisenhaften Jahren die Wichtigkeit von mentalen und emotionalen Oasen für die Menschen enorm deutlich wurde, haben sie gemeinsam Musik komponiert, die den Menschen die Möglichkeit eröffnen soll, sich in andere Welten zu träumen, wie ein Oneironaut, der seine Klartäume ins Positive steuern kann. Dabei herausgekommen ist eine elegante Musik, die voller Poesie aber auch Kraft steckt. Carolyn Breuers Saxofon und Andrea Hermenaus Stimme, die sie fast instrumental einzusetzen weiß, umkreisen sich in fantasievoll angelegten Eigenkompositionen – sie schmiegen sich aneinander und driften gekonnt wieder auseinander. · Eintritt: 18€ – 22€",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Franziska Ball & Bianca Seufert – Mensch, Mama, chill’doch mal!",
    "type": "social",

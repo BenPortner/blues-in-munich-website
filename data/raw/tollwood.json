@@ -1,106 +1,14 @@
 {
- "scraped_at": "2026-12-10T18:39:40+00:00",
+ "scraped_at": "2026-12-11T19:55:46+00:00",
  "status": {
   "id": "tollwood",
   "name": "Tollwood",
   "url": "https://www.tollwood.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 63
+  "found": 59
  },
  "events": [
-  {
-   "title": "Los Sopranos",
-   "type": "concert",
-   "start": "2026-12-10T16:30",
-   "end": "2026-12-10T18:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/los-sopranos-11-2/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Acoustic Everything Drei Stimmen, zwei Gitarren, ein Cajon – die drei Münchner Gangstermusiker von Los Sopranos drehen ihr akustisches, mehrstimmiges und vor allem einzigartiges Ding. Hits von Elvis, Udo Lindenberg oder Robbie Williams begeistern das Publikum und reißen es mit.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Acoustic Everything"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "David Lenis & Band",
-   "type": "concert",
-   "start": "2026-12-10T19:30",
-   "end": "2026-12-10T22:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/david-lenis-band-3/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Lateinamerikanische Musik vom kolumbianischen Meister David Lenis, Sonero und Bandleader präsentiert mit seiner Band ein reichhaltiges Repertoire an karibischen Rhythmen. Seit Jahrzehnten nicht nur im Raum München erfolgreich unterwegs, bietet der begnadete und charmante Musiker pure Lebensfreude.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Lateinamerikanische Musik vom kolumbianischen Meister"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Alphornbläser vom Olympiapark",
-   "type": "concert",
-   "start": "2026-12-10T19:30",
-   "end": "2026-12-10T20:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/alphornblaeser-vom-olympiapark/202612101930/",
-   "venue": "Tollwood – Cube",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Alle Termine Nicht auf den Bergen, aber in der Höhe über dem Festival tönen aus drei Alphörnern neben alpenländischen Klängen auch Polka, Walzer und konzertante Musik.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Alle Termine"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Alphornbläser vom Olympiapark",
-   "type": "concert",
-   "start": "2026-12-10T20:30",
-   "end": "2026-12-10T21:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/alphornblaeser-vom-olympiapark/202612102030/",
-   "venue": "Tollwood – Cube",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Alle Termine Nicht auf den Bergen, aber in der Höhe über dem Festival tönen aus drei Alphörnern neben alpenländischen Klängen auch Polka, Walzer und konzertante Musik.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Alle Termine"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Tanzkinder",
    "type": "concert",

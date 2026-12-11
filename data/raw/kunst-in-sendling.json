@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-10T18:39:54+00:00",
+ "scraped_at": "2026-12-11T19:55:59+00:00",
  "status": {
   "id": "kunst-in-sendling",
   "name": "Kunst in Sendling e.V.",
   "url": "https://www.kunst-in-sendling.com/",
   "kind": "venue",
   "status": "ok",
-  "found": 6
+  "found": 5
  },
  "events": [
-  {
-   "title": "ARCHMUSIK – mit Udo Schindler & Eric Zwang Eriksson",
-   "type": "concert",
-   "start": "2026-12-10T20:00",
-   "end": "2026-12-10T21:00",
-   "url": "https://www.kunst-in-sendling.com/event/archmusik-maskierte-verschleierte/",
-   "venue": "Sendlinger Kulturschmiede",
-   "address": "Daiserstraße 22, 81371 München",
-   "description": "ARCHMUSIK von Udo Schindler und Eric Zwang Eriksson Synergetisch-konstruktive, improvisierende Klanggestaltung / spirituell-meditatives, grenzüberschreitendes Instant Composing. Mit Saxophon, Klarinette, Kornett und Schlagzeug werden auch andersartige – amelodische und atonale – Klangorte im Sinne von „Maskierte & Verschleierte“ erforscht. www.arch-musik.de",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Finissage – EVA RAISER-JOHANSON IM DIALOG MIT STEFAN HUNDBISS UND CHRISTINE ZELLNER – IM FLEZ",
    "type": "other",

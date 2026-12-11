@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-10T18:38:01+00:00",
+ "scraped_at": "2026-12-11T19:54:08+00:00",
  "status": {
   "id": "rheinpfalz-schwabing",
   "name": "Rheinpfalz Schwabing",
   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
   "kind": "venue",
   "status": "ok",
-  "found": 13
+  "found": 12
  },
  "events": [
-  {
-   "title": "Rainer Sander Swing Wing",
-   "type": "concert",
-   "start": "2026-12-10T20:00",
-   "end": null,
-   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
-   "venue": "Rheinpfalz Schwabing",
-   "address": "Kurfürstenstraße 35, 80801 München",
-   "description": "Ausnahmsweise am Donnerstag! Rainer Sander ist einer der profiliertesten deutschen Jazz-Klarinettisten im Swingstil. Er leitete die Allotria Jazz Band, die er 1969 mitgründete, als Orchester der deutschen Spitzenklasse etablierte und auf über 30 Konzertreisen in die USA und Kanada führte. Die Mitglieder des Quartetts „Rainer Sander Swing Wing“, die sich allesamt auch international in anderen Bands als hervorragende Solisten bewährt haben, sind: Thilo Wagner, Peter Cischeck und Gregor Beck. Gemeinsam ist allen 4 Musikern ihre Liebe zur Musik der kleinen Besetzung der Swing-Ära – heiss, beschwingt, fetzig und lyrisch. Es ist ein Vergnügen zu sehen und zu hören, wie aus den 4 Teilen des Quartetts in der Summe mehr wird als ein Ganzes: Swing mit Flügeln – SWING WING",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Black Patti",
    "type": "concert",

@@ -1,38 +1,14 @@
 {
- "scraped_at": "2026-12-10T18:38:08+00:00",
+ "scraped_at": "2026-12-11T19:54:16+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 66
+  "found": 65
  },
  "events": [
-  {
-   "title": "JANE MONHEIT",
-   "type": "concert",
-   "start": "2026-12-10T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11721",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Es ist, als habe der große Cole Porter die Sängerin Jane Monheit im Sinn gehabt, als er Evergreens wie Night and Day oder Easy To Love schrieb. Die Amerikanerin trägt solche Klassiker aus der Feder des Komponisten und Liedtexters mit zeitloser Eleganz, Würde, Charme, Pfiff und diesem gewissen Etwas vor, das ihr niemand nachmacht. Was sie singt, kann man nicht lernen – das muss man schon in sich tragen. Ihr neues Programm ist eine Würdigung für Cole Porter, der einen nicht unerheblichen Anteil am Umfang des Great American Songbook hat.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Vocal Jazz",
-    "Highlight"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "CAROLINA SERDEIRA QUARTET",
    "type": "concert",
@@ -226,7 +202,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11728",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Wie poetisch. Ein koreanisches Musik-Magazin urteilte so über das Gespann Tania Giannouli und Nils Petter Molvær: Ihre Musik lädt den Zuhörer dazu ein, von der Ewigkeit zu träumen...Eigentlich kommen die Zwei aus verschiedenen Welten. Doch gemeinsam erschließen sie sich ein neues Universum, erschaffen sie faszinierende Klanglandschaften und eine raue, aber auch unwirklich schöne Natur, die das Publikum mit gespitzten Ohren und geschärften Sinnen durchmessen kann.",
+   "description": "Sold out. Wie poetisch. Ein koreanisches Musik-Magazin urteilte so über das Gespann Tania Giannouli und Nils Petter Molvær: Ihre Musik lädt den Zuhörer dazu ein, von der Ewigkeit zu träumen...Eigentlich kommen die Zwei aus verschiedenen Welten. Doch gemeinsam erschließen sie sich ein neues Universum, erschaffen sie faszinierende Klanglandschaften und eine raue, aber auch unwirklich schöne Natur, die das Publikum mit gespitzten Ohren und geschärften Sinnen durchmessen kann.",
    "recurrence": null,
    "dates": [],
    "tags": [],
@@ -1142,7 +1118,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11055",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Karoline Weidt begeistert mit glasklarer Stimme, außergewöhnlicher Bühnenpräsenz und Musik voller Charakter, Eleganz und künstlerischer Raffinesse. Mit ihrem zweiten, im Februar 2027 erscheinenden Album 'Shifting Horizons' richtet die vielfach ausgezeichnete Sängerin und Komponistin den Blick auf eine Welt im Wandel. Ihre Songs erzählen von der Suche nach Orientierung, neuen Perspektiven und der Schönheit im Chaos. Mit modern-jazzigen Grooves, komplexen Harmonien und eingängigen Melodien kreiert Karoline Weidt einen Soundtrack, der Hoffnung macht und erzählt Jazz dabei auf ihre ganz eigene Weise: persönlich, zeitgemäß und emotional berührend für Jazzpublikum und Neuentdeckende gleichermaßen.",
+   "description": "Unsere Welt ist im ständigen Wandel, leider meist nicht zum Guten. Mit ihrem zweiten Album Shifting Horizons versucht die Sängerin Karoline Weidt die heutigen Zeiten einzuordnen. Die Texte ihrer Songs wollen neue Perspektiven aufzeigen, handeln von der Suche nach Orientierung, Hoffnung und der Schönheit im Chaos. Und weil ihre Stimme so präsent, ausdrucksstark, glasklar und tiefgehend ist, verstärkt sich die Wirkung ihrer Zeilen mit jeder Note.",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -1367,7 +1343,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11080",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Das Flat Earth Society Orchestra (FES) verbindet auf harmonische Weise lebhaften Surrealismus mit ausgefeilter Virtuosität und treibt die Grenzen der belgischen Kreativität zu einem unwiderstehlichen Höhepunkt. Als weltweiter Vertreter dieser einzigartigen belgischen Fantasie hat das FES durch Auftritte rund um den Globus unvergessliche Spuren hinterlassen.",
+   "description": "Klar, die Erde ist eine Scheibe. Eine solche bringt die belgische Flat Earth Society nach München mit. Sie ist nagelneu, heißt FES, Yes! und enthält lauter runde Kompositionen aus den Reihen des Ensembles, das bereits Ende der 90er Jahre von Peter Vermeersch gegründet wurde und heute unter der Leitung des Pianisten Peter Vandenberghe auftritt. Das aktuelle Programm der Flacherdler enthält wie gewohnt ein Sammelsurium kurioser Ideen, strotzt vor Witz und Aberwitz, ist rebellisch und eklatant gut.",
    "recurrence": null,
    "dates": [],
    "tags": [],

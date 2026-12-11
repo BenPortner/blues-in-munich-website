@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-10T18:40:06+00:00",
+ "scraped_at": "2026-12-11T19:56:10+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 197
+  "found": 194
  },
  "events": [
   {
@@ -22,75 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Die bunte Winterfahrt",
-   "type": "concert",
-   "start": "2026-12-10T10:00",
-   "end": "2026-12-10T11:00",
-   "url": "https://giesinger-bahnhof.de/programm/die-bunte-winterfahrt-mit-elisa-von-wallis/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Kinder von 3-8 Jahren · Das Duo Tobias Eichhorn (Gitarre, Klarinette & Gesang) und Fine Rehm-Brandl (Ukulele, Klavier & Gesang) (Kontrabass, Klavier & Gesang) nimmt kleine und große Kinder von 3 bis 8 Jahren mit auf eine bunte Winterreise – voller Musik, Bewegung und kleinen Geschichten. · Eintritt: 5 Euro pro Person Kind / Erwachsene",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Mitmachkonzert"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Die bunte Winterfahrt",
-   "type": "concert",
-   "start": "2026-12-10T11:30",
-   "end": "2026-12-10T12:30",
-   "url": "https://giesinger-bahnhof.de/programm/die-bunte-winterfahrt-2/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Kinder von 3-8 Jahren · Das Duo Tobias Eichhorn (Gitarre, Klarinette & Gesang) und Fine Rehm-Brandl (Ukulele, Klavier & Gesang) nimmt kleine und große Kinder von 3 bis 8 Jahren mit auf eine bunte Winterreise – voller Musik, Bewegung und kleinen Geschichten. · Eintritt: 5 Euro pro Person Kind / Erwachsene",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Mitmachkonzert"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "MUNIQUE DANÇA FORRÓ",
-   "type": "concert",
-   "start": "2026-12-10T19:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/munique-danca-forro-3-2026-10-08-2026-10-22-2026-11-05-2026-11-19-2026-12-03-2026-12-17/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Munique Dança Forró is a group of young, enthusiastic dancers spreading the spirit of Forró in Munich. In the past few years many well-known Forró teachers and musicians have visited Munique Dança Forró and supported the expansion of the Forró scene in Munich. If you’re ever in Munich, come and say hi! · Eintritt: 10€",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
    ],
    "categories": [],
    "source_id": "",
@@ -1250,7 +1181,7 @@
    "id": ""
   },
   {
-   "title": "Hokuspokus aus der Tobis-Wunderwerkstatt",
+   "title": "Hokuspokus aus Tobis-Wunderwerkstatt",
    "type": "concert",
    "start": "2027-01-15T10:00",
    "end": null,
@@ -1984,29 +1915,6 @@
    "id": ""
   },
   {
-   "title": "Gitarre und Singen",
-   "type": "concert",
-   "start": "2027-01-29T18:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/gitarre-und-singen/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Gemütlicher Gitarrenabend im Open-Mic-Format · Eintritt: 7 Euro Abendkasse",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Open Mic"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Mafia – Spielgruppe | «Мафия»",
    "type": "concert",
    "start": "2027-01-29T18:00",
@@ -2042,6 +1950,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Gitarre und Singen",
+   "type": "concert",
+   "start": "2027-01-29T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/gitarre-und-singen/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Gemütlicher Gitarrenabend im Open-Mic-Format · Eintritt: 7 Euro Abendkasse",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Open Mic"
    ],
    "categories": [],
    "source_id": "",

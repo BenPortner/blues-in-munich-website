@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-11T19:55:55+00:00",
+ "scraped_at": "2026-12-12T18:40:20+00:00",
  "status": {
   "id": "ars-musica",
   "name": "ars musica e.V.",
   "url": "https://www.ars-musica-muenchen.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 14
+  "found": 13
  },
  "events": [
-  {
-   "title": "‚Same Old Story‘ - Vinylpräsentation",
-   "type": "concert",
-   "start": "2026-12-11T19:30",
-   "end": null,
-   "url": "https://www.ars-musica-muenchen.de/event_details.php?id=2590&title=%E2%80%9ASame%20Old%20Story%E2%80%98%20%20-%20Vinylpr%C3%A4sentation",
-   "venue": "Musikladen ars musica",
-   "address": "Lindwurmstraße, 201, 80337 München",
-   "description": "Sascha Bibergeil, bekannt unter seinem Künstlernamen Saschmo, ist Gitarrist, Sänger, Songwriter und Gitarrenlehrer.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Konzert"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Udo Schindler & Sebastiano Tramontana",
    "type": "concert",

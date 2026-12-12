@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-11T19:55:54+00:00",
+ "scraped_at": "2026-12-12T18:40:19+00:00",
  "status": {
   "id": "pasinger-fabrik",
   "name": "Pasinger Fabrik",
   "url": "https://www.pasinger-fabrik.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 44
+  "found": 43
  },
  "events": [
-  {
-   "title": "Franziska Ball & Bianca Seufert – Mensch, Mama, chill’doch mal!",
-   "type": "social",
-   "start": "2026-12-11T20:00",
-   "end": "2026-12-11T22:30",
-   "url": "https://pasinger-fabrik.de/veranstaltung/franziska-ball-bianca-seufert-mensch-mama-chilldoch-mal/",
-   "venue": "Pasinger Fabrik – Kleine Bühne",
-   "address": "August-Exter-Str. 1, 81245 München",
-   "description": "Musik-Kabarett über den ganz normalen Alltagswahnsinn mit Kleinkindern, die zu Pubertieren mutieren und den leidigen Midlife-Krisen im Familienkreis „MENSCH, MAMA, chill´ doch mal!“ eine Mischung aus den beiden Erfolgsstücken „MENSCHENSKINDER“ und „MÜTTERDÄMMERUNG“: Im 1. Teil macht sich die dreifache Supermama Clara Loft so ihre Gedanken. Wie lässt sich das Familienmanagement optimieren? Was sind die effektivsten Erziehungsmethoden im 21. Jahrhundert? Und warum muss die Kita gerade heute streiken? Auf dem überfüllten Spielplatz sammelt Clara Loft Material für ihr Projekt: sie will den ultimativen Elternratgeber schreiben. Oder doch lieber ein Drama? Lassen Sie sich überraschen! Soviel ist sicher: Über einiges lässt sich immerhin ein Lied singen… Franziska Ball erzählt, singend und spielend, mit süßem bis bitterem Humor von Freud und Leid des Mutterdaseins, eingebettet in die virtuose musikalische Begleitung von Bianca Seufert. Im 2. Teil (nach der Pause) machen wir einen Zeitsprung: Supermama Clara Loft kämpft mit ihren inzwischen pubertierenden Kindern und muss den Ehemann in der Midlife-Crisis aufrichten, während die Nachbarin den Wechseljahren verfällt. Freuen Sie sich auf ein Musik-Kabarett, das mit sehr viel Witz und Musik die Leiden einer Mutter umreißt. Eingeflochten in eine pointierte Conference mit turbulenten szenischen Einschüben, bekommen die umgedichteten Pop- und Chanson-Klassiker von den Beatles bis Spider Murphy Gang, von Bach bis Offenbach, von ABBA bis Queen, von Marlene Dietrich bis Zarah Leander eine verblüffend neue Bedeutung. Mal satirisch scharf, rasant bis derb, mal zart und federleicht, aber immer von einer ironisch gebrochenen Hoffnung getragen, die eine Hintertür fürs Happy End lässt. Wie die Supermama Clara Loft zuletzt selbst erkennt: Das Gute an einer Komödie ist: alle machen alles falsch, aber am Ende wird alles gut! · Eintritt: 17€ – 22€",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Ein bisschen Weihnachten mit Katharina Gruber & dem Trio Nautico",
    "type": "concert",

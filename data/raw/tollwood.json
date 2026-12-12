@@ -1,60 +1,14 @@
 {
- "scraped_at": "2026-12-11T19:55:46+00:00",
+ "scraped_at": "2026-12-12T18:40:08+00:00",
  "status": {
   "id": "tollwood",
   "name": "Tollwood",
   "url": "https://www.tollwood.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 59
+  "found": 57
  },
  "events": [
-  {
-   "title": "Tanzkinder",
-   "type": "concert",
-   "start": "2026-12-11T16:00",
-   "end": "2026-12-11T18:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/tanzkinder/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Acoustic Reggae-Funk-Ska-HipHop Mit ihrem einmaligen Mix aus Flamenco, Reggae, HipHop, Ska und Funk begeistern die Tanzkinder live. Die Band performt ausschließlich eigene Songs in deutscher Sprache. Musik, die innovativ ist und Spaß macht, lässt das Publikum wieder fühlen wie früher.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Acoustic Reggae-Funk-Ska-HipHop"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Rejetnicks",
-   "type": "concert",
-   "start": "2026-12-11T19:30",
-   "end": "2026-12-11T22:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/rejetnicks-2/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Modern Garagebeat Die Rejetnicks haben ihren ganz eigenen Stil zwischen 60’s Rock ’n’ Roll und Gegenwartspunk geschaffen. Ihr Garagenbeat ist nicht nur druckvoll und clever, sondern vor allem tanzbar.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Modern Garagebeat"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Boogiemen’s Friends",
    "type": "concert",
@@ -151,7 +105,7 @@
    "title": "Teddy und die Lollipops",
    "type": "concert",
    "start": "2026-12-13T19:00",
-   "end": "2026-12-13T19:00",
+   "end": "2026-12-13T21:30",
    "url": "https://www.tollwood.de/veranstaltungen/2026/teddy-und-die-lollipops/",
    "venue": "Tollwood – Hexenkessel",
    "address": "Theresienwiese, 80336 München",

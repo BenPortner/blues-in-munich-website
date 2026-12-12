@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-11T19:54:16+00:00",
+ "scraped_at": "2026-12-12T18:38:30+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
@@ -9,29 +9,6 @@
   "found": 65
  },
  "events": [
-  {
-   "title": "CAROLINA SERDEIRA QUARTET",
-   "type": "concert",
-   "start": "2026-12-11T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11722",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Ihr Albumtitel trifft es ganz gut. Die aus Mina Gerais stammende Sängerin und Komponistin Carolina Serdeira präsentiert in der Unterfahrt das Album Doce, übersetzt: süß. Nicht zu verwechseln mit süßlich. Ihre Songs besitzen mehr als eine Geschmacksrichtung, mehr als eine Facette, sind mal zartherb, mal auf sachte Weise bitter, aber stets würzig und immer mit einer Prise Zucker durchsetzt. Die Rhythmik und Leichtigkeit der Samba trifft in Carolina Serdeiras Musik auf die harmonische Freiheit des Jazz",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Vocal Jazz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "MARIA PASCUAL & HUGO GUEZBAR QUARTET",
    "type": "concert",
@@ -1298,6 +1275,29 @@
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
    "description": "Eine seine Tätigkeiten: Musik für große Ensembles arrangieren. Das färbt auch auf die Musik ab, die der schwedische Pianist Joel Lyssarides in kleiner Besetzung spielt. Die besitzt tatsächlich eine orchestrale Komponente - und ist doch nie zugestellt und überfrachtet. Dass der Nordmann mit griechischen Wurzeln nämlich abgeschieden mitten im Wald nahe Stockholm lebt, färbt seine Kompositionen ein. Die tönen oft sehr zart und intim, versuchen den Dialog mit der Stille und gehen manchmal auch auf die undefinierbaren Geräusche ein, die des Nachts aus dem Gehölz an Lyssarides` Ohr dringen.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "European Jazz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "FERGUS MCCREADIE",
+   "type": "concert",
+   "start": "2027-03-06T20:30",
+   "end": null,
+   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11077",
+   "venue": "Jazzclub Unterfahrt",
+   "address": "Einsteinstraße 42, 81675 München",
+   "description": "Wann immer es ihm seine spärliche Freizeit erlaubt, schnallt sich der Pianist Fergus McCreadie einen Rucksack um, macht sich auf in die schottischen Highlands und lässt die kargen aber so faszinierenden Landschaften auf sich wirken. In der Einsamkeit fliegt ihm die Inspiration nur so zu. Die einzigartige Natur klingt in seinen Kompositionen auch irgendwie durch. Ebenso ist die reiche Musikkultur seiner Heimat immer präsent. Angelehnt an schottische Tänze schreibt er Stücke, die authentisch tönen, letztlich aber oft imaginäre Folklore sind.",
    "recurrence": null,
    "dates": [],
    "tags": [

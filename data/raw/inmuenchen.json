@@ -1,14 +1,39 @@
 {
- "scraped_at": "2026-12-11T19:56:27+00:00",
+ "scraped_at": "2026-12-12T18:40:56+00:00",
  "status": {
   "id": "inmuenchen",
   "name": "IN München",
   "url": "https://www.in-muenchen.de/",
   "kind": "aggregator",
   "status": "ok",
-  "found": 151
+  "found": 149
  },
  "events": [
+  {
+   "title": "Jamsession mit Openerkonzert SMS",
+   "type": "concert",
+   "start": "2027-01-14T19:30",
+   "end": "2027-01-14T22:30",
+   "url": "https://www.in-muenchen.de/events/jamsession-mit-openerkonzert-sms-2027.html",
+   "venue": "Interim",
+   "address": "Am Laimer Anger 2, 80687 München",
+   "description": "Die erste Jamsession der neuen Saison beginnt mit einem Openerkonzert eines Jazztrios, das von einem Saxofonisten verstärkt wird. Auf dem Programm stehen Blues, Swing, Jazz und Latin.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Jazz"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
   {
    "title": "Giant Sand & The DeSoto Caucus",
    "type": "concert",
@@ -524,32 +549,6 @@
     "Bigband Jazz"
    ],
    "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Munich meets America",
-   "type": "concert",
-   "start": "2026-12-11T18:00",
-   "end": "2026-12-11T23:30",
-   "url": "https://www.in-muenchen.de/events/munich-meets-america.html",
-   "venue": "Amerikahaus",
-   "address": "Karolinenplatz 3, 80333 München",
-   "description": "Fünf Bands aus München und der Region spielen Folk-Rock, Indie-Folk, Blues und Grunge mit Wurzeln in der US-Musikgeschichte.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Americana, Folk, Rock"
-   ],
-   "categories": [
-    "Festivals",
     "Konzerte"
    ],
    "source_id": "",
@@ -1440,31 +1439,6 @@
    "id": ""
   },
   {
-   "title": "Andrea Limmer – Flintenweib",
-   "type": "concert",
-   "start": "2026-12-11T20:00",
-   "end": "2026-12-11T22:00",
-   "url": "https://www.in-muenchen.de/events/andrea-limmer-flintenweib-fraunhofer.html",
-   "venue": "Fraunhofer Theater",
-   "address": "Fraunhoferstr. 9, 80469 München",
-   "description": "„Angst und Geld hatt‘ ich noch nie“: Das niederbayerische Heavy Mädl lädt in seinem neuen Programm die Satire-Flinte durch und lädt zur musikalischen Reise in den wilden Süden ein. Mit Ukulele, Witz und einer Mischung aus Country, Rock ’n‘ Roll, Blues und Folk.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Musikkabarett"
-   ],
-   "categories": [
-    "Kabarett / Comedy"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Muffat Winterfest",
    "type": "concert",
    "start": "2027-01-05T20:30",
@@ -2050,31 +2024,6 @@
    "dates": [],
    "tags": [
     "Indie-Rock"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Saschmo",
-   "type": "concert",
-   "start": "2026-12-11T19:30",
-   "end": "2026-12-11T21:00",
-   "url": "https://www.in-muenchen.de/events/saschmo.html",
-   "venue": "ars musica – Der Musikladen",
-   "address": "Lindwurmstr. 201, 80337 München",
-   "description": "Saschmo präsentiert sein neues Vinylalbum ‚Same Old Story‘. Zwischen Indie-Pop, Singer-Songwriter und Blues-Sessions mit Lagerfeuer-Flair entsteht ein minimalistischer, gitarrenlastiger und leicht melancholischer Sound. Begleitet wird er von Jürgen Reiter am Kontrabass.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Blues-Pop"
    ],
    "categories": [
     "Konzerte"
@@ -3739,7 +3688,7 @@
   {
    "title": "Weiberwirtschaft",
    "type": "concert",
-   "start": "2026-12-11T20:00",
+   "start": "2026-12-12T14:00",
    "end": null,
    "url": "https://www.in-muenchen.de/events/weiberwirtschaft-iberl-buhne.html",
    "venue": "Iberl Bühne",

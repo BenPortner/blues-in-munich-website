@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-11T19:56:10+00:00",
+ "scraped_at": "2026-12-12T18:40:41+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 194
+  "found": 191
  },
  "events": [
   {
@@ -35,81 +35,12 @@
   {
    "title": "Zawusch",
    "type": "concert",
-   "start": "2026-12-11T10:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/zawusch-10/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Vorstellung Kindergärten | Schulen · Kommt zu einer Show, die Eure Sinne verzaubern wird: die ZauberArtistikWunderSchau von & mit Anette Drobniak und ToBi Frauenknecht. Veranstaltung für Kindergärten | Horte | Schulklassen | von 3 - 10 Jahren · Eintritt: nach unserem Ticketmodell",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Varieté | Zauberei"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Mafia – Spielgruppe | «Мафия»",
-   "type": "concert",
-   "start": "2026-12-11T18:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-2-2026-01-02-2026-01-09-2026-01-16-2026-01-23-2026-01-30-2026-02-06-2026-02-13-2026-02-20-2026-02-27-2026-03-06-2026-03-13-2026-03-20-202-04-2026-12-11/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an!  Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Spieletreff"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Latin Christmas Party",
-   "type": "social",
-   "start": "2026-12-11T19:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/latin-chrismas-party/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Salsa • Bachata • Latin Music • Weihnachtsstimmung! · Eintritt: Nur Party: 10 € pro Person Workshop + Party: 20 € pro Person Workshop + Party für Paare: 30 € pro Paar",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Party"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Zawusch",
-   "type": "concert",
    "start": "2026-12-12T18:00",
    "end": null,
    "url": "https://giesinger-bahnhof.de/programm/zawusch-7/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "... ein Hauch von Varieté · Kommt zu einer immer neuen Show, die Eure Sinne verzaubern wird: die ZauberArtistikWunderSchau von & mit Anette Drobniak und ToBi Frauenknecht. Bei jeder Veranstaltung gibt es ein neues Programm. · Eintritt: nach unserem Ticketmodell",
+   "description": "... ein Hauch von Varieté · ENTFÄLLT LEIDER Kommt zu einer immer neuen Show, die Eure Sinne verzaubern wird: die ZauberArtistikWunderSchau von & mit Anette Drobniak und ToBi Frauenknecht. Bei jeder Veranstaltung gibt es ein neues Programm. · Eintritt: nach unserem Ticketmodell",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -148,29 +79,6 @@
    "id": ""
   },
   {
-   "title": "Salon Cubano",
-   "type": "concert",
-   "start": "2026-12-13T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-4-2026-12-13/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Journaling Club",
    "type": "concert",
    "start": "2026-12-13T17:00",
@@ -183,6 +91,29 @@
    "dates": [],
    "tags": [
     "Mitmachen"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Salon Cubano",
+   "type": "concert",
+   "start": "2026-12-13T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-4-2026-12-13/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Tanz"
    ],
    "categories": [],
    "source_id": "",
@@ -1915,6 +1846,29 @@
    "id": ""
   },
   {
+   "title": "Gitarre und Singen",
+   "type": "concert",
+   "start": "2027-01-29T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/gitarre-und-singen/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Gemütlicher Gitarrenabend im Open-Mic-Format · Eintritt: 7 Euro Abendkasse",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Open Mic"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Mafia – Spielgruppe | «Мафия»",
    "type": "concert",
    "start": "2027-01-29T18:00",
@@ -1950,29 +1904,6 @@
    "dates": [],
    "tags": [
     "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Gitarre und Singen",
-   "type": "concert",
-   "start": "2027-01-29T18:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/gitarre-und-singen/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Gemütlicher Gitarrenabend im Open-Mic-Format · Eintritt: 7 Euro Abendkasse",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Open Mic"
    ],
    "categories": [],
    "source_id": "",

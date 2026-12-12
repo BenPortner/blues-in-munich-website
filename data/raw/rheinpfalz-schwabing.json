@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-11T19:54:08+00:00",
+ "scraped_at": "2026-12-12T18:38:21+00:00",
  "status": {
   "id": "rheinpfalz-schwabing",
   "name": "Rheinpfalz Schwabing",
   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
   "kind": "venue",
   "status": "ok",
-  "found": 12
+  "found": 11
  },
  "events": [
-  {
-   "title": "Black Patti",
-   "type": "concert",
-   "start": "2026-12-11T20:00",
-   "end": null,
-   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
-   "venue": "Rheinpfalz Schwabing",
-   "address": "Kurfürstenstraße 35, 80801 München",
-   "description": "Black Patti – das sind Peter Crow C. und Ferdinand „Jelly Roll“ Kraemer. Seit über 10 Jahren sind die zwei Blues & Roots Musiker auf internationalen Bühnen und Festivals gemeinsam unterwegs. Zweistimmig, handgemacht und unzensiert, so erzählt das mehrfach prämierte Duo in seinen Songs Geschichten, die das Leben schreibt. Musikalisch orientiert sich Black Patti an der einzigartigen Mischung, der vor dem zweiten Weltkrieg in den USA entstandenen, ländlichen Stile. Mit ihrem äußerst abwechslungsreichen Repertoire präsentieren die Süddeutschen filigran-kunstvolle und berührende Roots-Musik: zwischen tiefschwarzem Delta Blues, federndem Ragtime und beseelten Spirituals. Ihre Musik bewegte den weltberühmten Illustrator, Gründervater der Underground Comix Szene und Prewar-Blues Spezialisten Robert Crumb. Er gestaltete das Cover Artwork zum aktuellen Album „Satan’s Funeral“ (2021). Peter Crow C. – Gitarre, Gesang, Mundharmonika Ferdinand „Jelly Roll“ Kraemer – Gitarre, Gesang, Mandoline Presse: „Eine Münchner Band mit einem Original-Cover von Robert Crumb ist eine kleine Sensation“ Eintritt: 15,00 – 20,00 Euro, die Band dankt, das sind sie absolutly wert.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Ten Dollar Jazzband",
    "type": "concert",

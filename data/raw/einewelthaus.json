@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-11T19:56:08+00:00",
+ "scraped_at": "2026-12-12T18:40:38+00:00",
  "status": {
   "id": "einewelthaus",
   "name": "EineWeltHaus",
   "url": "https://www.einewelthaus.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 78
+  "found": 76
  },
  "events": [
   {
@@ -22,52 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "IMPROssible to Predict!",
-   "type": "concert",
-   "start": "2026-12-11T21:00",
-   "end": "2026-12-11T22:45",
-   "url": "https://www.einewelthaus.de/events/improssible-to-predict/",
-   "venue": "EineWeltHaus München",
-   "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "No Script. No Plan. No Idea What's Coming Next. What happens when you put a group of improvisers on stage with absolutely no idea what's going to happen? Come and find out! Just before Christmas, Monday Flow Improv is back on stage, ready to turn an ordinary Friday evening into an extraordinary adventure of laughter, creativity, and delightful chaos! Get ready for a night - 1 hour and 45 minutes - of improvised comedy, hilarious games, unexpected characters, and stories created right before your eyes. No scripts. No rehearsed dialogues. No second takes. Just a group of performers, their imagination, and YOU! Whether you're an improv fan or discovering it for the very first time, this is your invitation to experience the magic of creating theatre in the moment.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Comedy"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Geschichten und Erzählungen für portugiesisch sprechende Kinder und Familien",
-   "type": "concert",
-   "start": "2026-12-12T16:00",
-   "end": null,
-   "url": "https://www.einewelthaus.de/events/geschichten-und-erzaehlungen-fuer-portugiesisch-sprechende-kinder-und-familien-9/",
-   "venue": "EineWeltHaus München",
-   "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "\"Era uma vez... contos em português\": Geschichten und Erzählungen für portugiesisch sprechende Kinder und Familien, teilweise unterstützt mit Kamishibai Tischtheater, Büchern und Musik. Für Kinder ab 3 Jahren Dauer ca. 1 Stunde Teilnahme ist kostenlos, Spenden zur Kostendeckung willkommen. Anmeldung: sofia.schelten@gmail.com https://www.instagram.com/era.uma.vez.sofia.ls/ Veranstaltungstermine für 2026: 07.02.26 18.04.26 20.06.26 17.10.26 12.12.26",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Lesung"
    ],
    "categories": [],
    "source_id": "",

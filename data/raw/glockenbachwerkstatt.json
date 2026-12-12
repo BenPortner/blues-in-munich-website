@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-11T19:54:02+00:00",
+ "scraped_at": "2026-12-12T18:38:15+00:00",
  "status": {
   "id": "glockenbachwerkstatt",
   "name": "Glockenbachwerkstatt – Fish'n Blues",
   "url": "https://www.glockenbachwerkstatt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 27
+  "found": 26
  },
  "events": [
   {
@@ -215,30 +215,6 @@
    "tags": [
     "Fish'n Blues",
     "Konzert"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Monkey Pepper Session",
-   "type": "concert",
-   "start": "2026-12-11T21:00",
-   "end": null,
-   "url": "https://www.glockenbachwerkstatt.de/events/monkey-pepper-session-nov-26-2/",
-   "venue": "Glockenbachwerkstatt",
-   "address": "Blumenstraße 7, 80331 München",
-   "description": "Kneipe ab 19 Uhr · kostenlos",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Konzert",
-    "Session"
    ],
    "categories": [],
    "source_id": "",

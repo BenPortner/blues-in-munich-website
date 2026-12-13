@@ -1,60 +1,14 @@
 {
- "scraped_at": "2026-12-12T18:37:50+00:00",
+ "scraped_at": "2026-12-13T18:04:52+00:00",
  "status": {
   "id": "boogie-baeren",
   "name": "Boogie-Bären München",
   "url": "https://www.boogie-baeren.de/",
   "kind": "school",
   "status": "ok",
-  "found": 72
+  "found": 70
  },
  "events": [
-  {
-   "title": "HUI Tag 12.26",
-   "type": "social",
-   "start": "2026-12-12",
-   "end": null,
-   "url": "https://www.boogie-baeren.de/eventleser/hui-tag-dezember-2026",
-   "venue": "Boogie-Bären Vereinsheim",
-   "address": "Gneisenaustraße 16, 80992 München",
-   "description": "Haus- und Inventar Tag",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Vereinsheim"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "BoFox Übungsabend",
-   "type": "social",
-   "start": "2026-12-12",
-   "end": null,
-   "url": "https://www.boogie-baeren.de/eventleser/discofox-boogie-uebungsabend-dezember-2026",
-   "venue": "Boogie-Bären Vereinsheim",
-   "address": "Gneisenaustraße 16, 80992 München",
-   "description": "Übungsabend für Boogie und Discofox",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Übungsabend"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Social Dance Sunday",
    "type": "social",

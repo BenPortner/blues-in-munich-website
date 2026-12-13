@@ -1,61 +1,14 @@
 {
- "scraped_at": "2026-12-12T18:38:30+00:00",
+ "scraped_at": "2026-12-13T18:05:21+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 65
+  "found": 63
  },
  "events": [
-  {
-   "title": "MARIA PASCUAL & HUGO GUEZBAR QUARTET",
-   "type": "concert",
-   "start": "2026-12-12T20:00",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=16660",
-   "venue": "Einstein Kultur",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Sold out. Dieses Konzert findet in der Halle 4 des Einstein statt. Zum glanzvollen Jahresfinale der Reihe Swing Manouche verleiht das Maria Pascual/ Hugo Guezbar Quartet klassischem Pariser Gypsy Swing eine charmante Note katalanischen Flairs. Bei ihnen hört es sich so an, als ob diese funkelnde, elegante Verbindung schon immer eine sanfte Notwendigkeit gewesen sei.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Einstein Kultur"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "SAN2",
-   "type": "concert",
-   "start": "2026-12-12T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11723",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Sold out. Für San2 ist eigentlich jedes Konzert wie ein Heimspiel, doch in der Unterfahrt ganz besonders - und das Publikum liebt es! Wenn der charismatische Sänger mit seiner musikalisch hochkarätig besetzten Soul Patrol die Bühne betritt, springt eines sofort über: Seele. Als langjähriger Hohner Botschafter zählt er nicht nur auf der Bluesharp zur absoluten Oberliga, seine Bühnenshow ist pure Leidenschaft und hat inzwischen Kultstatus - jeder Ton wird hier zelebriert und in Körpersprache übersetzt. Mit seiner nicht weniger strahlenden Soul Patrol ist der smarte Entertainer kaum zu schlagen. Was San2 da treibt, löst in allen Ecken Europas seit Jahren große Begeisterung aus.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Vocal Jazz",
-    "German Jazz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "JAM SESSION",
    "type": "concert",
@@ -179,7 +132,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11728",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Sold out. Wie poetisch. Ein koreanisches Musik-Magazin urteilte so über das Gespann Tania Giannouli und Nils Petter Molvær: Ihre Musik lädt den Zuhörer dazu ein, von der Ewigkeit zu träumen...Eigentlich kommen die Zwei aus verschiedenen Welten. Doch gemeinsam erschließen sie sich ein neues Universum, erschaffen sie faszinierende Klanglandschaften und eine raue, aber auch unwirklich schöne Natur, die das Publikum mit gespitzten Ohren und geschärften Sinnen durchmessen kann.",
+   "description": "Wie poetisch. Ein koreanisches Musik-Magazin urteilte so über das Gespann Tania Giannouli und Nils Petter Molvær: Ihre Musik lädt den Zuhörer dazu ein, von der Ewigkeit zu träumen...Eigentlich kommen die Zwei aus verschiedenen Welten. Doch gemeinsam erschließen sie sich ein neues Universum, erschaffen sie faszinierende Klanglandschaften und eine raue, aber auch unwirklich schöne Natur, die das Publikum mit gespitzten Ohren und geschärften Sinnen durchmessen kann.",
    "recurrence": null,
    "dates": [],
    "tags": [],

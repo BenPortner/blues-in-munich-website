@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-12T18:38:42+00:00",
+ "scraped_at": "2026-12-13T18:05:30+00:00",
  "status": {
   "id": "village-habach",
   "name": "Village Habach",
   "url": "https://www.village-habach.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 38
+  "found": 37
  },
  "events": [
-  {
-   "title": "Starnberg Bluesrock",
-   "type": "concert",
-   "start": "2026-12-12T20:15",
-   "end": null,
-   "url": "https://village-habach.de/programm/?single=4bfafdb01f59d26aeb179d63ee1dc695",
-   "venue": "Village Habach",
-   "address": "Obermühle 1, 82392 Habach",
-   "description": "Klassiker aus Blues, Rock, Reggae und Soul Starnberg Bluesrock steht für mitreißende Bühnenpräsenz und eine abwechslungsreiche Mischung von Klassikern aus Blues, Rock, Reggae und Soul. Hierbei greift die Band auf alte Meister wie Jimi Hendrix, Eric Clapton, Stevie Ray Vaughan, Joe Cocker, Bill...",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Ludwig Seuss Band",
    "type": "concert",

@@ -1,60 +1,14 @@
 {
- "scraped_at": "2026-12-12T18:40:08+00:00",
+ "scraped_at": "2026-12-13T18:06:45+00:00",
  "status": {
   "id": "tollwood",
   "name": "Tollwood",
   "url": "https://www.tollwood.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 57
+  "found": 55
  },
  "events": [
-  {
-   "title": "Boogiemen’s Friends",
-   "type": "concert",
-   "start": "2026-12-12T16:00",
-   "end": "2026-12-12T18:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/boogiemens-friends/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Boogie Woogie & Blues der 20er & 30er Jahre Mit dem dynamischen Quartett rund um Marc Hupfer, Ulrich Zenkel, Florian Rausch und Deirdre Kelly rollt der Boogie-Woogie Express auf Tollwood. 20 flinke Finger, die in 176 Tasten greifen. Berauschende Piano-Klänge und fulminanter Gesang von Deirdre Kelly verkörpern die Essenz von Boogie und Blues. Let’s Boogie!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Boogie Woogie & Blues der 20er & 30er Jahre"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "The Jokers Band",
-   "type": "concert",
-   "start": "2026-12-12T19:30",
-   "end": "2026-12-12T22:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/the-jokers-band-3/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Die größten Hits der Fifties bis heute Seit rund 25 Jahren ist The Jokers Band nicht mehr aus der Münchner Musikszene wegzudenken. Als Aftershowband von Megastars wie Joe Cocker, Toto, Shaggy und John Miles haben sich die Musiker aus Giesing und Schwabing einen Namen gemacht. Die Rock ’n’ Roll-Band versetzt ihr Publikum mit eigenen Arrangements der größten Hits aus den 50ern bis heute in Begeisterung.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Die größten Hits der Fifties bis heute"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "The Veterinary Street Jazz Band",
    "type": "concert",
@@ -332,29 +286,6 @@
    "id": ""
   },
   {
-   "title": "Kunstpfeifer Sirus Madjderey",
-   "type": "concert",
-   "start": "2026-12-18T16:00",
-   "end": "2026-12-18T16:10",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/kunstpfeifer-sirus-madjderey/202612181600/",
-   "venue": "Tollwood – Cube",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Alle Termine Der österreichische Kunstpfeifer Sirus Madjderey hält den Weltrekord für den höchsten je gepfiffenen Ton. Was bei manchen nach einem einfachen Pfiff klingt, wird bei ihm zur Kunst. Mit Lippen, Zunge und Zähnen lässt er komplexe Melodien erklingen und zeigt, wie virtuos und vielseitig Pfeifen sein kann.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Alle Termine"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Ministry of Silly Ska",
    "type": "concert",
    "start": "2026-12-18T16:00",
@@ -367,6 +298,29 @@
    "dates": [],
    "tags": [
     "Ska-Covers aus Pop, Metal, Klassik & Filmmusik"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Kunstpfeifer Sirus Madjderey",
+   "type": "concert",
+   "start": "2026-12-18T16:00",
+   "end": "2026-12-18T16:10",
+   "url": "https://www.tollwood.de/veranstaltungen/2026/kunstpfeifer-sirus-madjderey/202612181600/",
+   "venue": "Tollwood – Cube",
+   "address": "Theresienwiese, 80336 München",
+   "description": "Alle Termine Der österreichische Kunstpfeifer Sirus Madjderey hält den Weltrekord für den höchsten je gepfiffenen Ton. Was bei manchen nach einem einfachen Pfiff klingt, wird bei ihm zur Kunst. Mit Lippen, Zunge und Zähnen lässt er komplexe Melodien erklingen und zeigt, wie virtuos und vielseitig Pfeifen sein kann.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Alle Termine"
    ],
    "categories": [],
    "source_id": "",
@@ -426,9 +380,9 @@
   {
    "title": "Kunstpfeifer Sirus Madjderey",
    "type": "concert",
-   "start": "2026-12-18T19:00",
-   "end": "2026-12-18T19:10",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/kunstpfeifer-sirus-madjderey/202612181900/",
+   "start": "2026-12-18T19:10",
+   "end": "2026-12-18T19:20",
+   "url": "https://www.tollwood.de/veranstaltungen/2026/kunstpfeifer-sirus-madjderey/202612181910/",
    "venue": "Tollwood – Cube",
    "address": "Theresienwiese, 80336 München",
    "description": "Alle Termine Der österreichische Kunstpfeifer Sirus Madjderey hält den Weltrekord für den höchsten je gepfiffenen Ton. Was bei manchen nach einem einfachen Pfiff klingt, wird bei ihm zur Kunst. Mit Lippen, Zunge und Zähnen lässt er komplexe Melodien erklingen und zeigt, wie virtuos und vielseitig Pfeifen sein kann.",
@@ -587,9 +541,9 @@
   {
    "title": "Kunstpfeifer Sirus Madjderey",
    "type": "concert",
-   "start": "2026-12-19T19:00",
-   "end": "2026-12-19T19:10",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/kunstpfeifer-sirus-madjderey/202612191900/",
+   "start": "2026-12-19T19:10",
+   "end": "2026-12-19T19:20",
+   "url": "https://www.tollwood.de/veranstaltungen/2026/kunstpfeifer-sirus-madjderey/202612191910/",
    "venue": "Tollwood – Cube",
    "address": "Theresienwiese, 80336 München",
    "description": "Alle Termine Der österreichische Kunstpfeifer Sirus Madjderey hält den Weltrekord für den höchsten je gepfiffenen Ton. Was bei manchen nach einem einfachen Pfiff klingt, wird bei ihm zur Kunst. Mit Lippen, Zunge und Zähnen lässt er komplexe Melodien erklingen und zeigt, wie virtuos und vielseitig Pfeifen sein kann.",
@@ -1160,29 +1114,6 @@
    "id": ""
   },
   {
-   "title": "Kunstpfeifer Sirus Madjderey",
-   "type": "concert",
-   "start": "2026-12-23T16:00",
-   "end": "2026-12-23T16:10",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/kunstpfeifer-sirus-madjderey/202612231600/",
-   "venue": "Tollwood – Cube",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Alle Termine Der österreichische Kunstpfeifer Sirus Madjderey hält den Weltrekord für den höchsten je gepfiffenen Ton. Was bei manchen nach einem einfachen Pfiff klingt, wird bei ihm zur Kunst. Mit Lippen, Zunge und Zähnen lässt er komplexe Melodien erklingen und zeigt, wie virtuos und vielseitig Pfeifen sein kann.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Alle Termine"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "The Funny Valentines",
    "type": "concert",
    "start": "2026-12-23T16:00",
@@ -1195,6 +1126,29 @@
    "dates": [],
    "tags": [
     "Vokalquartett mit Swing & Jazz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Kunstpfeifer Sirus Madjderey",
+   "type": "concert",
+   "start": "2026-12-23T16:00",
+   "end": "2026-12-23T16:10",
+   "url": "https://www.tollwood.de/veranstaltungen/2026/kunstpfeifer-sirus-madjderey/202612231600/",
+   "venue": "Tollwood – Cube",
+   "address": "Theresienwiese, 80336 München",
+   "description": "Alle Termine Der österreichische Kunstpfeifer Sirus Madjderey hält den Weltrekord für den höchsten je gepfiffenen Ton. Was bei manchen nach einem einfachen Pfiff klingt, wird bei ihm zur Kunst. Mit Lippen, Zunge und Zähnen lässt er komplexe Melodien erklingen und zeigt, wie virtuos und vielseitig Pfeifen sein kann.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Alle Termine"
    ],
    "categories": [],
    "source_id": "",

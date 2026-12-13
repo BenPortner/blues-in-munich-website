@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-12T18:40:38+00:00",
+ "scraped_at": "2026-12-13T18:07:22+00:00",
  "status": {
   "id": "einewelthaus",
   "name": "EineWeltHaus",
   "url": "https://www.einewelthaus.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 76
+  "found": 75
  },
  "events": [
   {
@@ -22,29 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "A night of improv Christmas",
-   "type": "concert",
-   "start": "2026-12-12T21:00",
-   "end": "2026-12-12T23:30",
-   "url": "https://www.einewelthaus.de/events/a-night-of-improv-christmas/",
-   "venue": "EineWeltHaus München",
-   "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Christmas, Comedy &amp; a Little Beautiful Chaos! Forget the Christmas shopping, escape the cold, and treat yourself to an evening of laughter, surprises and festive magic in the heart of Munich. What happens when Christmas meets a group of improvisers with absolutely no script? There's only one way to find out! Join Rice Cookie Improv for a special Christmas edition of our Night of Improv, featuring three festive treats: Christmas Memories – Heartwarming, funny and unexpected holiday stories inspired by the audience. Festive Comedy Games – Fast-paced improvised comedy, ridiculous situations and plenty of laughter. Think Christmas, but wonderfully unpredictable. Christmas Karl! – Our main event: a completely improvised theatrical adventure inspired by Charles Dickens’ timeless classic, A Christmas Carol. Familiar Christmas magic, unexpected characters and a story that not even our actors know yet! Whether you're a Christmas enthusiast, a secret Grinch, or simply looking for something different to do on a Saturday night, this evening is for you. Bring your friends, bring your date, or come alone and share the laughter with a room full of lovely strangers. Tickets (pay what you want): https://www.eventbrite.de/e/night-of-improv-christmas-special-english-comedy-theatre-tickets-2005395558098",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Improtheater"
    ],
    "categories": [],
    "source_id": "",

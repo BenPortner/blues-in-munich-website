@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-12T18:40:19+00:00",
+ "scraped_at": "2026-12-13T18:06:55+00:00",
  "status": {
   "id": "pasinger-fabrik",
   "name": "Pasinger Fabrik",
   "url": "https://www.pasinger-fabrik.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 43
+  "found": 42
  },
  "events": [
-  {
-   "title": "Ein bisschen Weihnachten mit Katharina Gruber & dem Trio Nautico",
-   "type": "concert",
-   "start": "2026-12-12T20:00",
-   "end": "2026-12-12T22:00",
-   "url": "https://pasinger-fabrik.de/veranstaltung/ein-bisschen-weihnachten-mit-katharina-gruber-dem-trio-nautico/",
-   "venue": "Pasinger Fabrik – Kleine Bühne",
-   "address": "August-Exter-Str. 1, 81245 München",
-   "description": "Einerseits will man sich in der dunklen Jahreszeit, wenn es drinnen gemütlicher ist als draussen, ein bißchen auf Weihnachten einstimmen, aber andererseits wird man überall, ob beim Einkaufen oder im Radio, bis zum Abwinken mit den gängigen Weihnachtshits überfrachtet. In dem Fall ist das Konzert von Trio Nautico mit Katharina Gruber genau das richtige Format. Der Griff in die unterschiedlichsten, musikalischen Schubladen, angereichert mit ein paar Weihnachtsliedern (aber nur ein paar wenige und davon die schönsten) garantiert ein unterhaltsames Konzert auf höchstem Niveau. So facettenreich, wie die Weihnachtszeit selbst – launig und leicht, aber auch besinnlich – in jedem Fall aber voller Vorfreude auf das Fest. Ebenso, wie Trio Nautico sich unmittelbar in die Herzen der Menschen spielt, so bezaubert Katharina Gruber das Publikum mit ihrer warmen, wunderbaren Stimme und ihrem natürlichen und unprätentiösen Charme. Katharina Gruber und Trio Nautico ergänzen sich kongenial in ihrer den Menschen zugewandten Art zu musizieren – Glück ist hörbar. · Eintritt: 16€ – 20€",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Seamonster Kollekte – Vorführung Ausstellung „Fake noise – true image“ & Konzert",
    "type": "other",

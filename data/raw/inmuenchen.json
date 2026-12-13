@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-12T18:40:56+00:00",
+ "scraped_at": "2026-12-13T18:07:39+00:00",
  "status": {
   "id": "inmuenchen",
   "name": "IN München",
   "url": "https://www.in-muenchen.de/",
   "kind": "aggregator",
   "status": "ok",
-  "found": 149
+  "found": 148
  },
  "events": [
   {
@@ -648,7 +648,7 @@
    "recurrence": null,
    "dates": [],
    "tags": [
-    "Hiphop"
+    "HipHop"
    ],
    "categories": [
     "Konzerte"
@@ -1629,31 +1629,6 @@
    ],
    "categories": [
     "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Shake Some Action",
-   "type": "concert",
-   "start": "2026-12-12T21:00",
-   "end": null,
-   "url": "https://www.in-muenchen.de/events/shake-some-action-schwarzer-hahn-dezember-2026.html",
-   "venue": "SCHWARZER HAHN",
-   "address": "Ohlmüllerstr. 8, 81541 München",
-   "description": "Zwei DJs legen Vintage-Sounds von Soul über Ska bis Punk Rock’n’Roll auf.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Vintage Dance Party"
-   ],
-   "categories": [
-    "Party"
    ],
    "source_id": "",
    "source_name": "",
@@ -3688,7 +3663,7 @@
   {
    "title": "Weiberwirtschaft",
    "type": "concert",
-   "start": "2026-12-12T14:00",
+   "start": "2026-12-20T14:00",
    "end": null,
    "url": "https://www.in-muenchen.de/events/weiberwirtschaft-iberl-buhne.html",
    "venue": "Iberl Bühne",

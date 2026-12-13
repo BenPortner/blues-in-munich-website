@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-12T18:38:21+00:00",
+ "scraped_at": "2026-12-13T18:05:14+00:00",
  "status": {
   "id": "rheinpfalz-schwabing",
   "name": "Rheinpfalz Schwabing",
   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
   "kind": "venue",
   "status": "ok",
-  "found": 11
+  "found": 10
  },
  "events": [
-  {
-   "title": "Ten Dollar Jazzband",
-   "type": "concert",
-   "start": "2026-12-12T20:00",
-   "end": null,
-   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
-   "venue": "Rheinpfalz Schwabing",
-   "address": "Kurfürstenstraße 35, 80801 München",
-   "description": "H allo liebe Jazzfans, dass wir am 12.12. wieder in der RHEINPFALZ auftreten, wird Euch nicht überraschen. Doch zusätzlich zu unserem musikalischen Präsent erwartet Euch dieses Mal eine ganz besondere Überraschung. Lasst Euch das nicht entgehen! Wir freuen uns drauf, Eure TenDollarJazzBand … Dixieland at its best, einfach unglaublich gut… Es wird immer ein wunderbarer Abend, wenn diese grandiose Dixieland-Band in der Rheinpfalz aufspielt. Gute Stimmung mit viel Humor garantiert. Dauerbrenner wie „All of me“, „Shake that thing“ werden von grandiosen Musikern hervorragend gespielt. Endlich hat das Warten nach einer kleinen Pause ein Ende. Wir freuen uns auf Euch und die Band, der Hut natürlich auch. Die Red. Norbert Möller (tp, voc.) Markus Krämer (tr) Tino Rossmann (p) Torsten Plagenz (cl) Hannes Maxfeldt (sax) Dieter Eckermann (bj) Christoph Möhle (tb) Jochen Mayer (dr) und ganz wichtig: Helmut Hertl (banjo) spezial guest: Hannes Braun (pos) Die Besetzung kann variieren.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Schwabinger Blues-Nacht",
    "type": "concert",

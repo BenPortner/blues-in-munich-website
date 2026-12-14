@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-13T18:05:14+00:00",
+ "scraped_at": "2026-12-14T19:45:21+00:00",
  "status": {
   "id": "rheinpfalz-schwabing",
   "name": "Rheinpfalz Schwabing",
   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
   "kind": "venue",
   "status": "ok",
-  "found": 10
+  "found": 11
  },
  "events": [
   {
@@ -102,6 +102,27 @@
    "venue": "Rheinpfalz Schwabing",
    "address": "Kurfürstenstraße 35, 80801 München",
    "description": "",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Ten Dollar Jazzband",
+   "type": "concert",
+   "start": "2027-01-02T20:00",
+   "end": null,
+   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
+   "venue": "Rheinpfalz Schwabing",
+   "address": "Kurfürstenstraße 35, 80801 München",
+   "description": "Dixieland at its best, einfach unglaublich gut… Es wird immer ein wunderbarer Abend, wenn diese grandiose Dixieland-Band in der Rheinpfalz aufspielt. Gute Stimmung mit viel Humor garantiert. Dauerbrenner wie „All of me“, „Shake that thing“ werden von grandiosen Musikern hervorragend gespielt. Endlich hat das Warten nach einer kleinen Pause ein Ende. Wir freuen uns auf Euch und die Band, der Hut natürlich auch. Die Red. Norbert Möller (tp, voc.) Markus Krämer (tr) Tino Rossmann (p) Torsten Plagenz (cl) Hannes Maxfeldt (sax) Dieter Eckermann (bj) Christoph Möhle (tb) Jochen Mayer (dr) und ganz wichtig: Helmut Hertl (banjo) spezial guest: Hannes Braun (pos) Die Besetzung kann variieren.",
    "recurrence": null,
    "dates": [],
    "tags": [],

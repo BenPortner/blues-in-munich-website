@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-13T18:07:00+00:00",
+ "scraped_at": "2026-12-14T19:47:01+00:00",
  "status": {
   "id": "kunst-in-sendling",
   "name": "Kunst in Sendling e.V.",
   "url": "https://www.kunst-in-sendling.com/",
   "kind": "venue",
   "status": "ok",
-  "found": 5
+  "found": 4
  },
  "events": [
-  {
-   "title": "Finissage – EVA RAISER-JOHANSON IM DIALOG MIT STEFAN HUNDBISS UND CHRISTINE ZELLNER – IM FLEZ",
-   "type": "other",
-   "start": "2026-12-13T14:00",
-   "end": "2026-12-13T17:00",
-   "url": "https://www.kunst-in-sendling.com/event/finissage-eva-raiser-johanson-im-dialog-mit-stefan-hundbiss-und-christine-zellner-im-flez/",
-   "venue": "Werkstätten Wiegerling",
-   "address": "Erlenstraße 12, 83674 Gaißach",
-   "description": "Finissage der Ausstellung „Eva Raiser-Johanson im Dialog mit Stefan Hundbiß und Christine Zellner – Im Flez“. Eva Raiser-Johanson stellt das textile Medium in den Fokus und arbeitet mit gebrauchten Stoffen als Träger von Geschichten und Erinnerungen. Stefan Hundbiß reagiert darauf mit Flechtarbeiten aus verschiedenen Materialien, Christine Zellner webt Radierungen ein. Die Künstler und Künstlerinnen sind anwesend.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Entdecke deine innere Kraft! – Kreativer Workshop für Kinder",
    "type": "workshop",

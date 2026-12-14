@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-13T18:06:46+00:00",
+ "scraped_at": "2026-12-14T19:46:50+00:00",
  "status": {
   "id": "stragula",
   "name": "Stragula",
   "url": "https://stragula.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 33
+  "found": 32
  },
  "events": [
-  {
-   "title": "Second Unit",
-   "type": "concert",
-   "start": "2026-12-12T20:00",
-   "end": null,
-   "url": "https://stragula.de/events.html#:~:text=Second%20Unit",
-   "venue": "Stragula",
-   "address": "Bergmannstr. 66, 80339 München",
-   "description": "Second Unit - First Class Sound! Second Unit – die Band, die live begeistert und ihr Publikum fesselt. Im Laufe der Jahre hat sich die Band um den Gitarristen Martin Patzek und Bandurgestein Volker Sprengel am Schlagzeug kontinuierlich weiterentwickelt. Alex Pittwohn, der frühere SAHARA Sänger, kam hinzu und brachte Christoph Nemmaier an den Keyboards, Gitarre und Vocals in die Band. Nach dem schmerzlichen Weggang von Sängerin Sabine Brandhofer kam Stefan Pfaffinger von den Born Again Rockers am Bass und Vocals in die Band, so dass nun wieder drei Top Vocalisten die vertrauten Klassiker und all die fast vergessenen Perlen der Rockmusik mit perfekt mehrstimmigem Gesang auf die Bühne bringen. Freut Euch auf einen tollen Abend mit unvergesslichen Songs im Vintage Sound! · Eintritt: Frei (Hutspende)",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Anton and the Antibodys",
    "type": "concert",

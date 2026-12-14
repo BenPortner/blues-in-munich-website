@@ -1,83 +1,14 @@
 {
- "scraped_at": "2026-12-13T18:06:45+00:00",
+ "scraped_at": "2026-12-14T19:46:49+00:00",
  "status": {
   "id": "tollwood",
   "name": "Tollwood",
   "url": "https://www.tollwood.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 55
+  "found": 52
  },
  "events": [
-  {
-   "title": "The Veterinary Street Jazz Band",
-   "type": "concert",
-   "start": "2026-12-13T12:00",
-   "end": "2026-12-13T14:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/the-veterinary-street-jazz-band-2/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "New Orleans & Chicago Jazz Authentischer Jazz, spielerischer Einfallsreichtum im Geiste der Musik aus New Orleans der 1920er und 30er Jahre sind die Markenzeichen der Veterinary Street Jazz Band. Gegründet im Jahre 1978 in Schwabing als scheinbar harmlose Studierendenband, feiern die mittlerweile erfahrenen Musiker über 40 Jahre Bühnenerfahrung.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "New Orleans & Chicago Jazz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Hexagon Percussion",
-   "type": "concert",
-   "start": "2026-12-13T15:30",
-   "end": "2026-12-13T17:30",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/hexagon-percussion-3/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Einzigartige Arrangements mit außergewöhnlichen Schlaginstrumenten Bei Hexagon Percussion werden Alltagsgegenstände schnell zu Musikkörpern: Neben konventionellen Instrumenten kommen hier auch Popcornbecher, Mülltonnen oder Kanalrohre zum Einsatz. Die Arrangements zeichnen sich durch ungewohnte Klänge und mitreißende Energie aus.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Einzigartige Arrangements mit außergewöhnlichen Schlaginstrumenten"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Teddy und die Lollipops",
-   "type": "concert",
-   "start": "2026-12-13T19:00",
-   "end": "2026-12-13T21:30",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/teddy-und-die-lollipops/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Deutscher Rock ’n‘ Roll der 50er Jahre Die Münchener Kapelle nimmt Sie mit auf eine Zeitreise in die deutsche Ära der 50er Jahre – in die Zeit, in der sogar mit Genehmigung der katholischen Kirche das Wirtschaftswunder im Begriff ist für Furore zu sorgen. Und für Furore sorgt auch der aus Amerika über den großen Teich herüberschwappende Rhythmus. Rock ‘n’ Roll und emotional-schmusig-Schmalziges ist das Spiegelbild einer Jugend, die damit einer eigenen, so noch nie dagewesenen Musik fröhnt.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Deutscher Rock ’n‘ Roll der 50er Jahre"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "French Kiss",
    "type": "concert",

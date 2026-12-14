@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:07:59+00:00",
+  "generated_at": "2026-12-14T19:47:45+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -5918,35 +5918,6 @@
       "id": "74c4c9a55ef1"
     },
     {
-      "title": "Les Millionnaires",
-      "type": "concert",
-      "start": "2027-02-17T20:30",
-      "end": null,
-      "url": "https://www.glockenbachwerkstatt.de/events/les-millionnaires/",
-      "venue": "Glockenbachwerkstatt",
-      "address": "Blumenstraße 7, 80331 München",
-      "description": "Fisch: 19:00 Uhr · kostenfrei",
-      "recurrence": null,
-      "dates": [],
-      "tags": [
-        "Fish'n Blues",
-        "Konzert"
-      ],
-      "categories": [],
-      "source_id": "glockenbachwerkstatt",
-      "source_name": "Glockenbachwerkstatt – Fish'n Blues",
-      "school_name": null,
-      "school_url": null,
-      "artists": [
-        {
-          "name": "Les Millionnaires",
-          "url": "https://www.last.fm/music/Les+Millionnaires"
-        }
-      ],
-      "known_artists": [],
-      "id": "f43cb8297d55"
-    },
-    {
       "title": "Hank Davidson & Friends",
       "type": "concert",
       "start": "2027-02-19T20:00",
@@ -6913,6 +6884,29 @@
       "id": "106cff2017c0"
     },
     {
+      "title": "Liam St. John - Unearth Tour: Abroad",
+      "type": "concert",
+      "start": "2027-05-04T19:00",
+      "end": null,
+      "url": "https://www.ticketmaster.de/event/liam-st-john-unearth-tour-abroad-tickets/1193088052",
+      "venue": "Feierwerk (Kranhalle)",
+      "address": "Hansastraße 39-41, 81373 Munich",
+      "description": "AEG Presents",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Folk"
+      ],
+      "categories": [],
+      "source_id": "ticketmaster",
+      "source_name": "Ticketmaster (genre Blues)",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "7672e121c019"
+    },
+    {
       "title": "Krissy Matthews",
       "type": "concert",
       "start": "2027-05-04T20:00",
@@ -7365,8 +7359,8 @@
       "url": "https://www.vintage-club.de/",
       "kind": "school",
       "status": "ok",
-      "found": 8,
-      "updated_at": "2026-12-13T18:04:48+00:00",
+      "found": 6,
+      "updated_at": "2026-12-14T19:44:48+00:00",
       "kept": 14
     },
     {
@@ -7375,8 +7369,8 @@
       "url": "https://www.boogie-baeren.de/",
       "kind": "school",
       "status": "ok",
-      "found": 70,
-      "updated_at": "2026-12-13T18:04:52+00:00",
+      "found": 69,
+      "updated_at": "2026-12-14T19:44:52+00:00",
       "kept": 15
     },
     {
@@ -7386,7 +7380,7 @@
       "kind": "school",
       "status": "ok",
       "found": 5,
-      "updated_at": "2026-12-13T18:04:57+00:00",
+      "updated_at": "2026-12-14T19:44:57+00:00",
       "kept": 4
     },
     {
@@ -7396,7 +7390,7 @@
       "kind": "school",
       "status": "ok",
       "found": 234,
-      "updated_at": "2026-12-13T18:05:01+00:00",
+      "updated_at": "2026-12-14T19:45:10+00:00",
       "kept": 4
     },
     {
@@ -7406,7 +7400,7 @@
       "kind": "school",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-13T18:05:03+00:00",
+      "updated_at": "2026-12-14T19:45:12+00:00",
       "kept": 4
     },
     {
@@ -7415,9 +7409,9 @@
       "url": "https://www.glockenbachwerkstatt.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 26,
-      "updated_at": "2026-12-13T18:05:09+00:00",
-      "kept": 54
+      "found": 25,
+      "updated_at": "2026-12-14T19:45:17+00:00",
+      "kept": 53
     },
     {
       "id": "rheinpfalz-schwabing",
@@ -7425,8 +7419,8 @@
       "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
       "kind": "venue",
       "status": "ok",
-      "found": 10,
-      "updated_at": "2026-12-13T18:05:14+00:00",
+      "found": 11,
+      "updated_at": "2026-12-14T19:45:21+00:00",
       "kept": 8
     },
     {
@@ -7436,7 +7430,7 @@
       "kind": "band",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-13T18:05:17+00:00",
+      "updated_at": "2026-12-14T19:45:23+00:00",
       "kept": 16
     },
     {
@@ -7446,7 +7440,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 63,
-      "updated_at": "2026-12-13T18:05:21+00:00",
+      "updated_at": "2026-12-14T19:45:27+00:00",
       "kept": 2
     },
     {
@@ -7456,7 +7450,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-12-13T18:05:22+00:00",
+      "updated_at": "2026-12-14T19:45:28+00:00",
       "kept": 0
     },
     {
@@ -7466,7 +7460,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 7,
-      "updated_at": "2026-12-13T18:05:23+00:00",
+      "updated_at": "2026-12-14T19:45:30+00:00",
       "kept": 1
     },
     {
@@ -7476,7 +7470,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 8,
-      "updated_at": "2026-12-13T18:05:24+00:00",
+      "updated_at": "2026-12-14T19:45:30+00:00",
       "kept": 0
     },
     {
@@ -7486,7 +7480,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 25,
-      "updated_at": "2026-12-13T18:05:27+00:00",
+      "updated_at": "2026-12-14T19:45:33+00:00",
       "kept": 7
     },
     {
@@ -7496,7 +7490,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 37,
-      "updated_at": "2026-12-13T18:05:30+00:00",
+      "updated_at": "2026-12-14T19:45:36+00:00",
       "kept": 26
     },
     {
@@ -7505,8 +7499,8 @@
       "url": "https://www.tollwood.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 55,
-      "updated_at": "2026-12-13T18:06:45+00:00",
+      "found": 52,
+      "updated_at": "2026-12-14T19:46:49+00:00",
       "kept": 9
     },
     {
@@ -7515,8 +7509,8 @@
       "url": "https://stragula.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 33,
-      "updated_at": "2026-12-13T18:06:46+00:00",
+      "found": 32,
+      "updated_at": "2026-12-14T19:46:50+00:00",
       "kept": 5
     },
     {
@@ -7526,7 +7520,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 26,
-      "updated_at": "2026-12-13T18:06:53+00:00",
+      "updated_at": "2026-12-14T19:46:55+00:00",
       "kept": 0
     },
     {
@@ -7535,8 +7529,8 @@
       "url": "https://www.pasinger-fabrik.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 42,
-      "updated_at": "2026-12-13T18:06:55+00:00",
+      "found": 41,
+      "updated_at": "2026-12-14T19:46:56+00:00",
       "kept": 7
     },
     {
@@ -7546,7 +7540,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 13,
-      "updated_at": "2026-12-13T18:06:56+00:00",
+      "updated_at": "2026-12-14T19:46:57+00:00",
       "kept": 2
     },
     {
@@ -7556,7 +7550,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 15,
-      "updated_at": "2026-12-13T18:06:58+00:00",
+      "updated_at": "2026-12-14T19:46:59+00:00",
       "kept": 0
     },
     {
@@ -7565,8 +7559,8 @@
       "url": "https://www.kunst-in-sendling.com/",
       "kind": "venue",
       "status": "ok",
-      "found": 5,
-      "updated_at": "2026-12-13T18:07:00+00:00",
+      "found": 4,
+      "updated_at": "2026-12-14T19:47:01+00:00",
       "kept": 0
     },
     {
@@ -7575,8 +7569,8 @@
       "url": "https://www.buergersaal-fuerstenried.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 3,
-      "updated_at": "2026-12-13T18:07:01+00:00",
+      "found": 2,
+      "updated_at": "2026-12-14T19:47:02+00:00",
       "kept": 0
     },
     {
@@ -7586,7 +7580,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 75,
-      "updated_at": "2026-12-13T18:07:22+00:00",
+      "updated_at": "2026-12-14T19:47:08+00:00",
       "kept": 1
     },
     {
@@ -7596,7 +7590,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-13T18:07:23+00:00",
+      "updated_at": "2026-12-14T19:47:08+00:00",
       "kept": 1
     },
     {
@@ -7605,8 +7599,8 @@
       "url": "https://giesinger-bahnhof.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 190,
-      "updated_at": "2026-12-13T18:07:24+00:00",
+      "found": 193,
+      "updated_at": "2026-12-14T19:47:10+00:00",
       "kept": 3
     },
     {
@@ -7616,7 +7610,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-13T18:07:26+00:00",
+      "updated_at": "2026-12-14T19:47:11+00:00",
       "kept": 0
     },
     {
@@ -7635,8 +7629,8 @@
       "url": "https://www.in-muenchen.de/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 148,
-      "updated_at": "2026-12-13T18:07:39+00:00",
+      "found": 147,
+      "updated_at": "2026-12-14T19:47:24+00:00",
       "kept": 79
     },
     {
@@ -7646,7 +7640,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-12-13T18:07:44+00:00",
+      "updated_at": "2026-12-14T19:47:30+00:00",
       "kept": 6
     },
     {
@@ -7655,8 +7649,8 @@
       "url": "https://www.muenchen-online.de/jazz/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 164,
-      "updated_at": "2026-12-13T18:07:58+00:00",
+      "found": 171,
+      "updated_at": "2026-12-14T19:47:45+00:00",
       "kept": 7
     },
     {
@@ -7665,9 +7659,9 @@
       "url": "https://www.ticketmaster.de/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 0,
-      "updated_at": "2026-12-13T18:07:59+00:00",
-      "kept": 0
+      "found": 1,
+      "updated_at": "2026-12-14T19:47:45+00:00",
+      "kept": 1
     },
     {
       "id": "manual",
@@ -7676,7 +7670,7 @@
       "kind": "manual",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-13T18:07:59+00:00",
+      "updated_at": "2026-12-14T19:47:45+00:00",
       "kept": 0
     }
   ]

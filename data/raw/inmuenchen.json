@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-13T18:07:39+00:00",
+ "scraped_at": "2026-12-14T19:47:24+00:00",
  "status": {
   "id": "inmuenchen",
   "name": "IN München",
   "url": "https://www.in-muenchen.de/",
   "kind": "aggregator",
   "status": "ok",
-  "found": 148
+  "found": 147
  },
  "events": [
   {
@@ -2813,31 +2813,6 @@
    "id": ""
   },
   {
-   "title": "Wine & Roses Jazzsociety und Titilayo Adedokun",
-   "type": "concert",
-   "start": "2026-12-13T19:00",
-   "end": "2026-12-13T21:00",
-   "url": "https://www.in-muenchen.de/events/wine-roses-jazzsociety-und-titilayo-adedokun.html",
-   "venue": "Bürgerhaus Unterföhring",
-   "address": "Münchner Straße 65, 85774 Unterföhring",
-   "description": "Ein weihnachtlich beschwingter Abend mit deutschen, österreichischen und angelsächsischen Christmas-Songs. Blues, Spirituals und Swing verbinden sich mit alpenländischer Folklore und einer Prise Funk & Soul. Sängerin Titilayo Adedokun interpretiert die Songs mal samtig weich, mal kraftvoll, mal berührend.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Weihnachtsjazz"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Heiner Lauterbach – Like a Hobo",
    "type": "concert",
    "start": "2027-02-05T20:00",
@@ -2845,7 +2820,7 @@
    "url": "https://www.in-muenchen.de/events/heiner-lauterbach-like-a-hobo.html",
    "venue": "Showpalast München",
    "address": "Hans-Jensen-Weg 3, 80939 München",
-   "description": "Heiner Lauterbach präsentiert eine Show, die die Großen der US-Literatur mit den großen Musikern des Landes zusammenbringt. Eine faszinierende Mischung aus Spoken Word und Musik entsteht, die die literarischen und musikalischen Wurzeln Amerikas beleuchtet.",
+   "description": "Kein gewöhnlicher Leseabend: Der Schauspieler präsentiert eine Mischung aus „Spoken Word“ und Konzert, die die großen Erzähler der US-Literatur mit den großen Musikern des Landes zusammenbringt. Der Cologne Blues Club feat. Timo Gross liefert den Soundtrack.",
    "recurrence": null,
    "dates": [],
    "tags": [

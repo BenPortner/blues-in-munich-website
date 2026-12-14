@@ -1,12 +1,36 @@
 {
- "scraped_at": "2026-12-13T18:07:59+00:00",
+ "scraped_at": "2026-12-14T19:47:45+00:00",
  "status": {
   "id": "ticketmaster",
   "name": "Ticketmaster (genre Blues)",
   "url": "https://www.ticketmaster.de/",
   "kind": "aggregator",
   "status": "ok",
-  "found": 0
+  "found": 1
  },
- "events": []
+ "events": [
+  {
+   "title": "Liam St. John - Unearth Tour: Abroad",
+   "type": "concert",
+   "start": "2027-05-04T19:00",
+   "end": null,
+   "url": "https://www.ticketmaster.de/event/liam-st-john-unearth-tour-abroad-tickets/1193088052",
+   "venue": "Feierwerk (Kranhalle)",
+   "address": "Hansastraße 39-41, 81373 Munich",
+   "description": "AEG Presents",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Folk"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  }
+ ]
 }

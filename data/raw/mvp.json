@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-13T18:07:44+00:00",
+ "scraped_at": "2026-12-14T19:47:30+00:00",
  "status": {
   "id": "mvp",
   "name": "mvp.de (Jazz & Blues)",
@@ -9,27 +9,6 @@
   "found": 40
  },
  "events": [
-  {
-   "title": "Maria Pascual & Hugo Guezbar",
-   "type": "concert",
-   "start": "2026-12-13",
-   "end": null,
-   "url": "https://www.mvp.de/bayern/veranstaltungen/maria-pascual-hugo-guezbar-schlossberghalle-grosser-saal-starnberg/",
-   "venue": "Schlossberghalle, Großer Saal, Starnberg",
-   "address": null,
-   "description": "",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Gregory Porter & Orchestra - The Spirit Of Christmas Tour 2026",
    "type": "concert",
@@ -835,6 +814,27 @@
    "end": null,
    "url": "https://www.mvp.de/muenchen/veranstaltungen/till-broenner-swr-big-band-amore-muenchen/",
    "venue": "Circus Krone",
+   "address": null,
+   "description": "",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Los Angeles Guitar Quartet",
+   "type": "concert",
+   "start": "2027-06-05",
+   "end": null,
+   "url": "https://www.mvp.de/muenchen/veranstaltungen/los-angeles-guitar-quartet-ottobrunn/",
+   "venue": "Wolf-Ferrari-Haus, Ottobrunn",
    "address": null,
    "description": "",
    "recurrence": null,

@@ -1,56 +1,14 @@
 {
- "scraped_at": "2026-12-13T18:04:48+00:00",
+ "scraped_at": "2026-12-14T19:44:48+00:00",
  "status": {
   "id": "vintage-club",
   "name": "Vintage Club",
   "url": "https://www.vintage-club.de/",
   "kind": "school",
   "status": "ok",
-  "found": 8
+  "found": 6
  },
  "events": [
-  {
-   "title": "Balboa & Shag Matinee",
-   "type": "social",
-   "start": "2026-12-13T11:00",
-   "end": "2026-12-13T14:00",
-   "url": "https://www.vintage-club.de/parties.aspx",
-   "venue": "Vintage Club",
-   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
-   "description": "mit flotter Swingmusik für Balboa und Shag 🕗 11:00 – 14:00 Uhr 🎵 DJ Erich 🎟 Eintritt: 8 Euro --------------------",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "🎉 Jubiläumsparty – 54 Jahre Fifties Record Hop! 🎉",
-   "type": "social",
-   "start": "2026-12-13",
-   "end": null,
-   "url": "https://www.vintage-club.de/parties.aspx",
-   "venue": "Vintage Club",
-   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
-   "description": "Unsere legendäre 50er-Jahre-Traditionsveranstaltung feiert am 13. Dezember 2026 ihren 54. Geburtstag – und das ist definitiv ein Grund zum Feiern! Kommt alle vorbei und stoßt mit uns auf über fünf Jahrzehnte Musik, Tanz und Gemeinschaft an! Seit 1972 findet der Fifties Record Hop jeden Sonntag mit wechselnden DJs statt – eine echte Institution! Freut euch auf eine bunte Mischung aus: Rock'n'Roll, Boogie Woogie, Rockabilly, Jive, Bop, Rhythm'n'Blues, Western Swing, Neoswing, Soul-Cha-Cha etc. – alles ist dabei! 🕗 19:15 – 24:00 Uhr 🎵 DJs aus 54 Jahren Fifties Record Hop 🎟 Eintritt: 10 Euro Bis zum Sonntag! Wir freuen uns auf euch! --------------------",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Sweety Swing Night",
    "type": "social",

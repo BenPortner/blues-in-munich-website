@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-13T18:05:21+00:00",
+ "scraped_at": "2026-12-14T19:45:27+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
@@ -10,28 +10,7 @@
  },
  "events": [
   {
-   "title": "JAM SESSION",
-   "type": "concert",
-   "start": "2026-12-13T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11724",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Im Dezember übernimmt die Posaunistin Marie Kuhar die musikalische Verantwortung für unsere beliebten Jam Sessions. Inspirierte Einsteiger:innen sind wie immer herzlichst willkommen. Unwirkliche Bilder, die im Kopf der gebürtigen Weilheimerin entstehen, aber auch selbst geschriebene Poeme dienen Marie Kuhar als Inspiration für Kompositionen, die sich stets über stilistische Grenzen hinwegsetzen und die Balance zwischen Notiertem und Improvisiertem wahren. Im letzten Jahr wurde sie mit dem BMW Young Artist Jazz Award ausgezeichnet.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "CLARA HABERKAMP",
+   "title": "ABGESAGT! CLARA HABERKAMP",
    "type": "concert",
    "start": "2026-12-14T19:30",
    "end": null,
@@ -61,7 +40,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11725",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Sold out. Wenn kraftvolle Bigband-Sounds auf filigrane Klangwelten treffen, entsteht der unverwechselbare Sound der Munich Lab Band. Unter der Leitung der Komponisten und Bandleader Felix Ecke und Vincent Eberle verbindet das Ensemble modernen Jazz mit Einflüssen aus der klassischen Musik und erschafft einen spannenden Klangkosmos voller Energie und musikalischer Freiheit.",
+   "description": "Wenn kraftvolle Bigband-Sounds auf filigrane Klangwelten treffen, entsteht der unverwechselbare Sound der Munich Lab Band. Unter der Leitung der Komponisten und Bandleader Felix Ecke und Vincent Eberle verbindet das Ensemble modernen Jazz mit Einflüssen aus der klassischen Musik und erschafft einen spannenden Klangkosmos voller Energie und musikalischer Freiheit.",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -132,7 +111,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11728",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Wie poetisch. Ein koreanisches Musik-Magazin urteilte so über das Gespann Tania Giannouli und Nils Petter Molvær: Ihre Musik lädt den Zuhörer dazu ein, von der Ewigkeit zu träumen...Eigentlich kommen die Zwei aus verschiedenen Welten. Doch gemeinsam erschließen sie sich ein neues Universum, erschaffen sie faszinierende Klanglandschaften und eine raue, aber auch unwirklich schöne Natur, die das Publikum mit gespitzten Ohren und geschärften Sinnen durchmessen kann.",
+   "description": "Sold out. Wie poetisch. Ein koreanisches Musik-Magazin urteilte so über das Gespann Tania Giannouli und Nils Petter Molvær: Ihre Musik lädt den Zuhörer dazu ein, von der Ewigkeit zu träumen...Eigentlich kommen die Zwei aus verschiedenen Welten. Doch gemeinsam erschließen sie sich ein neues Universum, erschaffen sie faszinierende Klanglandschaften und eine raue, aber auch unwirklich schöne Natur, die das Publikum mit gespitzten Ohren und geschärften Sinnen durchmessen kann.",
    "recurrence": null,
    "dates": [],
    "tags": [],
@@ -461,7 +440,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11017",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Seit zehn Jahren stehen die drei Musiker Paul Brändle, André Schwager und Guido May gemeinsam auf der Bühne. Im Januar 2027 feiert das Trio sein Bandjubiläum im Jazzclub Unterfahrt. Ihre Musik bewegt sich jenseits stilistischer Grenzen und schöpft aus der Tradition klassischer Hammondtrios. Dabei verbinden die drei Musiker individuelle Handschriften, virtuoses Zusammenspiel und die Freiheit des Augenblicks zu einem unverwechselbaren Sound.",
+   "description": "Klassisch, groovig, heiß. Seit zehn Jahren schöpfen Gitarrist Paul Brändle, Tastenmann André Schwager und Schlagzeuger Guido May aus dem Fundus, den die berühmten Hammond B3-Trios der 60er und 70er angelegt haben. Aber sie stehen nicht nur für den typischen Sound von damals. Dafür sind die drei Virtuosen musikalisch auch viel zu breit aufgestellt. Ihre Musik überwindet Genre-Grenzen und vermittelt wirkungsvoll zwischen Tradition und Moderne.",
    "recurrence": null,
    "dates": [],
    "tags": [],
@@ -895,7 +874,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11041",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Klagenfurt – New York – Moskau: Die Geburtsorte von Wolfgang Puschnig, Jon Sass und Arkady Shilkloper stehen für ihre internationale Prägung. Alle drei waren Mitglieder des Vienna Art Orchestra. Shilkloper gilt als Pionier moderner Horntechniken und beherrscht eine Vielzahl von Blasinstrumenten. Sass ist ein weltweit gefragter Tubist mit genreübergreifendem Sound. Puschnig zählt zu Europas profiliertesten Saxophonisten und ist bekannt für seine stilistische Offenheit. Mit 3 HORNS starten sie ein neues Trio – virtuos, experimentierfreudig und grenzüberschreitend.",
+   "description": "3 Horns – ein ziemlich nüchterner Name steht da über dem Projekt eines international besetzten Trios. Doch die Musik des österreichischen Saxofonisten Wolfgang Puschnig, des russischen French- und Alphornspezialisten Arkady Shilkloper und des amerikanischen Tubisten Jon Sass ist alles andere als sachlich. Der Dreier lässt seiner Fantasie freien Lauf und nutzt die Räume, die sich auftun, weil kein Schlagzeug ihn rhythmisch im Zaum hält. Mühelos setzen sich Holz und Blech über Genregrenzen hinweg und entspinnen dabei ein dichtes Bläserstimmen-Netz.",
    "recurrence": null,
    "dates": [],
    "tags": [],
@@ -965,6 +944,29 @@
    "dates": [],
    "tags": [
     "Bigband Night"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "KATRIN AVISON & TIZIAN JOST DUO",
+   "type": "concert",
+   "start": "2027-02-06T20:30",
+   "end": null,
+   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11049",
+   "venue": "Jazzclub Unterfahrt",
+   "address": "Einsteinstraße 42, 81675 München",
+   "description": "Wo wären wir in diesen Zeiten ohne weibliches Gespür, ohne die Sensibilität, die Weisheit und die Empathie der Frauen? Auf ihrem Debüt feiert die Sängerin Katrin Avison die Female Instincts – mit eigenen Texten und Vertonungen von Gedichten, die aus der Feder von Emily Dickinson, Hannah Arendt, Rose Ausländer oder Elke Lasker-Schüler stammen – mit Zeilen voller Sinnlichkeit, die direkt aufs Herz und die Seele zielen und Geschlechterklischees links liegen lassen. Musikalisch setzten sich die Strophen über Genregrenzen hinweg.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Vocal Jazz"
    ],
    "categories": [],
    "source_id": "",
@@ -1139,7 +1141,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11065",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Auf das Konzert mit dem Trompeter Adam Rapa im Oktober folgt ein Abend, an dem die AGV Bigband selbst im Mittelpunkt steht – mit satten Bläsersätzen, treibendem Groove und jeder Menge Spielfreude. Seit 2010 spielt sich die AGV Bigband unter der Leitung des Jazzposaunisten Franz Schledorn mit Lust und Eloquenz durch die gesamte Bigband-Literatur. Die rund 20 jungen Musiker:innen in klassischer Bigband-Besetzung haben sich in der lokalen Jazzszene einen festen Platz erobert, und 2024 belegte die Band beim Bayerischen Orchesterwettbewerb den 1. Platz. In der Vergangenheit hat die Band bereits erfolgreich mit renommierten internationalen Jazz-Größen zusammengearbeitet, darunter John Mosca, Jiggs Whigham, Marshall Gilkes und zuletzt Adam Rapa. Freuen Sie sich auf einen bes(ch)wingten Abend!",
+   "description": "2024 setzte sich die AGV Bigband beim Bayerischen Orchesterwettbewerb gegen die Konkurrenz durch und nahm den 1. Platz ein. Dabei wurde mit der 20köpfigen Truppe eine Formation ausgezeichnet, die aus der hiesigen Szene nicht wegzudenken ist und sich unter der Leitung des Posaunisten Franz Schledorn mit Lust, Laune und satten Bläsersätzen querfeldein durch die Bigband-Literatur spielt. Stilistisch halten sich die Musikerinnen und Musiker offen – sie grooven und swingen sich beherzt durch verschiedene Epochen der Jazzorchestermusik.",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -1204,7 +1206,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11072",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Im Mai 2006 stellt sich der Münchner Komponist, Arrangeur und Saxophonist Wolfgang Roth eine Hausaufgabe: jeden Monat ein neues Bigband-Stück schreiben. Montagnachmittag wird geprobt, am Abend spielt das Harald-Rüschenbaum-Jazz-Orchestra das Stück in der Unterfahrt zum ersten Mal. Die Noten sind dann kaum trocken. Anfangs heißen die Stücke einfach nach ihrem Entstehungsmonat. Mit der Zeit entsteht aber fast von selbst ein programmatischer Faden: der Blues im weitesten Sinne. Am Ende stehen zwölf Stücke in zwölf Tonarten, die stilistisch so weit auseinanderliegen wie möglich. Im Januar 2008 nimmt der BR den kompletten Zyklus im Studio 1 auf. Im Juni 2008 wird er zum ersten Mal als Ganzes aufgeführt, ebenfalls in der Unterfahrt. Nun bringt die HARD DAYS NIGHT BIGBAND unter der Leitung des Komponisten höchstselbst diesen maximal abwechslungsreichen Zyklus wieder auf die Bühne der Unterfahrt. Ein ganz besonderes Bigband-Fest!",
+   "description": "Es ist etwas mehr als zwanzig Jahre her: da stellte sich der Münchner Komponist, Arrangeur und Saxofonist Wolfgang Roth der Herausforderung, jeden Monat ein neues Bigband-Stück zu schreiben – mit Anspruch und jeweils in einer anderen Tonart. Anfangs benannte er seine Kompositionen, die er nach nur einer nachmittäglichen Probe abends schon mit dem Harald Rüschenbaum Jazz Orchestra auf der Bühne spielte, nach ihren Entstehungsmonaten. Jetzt wird der ab Mai 2006 entstandene Zyklus unter Roths Leitung von der Hard Days Night Bigband aus heutiger Perspektive neu aufgeführt.",
    "recurrence": null,
    "dates": [],
    "tags": [

@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-13T18:05:22+00:00",
+ "scraped_at": "2026-12-14T19:45:28+00:00",
  "status": {
   "id": "jazzbar-vogler",
   "name": "Jazzbar Vogler",
@@ -94,11 +94,11 @@
    "id": ""
   },
   {
-   "title": "Innersoul 6",
+   "title": "Ecco DiLorenzo and the Innersoul Five",
    "type": "concert",
    "start": "2026-12-28T19:30",
    "end": null,
-   "url": "https://www.muenchen-online.de/veranstaltung/innersoul-6-483719",
+   "url": "https://www.muenchen-online.de/veranstaltung/ecco-dilorenzo-and-the-innersoul-five-483719",
    "venue": "Jazzbar Vogler",
    "address": "Rumfordstr. 17, 80469 München",
    "description": "",
@@ -157,11 +157,11 @@
    "id": ""
   },
   {
-   "title": "Sinomtha Zake Collective",
+   "title": "Tom Reinbrecht & Paulo Alves",
    "type": "concert",
-   "start": "2027-01-09T19:30",
+   "start": "2027-01-05T19:30",
    "end": null,
-   "url": "https://www.muenchen-online.de/veranstaltung/sinomtha-zake-collective-484260",
+   "url": "https://www.muenchen-online.de/veranstaltung/tom-reinbrecht-paulo-alves-488622",
    "venue": "Jazzbar Vogler",
    "address": "Rumfordstr. 17, 80469 München",
    "description": "",
@@ -178,11 +178,11 @@
    "id": ""
   },
   {
-   "title": "Joan Fort Quartet",
+   "title": "André Weiß Trio",
    "type": "concert",
-   "start": "2027-01-21T19:30",
+   "start": "2027-01-06T19:30",
    "end": null,
-   "url": "https://www.muenchen-online.de/veranstaltung/joan-fort-quartet-484261",
+   "url": "https://www.muenchen-online.de/veranstaltung/andre-weiss-trio-488623",
    "venue": "Jazzbar Vogler",
    "address": "Rumfordstr. 17, 80469 München",
    "description": "",

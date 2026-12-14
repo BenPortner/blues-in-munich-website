@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-13T18:04:52+00:00",
+ "scraped_at": "2026-12-14T19:44:52+00:00",
  "status": {
   "id": "boogie-baeren",
   "name": "Boogie-Bären München",
   "url": "https://www.boogie-baeren.de/",
   "kind": "school",
   "status": "ok",
-  "found": 70
+  "found": 69
  },
  "events": [
-  {
-   "title": "Social Dance Sunday",
-   "type": "social",
-   "start": "2026-12-13",
-   "end": null,
-   "url": "https://www.boogie-baeren.de/eventleser/social-dance-sunday-3",
-   "venue": null,
-   "address": null,
-   "description": "Social Dance am Sonntag",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Extern"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "ZAP Lindy Hop",
    "type": "social",

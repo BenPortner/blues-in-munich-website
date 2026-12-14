@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-13T18:07:24+00:00",
+ "scraped_at": "2026-12-14T19:47:10+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 190
+  "found": 193
  },
  "events": [
   {
@@ -22,75 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Indischer Tanz für Kinder und Erwachsene",
-   "type": "class",
-   "start": "2026-12-13T11:00",
-   "end": "2026-12-13T12:00",
-   "url": "https://giesinger-bahnhof.de/programm/indischer-tanz-fuer-kinder-und-erwachsene-5-2026-10-18-2026-10-25-2026-11-01-2026-11-08-2026-11-15-2026-11-22-2026-11-29-2026-12-06-2026-12-13/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Mittwochs von 17.00 – 18.00 Uhr Sonntags von 11 – 12 Uhr · Bharatanatyam ist eine alte und klassische indische Tanzform. Wenn Ihr oder Eure Kinder interessiert sind, fragt nach einer Probestunde! · Eintritt: Teilnahmekosten bei Veranstalterin erfragen",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Kurs"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Journaling Club",
-   "type": "concert",
-   "start": "2026-12-13T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/journaling-club/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Mitmachen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Salon Cubano",
-   "type": "concert",
-   "start": "2026-12-13T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-4-2026-12-13/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
    ],
    "categories": [],
    "source_id": "",
@@ -861,6 +792,29 @@
    "id": ""
   },
   {
+   "title": "Journaling Club",
+   "type": "concert",
+   "start": "2027-01-10T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-01-10/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Mitmachen"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Salon Cubano",
    "type": "concert",
    "start": "2027-01-10T17:00",
@@ -942,6 +896,29 @@
    "dates": [],
    "tags": [
     "Workshop"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lylab",
+   "type": "concert",
+   "start": "2027-01-12T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/lylab-2027-01-12/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "mit Wörtern, Themen und Ausdrucksformen experimentieren · Du dichtest und willst dich poetisch selbst überraschen? Oder du willst dich einfach einmal dichterisch ausprobieren?",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Lyriklabor"
    ],
    "categories": [],
    "source_id": "",
@@ -2879,6 +2856,29 @@
    "id": ""
   },
   {
+   "title": "Journaling Club",
+   "type": "concert",
+   "start": "2027-02-21T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-02-21/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Mitmachen"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Schmuckwerkstatt",
    "type": "workshop",
    "start": "2027-02-22T18:00",
@@ -3525,7 +3525,7 @@
   {
    "title": "Schmuckwerkstatt",
    "type": "workshop",
-   "start": "2027-03-08T18:00",
+   "start": "2027-03-08T16:00",
    "end": null,
    "url": "https://giesinger-bahnhof.de/programm/schmuckwerkstatt-2027-03-08/",
    "venue": "Kulturzentrum Giesinger Bahnhof",
@@ -3728,6 +3728,29 @@
    "id": ""
   },
   {
+   "title": "Journaling Club",
+   "type": "concert",
+   "start": "2027-03-14T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-03-14/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Mitmachen"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Salon Cubano",
    "type": "concert",
    "start": "2027-03-14T17:00",
@@ -3763,6 +3786,29 @@
    "dates": [],
    "tags": [
     "Offenes Treffen"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lylab",
+   "type": "concert",
+   "start": "2027-03-16T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/lylab-2027-03-16/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "mit Wörtern, Themen und Ausdrucksformen experimentieren · Du dichtest und willst dich poetisch selbst überraschen? Oder du willst dich einfach einmal dichterisch ausprobieren?",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Lyriklabor"
    ],
    "categories": [],
    "source_id": "",
@@ -3993,6 +4039,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Journaling Club",
+   "type": "concert",
+   "start": "2027-03-21T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-03-21/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Mitmachen"
    ],
    "categories": [],
    "source_id": "",

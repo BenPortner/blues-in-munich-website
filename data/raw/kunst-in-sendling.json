@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-14T19:47:01+00:00",
+ "scraped_at": "2026-12-15T23:33:21+00:00",
  "status": {
   "id": "kunst-in-sendling",
   "name": "Kunst in Sendling e.V.",
   "url": "https://www.kunst-in-sendling.com/",
   "kind": "venue",
   "status": "ok",
-  "found": 4
+  "found": 3
  },
  "events": [
-  {
-   "title": "Entdecke deine innere Kraft! – Kreativer Workshop für Kinder",
-   "type": "workshop",
-   "start": "2026-12-14T15:00",
-   "end": "2026-12-14T16:30",
-   "url": "https://www.kunst-in-sendling.com/event/entdecke-deine-innere-kraft-kreativer-workshop-fuer-kinder-2/",
-   "venue": "Ideenreich Solln",
-   "address": "Bichler Straße 53, 81479 München",
-   "description": "Hände in den Ton und die eigene Stärke spüren: Kinder erkunden spielerisch das Naturmaterial Ton und entdecken bei einer geführten Traumreise ihre innere Kraft. Für Kinder von 8 bis 12 Jahren, in kleiner Gruppe. Kosten: 35 € pro Termin inklusive Material. Anmeldung: myeyes.elke@gmail.com Ein weiterer Termin findet am 7. Dezember 2026 von 15:00 bis 16:30 Uhr statt. · Eintritt: 35€",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "VEILED SPACES – Videos von Monika Kita",
    "type": "concert",

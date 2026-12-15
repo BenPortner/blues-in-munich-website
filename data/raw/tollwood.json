@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-14T19:46:49+00:00",
+ "scraped_at": "2026-12-15T23:33:09+00:00",
  "status": {
   "id": "tollwood",
   "name": "Tollwood",
   "url": "https://www.tollwood.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 52
+  "found": 51
  },
  "events": [
-  {
-   "title": "French Kiss",
-   "type": "concert",
-   "start": "2026-12-14T17:00",
-   "end": "2026-12-14T22:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/french-kiss/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Munich Supergroup mit wechselndelnden Musiker*innen und einer fulminanten Mischung aus Pop-, Rock-, Funk- & Soul-Klassikern Münchens sexiest Cover Band! Die Supergroup bringt Songs aus acht Jahrzehnten Musikgeschichte in den Hexenkessel. Die fulminante Mischung aus Pop-, Rock-, Funk- & Soul-Klassikern ist garantiert nicht von der Stange und bringt das Zelt zum Tanzen.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Munich Supergroup mit wechselndelnden Musiker*innen und einer fulminanten Mischung aus Pop-, Rock-, Funk- & Soul-Klassikern"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "The Yellow Tones",
    "type": "concert",
@@ -1006,7 +983,7 @@
    "url": "https://www.tollwood.de/veranstaltungen/2026/muddy-what-3/",
    "venue": "Tollwood – Hexenkessel",
    "address": "Theresienwiese, 80336 München",
-   "description": "New Blues Moderne Bluesmusik, die lebt und inspiriert: Muddy What? sind zurück auf Tour und machen Halt auf dem Tollwood Sommerfestival. Das Trio um die Geschwister Ina und Fabian Spang aus München präsentiert vitalen Blues mit eigener Handschrift und dynamischer Spielfreude. Ihr selbsternannter „New Blues“ ist erfrischend, facettenreich und auf Bühnen weltweit live erlebbar.",
+   "description": "New Blues Moderne Bluesmusik, die lebt und inspiriert: Muddy What? sind zurück auf Tour und machen Halt auf dem Tollwood Winterfestival. Das Trio um die Geschwister Ina und Fabian Spang aus München präsentiert vitalen Blues mit eigener Handschrift und dynamischer Spielfreude. Ihr selbsternannter „New Blues“ ist erfrischend, facettenreich und auf Bühnen weltweit live erlebbar.",
    "recurrence": null,
    "dates": [],
    "tags": [

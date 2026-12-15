@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-14T19:45:28+00:00",
+ "scraped_at": "2026-12-15T23:31:45+00:00",
  "status": {
   "id": "jazzbar-vogler",
   "name": "Jazzbar Vogler",
@@ -9,27 +9,6 @@
   "found": 9
  },
  "events": [
-  {
-   "title": "Tracey Adele Cooper Trio",
-   "type": "concert",
-   "start": "2026-12-15T19:30",
-   "end": null,
-   "url": "https://www.muenchen-online.de/veranstaltung/tracey-adele-cooper-trio-488085",
-   "venue": "Jazzbar Vogler",
-   "address": "Rumfordstr. 17, 80469 München",
-   "description": "",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Andrea Hermenau & Till Martin",
    "type": "concert",
@@ -183,6 +162,27 @@
    "start": "2027-01-06T19:30",
    "end": null,
    "url": "https://www.muenchen-online.de/veranstaltung/andre-weiss-trio-488623",
+   "venue": "Jazzbar Vogler",
+   "address": "Rumfordstr. 17, 80469 München",
+   "description": "",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lisa Wahlandt & friends",
+   "type": "concert",
+   "start": "2027-01-07T19:30",
+   "end": null,
+   "url": "https://www.muenchen-online.de/veranstaltung/lisa-wahlandt-friends-488624",
    "venue": "Jazzbar Vogler",
    "address": "Rumfordstr. 17, 80469 München",
    "description": "",

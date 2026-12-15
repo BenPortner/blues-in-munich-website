@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:47:45+00:00",
+  "generated_at": "2026-12-15T23:34:19+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -4766,7 +4766,7 @@
       "url": "https://www.tollwood.de/veranstaltungen/2026/muddy-what-3/",
       "venue": "Tollwood – Hexenkessel",
       "address": "Theresienwiese, 80336 München",
-      "description": "New Blues Moderne Bluesmusik, die lebt und inspiriert: Muddy What? sind zurück auf Tour und machen Halt auf dem Tollwood Sommerfestival. Das Trio um die Geschwister Ina und Fabian Spang aus München präsentiert vitalen Blues mit eigener Handschrift und dynamischer Spielfreude. Ihr selbsternannter „New Blues“ ist erfrischend, facettenreich und auf Bühnen weltweit live erlebbar.",
+      "description": "New Blues Moderne Bluesmusik, die lebt und inspiriert: Muddy What? sind zurück auf Tour und machen Halt auf dem Tollwood Winterfestival. Das Trio um die Geschwister Ina und Fabian Spang aus München präsentiert vitalen Blues mit eigener Handschrift und dynamischer Spielfreude. Ihr selbsternannter „New Blues“ ist erfrischend, facettenreich und auf Bühnen weltweit live erlebbar.",
       "recurrence": null,
       "dates": [],
       "tags": [
@@ -5993,6 +5993,30 @@
       ],
       "known_artists": [],
       "id": "c51b24d38c6e"
+    },
+    {
+      "title": "zerbO",
+      "type": "concert",
+      "start": "2027-02-24T20:30",
+      "end": null,
+      "url": "https://www.glockenbachwerkstatt.de/events/zerbo27/",
+      "venue": "Glockenbachwerkstatt",
+      "address": "Blumenstraße 7, 80331 München",
+      "description": "Fisch: 19:00 Uhr · kostenfrei",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Fish'n Blues",
+        "Konzert"
+      ],
+      "categories": [],
+      "source_id": "glockenbachwerkstatt",
+      "source_name": "Glockenbachwerkstatt – Fish'n Blues",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "51addde60ada"
     },
     {
       "title": "San2 & His Soul Patrol",
@@ -7350,6 +7374,31 @@
       ],
       "known_artists": [],
       "id": "20282effd7be"
+    },
+    {
+      "title": "Walter Trout",
+      "type": "concert",
+      "start": "2027-10-17T19:00",
+      "end": null,
+      "url": "https://www.in-muenchen.de/events/walter-trout-backstage-halle-2027.html",
+      "venue": "Backstage Halle",
+      "address": "Reitknechtstraße 6, 80639 München",
+      "description": "Der Bluesrock-Gitarrist bringt seine Europatour 2027 nach München und hat Alice Howe und Freebo als Gäste dabei.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Bluesrock"
+      ],
+      "categories": [
+        "Konzerte"
+      ],
+      "source_id": "inmuenchen",
+      "source_name": "IN München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "d21450ceb779"
     }
   ],
   "sources": [
@@ -7360,7 +7409,7 @@
       "kind": "school",
       "status": "ok",
       "found": 6,
-      "updated_at": "2026-12-14T19:44:48+00:00",
+      "updated_at": "2026-12-15T23:31:03+00:00",
       "kept": 14
     },
     {
@@ -7369,8 +7418,8 @@
       "url": "https://www.boogie-baeren.de/",
       "kind": "school",
       "status": "ok",
-      "found": 69,
-      "updated_at": "2026-12-14T19:44:52+00:00",
+      "found": 70,
+      "updated_at": "2026-12-15T23:31:07+00:00",
       "kept": 15
     },
     {
@@ -7380,7 +7429,7 @@
       "kind": "school",
       "status": "ok",
       "found": 5,
-      "updated_at": "2026-12-14T19:44:57+00:00",
+      "updated_at": "2026-12-15T23:31:12+00:00",
       "kept": 4
     },
     {
@@ -7390,7 +7439,7 @@
       "kind": "school",
       "status": "ok",
       "found": 234,
-      "updated_at": "2026-12-14T19:45:10+00:00",
+      "updated_at": "2026-12-15T23:31:22+00:00",
       "kept": 4
     },
     {
@@ -7400,7 +7449,7 @@
       "kind": "school",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-14T19:45:12+00:00",
+      "updated_at": "2026-12-15T23:31:25+00:00",
       "kept": 4
     },
     {
@@ -7410,8 +7459,8 @@
       "kind": "venue",
       "status": "ok",
       "found": 25,
-      "updated_at": "2026-12-14T19:45:17+00:00",
-      "kept": 53
+      "updated_at": "2026-12-15T23:31:31+00:00",
+      "kept": 54
     },
     {
       "id": "rheinpfalz-schwabing",
@@ -7420,7 +7469,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 11,
-      "updated_at": "2026-12-14T19:45:21+00:00",
+      "updated_at": "2026-12-15T23:31:35+00:00",
       "kept": 8
     },
     {
@@ -7430,7 +7479,7 @@
       "kind": "band",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-14T19:45:23+00:00",
+      "updated_at": "2026-12-15T23:31:39+00:00",
       "kept": 16
     },
     {
@@ -7439,8 +7488,8 @@
       "url": "https://www.unterfahrt.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 63,
-      "updated_at": "2026-12-14T19:45:27+00:00",
+      "found": 60,
+      "updated_at": "2026-12-15T23:31:43+00:00",
       "kept": 2
     },
     {
@@ -7450,7 +7499,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-12-14T19:45:28+00:00",
+      "updated_at": "2026-12-15T23:31:45+00:00",
       "kept": 0
     },
     {
@@ -7460,7 +7509,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 7,
-      "updated_at": "2026-12-14T19:45:30+00:00",
+      "updated_at": "2026-12-15T23:31:46+00:00",
       "kept": 1
     },
     {
@@ -7470,7 +7519,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 8,
-      "updated_at": "2026-12-14T19:45:30+00:00",
+      "updated_at": "2026-12-15T23:31:47+00:00",
       "kept": 0
     },
     {
@@ -7480,7 +7529,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 25,
-      "updated_at": "2026-12-14T19:45:33+00:00",
+      "updated_at": "2026-12-15T23:31:50+00:00",
       "kept": 7
     },
     {
@@ -7490,7 +7539,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 37,
-      "updated_at": "2026-12-14T19:45:36+00:00",
+      "updated_at": "2026-12-15T23:31:53+00:00",
       "kept": 26
     },
     {
@@ -7499,8 +7548,8 @@
       "url": "https://www.tollwood.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 52,
-      "updated_at": "2026-12-14T19:46:49+00:00",
+      "found": 51,
+      "updated_at": "2026-12-15T23:33:09+00:00",
       "kept": 9
     },
     {
@@ -7510,7 +7559,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 32,
-      "updated_at": "2026-12-14T19:46:50+00:00",
+      "updated_at": "2026-12-15T23:33:09+00:00",
       "kept": 5
     },
     {
@@ -7520,7 +7569,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 26,
-      "updated_at": "2026-12-14T19:46:55+00:00",
+      "updated_at": "2026-12-15T23:33:14+00:00",
       "kept": 0
     },
     {
@@ -7530,7 +7579,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 41,
-      "updated_at": "2026-12-14T19:46:56+00:00",
+      "updated_at": "2026-12-15T23:33:16+00:00",
       "kept": 7
     },
     {
@@ -7540,7 +7589,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 13,
-      "updated_at": "2026-12-14T19:46:57+00:00",
+      "updated_at": "2026-12-15T23:33:17+00:00",
       "kept": 2
     },
     {
@@ -7550,7 +7599,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 15,
-      "updated_at": "2026-12-14T19:46:59+00:00",
+      "updated_at": "2026-12-15T23:33:20+00:00",
       "kept": 0
     },
     {
@@ -7559,8 +7608,8 @@
       "url": "https://www.kunst-in-sendling.com/",
       "kind": "venue",
       "status": "ok",
-      "found": 4,
-      "updated_at": "2026-12-14T19:47:01+00:00",
+      "found": 3,
+      "updated_at": "2026-12-15T23:33:21+00:00",
       "kept": 0
     },
     {
@@ -7570,7 +7619,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 2,
-      "updated_at": "2026-12-14T19:47:02+00:00",
+      "updated_at": "2026-12-15T23:33:22+00:00",
       "kept": 0
     },
     {
@@ -7580,7 +7629,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 75,
-      "updated_at": "2026-12-14T19:47:08+00:00",
+      "updated_at": "2026-12-15T23:33:28+00:00",
       "kept": 1
     },
     {
@@ -7590,7 +7639,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-14T19:47:08+00:00",
+      "updated_at": "2026-12-15T23:33:29+00:00",
       "kept": 1
     },
     {
@@ -7600,7 +7649,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 193,
-      "updated_at": "2026-12-14T19:47:10+00:00",
+      "updated_at": "2026-12-15T23:33:31+00:00",
       "kept": 3
     },
     {
@@ -7608,8 +7657,8 @@
       "name": "Minna Thiel",
       "url": "https://minnathiel.de/",
       "kind": "venue",
-      "status": "ok",
-      "found": 1,
+      "status": "failed",
+      "error": "ConnectionError: HTTPSConnectionPool(host='minnathiel.de', port=443): Max retries exceeded with url: /programm/ (Caused by NewConnectionError(\"HTTPSConnection(host='minnathiel.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "updated_at": "2026-12-14T19:47:11+00:00",
       "kept": 0
     },
@@ -7629,9 +7678,9 @@
       "url": "https://www.in-muenchen.de/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 147,
-      "updated_at": "2026-12-14T19:47:24+00:00",
-      "kept": 79
+      "found": 149,
+      "updated_at": "2026-12-15T23:33:56+00:00",
+      "kept": 80
     },
     {
       "id": "mvp",
@@ -7640,7 +7689,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-12-14T19:47:30+00:00",
+      "updated_at": "2026-12-15T23:34:02+00:00",
       "kept": 6
     },
     {
@@ -7649,8 +7698,8 @@
       "url": "https://www.muenchen-online.de/jazz/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 171,
-      "updated_at": "2026-12-14T19:47:45+00:00",
+      "found": 183,
+      "updated_at": "2026-12-15T23:34:18+00:00",
       "kept": 7
     },
     {
@@ -7660,7 +7709,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-14T19:47:45+00:00",
+      "updated_at": "2026-12-15T23:34:19+00:00",
       "kept": 1
     },
     {
@@ -7670,7 +7719,7 @@
       "kind": "manual",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-14T19:47:45+00:00",
+      "updated_at": "2026-12-15T23:34:19+00:00",
       "kept": 0
     }
   ]

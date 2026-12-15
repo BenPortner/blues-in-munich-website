@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-14T19:45:17+00:00",
+ "scraped_at": "2026-12-15T23:31:31+00:00",
  "status": {
   "id": "glockenbachwerkstatt",
   "name": "Glockenbachwerkstatt – Fish'n Blues",
@@ -154,6 +154,30 @@
    "id": ""
   },
   {
+   "title": "zerbO",
+   "type": "concert",
+   "start": "2027-02-24T20:30",
+   "end": null,
+   "url": "https://www.glockenbachwerkstatt.de/events/zerbo27/",
+   "venue": "Glockenbachwerkstatt",
+   "address": "Blumenstraße 7, 80331 München",
+   "description": "Fisch: 19:00 Uhr · kostenfrei",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Fish'n Blues",
+    "Konzert"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Zither-Manä",
    "type": "concert",
    "start": "2027-04-07T20:30",
@@ -191,53 +215,6 @@
    "tags": [
     "Fish'n Blues",
     "Konzert"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "ambioSonics",
-   "type": "concert",
-   "start": "2026-12-14T20:30",
-   "end": null,
-   "url": "https://www.glockenbachwerkstatt.de/events/ambiosonics-dez26/",
-   "venue": "Glockenbachwerkstatt",
-   "address": "Blumenstraße 7, 80331 München",
-   "description": "Kostenlos",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Konzert",
-    "Session"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "We are punk* - Flinta* Jam Session",
-   "type": "concert",
-   "start": "2026-12-15T19:30",
-   "end": null,
-   "url": "https://www.glockenbachwerkstatt.de/events/we-are-punk-flinta-jam-session-nov-26/",
-   "venue": "Glockenbachwerkstatt",
-   "address": "Blumenstraße 7, 80331 München",
-   "description": "kostenlos",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Session"
    ],
    "categories": [],
    "source_id": "",
@@ -380,6 +357,29 @@
    "dates": [],
    "tags": [
     "Konzert",
+    "Session"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Liquid Sunlight Session",
+   "type": "concert",
+   "start": "2027-01-22T21:00",
+   "end": null,
+   "url": "https://www.glockenbachwerkstatt.de/events/liquid-sunlight-session/",
+   "venue": "Glockenbachwerkstatt",
+   "address": "Blumenstraße 7, 80331 München",
+   "description": "Kneipe ab 19 Uhr · kostenlos",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
     "Session"
    ],
    "categories": [],

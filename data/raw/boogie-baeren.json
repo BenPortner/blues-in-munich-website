@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-14T19:44:52+00:00",
+ "scraped_at": "2026-12-15T23:31:07+00:00",
  "status": {
   "id": "boogie-baeren",
   "name": "Boogie-Bären München",
   "url": "https://www.boogie-baeren.de/",
   "kind": "school",
   "status": "ok",
-  "found": 69
+  "found": 70
  },
  "events": [
   {
@@ -275,6 +275,29 @@
    "dates": [],
    "tags": [
     "Turnier"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Spielenachmittag #17",
+   "type": "social",
+   "start": "2027-01-17",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/spielenachmittag-17",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "GAME ON Am 17.1. findet im OG ab 17 Uhr die 17. Edition unseres Spielenachmittags statt. Wie ihr seht, ist das Thema die Zahl 17, deswegen hoffen wir, dass sich auch 17 Teilnehmende finden, um mit uns zu spielen! Bringt wie immer gerne eure Lieblingssnacks und Lieblingsspiele mit. Von einer schnellen Runde Maumau bis zum mehrstündigen Strategieschwergewicht ist alles erlaubt. Bei Fragen, meldet euch gerne unter brettspiele@boogie-baeren.de .",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Vereinsheim"
    ],
    "categories": [],
    "source_id": "",

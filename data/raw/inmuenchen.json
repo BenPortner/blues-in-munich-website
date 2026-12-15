@@ -1,14 +1,89 @@
 {
- "scraped_at": "2026-12-14T19:47:24+00:00",
+ "scraped_at": "2026-12-15T23:33:56+00:00",
  "status": {
   "id": "inmuenchen",
   "name": "IN München",
   "url": "https://www.in-muenchen.de/",
   "kind": "aggregator",
   "status": "ok",
-  "found": 147
+  "found": 149
  },
  "events": [
+  {
+   "title": "Walter Trout",
+   "type": "concert",
+   "start": "2027-10-17T19:00",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/walter-trout-backstage-halle-2027.html",
+   "venue": "Backstage Halle",
+   "address": "Reitknechtstraße 6, 80639 München",
+   "description": "Der Bluesrock-Gitarrist bringt seine Europatour 2027 nach München und hat Alice Howe und Freebo als Gäste dabei.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Bluesrock"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "John Fogerty",
+   "type": "concert",
+   "start": "2027-07-06T19:00",
+   "end": "2027-07-06T22:00",
+   "url": "https://www.in-muenchen.de/events/john-fogerty-tollwood-sommerfestival-2027.html",
+   "venue": "Olympiapark München / Tollwood Sommerfestival",
+   "address": "Spiridon-Louis-Ring, 80809 München",
+   "description": "Der Sänger, Gitarrist und Songwriter der Rocklegende Creedence Clearwater Revival spielt auf dem Sommerfestival unter freiem Himmel.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Rock"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Richie Kotzen",
+   "type": "concert",
+   "start": "2027-07-19T20:00",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/richie-kotzen-backstage-halle-2027.html",
+   "venue": "Backstage Halle",
+   "address": "Reitknechtstraße 6, 80639 München",
+   "description": "Der amerikanische Gitarrist, Sänger und Songwriter verbindet Rock, Blues, Soul und Funk und stand unter anderem mit Poison, Mr. Big und The Winery Dogs auf der Bühne.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Rock"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
   {
    "title": "Jamsession mit Openerkonzert SMS",
    "type": "concert",
@@ -347,31 +422,6 @@
    "dates": [],
    "tags": [
     "Post-Punk, Garage"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Les Millionnaires",
-   "type": "concert",
-   "start": "2027-02-17T20:30",
-   "end": null,
-   "url": "https://www.in-muenchen.de/events/les-millionnaires-glockenbachwerkstatt-2027.html",
-   "venue": "Glockenbachwerkstatt",
-   "address": "Blumenstraße 7, 80331 München",
-   "description": "Das Duo spielt minimalistischen Chanson-Punk auf Französisch, Deutsch und Bayerisch.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Chanson Punk"
    ],
    "categories": [
     "Konzerte"

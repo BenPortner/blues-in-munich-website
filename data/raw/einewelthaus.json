@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-15T23:33:28+00:00",
+ "scraped_at": "2026-12-16T14:41:58+00:00",
  "status": {
   "id": "einewelthaus",
   "name": "EineWeltHaus",
   "url": "https://www.einewelthaus.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 75
+  "found": 78
  },
  "events": [
   {
@@ -219,6 +219,29 @@
    "id": ""
   },
   {
+   "title": "Dein Smartphone – Eine Rohstoffkatastrophe?",
+   "type": "other",
+   "start": "2027-01-11",
+   "end": "2027-01-28",
+   "url": "https://www.einewelthaus.de/events/dein-smartphone-eine-rohstoffkatastrophe/",
+   "venue": "EineWeltHaus München",
+   "address": "Schwanthalerstr. 80, München, 80336",
+   "description": "Ein Alltag ohne Handy – für die meisten von uns unvorstellbar. Wir verlassen uns darauf in jeder Lebenslage, benötigen es für Beruf, Freizeit und Sozialkontakte. Allein in Deutschland werden jedes Jahr ca. 25 Millionen neue Handys gekauft. Dabei wird jedes Gerät nur etwa 18 Monate genutzt bevor es durch ein neues Gerät ersetzt wird. Mobiltelefone sind auf diese Weise verantwortlich für etwa 5000 Tonnen Elektroschrott jährlich. Dieser Konsum hat drastische Auswirkungen auf Mensch und Umwelt, insbesondere in den Ländern des Globalen Südens. Die Ausstellung „Dein Handy, eine Rohstoffkatastrophe“ besteht aus 9 Roll-Ups und geht näher auf die problematischen Seiten des Handykonsums ein, identifiziert jedoch gleichzeitig Chancen und Handlungsoptionen. Auf plakativen Rollups spannt sie einen Bogen vom Abbau der Rohstoffe in den Minen über die Arbeitsbedingungen in den Fabriken der Elektronikhersteller bis hin zu den Möglichkeiten der Endverbraucher*innen zur nachhaltigen Veränderung dieser Zustände beizutragen. Die Ausstellung „Dein Smartphone – eine Rohstoffkatastrophe“ von Mission EineWelt möchte einen Beitrag leisten, über die Schattenseiten unseres Elektronikkonsums aufzuklären und Handlungsoptionen aufzuzeigen. Mach mit bei der HandyAktion Bayern - Das EineWeltHaus ist Handysammelzentrum!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Ausstellung"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Attac-Chor",
    "type": "concert",
    "start": "2027-01-13T20:30",
@@ -321,6 +344,50 @@
    "dates": [],
    "tags": [
     "Musik"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "PannonMaffia – Chicago 1930",
+   "type": "concert",
+   "start": "2027-01-23T15:00",
+   "end": null,
+   "url": "https://www.einewelthaus.de/events/pannonmaffia-chicago-1930/",
+   "venue": "EineWeltHaus",
+   "address": "Schwanthalerstr. 80, München, 80336",
+   "description": "Willkommen in der geheimnisvollen Unterwelt Chicagos! In diesem interaktiven Mini-Krimi-LARP schlüpfen die Teilnehmenden in ihre Rollen, sammeln Hinweise, decken Intrigen auf und lösen einen spannenden Kriminalfall. Wer sagt die Wahrheit? Wer verbirgt ein dunkles Geheimnis? &nbsp;",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "In Memoriam - Filmgespräch mit Regisseurs Benjamin Steinmann",
+   "type": "concert",
+   "start": "2027-01-23T20:00",
+   "end": null,
+   "url": "https://www.einewelthaus.de/events/in-memoriam-filmgespraech-mit-regisseurs-benjamin-steinmann/",
+   "venue": "EineWeltHaus München",
+   "address": "Schwanthalerstr. 80, München, 80336",
+   "description": "Der historische Film \"In Memoriam\" erzählt die Geschichte der Elsässer und Lothringer, die im Zweiten Weltkrieg zwangsweise als \"Malgré-Nous\" (gegen unseren Willen) in die deutsche Armee eingezogen wurden. Der Regisseur Benjamin Steinmann begann mit zwölf Jahren das Drehbuch zu schreiben und drehte seinen ersten Film ohne finanzielle Unterstützung mit Laien. Der Film handelt von Ablehnung und Zugehörigkeit und letztlich von der Suche nach der eigenen Identität für eine ganze Generation aus einer Region, die später zum Herzen Europas wurde. Die Filmvorführung wird in Anwesenheit des Regisseurs Benjamin Steinmann, mit anschließende Diskussion, stattfinden.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Filmgespräch"
    ],
    "categories": [],
    "source_id": "",

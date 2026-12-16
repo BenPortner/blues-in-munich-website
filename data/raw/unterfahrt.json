@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-15T23:31:43+00:00",
+ "scraped_at": "2026-12-16T14:40:20+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 60
+  "found": 61
  },
  "events": [
   {
@@ -1276,6 +1276,29 @@
    "tags": [
     "European Jazz",
     "Art Of The Piano Trio"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "THE MUNICH LAB BAND",
+   "type": "concert",
+   "start": "2027-03-15T20:30",
+   "end": null,
+   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11086",
+   "venue": "Jazzclub Unterfahrt",
+   "address": "Einsteinstraße 42, 81675 München",
+   "description": "Wenn kraftvolle Bigband-Sounds auf filigrane Klangwelten treffen, entsteht der unverwechselbare Sound der Munich Lab Band. Unter der Leitung der Komponisten und Bandleader Felix Ecke und Vincent Eberle verbindet das Ensemble modernen Jazz mit Einflüssen aus der klassischen Musik und erschafft einen spannenden Klangkosmos voller Energie und musikalischer Freiheit. Mit großer Spielfreude, kraftvoller Präzision und viel Raum für Improvisation entfalten sich dichte, orchestrale Arrangements ebenso wie intime, fast träumerische Klangmomente. Das Spiel lebt vom ständigen Wechsel zwischen wuchtiger Bigband-Energie und virtuosen solistischen Highlights – mal explosiv und mitreißend, mal fein nuanciert und atmosphärisch dicht. Zahlreiche herausragende Solisten aus dem süddeutschen Raum bringen ihre individuelle Handschrift ein und machen den Sound der Band zu einem unverwechselbaren Erlebnis. Freuen Sie sich auf einen Konzertabend voller Dynamik, Spannung und musikalischer Überraschungen.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Bigband Night"
    ],
    "categories": [],
    "source_id": "",

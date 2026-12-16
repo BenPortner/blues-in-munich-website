@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-15T23:31:53+00:00",
+ "scraped_at": "2026-12-16T14:40:30+00:00",
  "status": {
   "id": "village-habach",
   "name": "Village Habach",
   "url": "https://www.village-habach.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 37
+  "found": 38
  },
  "events": [
   {
@@ -472,14 +472,14 @@
    "id": ""
   },
   {
-   "title": "Ellis Mano Band (CH/D/HR)",
+   "title": "Ellis Mano Band (CH)",
    "type": "concert",
    "start": "2027-04-04T20:15",
    "end": null,
    "url": "https://village-habach.de/programm/?single=5bdf33e5a7bbf81a470754ae760b3c23",
    "venue": "Village Habach",
    "address": "Obermühle 1, 82392 Habach",
-   "description": "+++INFOS FOLGEN+++",
+   "description": "Blues, Classic Rock, Garage Rock, Stoner Rock und psychedelische Elemente Die Ellis Mano Band zählt zu den herausragenden Formationen der internationalen Blues-Rock-Szene. Ihr Album „Morph“ schaffte es 2025 in die Bestenlisten der renommierten Musikmagazine eclipsed und Rocks. Als Support vo...",
    "recurrence": null,
    "dates": [],
    "tags": [],
@@ -669,6 +669,27 @@
    "venue": "Village Habach",
    "address": "Obermühle 1, 82392 Habach",
    "description": "Die legendäre Donnerstag Session ! Beginn:19:00 Ende: 24:00 Einfaches Essen, wie Pizza und Flammkuchen, ist im Angebot. Eintritt frei ! Keine Reservierungen. Wir freuen uns auf einen besonderen Abend !",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Yasi Hofer",
+   "type": "concert",
+   "start": "2027-06-04T20:15",
+   "end": null,
+   "url": "https://village-habach.de/programm/?single=304ce296d1c331ddad936d52e95b5f71",
+   "venue": "Village Habach",
+   "address": "Obermühle 1, 82392 Habach",
+   "description": "Rock, Blues und Progressive Rock, mit Einflüssen aus Fusion und Instrumental Rock Eine Künstlerin, die virtuos und mitreißend zugleich ist! Yasi Hofer zählt zu den spannendsten Gitarristinnen ihrer Generation und begeistert mit ihrem unverwechselbaren Sound, der Rock, Blues und Progressive-E...",
    "recurrence": null,
    "dates": [],
    "tags": [],

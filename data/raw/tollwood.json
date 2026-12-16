@@ -1,60 +1,14 @@
 {
- "scraped_at": "2026-12-15T23:33:09+00:00",
+ "scraped_at": "2026-12-16T14:41:40+00:00",
  "status": {
   "id": "tollwood",
   "name": "Tollwood",
   "url": "https://www.tollwood.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 51
+  "found": 49
  },
  "events": [
-  {
-   "title": "The Yellow Tones",
-   "type": "concert",
-   "start": "2026-12-15T16:30",
-   "end": "2026-12-15T18:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/the-yellow-tones-2/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Supersunny Partybeats Das Beste aus Rock und Pop der letzten Jahrzehnte bringen The Yellow Tones auf die Bühne des Hexenkessels. Mit Leidenschaft und eigener Note spielen sie bekannte Hits und verborgene musikalische Schätze.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Supersunny Partybeats"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Men of the Yeah",
-   "type": "concert",
-   "start": "2026-12-15T19:30",
-   "end": "2026-12-15T22:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/men-of-the-yeah/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Urban Reggae Men of the Yeah! aus München stehen für modernen Urban Reggae mit Einflüssen aus Dub, Blues und Pop. Tanzbare Grooves, abwechslungsreiche Songs und die warme, markante Bassstimme von Frontmann Stefan Hagemeister prägen ihren Sound. Live verbindet die fünfköpfige Band entspannte Reggae-Vibes mit ordentlich Energie – zuletzt beim Chiemsee Reggae Summer und REEDS Festival sowie als Support von The Wailers und Black Uhuru.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Urban Reggae"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Zydeco Playboys",
    "type": "concert",

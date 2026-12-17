@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-16T14:39:42+00:00",
+ "scraped_at": "2026-12-17T10:11:47+00:00",
  "status": {
   "id": "boogie-baeren",
   "name": "Boogie-Bären München",
   "url": "https://www.boogie-baeren.de/",
   "kind": "school",
   "status": "ok",
-  "found": 70
+  "found": 73
  },
  "events": [
   {
@@ -332,6 +332,29 @@
    "id": ""
   },
   {
+   "title": "Social Dance Sunday",
+   "type": "social",
+   "start": "2027-01-24",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/social-dance-sunday-6",
+   "venue": null,
+   "address": null,
+   "description": "Social Dance am Sonntag",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Extern"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Rosenmontagsball der Münchner Boogie Vereine 2027",
    "type": "social",
    "start": "2027-02-08",
@@ -401,6 +424,29 @@
    "id": ""
   },
   {
+   "title": "Social Dance Sunday",
+   "type": "social",
+   "start": "2027-02-21",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/social-dance-sunday-7",
+   "venue": null,
+   "address": null,
+   "description": "Social Dance am Sonntag",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Extern"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Berry Bounce - Swing Brunch Frühling",
    "type": "social",
    "start": "2027-03-07",
@@ -436,6 +482,29 @@
    "dates": [],
    "tags": [
     "Übungsabend"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Social Dance Sunday",
+   "type": "social",
+   "start": "2027-03-21",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/social-dance-sunday-8",
+   "venue": null,
+   "address": null,
+   "description": "Social Dance am Sonntag",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Extern"
    ],
    "categories": [],
    "source_id": "",

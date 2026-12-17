@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-16T14:40:20+00:00",
+ "scraped_at": "2026-12-17T10:12:26+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
@@ -10,30 +10,6 @@
  },
  "events": [
   {
-   "title": "WOLFGANG MUTHSPIEL CONFLUENCE",
-   "type": "concert",
-   "start": "2026-12-16T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11727",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Sold out. Wenn Unterschiede sich aufs Schönste ergänzen...ein neues Trio bringt den österreichischen Gitarristen Wolfgang Muthspiel, seinen Instrumentenkollegen Lionel Loueke aus Benin und die australische Bassistin Linda May Han Oh zusammen. Im intimen Miteinander entsteht ein Kaleidoskop, in dem Einflüsse, Prägungen, Backgrounds, Spielweisen, Vorlieben und Traditionen faszinierend schillern und changieren. Confluence, Zusammenfluss also, nennt Muthspiel den Trialog dieser Allstar-Band, in der alles musikalisch ineinander mündet.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Highlight",
-    "German Jazz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "TANIA GIANNOULI & NILS PETTER MOLVÆR",
    "type": "concert",
    "start": "2026-12-17T20:30",
@@ -41,7 +17,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11728",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Sold out. Wie poetisch. Ein koreanisches Musik-Magazin urteilte so über das Gespann Tania Giannouli und Nils Petter Molvær: Ihre Musik lädt den Zuhörer dazu ein, von der Ewigkeit zu träumen...Eigentlich kommen die Zwei aus verschiedenen Welten. Doch gemeinsam erschließen sie sich ein neues Universum, erschaffen sie faszinierende Klanglandschaften und eine raue, aber auch unwirklich schöne Natur, die das Publikum mit gespitzten Ohren und geschärften Sinnen durchmessen kann.",
+   "description": "Wie poetisch. Ein koreanisches Musik-Magazin urteilte so über das Gespann Tania Giannouli und Nils Petter Molvær: Ihre Musik lädt den Zuhörer dazu ein, von der Ewigkeit zu träumen...Eigentlich kommen die Zwei aus verschiedenen Welten. Doch gemeinsam erschließen sie sich ein neues Universum, erschaffen sie faszinierende Klanglandschaften und eine raue, aber auch unwirklich schöne Natur, die das Publikum mit gespitzten Ohren und geschärften Sinnen durchmessen kann.",
    "recurrence": null,
    "dates": [],
    "tags": [],
@@ -1294,12 +1270,33 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11086",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Wenn kraftvolle Bigband-Sounds auf filigrane Klangwelten treffen, entsteht der unverwechselbare Sound der Munich Lab Band. Unter der Leitung der Komponisten und Bandleader Felix Ecke und Vincent Eberle verbindet das Ensemble modernen Jazz mit Einflüssen aus der klassischen Musik und erschafft einen spannenden Klangkosmos voller Energie und musikalischer Freiheit. Mit großer Spielfreude, kraftvoller Präzision und viel Raum für Improvisation entfalten sich dichte, orchestrale Arrangements ebenso wie intime, fast träumerische Klangmomente. Das Spiel lebt vom ständigen Wechsel zwischen wuchtiger Bigband-Energie und virtuosen solistischen Highlights – mal explosiv und mitreißend, mal fein nuanciert und atmosphärisch dicht. Zahlreiche herausragende Solisten aus dem süddeutschen Raum bringen ihre individuelle Handschrift ein und machen den Sound der Band zu einem unverwechselbaren Erlebnis. Freuen Sie sich auf einen Konzertabend voller Dynamik, Spannung und musikalischer Überraschungen.",
+   "description": "Gegensätze ziehen sich an. Und verschmelzen zu einem großen Ganzen. Die Munich Lab Band spielt gekonnt mit Kontrasten, die sich so wunderbar ergänzen. Da wird erwischt das Publikum nach feinsinnig-filigranen Passagen die volle Orchesterwucht, nähern sich Verträumtes und Konkretes an, weicht arrangierte Dichte um Platz zur Entfaltung zu schaffen, Raum für Improvisationen, in denen die individuellen Stärken aller Spielerinnen und Spieler durchkommen. Diese zwischen Modern Jazz und klassischen Einflüssen vermittelnde Truppe unter der Leitung gehört zu den Aushängeschildern der deutschen Big Band-Szene. Freuen Sie sich auf einen Konzertabend voller Dynamik, Spannung und musikalischer Überraschungen.",
    "recurrence": null,
    "dates": [],
    "tags": [
     "Bigband Night"
    ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "TABEA KIND TRIO",
+   "type": "concert",
+   "start": "2027-03-17T20:30",
+   "end": null,
+   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11054",
+   "venue": "Jazzclub Unterfahrt",
+   "address": "Einsteinstraße 42, 81675 München",
+   "description": "Was für eine schöne Idee: im ersten Teil ihres Albums Dialogue Poetry trägt Tabea Kind sieben ihrer Kompositionen solo am Flügel vor. Ganz reduziert ist diese Musik und doch so gehaltvoll, Raum für Fantasie lassend, lyrisch, mitunter sanft tänzelnd, in einigen Passagen sachte vom Impressionismus geküsst. Manchmal singt sie auch textlos zum Klavier, konzentriert und doch entrückt und selbstvergessen, mit kristallklarer Stimme. Im zweiten Teil der CD führt sie die Stücke noch einmal auf, diesmal im Trio. Sie überlässt den Klavierschemel Lucas Leidinger und wechselt zum Kontrabass.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
    "categories": [],
    "source_id": "",
    "source_name": "",

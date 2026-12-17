@@ -1,60 +1,14 @@
 {
- "scraped_at": "2026-12-16T14:41:40+00:00",
+ "scraped_at": "2026-12-17T10:13:50+00:00",
  "status": {
   "id": "tollwood",
   "name": "Tollwood",
   "url": "https://www.tollwood.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 49
+  "found": 47
  },
  "events": [
-  {
-   "title": "Zydeco Playboys",
-   "type": "concert",
-   "start": "2026-12-16T16:30",
-   "end": "2026-12-16T18:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/zydeco-playboys/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Moderner Zydeco, traditioneller Cajun, R ’n‘ B, Latin & TexMex Auf nach Louisiana im Hexenkessel: Die Zydeco Playboys feiern eine Down-South-Party auf Tollwood. Der spezielle Zydeco-Sound, eine schnelle, tanzbare Musikrichtung aus dem Süden und Südwesten des US-Bundesstaates Louisiana, entstand Anfang des 20. Jahrhunderts. Dazu kommt groovender Latin-Rhythm & Blues, Cajun-Songs, Tex-Mex-Polkas und gefühlvoller Blues. Allen voran Akkordeonist und Sänger Oliver Kraus, der den Zydeco auf der Bühne lebt, heizt dem Hexenkessel ein.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Moderner Zydeco, traditioneller Cajun, R ’n‘ B, Latin & TexMex"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Aerochicks",
-   "type": "concert",
-   "start": "2026-12-16T19:30",
-   "end": "2026-12-16T22:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/aerochicks-3/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Female Tribute to Aerosmith A Female Tribute to Aerosmith: Die fünf Musikerinnen zelebrieren mit großer Spielfreude und Leidenschaft die größten Hits der Band Aerosmith. Dabei umfasst die Setlist eine Zeitreise durch die Diskografie der Band mit Legendenstatus.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Female Tribute to Aerosmith"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Raffaele Quarta Band",
    "type": "concert",

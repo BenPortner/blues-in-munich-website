@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-16T14:42:11+00:00",
+ "scraped_at": "2026-12-17T10:14:30+00:00",
  "status": {
   "id": "mvp",
   "name": "mvp.de (Jazz & Blues)",
@@ -9,27 +9,6 @@
   "found": 40
  },
  "events": [
-  {
-   "title": "Amaré - Brasilianischer Jazz",
-   "type": "concert",
-   "start": "2026-12-16",
-   "end": null,
-   "url": "https://www.mvp.de/muenchen/veranstaltungen/amare-brasilianischer-jazz-deutsches-theater-muenchen-silbersaal/",
-   "venue": "Deutsches Theater München / Silbersaal",
-   "address": null,
-   "description": "",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "From New Orleans to Brasil and Beyond",
    "type": "concert",
@@ -646,6 +625,27 @@
    "end": null,
    "url": "https://www.mvp.de/bayern/veranstaltungen/percussion-konzert-wasser-bosco-grosser-saal-gauting/",
    "venue": "bosco - Großer Saal, Gauting",
+   "address": null,
+   "description": "",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "20. Jazz Festival Oberhaching: Metamorphosen",
+   "type": "concert",
+   "start": "2027-04-25",
+   "end": null,
+   "url": "https://www.mvp.de/muenchen/veranstaltungen/20-jazz-festival-oberhaching-metamorphosen/",
+   "venue": "Bürgersaal beim Forstner, Oberhaching",
    "address": null,
    "description": "",
    "recurrence": null,

@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-16T14:42:02+00:00",
+ "scraped_at": "2026-12-17T10:14:20+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 193
+  "found": 188
  },
  "events": [
   {
@@ -22,121 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Kompania Omniglotti München",
-   "type": "concert",
-   "start": "2026-12-16T16:15",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/kompania-omniglotti-muenchen-2026-12-16/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Kindertheater-Gruppe in Slowakisch und Tschechisch · Kompánia Omniglotti Mníchov je unikátny detský divadelný projekt slovákov v zahraničí na vysokej umeleckej a kvalitatívnej úrovni pod taktovkou profesionálneho režiséra a pedagóga Tatiany Timkovej. Die Omniglotti Munich Company ist ein einzigartiges Kindertheaterprojekt von Auslandsslowaken auf hohem künstlerischem und qualitativem Niveau unter der Leitung der professionellen Regisseurin und Pädagogin Tatiana Timková.  · Eintritt: Information zu Kursgebühren bei Veranstalterin",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Theater"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Indischer Tanz für Kinder und Erwachsene",
-   "type": "class",
-   "start": "2026-12-16T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/indischer-tanz-fuer-kinder-und-erwachsene-3-2026-12-16/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Mittwochs von 17.00 – 18.00 Uhr Sonntags von 11 – 12 Uhr · Bharatanatyam ist eine alte und klassische indische Tanzform. Wenn Ihr oder Eure Kinder interessiert sind, fragt nach einer Probestunde! · Eintritt: Teilnahmekosten bei Veranstalterin erfragen",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Kurs"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Kathak Beginner Class",
-   "type": "class",
-   "start": "2026-12-16T18:00",
-   "end": "2026-12-16T20:00",
-   "url": "https://giesinger-bahnhof.de/programm/kathak-beginner-class-2-2026-01-07-2026-01-14-2026-01-21-2026-01-28-2026-02-04-2026-02-11-2026-02-18-2026-02-25-2026-03-04-2026-03-11-2026-03-18-2026-03-25-2026-04-01-2026-04-08-2026-04-09-2026-12-16/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Indischer Tanz mit Anisha Subramaniam · Kathak is an Indian classical dance meant to enhance your grace and stamina . You can also understand rhythm and use song and dance to express your emotions . The dance involves complex footwork and swift spins to make a beautiful picture to the audience · Eintritt: Kontakt über die Website: https://www.kathakraagagermany.com/",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Dialogcafé",
-   "type": "concert",
-   "start": "2026-12-16T18:30",
-   "end": "2026-12-16T19:30",
-   "url": "https://giesinger-bahnhof.de/programm/dialogcafe-2-2026-01-21-2026-01-28-2026-02-04-2026-02-11-2026-02-18-2026-02-25-2026-03-04-2026-03-11-2026-03-18-2026-03-25-2026-04-01-2026-04-08-2026-04-15-2026-04-22-2026-04-29-2026-05-09-2026-12-16/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Offen für Alle! Kommt einfach vorbei. Wir freuen uns auf Euch. · Das Dialogcafé ist",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Offener Treff"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Big 9 | Hans Reidel",
-   "type": "concert",
-   "start": "2026-12-16T19:30",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/big-9-hans-reidel-2-2026-12-23/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Bigband Jazz der 20er und 30er Jahre · Hans Reidels Big 9 pflegt den frühen Bigband Jazz der 20er und 30er Jahre. Gespielt wird nach eigenen Arrangements, die dem Geist der damaligen Zeit nachempfunden sind. · Eintritt: 12 Euro | nur Abendkasse | Anmeldung vorab empfehlenswert",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Jazz"
    ],
    "categories": [],
    "source_id": "",
@@ -769,29 +654,6 @@
    "id": ""
   },
   {
-   "title": "Journaling Club",
-   "type": "concert",
-   "start": "2027-01-10T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-01-10/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Mitmachen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Salon Cubano",
    "type": "concert",
    "start": "2027-01-10T17:00",
@@ -804,6 +666,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Journaling Club",
+   "type": "concert",
+   "start": "2027-01-10T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-01-10/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Mitmachen"
    ],
    "categories": [],
    "source_id": "",
@@ -1777,29 +1662,6 @@
    "id": ""
   },
   {
-   "title": "Mafia – Spielgruppe | «Мафия»",
-   "type": "concert",
-   "start": "2027-01-29T18:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-3-2027-01-29/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an! Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Spieletreff"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "El Milongón La 143 – Tango Argentino im Kulturzentrum Giesinger Bahnhof",
    "type": "concert",
    "start": "2027-01-29T18:00",
@@ -1812,6 +1674,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Mafia – Spielgruppe | «Мафия»",
+   "type": "concert",
+   "start": "2027-01-29T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-3-2027-01-29/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an! Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Spieletreff"
    ],
    "categories": [],
    "source_id": "",
@@ -2833,29 +2718,6 @@
    "id": ""
   },
   {
-   "title": "Journaling Club",
-   "type": "concert",
-   "start": "2027-02-21T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-02-21/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Mitmachen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Salon Cubano",
    "type": "concert",
    "start": "2027-02-21T17:00",
@@ -2868,6 +2730,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Journaling Club",
+   "type": "concert",
+   "start": "2027-02-21T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-02-21/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Mitmachen"
    ],
    "categories": [],
    "source_id": "",
@@ -4027,29 +3912,6 @@
    "id": ""
   },
   {
-   "title": "Journaling Club",
-   "type": "concert",
-   "start": "2027-03-21T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-03-21/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Mitmachen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Salon Cubano",
    "type": "concert",
    "start": "2027-03-21T17:00",
@@ -4062,6 +3924,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Journaling Club",
+   "type": "concert",
+   "start": "2027-03-21T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-03-21/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Mitmachen"
    ],
    "categories": [],
    "source_id": "",

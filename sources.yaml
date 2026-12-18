@@ -15,6 +15,7 @@
 #                          oksanapavlova, rheinpfalz_schwabing, gansamwasser,
 #                          village, hepcat, tollwood, stragula, arsmusica,
 #                          truderinger_kulturkreis, mvp, minnathiel, giesinger_bahnhof, rockthatswing,
+#                          swingandthecity,
 #                          muenchen_online (a venue page or category on muenchen-online.de)
 #                 generic WordPress: tribe_events (The Events Calendar REST API)
 #   enabled       false to keep an entry without scraping it
@@ -96,6 +97,18 @@ sources:
     enabled: true
     default_type: workshop
     filter: none           # the adapter keeps only the classes the schedule files under Blues
+
+  - id: swing-and-the-city
+    name: Swing and the City
+    kind: school
+    url: https://www.swingandthecity.com/
+    adapter: swingandthecity   # front page lists the coming workshops and specials (Lindy Hop, Burlesque, blues nights)
+    enabled: true
+    default_type: workshop
+    filter: blues_title    # mostly Lindy Hop; card blurbs may name blues songs
+    params:
+      venue: Vijnana Yoga Studio              # where the front page says all its workshops take place
+      address: Orleansstraße 45a, 81667 München
 
   # --- Venues & bands (concerts, sessions) ----------------------------------
   - id: glockenbachwerkstatt
@@ -455,3 +468,16 @@ sources:
 #      found 2026-11-27. Static HTML (~66 listings, title + date in the page). Its only blues listings (Mojo Blues
 #      Band 01.12., Kai Strauss 02.12., Devon Allman Blues Summit 27.03.2027) already come in through IN München
 #      and mvp.de. Low yield.
+#  - Antons (Giesing bar/restaurant, St.-Martin-Str. 7; hosts the long-running "Blues-Sessions in Giesing" led by
+#      Axel Seifert of Back to Zero) — antons-online.de
+#      found 2026-12-04 via the Rheinpfalz Schwabing blurb for the Schwabinger Blues-Nacht (18.12.). The site did not
+#      respond (connection failed); no session dates found online (one past blues gig, 11.10.2025, on Shazam). Not
+#      scrapable as of now; worth rechecking or asking for dates for manual_events.yaml.
+#  - Freies Musikzentrum München (music school with a concert series, Ismaninger Str. 29; hosted Westend Blues Band's
+#      "Woman in Blues") — https://www.freies-musikzentrum.de/programm/konzerte.html
+#      found 2026-12-04. Static HTML with dated entries (Sa., 05.12.2026 ...). No blues among the upcoming concerts
+#      (to 01/2027). Low yield; only worth an adapter if blues nights recur.
+#  - Barschwein (Schwabing bar, Franzstr. 3; free Wednesday gigs 19–22 h, e.g. the blues/Americana trio Körber Krohn
+#      Fliegauf, Dr. Will & Saschmo) — https://www.barschwein.de/
+#      found 2026-12-18. Own site is only an imprint page, no programme; its gigs already come in through IN München
+#      (Körber Krohn Fliegauf 28.10./25.11.2026). No upcoming dates seen. Not scrapable; covered via IN München.

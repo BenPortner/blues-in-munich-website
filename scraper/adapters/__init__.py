@@ -19,6 +19,7 @@ from . import (  # noqa: F401
     rheinpfalz_schwabing,
     rockthatswing,
     stragula,
+    swingandthecity,
     swinginmunich,
     ticketmaster,
     tollwood,

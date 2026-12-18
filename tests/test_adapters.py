@@ -31,6 +31,17 @@ def test_vintage_club_timetable_finds_blues_courses():
     assert course.description.startswith("Keine Vorkenntnisse")  # Blues Explorers text
 
 
+def test_vintage_club_timetable_dates_below_undated_heading():
+    # "4-Wochen-Kursprogramm Dez/Jan": the weeks are in the paragraph under the h2, across New Year
+    html = fixture("vc_classes_undated_heading.html")
+    events = vintage_club.parse_timetable(html, VC + "classes.aspx", date(2026, 12, 18))
+    found = {e.title: e for e in blues(events)}
+    assert set(found) == {"Solo Blues · alle Level", "Blues · alle Level"}
+    course = found["Blues · alle Level"]
+    assert course.dates == ["2026-12-16", "2027-01-06", "2027-01-13", "2027-01-20"]
+    assert course.recurrence == "Wednesdays 18:45–19:45"
+
+
 def test_vintage_club_course_starting_mid_block():
     days = [date(2026, 10, 21), date(2026, 10, 28), date(2026, 11, 4)]
     assert vintage_club._from_note("alle Level ab 28.10.", days) == days[1:]

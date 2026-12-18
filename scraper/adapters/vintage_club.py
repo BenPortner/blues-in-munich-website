@@ -1,7 +1,8 @@
 """Vintage Club München — ASP.NET site without feeds.
 
 * classes.aspx: one `table.Kursstunden` per 4-week course block, preceded by an
-  h2 "Kursprogramm Montag, 19. Oktober – Freitag, 13. November 2026". The header
+  h2 "Kursprogramm Montag, 19. Oktober – Freitag, 13. November 2026" (or an undated
+  h2 "4-Wochen-Kursprogramm Dez/Jan" with the weeks in the p below it). The header
   row (tr.tag) has one colspan cell per weekday with its session dates
   ("21./28. Oktober + 04./11. November"), tr.studio names each column, and
   each body row is a time slot (th "18:45 – 19:45") with one td per column.
@@ -58,8 +59,7 @@ def parse_timetable(html, page_url, today=None):
     descriptions = _course_descriptions(doc)
     events = []
     for table in doc.select("table.Kursstunden"):
-        heading = table.find_previous("h2")
-        period = find_dates(text(heading), today=today)
+        period = find_dates(_period_text(table), today=today)
         if not period:
             continue
         period_end = period[-1]
@@ -99,6 +99,22 @@ def parse_timetable(html, page_url, today=None):
                     tags=["course block"],
                 ))
     return events
+
+
+def _period_text(table):
+    """The course block's dates: the h2 above the table, or, when the h2 is just a name
+    ("4-Wochen-Kursprogramm Dez/Jan"), the text between it and the table ("1. Woche: Montag,
+    14. Dezember – … 2.–4. Woche: Montag, 4. Januar – Freitag, 22. Januar 2027")."""
+    heading = table.find_previous("h2")
+    if not heading:
+        return ""
+    parts = [text(heading)]
+    for node in heading.find_all_next():
+        if node is table or table in node.descendants or node.name == "h2":
+            break
+        if node.name == "p":
+            parts.append(text(node))
+    return " ".join(parts)
 
 
 def _columns(table, period_end, today):

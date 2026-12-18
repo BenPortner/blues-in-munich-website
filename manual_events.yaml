@@ -11,4 +11,25 @@
 #   description: Three days of blues dance workshops and parties.
 #   school_name: Some School      # optional: links the school on the card
 #   school_url: https://example.org
-[]
+
+# Blues dance night at the Kongress Bar (Thursdays, about every two to four weeks). Its only
+# listing with dates, SwinginMunich, has been empty since 2026-10-22; Swing and the City's front
+# page names the series but not the dates. Numbers count on from SwinginMunich's last listing
+# (Nr. 150 on 03.12.2026), assuming no night in between.
+- title: Bluesverschwörung Nr. 151
+  type: social
+  start: 2027-01-21T20:30
+  end: 2027-01-22T01:00
+  url: https://kongressbar.de/events-live-bands-djs/
+  venue: Kongress Bar
+  address: Theresienhöhe 15, 80339 München
+  description: Blues dance night with music selected by Herr Klein & Fräulein Lehn. Free entry.
+
+- title: Bluesverschwörung Nr. 152
+  type: social
+  start: 2027-02-18T20:30
+  end: 2027-02-19T01:00
+  url: https://kongressbar.de/events-live-bands-djs/
+  venue: Kongress Bar
+  address: Theresienhöhe 15, 80339 München
+  description: Blues dance night with music selected by Herr Klein & Fräulein Lehn. Free entry.

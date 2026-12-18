@@ -9,6 +9,9 @@ Each event is a card (WordPress "cmsmasters" icon box):
                           "Kongressbar 20:30-1:00 Uhr" (a venue in front of the time)
     a.icon_box_button     "Buchen" (shop link), "Info", "Einfach vorbeikommen" (href "#")
 
+The page writes the Kongress Bar's blues night as "Blues Verschwörung"; it is renamed to the
+series' own "Bluesverschwörung" (SwinginMunich, manual_events.yaml), so duplicates merge.
+
 Workshops without a venue on the card take params.venue / params.address (the studio the front
 page names for them; it also says the Burlesque workshops are at the Boogie-Bären, which this
 ignores). Cards under the "Save the Dates!" heading are specials elsewhere: no venue unless the
@@ -29,6 +32,10 @@ KNOWN_VENUES = {
     "kongressbar": ("Kongress Bar", "Theresienhöhe 15, 80339 München"),
     "kongress bar": ("Kongress Bar", "Theresienhöhe 15, 80339 München"),
 }
+# Series this page spells differently from their organisers and the other sources
+TITLE_FIXES = [
+    (re.compile(r"\bBlues\s*-?\s*Verschwörung", re.I), "Bluesverschwörung"),  # Kongress Bar's blues night
+]
 _DOT_TIME = re.compile(r"\b(\d{1,2})\.(\d{2})(?=\s*Uhr)")  # "19.00 Uhr"
 _TIME_START = re.compile(r"\d{1,2}[:.]\d{2}")
 
@@ -49,6 +56,8 @@ def parse(html, page_url, today=None, default_venue=None, default_address=None):
         if not days or title_el is None:
             continue
         title = text(title_el)
+        for pattern, fixed in TITLE_FIXES:
+            title = pattern.sub(fixed, title)
         lines = [text(p) for p in body.find_all("p")]
         lines = [line for line in lines if line]
 

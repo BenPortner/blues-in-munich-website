@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-17T10:12:26+00:00",
+ "scraped_at": "2026-12-18T09:54:01+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
@@ -9,27 +9,6 @@
   "found": 61
  },
  "events": [
-  {
-   "title": "TANIA GIANNOULI & NILS PETTER MOLVÆR",
-   "type": "concert",
-   "start": "2026-12-17T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11728",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Wie poetisch. Ein koreanisches Musik-Magazin urteilte so über das Gespann Tania Giannouli und Nils Petter Molvær: Ihre Musik lädt den Zuhörer dazu ein, von der Ewigkeit zu träumen...Eigentlich kommen die Zwei aus verschiedenen Welten. Doch gemeinsam erschließen sie sich ein neues Universum, erschaffen sie faszinierende Klanglandschaften und eine raue, aber auch unwirklich schöne Natur, die das Publikum mit gespitzten Ohren und geschärften Sinnen durchmessen kann.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "CLAUS RAIBLE QUINTET",
    "type": "concert",
@@ -446,6 +425,27 @@
    "id": ""
   },
   {
+   "title": "MARIE KUHARS QHTETT",
+   "type": "concert",
+   "start": "2027-01-12T20:30",
+   "end": null,
+   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11024",
+   "venue": "Jazzclub Unterfahrt",
+   "address": "Einsteinstraße 42, 81675 München",
+   "description": "Energie sollte nicht mit Lautstärke und Kraftmeierei verwechselt werden. Der starke Antrieb, der in den feinsinnigen Kompositionen der 2025 mit dem BMW Young Artist Jazz Award ausgezeichneten Posaunistin Marie Kuhar steckt, kommt aus einem spannungsreichen künstlerischen Leben, aus der Poesie und abstrakten Bildern. Ihre atmosphärischen Stücke sind facetten- und detailreich, wimmeln vor Anspielungen und öffnen stets Räume – für ihren charakterstarke warme Posaunenstimme, ihre Solisten und die Fantasie aller Zuhörenden. Am heutigen Abend stockt Marie Kuhar ihr QHett um den gefeierten Pianisten Pablo Struff auf und erweitert den bereits etablierten Bandsound damit nicht nur personell.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "JESSE DAVIS QUARTET",
    "type": "concert",
    "start": "2027-01-14T20:30",
@@ -474,7 +474,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11027",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Das Olga Reznichenko Trio gehört zu den spannendsten Formationen der jungen europäischen Jazzszene. Mit einer kraftvollen Mischung aus kompositorischer Tiefe, virtuoser Spielkunst und emotionaler Klarheit erschafft die in Berlin lebende Pianistin Olga Reznichenko gemeinsam mit ihren Mitmusikern einen Klangkosmos, der Jazz-Traditionen respektiert, sie aber konsequent in die Gegenwart überführt.",
+   "description": "Ihre Welt ist eine, in der sich zeitgenössische Kammermusik, postmoderner Jazz und freie Improvisationen begegnen und vereinen: die in Berlin lebende Pianistin Olga Reznichenko schöpft mit ihren beiden Mitspielern aus einem reichem Fundus an Einflüssen, verliert aber nie die Orientierung, den Fokus. Ihre bewegenden Eigenkompositionen leben von starken Melodien, deren Verlauf sich nie erahnen lässt, von komplexen harmonischen Verflechtungen und rhythmischer Finesse. Und sie sind so aufgebaut, dass die Kommunikation zwischen Klavier, Bass und Schlagzeug sich frei entfalten kann.",
    "recurrence": null,
    "dates": [],
    "tags": [],

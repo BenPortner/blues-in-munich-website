@@ -1,106 +1,14 @@
 {
- "scraped_at": "2026-12-17T10:13:50+00:00",
+ "scraped_at": "2026-12-18T09:55:12+00:00",
  "status": {
   "id": "tollwood",
   "name": "Tollwood",
   "url": "https://www.tollwood.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 47
+  "found": 43
  },
  "events": [
-  {
-   "title": "Raffaele Quarta Band",
-   "type": "concert",
-   "start": "2026-12-17T16:30",
-   "end": "2026-12-17T18:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/raffaele-quarta-band-4/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Italienische Folklore, Pop & Rock Ein mitreißender Mix aus Italo Pop, Folk, Latin-Rock und Blues – das ist die musikalische Handschrift von Raffaele Quarta und seiner Band. Mit Leidenschaft, Spielfreude und einer starken Bühnenpräsenz begeistert die Formation ihr Publikum – ob mit eigenen Songs oder bekannten Hits zum Mitsingen. Virtuose Soli, tanzbare Rhythmen und echtes Live-Feeling machen jedes Konzert zu einem besonderen Erlebnis: Die Raffaele Quarta Band bringt italienisches Lebensgefühl auf die Bühne.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Italienische Folklore, Pop & Rock"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Alphornbläser vom Olympiapark",
-   "type": "concert",
-   "start": "2026-12-17T18:30",
-   "end": "2026-12-17T19:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/alphornblaeser-vom-olympiapark/202612171830/",
-   "venue": "Tollwood – Cube",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Alle Termine Nicht auf den Bergen, aber in der Höhe über dem Festival tönen aus drei Alphörnern neben alpenländischen Klängen auch Polka, Walzer und konzertante Musik.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Alle Termine"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "The Sweet Simones",
-   "type": "concert",
-   "start": "2026-12-17T19:30",
-   "end": "2026-12-17T22:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/the-sweet-simones/",
-   "venue": "Tollwood – Hexenkessel",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Swing, Jazz & Jive The Sweet Simones, die neun-köpfige Swing-Band aus München, lässt mit einem charismatischen Leadsänger, vier Bläsern und einer Rhythmusgruppe klassische Stücke aus den 30er- und 40er Jahren wieder aufleben. In der Tradition von Frank Sinatra und den Rat Pack-Shows aus Las Vegas baut die Band unterhaltsam eine klangvolle Brücke zwischen den Big-Band-Sounds von damals und einem modernen Publikum heute.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Swing, Jazz & Jive"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Alphornbläser vom Olympiapark",
-   "type": "concert",
-   "start": "2026-12-17T21:30",
-   "end": "2026-12-17T22:00",
-   "url": "https://www.tollwood.de/veranstaltungen/2026/alphornblaeser-vom-olympiapark/202612172130/",
-   "venue": "Tollwood – Cube",
-   "address": "Theresienwiese, 80336 München",
-   "description": "Alle Termine Nicht auf den Bergen, aber in der Höhe über dem Festival tönen aus drei Alphörnern neben alpenländischen Klängen auch Polka, Walzer und konzertante Musik.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Alle Termine"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Ministry of Silly Ska",
    "type": "concert",

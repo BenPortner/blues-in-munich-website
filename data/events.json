@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:14:48+00:00",
+  "generated_at": "2026-12-18T09:56:02+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -4559,20 +4559,24 @@
       "id": "4ecf34a30c77"
     },
     {
-      "title": "Vlado Grizelj Band",
+      "title": "Vlado Grizelj Quartett",
       "type": "concert",
       "start": "2026-12-17T20:00",
-      "end": "2026-12-17T22:00",
-      "url": "https://pasinger-fabrik.de/veranstaltung/vlado-grizelj-quartett-2/",
+      "end": "2026-12-17T22:30",
+      "url": "https://www.in-muenchen.de/events/vlado-grizelj-quartett.html",
       "venue": "Pasinger Fabrik – Kleine Bühne",
-      "address": "August-Exter-Str. 1, 81245 München",
-      "description": "Das neue Projekt des Münchner Gitarristen Vlado Grizelj widmet sich seiner Liebe zur Funk- und Soul-Musik der 60er und 70er Jahre auf der einen, und seinen frühen Rock- und Blues-Einfüssen auf der anderen Seite. Vereint mit seiner jazzigen Spielweise und seinem Verständnis für komplexe Harmonien, ensteht so eine einzigartige Mischung. Die Stücke, die er für dieses Quartett komponierte, reichen von schnellen Funkgrooves bis zu gefühlvollen Soulballaden und zelebrieren auch den Sound der Hammond Orgel und des Rhodes Pianos, die genial von Matthias Bublath in Szene gesetzt werden. Für den nötigen",
+      "address": "August-Exter-Straße 1, 81245 München",
+      "description": "Funk und Soul der 60er und 70er, Rock- und Blues-Einflüsse und jazzige Gitarre mit Hammond-Orgel und Rhodes-Piano.",
       "recurrence": null,
       "dates": [],
-      "tags": [],
-      "categories": [],
-      "source_id": "pasinger-fabrik",
-      "source_name": "Pasinger Fabrik",
+      "tags": [
+        "Jazz"
+      ],
+      "categories": [
+        "Konzerte"
+      ],
+      "source_id": "inmuenchen",
+      "source_name": "IN München",
       "school_name": null,
       "school_url": null,
       "artists": [
@@ -4582,7 +4586,7 @@
         }
       ],
       "known_artists": [],
-      "id": "2bdec2e6024e"
+      "id": "c2cb95b1c08a"
     },
     {
       "title": "Schwabinger Blues-Nacht",
@@ -5757,6 +5761,27 @@
       ],
       "known_artists": [],
       "id": "482710393fcb"
+    },
+    {
+      "title": "Fish'n Blues",
+      "type": "concert",
+      "start": "2027-02-10T20:30",
+      "end": null,
+      "url": "https://www.muenchen-online.de/veranstaltung/fishn-blues-489148",
+      "venue": "Glockenbachwerkstatt",
+      "address": "Blumenstr. 7, 80331 München",
+      "description": "mit Schorsch Hampel Blues",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "muenchen-online-jazz",
+      "source_name": "muenchen-online.de (Jazz & Co.)",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "6c50b2415f3c"
     },
     {
       "title": "Schorsch Hampel",
@@ -7484,7 +7509,7 @@
       "kind": "school",
       "status": "ok",
       "found": 6,
-      "updated_at": "2026-12-17T10:11:41+00:00",
+      "updated_at": "2026-12-18T09:53:05+00:00",
       "kept": 14
     },
     {
@@ -7493,8 +7518,8 @@
       "url": "https://www.boogie-baeren.de/",
       "kind": "school",
       "status": "ok",
-      "found": 73,
-      "updated_at": "2026-12-17T10:11:47+00:00",
+      "found": 72,
+      "updated_at": "2026-12-18T09:53:10+00:00",
       "kept": 15
     },
     {
@@ -7502,8 +7527,8 @@
       "name": "Oksana Pavlova",
       "url": "https://oksanapavlova.de/",
       "kind": "school",
-      "status": "ok",
-      "found": 5,
+      "status": "failed",
+      "error": "ConnectionError: HTTPSConnectionPool(host='oksanapavlova.de', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?per_page=20&_fields=id%2Cdate%2Clink%2Ctitle%2Ccontent (Caused by NewConnectionError(\"HTTPSConnection(host='oksanapavlova.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "updated_at": "2026-12-17T10:11:51+00:00",
       "kept": 4
     },
@@ -7514,7 +7539,7 @@
       "kind": "school",
       "status": "ok",
       "found": 234,
-      "updated_at": "2026-12-17T10:12:06+00:00",
+      "updated_at": "2026-12-18T09:53:35+00:00",
       "kept": 4
     },
     {
@@ -7524,7 +7549,7 @@
       "kind": "school",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-17T10:12:08+00:00",
+      "updated_at": "2026-12-18T09:53:36+00:00",
       "kept": 4
     },
     {
@@ -7534,7 +7559,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 24,
-      "updated_at": "2026-12-17T10:12:14+00:00",
+      "updated_at": "2026-12-18T09:53:43+00:00",
       "kept": 54
     },
     {
@@ -7542,8 +7567,8 @@
       "name": "Rheinpfalz Schwabing",
       "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
       "kind": "venue",
-      "status": "ok",
-      "found": 11,
+      "status": "failed",
+      "error": "ConnectionError: HTTPSConnectionPool(host='rheinpfalz-schwabing.de', port=443): Max retries exceeded with url: /veranstaltungen/ (Caused by NewConnectionError(\"HTTPSConnection(host='rheinpfalz-schwabing.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "updated_at": "2026-12-17T10:12:18+00:00",
       "kept": 8
     },
@@ -7554,7 +7579,7 @@
       "kind": "band",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-17T10:12:22+00:00",
+      "updated_at": "2026-12-18T09:53:58+00:00",
       "kept": 16
     },
     {
@@ -7564,7 +7589,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 61,
-      "updated_at": "2026-12-17T10:12:26+00:00",
+      "updated_at": "2026-12-18T09:54:01+00:00",
       "kept": 2
     },
     {
@@ -7574,7 +7599,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-12-17T10:12:28+00:00",
+      "updated_at": "2026-12-18T09:54:03+00:00",
       "kept": 0
     },
     {
@@ -7584,7 +7609,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 7,
-      "updated_at": "2026-12-17T10:12:30+00:00",
+      "updated_at": "2026-12-18T09:54:04+00:00",
       "kept": 1
     },
     {
@@ -7594,7 +7619,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 8,
-      "updated_at": "2026-12-17T10:12:31+00:00",
+      "updated_at": "2026-12-18T09:54:04+00:00",
       "kept": 0
     },
     {
@@ -7604,7 +7629,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 25,
-      "updated_at": "2026-12-17T10:12:34+00:00",
+      "updated_at": "2026-12-18T09:54:08+00:00",
       "kept": 7
     },
     {
@@ -7614,7 +7639,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 38,
-      "updated_at": "2026-12-17T10:12:39+00:00",
+      "updated_at": "2026-12-18T09:54:11+00:00",
       "kept": 28
     },
     {
@@ -7623,8 +7648,8 @@
       "url": "https://www.tollwood.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 47,
-      "updated_at": "2026-12-17T10:13:50+00:00",
+      "found": 43,
+      "updated_at": "2026-12-18T09:55:12+00:00",
       "kept": 9
     },
     {
@@ -7634,7 +7659,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 32,
-      "updated_at": "2026-12-17T10:13:50+00:00",
+      "updated_at": "2026-12-18T09:55:12+00:00",
       "kept": 5
     },
     {
@@ -7644,7 +7669,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 25,
-      "updated_at": "2026-12-17T10:13:55+00:00",
+      "updated_at": "2026-12-18T09:55:17+00:00",
       "kept": 0
     },
     {
@@ -7653,9 +7678,9 @@
       "url": "https://www.pasinger-fabrik.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 41,
-      "updated_at": "2026-12-17T10:13:57+00:00",
-      "kept": 7
+      "found": 39,
+      "updated_at": "2026-12-18T09:55:18+00:00",
+      "kept": 6
     },
     {
       "id": "ars-musica",
@@ -7664,7 +7689,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 13,
-      "updated_at": "2026-12-17T10:13:58+00:00",
+      "updated_at": "2026-12-18T09:55:19+00:00",
       "kept": 2
     },
     {
@@ -7674,7 +7699,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 15,
-      "updated_at": "2026-12-17T10:14:01+00:00",
+      "updated_at": "2026-12-18T09:55:21+00:00",
       "kept": 0
     },
     {
@@ -7683,8 +7708,8 @@
       "url": "https://www.kunst-in-sendling.com/",
       "kind": "venue",
       "status": "ok",
-      "found": 3,
-      "updated_at": "2026-12-17T10:14:08+00:00",
+      "found": 2,
+      "updated_at": "2026-12-18T09:55:23+00:00",
       "kept": 0
     },
     {
@@ -7693,8 +7718,8 @@
       "url": "https://www.buergersaal-fuerstenried.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 2,
-      "updated_at": "2026-12-17T10:14:13+00:00",
+      "found": 1,
+      "updated_at": "2026-12-18T09:55:24+00:00",
       "kept": 0
     },
     {
@@ -7703,8 +7728,8 @@
       "url": "https://www.einewelthaus.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 77,
-      "updated_at": "2026-12-17T10:14:17+00:00",
+      "found": 72,
+      "updated_at": "2026-12-18T09:55:31+00:00",
       "kept": 1
     },
     {
@@ -7714,7 +7739,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-17T10:14:17+00:00",
+      "updated_at": "2026-12-18T09:55:32+00:00",
       "kept": 1
     },
     {
@@ -7723,8 +7748,8 @@
       "url": "https://giesinger-bahnhof.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 188,
-      "updated_at": "2026-12-17T10:14:20+00:00",
+      "found": 187,
+      "updated_at": "2026-12-18T09:55:34+00:00",
       "kept": 3
     },
     {
@@ -7734,7 +7759,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-17T10:14:22+00:00",
+      "updated_at": "2026-12-18T09:55:35+00:00",
       "kept": 0
     },
     {
@@ -7755,7 +7780,7 @@
       "status": "failed",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.in-muenchen.de/wp-json/wp/v2/in-event-listing?search=blues&per_page=100&page=1&_embed=wp%3Aterm&_fields=id%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded",
       "updated_at": "2026-12-15T23:33:56+00:00",
-      "kept": 80
+      "kept": 81
     },
     {
       "id": "mvp",
@@ -7764,7 +7789,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-12-17T10:14:30+00:00",
+      "updated_at": "2026-12-18T09:55:41+00:00",
       "kept": 7
     },
     {
@@ -7773,9 +7798,9 @@
       "url": "https://www.muenchen-online.de/jazz/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 201,
-      "updated_at": "2026-12-17T10:14:47+00:00",
-      "kept": 7
+      "found": 223,
+      "updated_at": "2026-12-18T09:56:02+00:00",
+      "kept": 8
     },
     {
       "id": "ticketmaster",
@@ -7784,7 +7809,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-17T10:14:48+00:00",
+      "updated_at": "2026-12-18T09:56:02+00:00",
       "kept": 1
     },
     {
@@ -7794,7 +7819,7 @@
       "kind": "manual",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-17T10:14:48+00:00",
+      "updated_at": "2026-12-18T09:56:02+00:00",
       "kept": 0
     }
   ]

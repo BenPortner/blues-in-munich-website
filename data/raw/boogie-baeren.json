@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-17T10:11:47+00:00",
+ "scraped_at": "2026-12-18T09:53:10+00:00",
  "status": {
   "id": "boogie-baeren",
   "name": "Boogie-Bären München",
   "url": "https://www.boogie-baeren.de/",
   "kind": "school",
   "status": "ok",
-  "found": 73
+  "found": 72
  },
  "events": [
-  {
-   "title": "ZAP Lindy Hop",
-   "type": "social",
-   "start": "2026-12-17",
-   "end": null,
-   "url": "https://www.boogie-baeren.de/eventleser/zap-lindy-dezember-2026",
-   "venue": "Boogie-Bären Vereinsheim",
-   "address": "Gneisenaustraße 16, 80992 München",
-   "description": "19:00 Uhr levelübergreifendes Training für alle Lindy Hop Tänzer:innen 20:00 Uhr ZAP - Offenes Lindy Hop Training mit Social Dance für alle Level",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Vereinsheim"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Swing & Boogie Übungsabend 12.26",
    "type": "social",

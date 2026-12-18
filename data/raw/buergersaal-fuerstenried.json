@@ -1,40 +1,14 @@
 {
- "scraped_at": "2026-12-17T10:14:13+00:00",
+ "scraped_at": "2026-12-18T09:55:24+00:00",
  "status": {
   "id": "buergersaal-fuerstenried",
   "name": "Bürgersaal Fürstenried",
   "url": "https://www.buergersaal-fuerstenried.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 2
+  "found": 1
  },
  "events": [
-  {
-   "title": "Stille Nacht, heilige Nacht – Gemeinsam Singen",
-   "type": "concert",
-   "start": "2026-12-17T16:00",
-   "end": "2026-12-17T17:30",
-   "url": "https://buergersaal-fuerstenried.de/event/stille-nacht-heilige-nacht-gemeinsam-singen/",
-   "venue": "Bürgersaal Fürstenried",
-   "address": "Züricher Str. 35, 81476 München",
-   "description": "24 festliche Weihnachtslieder mit Rolf Ludwig Schön am Klavier. Texthefte für alle Teilnehmer vorhanden – Dauer cirka 1,5 Stunden. Ort: Bürgersaal Fürstenried-Ost, Züricher Str. 35",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Bürgersaal",
-    "Musik",
-    "Rolf Ludwig Schön",
-    "Singen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Tanzkonzert am Abend vor Silvester",
    "type": "concert",

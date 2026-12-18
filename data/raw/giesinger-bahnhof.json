@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-17T10:14:20+00:00",
+ "scraped_at": "2026-12-18T09:55:34+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 188
+  "found": 187
  },
  "events": [
   {
@@ -22,29 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Schöner Warten",
-   "type": "concert",
-   "start": "2026-12-17T19:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/schoener-warten/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Eintritt: nach unserem Ticketmodell",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Leseshow"
    ],
    "categories": [],
    "source_id": "",
@@ -928,7 +905,7 @@
    "id": ""
   },
   {
-   "title": "Hokuspokus aus Tobis-Wunderwerkstatt",
+   "title": "Tobis Magisches Spektakel",
    "type": "concert",
    "start": "2027-01-15T10:00",
    "end": null,

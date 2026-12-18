@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-17T10:14:17+00:00",
+ "scraped_at": "2026-12-18T09:55:31+00:00",
  "status": {
   "id": "einewelthaus",
   "name": "EineWeltHaus",
   "url": "https://www.einewelthaus.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 77
+  "found": 72
  },
  "events": [
   {
@@ -22,98 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Attac-Chor",
-   "type": "concert",
-   "start": "2026-12-16T20:30",
-   "end": "2026-12-17T22:15",
-   "url": "https://www.einewelthaus.de/events/attac-chor/",
-   "venue": "EineWeltHaus München",
-   "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Singende Stimmen für eine andere Welt Der Attac-Chor München ist ein politischer Chor mit kritischen Liedern zu Globalisierung, Gerechtigkeit, Frieden und sozialem Wandel. Wir proben jeden Mittwoch mit unserem Chorleiter Martin Bernhard um 19:30 Uhr im EineWetlHaus und freuen uns über neue Mitglieder jeden Alters und aller Stimmgruppen. Kontakt: Heiko Sommer,19:30; Gabi Winter, 0179-106 1300 https://www.attac-muenchen.org/attac-chor",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Musik"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Die KI-Gefahr - Worin besteht die eigentlich?",
-   "type": "concert",
-   "start": "2026-12-17T20:30",
-   "end": "2026-12-17T23:00",
-   "url": "https://www.einewelthaus.de/events/die-ki-gefahr-worin-besteht-die-eigentlich/",
-   "venue": "EineWeltHaus München",
-   "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Manche der wichtigsten Macher der KI, z.B. OpenAI-Chef Sam Altman, warnen inzwischen vor den Gefahren ihres Treibens: „Die Entwicklung übermenschlicher Maschinenintelligenz ist wahrscheinlich die größte Bedrohung für das Fortbestehen der Menschheit.“ Wir haben deshalb den Dialog mit dem Gefähr der aufgenommen: „AK Gegenargumente: Ist es treffend, dich als LLM (Large Language Model) als eine hochgradig nichtlineare Funktion zu beschreiben? \"ChatGPT: Ja. Man kann mich als eine hochgradig nichtlineare Funktion beschreiben, die Eingabesequenzen von Tokens auf Wahrscheinlichkeitsverteilungen über Ausgabetokens abbildet.“ Was? So ein Mathequatsch soll die Menschheit auslöschen? Das glauben wir keine Sekunde. Wenn eine Matheformel gefährlich wird, dann, weil sie in dieser, der besten aller Welten, von der herrschenden Klasse für ihre geschäftlichen Zwecke und Machtinteressen verwendet wird.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Diskussionsveranstaltung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Attac-Chor",
-   "type": "concert",
-   "start": "2026-12-23T20:30",
-   "end": "2026-12-24T22:15",
-   "url": "https://www.einewelthaus.de/events/attac-chor/",
-   "venue": "EineWeltHaus München",
-   "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Singende Stimmen für eine andere Welt Der Attac-Chor München ist ein politischer Chor mit kritischen Liedern zu Globalisierung, Gerechtigkeit, Frieden und sozialem Wandel. Wir proben jeden Mittwoch mit unserem Chorleiter Martin Bernhard um 19:30 Uhr im EineWetlHaus und freuen uns über neue Mitglieder jeden Alters und aller Stimmgruppen. Kontakt: Heiko Sommer,19:30; Gabi Winter, 0179-106 1300 https://www.attac-muenchen.org/attac-chor",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Musik"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Attac-Chor",
-   "type": "concert",
-   "start": "2026-12-30T20:30",
-   "end": "2026-12-31T22:15",
-   "url": "https://www.einewelthaus.de/events/attac-chor/",
-   "venue": "EineWeltHaus München",
-   "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Singende Stimmen für eine andere Welt Der Attac-Chor München ist ein politischer Chor mit kritischen Liedern zu Globalisierung, Gerechtigkeit, Frieden und sozialem Wandel. Wir proben jeden Mittwoch mit unserem Chorleiter Martin Bernhard um 19:30 Uhr im EineWetlHaus und freuen uns über neue Mitglieder jeden Alters und aller Stimmgruppen. Kontakt: Heiko Sommer,19:30; Gabi Winter, 0179-106 1300 https://www.attac-muenchen.org/attac-chor",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Musik"
    ],
    "categories": [],
    "source_id": "",
@@ -160,29 +68,6 @@
    "dates": [],
    "tags": [
     "Workshop"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Attac-Chor",
-   "type": "concert",
-   "start": "2027-01-06T20:30",
-   "end": "2027-01-07T22:15",
-   "url": "https://www.einewelthaus.de/events/attac-chor/",
-   "venue": "EineWeltHaus München",
-   "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Singende Stimmen für eine andere Welt Der Attac-Chor München ist ein politischer Chor mit kritischen Liedern zu Globalisierung, Gerechtigkeit, Frieden und sozialem Wandel. Wir proben jeden Mittwoch mit unserem Chorleiter Martin Bernhard um 19:30 Uhr im EineWetlHaus und freuen uns über neue Mitglieder jeden Alters und aller Stimmgruppen. Kontakt: Heiko Sommer,19:30; Gabi Winter, 0179-106 1300 https://www.attac-muenchen.org/attac-chor",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Musik"
    ],
    "categories": [],
    "source_id": "",
@@ -319,6 +204,29 @@
    "dates": [],
    "tags": [
     "Musik"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "LIRICHE DALLA PRIGIONIA - LYRIK AUS DER GEFANGENSCHAFT",
+   "type": "concert",
+   "start": "2027-01-21T20:00",
+   "end": "2027-01-21T22:00",
+   "url": "https://www.einewelthaus.de/events/liriche-dalla-prigionia-lyrik-aus-der-gefangenschaft/",
+   "venue": "EineWeltHaus München",
+   "address": "Schwanthalerstr. 80, München, 80336",
+   "description": "Storie e poesie di uomini e donne dai campi di concentramento nazisti In occasione della Giornata della Memoria, rinascita e.V. vi invita a una serata dedicata alle voci di chi ha vissuto la deportazione e la prigionia nei campi nazisti. Attraverso racconti, testimonianze e poesie, ricorderemo le vicende degli Internati Militari Italiani (IMI) e delle donne staffette partigiane deportate nei campi di concentramento. Parole nate in condizioni di estrema sofferenza, che ancora oggi ci parlano di dignità, resistenza e speranza. Perché ricordare significa anche dare voce a chi ha rischiato di essere dimenticato. Giovedì 21 gennaio 2027, ore 19:00–21:00 EineWeltHaus, Schwanthalerstraße 80, Monaco di Baviera Sala 211/212, secondo piano Presenta: Tanja Jörgensen-Leutnher, funzionaria, storica e mediatrice culturale italo-tedesca. Letture: Giuseppe Piscitello e Valentina Fazio. Ingresso libero Gradita prenotazione a info@rinascita.de L'evento si svolgerà in lingua italiana. Vi aspettiamo per condividere un momento di memoria, riflessione e incontro. ------------------ Geschichten und Gedichte von Frauen und Männern aus den nationalsozialistischen Konzentrationslagern Anlässlich des Internationalen Holocaust-Gedenktages lädt rinascita e.V. herzlich zu einem Abend ein, der den Stimmen jener Menschen gewidmet ist, die Deportation und Gefangenschaft in den nationalsozialistischen Lagern erlebt haben. Durch Erzählungen, Zeitzeugenberichte und Gedichte erinnern wir an die Schicksale der italienischen Militärinternierten (IMI) sowie der Partisaninnen, die als Kurierinnen im Widerstand tätig waren und in Konzentrationslager deportiert wurden. Es sind Worte, die unter Bedingungen unermesslichen Leids entstanden sind und die uns auch heute noch von Würde, Widerstand und Hoffnung erzählen. Denn Erinnern bedeutet auch, denjenigen eine Stimme zu geben, deren Schicksale in Vergessenheit zu geraten drohen. Donnerstag, 21. Januar 2027, 19:00–21:00 Uhr EineWeltHaus, Schwanthalerstraße 80, München Raum 211/212, 2. Stock Einführung: Tanja Jörgensen-Leutnher, Beamtin, Historikerin und deutsch-italienische Kulturvermittlerin. Lesungen: Giuseppe Piscitello und Valentina Fazio. Eintritt frei Anmeldung erwünscht unter info@rinascita.de Die Veranstaltung findet in italienischer Sprache statt. Wir freuen uns darauf, gemeinsam mit Ihnen einen Abend des Erinnerns, Nachdenkens und Austauschs zu verbringen.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Lesung"
    ],
    "categories": [],
    "source_id": "",
@@ -1737,29 +1645,6 @@
    "type": "concert",
    "start": "2027-12-22T20:30",
    "end": "2027-12-23T22:15",
-   "url": "https://www.einewelthaus.de/events/attac-chor/",
-   "venue": "EineWeltHaus München",
-   "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Singende Stimmen für eine andere Welt Der Attac-Chor München ist ein politischer Chor mit kritischen Liedern zu Globalisierung, Gerechtigkeit, Frieden und sozialem Wandel. Wir proben jeden Mittwoch mit unserem Chorleiter Martin Bernhard um 19:30 Uhr im EineWetlHaus und freuen uns über neue Mitglieder jeden Alters und aller Stimmgruppen. Kontakt: Heiko Sommer,19:30; Gabi Winter, 0179-106 1300 https://www.attac-muenchen.org/attac-chor",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Musik"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Attac-Chor",
-   "type": "concert",
-   "start": "2027-12-29T20:30",
-   "end": "2027-12-30T22:15",
    "url": "https://www.einewelthaus.de/events/attac-chor/",
    "venue": "EineWeltHaus München",
    "address": "Schwanthalerstr. 80, München, 80336",

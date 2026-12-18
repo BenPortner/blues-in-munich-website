@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-17T10:14:08+00:00",
+ "scraped_at": "2026-12-18T09:55:23+00:00",
  "status": {
   "id": "kunst-in-sendling",
   "name": "Kunst in Sendling e.V.",
   "url": "https://www.kunst-in-sendling.com/",
   "kind": "venue",
   "status": "ok",
-  "found": 3
+  "found": 2
  },
  "events": [
-  {
-   "title": "VEILED SPACES – Videos von Monika Kita",
-   "type": "concert",
-   "start": "2026-12-17T20:00",
-   "end": "2026-12-17T21:00",
-   "url": "https://www.kunst-in-sendling.com/event/veiled-spaces-videos-von-monika-kita/",
-   "venue": "Sendlinger Kulturschmiede",
-   "address": "Daiserstraße 22, 81371 München",
-   "description": "VEILED SPACES – Videos von Monika Kita Geheimnisvolle Räume, die sich in mehrschichtigen Überlagerungssequenzen verbergen und sich erst nach und nach visualisieren. „Anamnesis“, „Night Wanderer“ und „Emergence“ besitzen eine alternative, spirituelle Dimension, die sich offenbart, wenn der Mensch erwacht und sich von der symbolisch angedeuteten Augenbinde der materiellen Erscheinungswelt befreit. www.monikakita.com",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Workshop – MASKIERTE & VERSCHLEIERTE",
    "type": "workshop",

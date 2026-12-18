@@ -1,56 +1,14 @@
 {
- "scraped_at": "2026-12-17T10:13:57+00:00",
+ "scraped_at": "2026-12-18T09:55:18+00:00",
  "status": {
   "id": "pasinger-fabrik",
   "name": "Pasinger Fabrik",
   "url": "https://www.pasinger-fabrik.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 41
+  "found": 39
  },
  "events": [
-  {
-   "title": "Ardhi Engl – Vorführung Ausstellung „Fake noise – true image“ & Konzert",
-   "type": "other",
-   "start": "2026-12-17T19:00",
-   "end": "2026-12-17T21:30",
-   "url": "https://pasinger-fabrik.de/veranstaltung/ardhi-engl-vorfuehrung-ausstellung-fake-noise-true-image-konzert/",
-   "venue": "Pasinger Fabrik – P.ART Galerie",
-   "address": "August-Exter-Str. 1, 81245 München",
-   "description": "Der perfekte Solist in der Ausstellung FAKE NOISE – TRUE IMAGE Die Musik des indonesisch-bayrischen Multiinstrumentalisten und Instrumente-Erfinders Ardhi Engl ist weit gefächert: experimentelle Klangforschung, Jazz, Klassik (die er am Richard-Strauss-Konservatorium in München studierte) orientalische und frei improvisierte Musik. Als musikalischer Begleiter tourte er mit Gerhard Polt durch die Lande, schreibt und spielt für den zeitgenössischen Tanz und das Theater. Berührungsängste kennt er nicht, er erfindet „Schubladen“, die es gar nicht gibt. Meist kommen hauptsächlich selbstgebaute Instrumente zum Einsatz. Dabei ist kein Material, kein Ding vor ihm sicher, kein Ton für ihn undenkbar. Als Wanderer zwischen den Welten sucht er aber immer die Verbindung zwischen Tradition und Experiment. · Eintritt: 13€ – 15€",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Vlado Grizelj Band",
-   "type": "concert",
-   "start": "2026-12-17T20:00",
-   "end": "2026-12-17T22:00",
-   "url": "https://pasinger-fabrik.de/veranstaltung/vlado-grizelj-quartett-2/",
-   "venue": "Pasinger Fabrik – Kleine Bühne",
-   "address": "August-Exter-Str. 1, 81245 München",
-   "description": "Das neue Projekt des Münchner Gitarristen Vlado Grizelj widmet sich seiner Liebe zur Funk- und Soul-Musik der 60er und 70er Jahre auf der einen, und seinen frühen Rock- und Blues-Einfüssen auf der anderen Seite. Vereint mit seiner jazzigen Spielweise und seinem Verständnis für komplexe Harmonien, ensteht so eine einzigartige Mischung. Die Stücke, die er für dieses Quartett komponierte, reichen von schnellen Funkgrooves bis zu gefühlvollen Soulballaden und zelebrieren auch den Sound der Hammond Orgel und des Rhodes Pianos, die genial von Matthias Bublath in Szene gesetzt werden. Für den nötigen Drive sorgen Christoph Holzhauser am Schlagzeug und Boris Boskovich am E-Bass. · Eintritt: 18€ – 24€",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Franziska Ball & Felix Mathy – Hotel Mama",
    "type": "social",

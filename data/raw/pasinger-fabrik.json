@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-18T09:55:18+00:00",
+ "scraped_at": "2026-12-19T09:30:43+00:00",
  "status": {
   "id": "pasinger-fabrik",
   "name": "Pasinger Fabrik",
   "url": "https://www.pasinger-fabrik.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 39
+  "found": 38
  },
  "events": [
-  {
-   "title": "Franziska Ball & Felix Mathy – Hotel Mama",
-   "type": "social",
-   "start": "2026-12-18T20:00",
-   "end": "2026-12-18T22:30",
-   "url": "https://pasinger-fabrik.de/veranstaltung/franziska-ball-felix-mathy-hotel-mama/",
-   "venue": "Pasinger Fabrik – Kleine Bühne",
-   "address": "August-Exter-Str. 1, 81245 München",
-   "description": "Musik-Kabarett über die Tücken des Älterwerdens von Michael Tasche HOTEL MAMA ist ein Musik-Kabarett über die Tücken des Älterwerdens von Michael Tasche. Franziska Ball („Rosenheim Cops“, „Hubert und Staller“, „Frühling 17“) bringt mit sehr viel Witz und fabelhafter Musik die Leiden der „Supermama Clara Loft“ auf die Bühne. Clara Loft befindet sich im Spagat zwischen zwei Krisenherden: Die pubertierenden Kinder werden flügge und halten sich mit Überraschungen aller Art nicht zurück. Die alternden Großeltern werden zunehmend sturer oder dement und fordern ein komplettes Rundum-Sorglos-Paket mit IndividualEntertainment. Dabei grätschen immer wieder die Midlifecrisis, die Wechseljahre und die Überschreitung des eigenen Zenits dazwischen. Und tolle Tipps für temporäres Antiaging können über die Tücken, Schrecken und Vorteile des Alterns nicht hinweghelfen. Dieses „Mütterkabarett“, geschrieben und inszeniert von Michael Tasche, mit Franziska Ball, alias Clara Loft, und Pianist Felix Mathy, alias Alex A. virtuos am Klavier, ist wieder gespickt mit einer Menge urkomisch und grandios getexteten Szenen und Parodien aus Pop und Rock und gipfelt schließlich in einem Rundumschlag über die Rolle der Frau als Mutter, Ehefrau, Tochter, Businessfrau, Hausfrau, Putzfrau, Hobbypsychologin, Bespasserin und Kindermädchen. · Eintritt: 17€ – 22€",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Yuliya Lonskaya",
    "type": "concert",

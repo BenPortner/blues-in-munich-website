@@ -1,14 +1,1334 @@
 {
- "scraped_at": "2026-12-18T09:53:05+00:00",
+ "scraped_at": "2026-12-19T09:28:34+00:00",
  "status": {
   "id": "vintage-club",
   "name": "Vintage Club",
   "url": "https://www.vintage-club.de/",
   "kind": "school",
   "status": "ok",
-  "found": 6
+  "found": 54
  },
  "events": [
+  {
+   "title": "Peppa Swing · (1,5 - 4 Jahre + Erw.)",
+   "type": "class",
+   "start": "2026-12-14T16:15",
+   "end": "2026-12-14T17:15",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "Advance registration by email required.",
+   "recurrence": "Mondays 16:15–17:15",
+   "dates": [
+    "2026-12-14",
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-18"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy Hop 2 Refresher / Summary · ab Level 2+",
+   "type": "class",
+   "start": "2026-12-14T17:30",
+   "end": "2026-12-14T18:30",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Mondays 17:30–18:30",
+   "dates": [
+    "2026-12-14",
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-18"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Balboa 2 · Mittelstufe",
+   "type": "class",
+   "start": "2026-12-14T17:30",
+   "end": "2026-12-14T18:30",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Mondays 17:30–18:30",
+   "dates": [
+    "2026-12-14",
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-18"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie Woogie 2 · Mittelstufe",
+   "type": "class",
+   "start": "2026-12-15T17:30",
+   "end": "2026-12-15T18:30",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Tuesdays 17:30–18:30",
+   "dates": [
+    "2026-12-15",
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Easy Dips, Tricks, Lifts & Drops · ab Aufsteiger",
+   "type": "class",
+   "start": "2026-12-15T17:30",
+   "end": "2026-12-15T18:30",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Tuesdays 17:30–18:30",
+   "dates": [
+    "2026-12-15",
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Body Awareness · ab Level 2",
+   "type": "class",
+   "start": "2026-12-16T17:30",
+   "end": "2026-12-16T18:30",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Wednesdays 17:30–18:30",
+   "dates": [
+    "2026-12-16",
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Solo Blues · alle Level",
+   "type": "class",
+   "start": "2026-12-16T17:30",
+   "end": "2026-12-16T18:30",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "Keine Vorkenntnisse erforderlich. Erlerne die Grundlagen, wesentliche Schritte und Figuren, um dich auf der Tanzfläche sicher und wohl zu fühlen. In diesem Level werden die verschiedenen Blues-Tänze erkundet, die zu verschiedenen Musikstilen getanzt werden können. Advance registration by email required.",
+   "recurrence": "Wednesdays 17:30–18:30",
+   "dates": [
+    "2026-12-16",
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Solo Charleston / Jazz 1 (Block A) · Anfänger",
+   "type": "class",
+   "start": "2026-12-16T17:30",
+   "end": "2026-12-16T18:30",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Petit Palais",
+   "address": null,
+   "description": "Advance registration by email required.",
+   "recurrence": "nur Mittwoch 17:30–18:30",
+   "dates": [
+    "2026-12-16"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Body Mechanics mit Marcus · alle Level",
+   "type": "class",
+   "start": "2026-12-17T17:30",
+   "end": "2026-12-17T18:30",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "Advance registration by email required.",
+   "recurrence": "Thursdays 17:30–18:30",
+   "dates": [
+    "2026-12-17",
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Balboa 1 (Block C) · Anfänger",
+   "type": "class",
+   "start": "2026-12-17T17:30",
+   "end": "2026-12-17T18:30",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Petit Palais",
+   "address": null,
+   "description": "Die drei verschiedenen Themenblöcke wechseln monatlich. Um in Balboa 2 aufzusteigen, musst du die Inhalte von allen drei Themenblöcken sicher beherrschen. Ein Einstieg für absolute Neulinge ist immer nur am Anfang jedes Themenblocks möglich. Advance registration by email required.",
+   "recurrence": "nur Donnerstag 17:30–18:30",
+   "dates": [
+    "2026-12-17"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy Hop 1 (Block C) · Anfänger",
+   "type": "class",
+   "start": "2026-12-18T17:30",
+   "end": "2026-12-18T18:30",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "Die 3 verschiedenen Themenblöcke wechseln sich monatlich ab. Um in Lindy Hop 2 aufsteigen zu können, musst du die Inhalte von allen 3 Themenblöcken sicher beherrschen. Es sind keine Vorkenntnisse notwendig! Ein Einstieg für absolute Neulinge ist jedoch immer nur am Anfang eines neuen Themenblocks möglich. Advance registration by email required.",
+   "recurrence": "Fridays 17:30–18:30",
+   "dates": [
+    "2026-12-18",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Solo Showgruppe · Fortge-schrittene (höchstes Level)",
+   "type": "class",
+   "start": "2026-12-18T17:30",
+   "end": "2026-12-18T18:30",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "Advance registration by email required.",
+   "recurrence": "Fridays 17:30–18:30",
+   "dates": [
+    "2026-12-18",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Shag 1 (Block C) · Anfänger",
+   "type": "class",
+   "start": "2026-12-14T18:45",
+   "end": "2026-12-14T19:45",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "Die drei verschiedenen Themenblöcke wechseln sich jeden Monat ab. Um in Shag 2 aufzusteigen, musst du die Inhalte von allen drei Themenblöcken sicher beherrschen. Ein Einstieg für absolute Neulinge ist immer nur am Anfang jedes Themenblocks möglich. Block A: Basics & Turns Block B: Basics & Breaks Block C: Basics & Footwork Advance registration by email required.",
+   "recurrence": "Mondays 18:45–19:45",
+   "dates": [
+    "2026-12-14",
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-18"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Balboa 3 · Fortgeschrittene",
+   "type": "class",
+   "start": "2026-12-14T18:45",
+   "end": "2026-12-14T19:45",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Mondays 18:45–19:45",
+   "dates": [
+    "2026-12-14",
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-18"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy Hop 1 (Block A) · Anfänger",
+   "type": "class",
+   "start": "2026-12-15T18:45",
+   "end": "2026-12-15T19:45",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "Die 3 verschiedenen Themenblöcke wechseln sich monatlich ab. Um in Lindy Hop 2 aufsteigen zu können, musst du die Inhalte von allen 3 Themenblöcken sicher beherrschen. Es sind keine Vorkenntnisse notwendig! Ein Einstieg für absolute Neulinge ist jedoch immer nur am Anfang eines neuen Themenblocks möglich. Advance registration by email required.",
+   "recurrence": "Tuesdays 18:45–19:45",
+   "dates": [
+    "2026-12-15",
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy Hop 2 (Block B) · Aufsteiger 2",
+   "type": "class",
+   "start": "2026-12-15T18:45",
+   "end": "2026-12-15T19:45",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Tuesdays 18:45–19:45",
+   "dates": [
+    "2026-12-15",
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy Hop 3 · Mittelstufe 1",
+   "type": "class",
+   "start": "2026-12-16T18:45",
+   "end": "2026-12-16T19:45",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Wednesdays 18:45–19:45",
+   "dates": [
+    "2026-12-16",
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Blues · alle Level",
+   "type": "class",
+   "start": "2026-12-16T18:45",
+   "end": "2026-12-16T19:45",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "Keine Vorkenntnisse erforderlich. Erlerne die Grundlagen, wesentliche Schritte und Figuren, um dich auf der Tanzfläche sicher und wohl zu fühlen. In diesem Level werden die verschiedenen Blues-Tänze erkundet, die zu verschiedenen Musikstilen getanzt werden können.",
+   "recurrence": "Wednesdays 18:45–19:45",
+   "dates": [
+    "2026-12-16",
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Rockabilly Jive 1 · Anfänger",
+   "type": "class",
+   "start": "2026-12-16T18:45",
+   "end": "2026-12-16T19:45",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Petit Palais",
+   "address": null,
+   "description": "Advance registration by email required.",
+   "recurrence": "nur Mittwoch 18:45–19:45",
+   "dates": [
+    "2026-12-16"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie Woogie 1 (Block B) · Anfänger",
+   "type": "class",
+   "start": "2026-12-17T18:45",
+   "end": "2026-12-17T19:45",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "Die drei verschiedenen Themenblöcke wechseln monatlich. Um in Boogie Woogie 2 aufzusteigen, musst du die Inhalte von allen drei Themenblöcken sicher beherrschen. Ein Einstieg für absolute Neulinge ist immer nur am Anfang jedes Themenblocks möglich. Advance registration by email required.",
+   "recurrence": "Thursdays 18:45–19:45",
+   "dates": [
+    "2026-12-17",
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie Woogie 2 · Mittelstufe",
+   "type": "class",
+   "start": "2026-12-17T18:45",
+   "end": "2026-12-17T19:45",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Thursdays 18:45–19:45",
+   "dates": [
+    "2026-12-17",
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Balboa 1 Refresher · Aufsteiger",
+   "type": "class",
+   "start": "2026-12-17T18:45",
+   "end": "2026-12-17T19:45",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Petit Palais",
+   "address": null,
+   "description": "Advance registration by email required.",
+   "recurrence": "nur Donnerstag 18:45–19:45",
+   "dates": [
+    "2026-12-17"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy Hop 1 Refresher / Summary · Aufsteiger 1",
+   "type": "class",
+   "start": "2026-12-18T18:45",
+   "end": "2026-12-18T19:45",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "Advance registration by email required.",
+   "recurrence": "Fridays 18:45–19:45",
+   "dates": [
+    "2026-12-18",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Balboa 1 (Block B) · Anfänger",
+   "type": "class",
+   "start": "2026-12-18T18:45",
+   "end": "2026-12-18T19:45",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "Die drei verschiedenen Themenblöcke wechseln monatlich. Um in Balboa 2 aufzusteigen, musst du die Inhalte von allen drei Themenblöcken sicher beherrschen. Ein Einstieg für absolute Neulinge ist immer nur am Anfang jedes Themenblocks möglich. Advance registration by email required.",
+   "recurrence": "Fridays 18:45–19:45",
+   "dates": [
+    "2026-12-18",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Shag 2 · Mittelstufe",
+   "type": "class",
+   "start": "2026-12-14T20:00",
+   "end": "2026-12-14T21:00",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Mondays 20:00–21:00",
+   "dates": [
+    "2026-12-14",
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-18"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Balboa Invitational · (geschlossene Gruppe)",
+   "type": "class",
+   "start": "2026-12-14T20:00",
+   "end": "2026-12-14T21:00",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Mondays 20:00–21:00",
+   "dates": [
+    "2026-12-14",
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-18"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy Hop 3 · Mittelstufe 1",
+   "type": "class",
+   "start": "2026-12-15T20:00",
+   "end": "2026-12-15T21:00",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Tuesdays 20:00–21:00",
+   "dates": [
+    "2026-12-15",
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Solo Charleston / Jazz 1 (Block B) · Anfänger",
+   "type": "class",
+   "start": "2026-12-15T20:00",
+   "end": "2026-12-15T21:00",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "Advance registration by email required.",
+   "recurrence": "Tuesdays 20:00–21:00",
+   "dates": [
+    "2026-12-15",
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy Hop 1 (Block B) · Anfänger",
+   "type": "class",
+   "start": "2026-12-16T20:00",
+   "end": "2026-12-16T21:00",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "Die 3 verschiedenen Themenblöcke wechseln sich monatlich ab. Um in Lindy Hop 2 aufsteigen zu können, musst du die Inhalte von allen 3 Themenblöcken sicher beherrschen. Es sind keine Vorkenntnisse notwendig! Ein Einstieg für absolute Neulinge ist jedoch immer nur am Anfang eines neuen Themenblocks möglich. Advance registration by email required.",
+   "recurrence": "Wednesdays 20:00–21:00",
+   "dates": [
+    "2026-12-16",
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy Hop 4 · Mittelstufe 2",
+   "type": "class",
+   "start": "2026-12-16T20:00",
+   "end": "2026-12-16T21:00",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Wednesdays 20:00–21:00",
+   "dates": [
+    "2026-12-16",
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Rockabilly Jive 2 · ab Aufsteiger",
+   "type": "class",
+   "start": "2026-12-16T20:00",
+   "end": "2026-12-16T21:00",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Petit Palais",
+   "address": null,
+   "description": "Advance registration by email required.",
+   "recurrence": "nur Mittwoch 20:00–21:00",
+   "dates": [
+    "2026-12-16"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie Woogie 1 Refresher · Aufsteiger",
+   "type": "class",
+   "start": "2026-12-17T20:00",
+   "end": "2026-12-17T21:00",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Thursdays 20:00–21:00",
+   "dates": [
+    "2026-12-17",
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie Woogie 3 · Fortgeschrittene",
+   "type": "class",
+   "start": "2026-12-17T20:00",
+   "end": "2026-12-17T21:00",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Thursdays 20:00–21:00",
+   "dates": [
+    "2026-12-17",
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Balboa 2 · Mittelstufe",
+   "type": "class",
+   "start": "2026-12-17T20:00",
+   "end": "2026-12-17T21:00",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Petit Palais",
+   "address": null,
+   "description": "Advance registration by email required.",
+   "recurrence": "nur Donnerstag 20:00–21:00",
+   "dates": [
+    "2026-12-17"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy Hop 2 (Block A) · Aufsteiger 2",
+   "type": "class",
+   "start": "2026-12-18T20:00",
+   "end": "2026-12-18T21:00",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Fridays 20:00–21:00",
+   "dates": [
+    "2026-12-18",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Refresher Balboa 1 · Aufsteiger",
+   "type": "class",
+   "start": "2026-12-18T20:00",
+   "end": "2026-12-18T21:00",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Fridays 20:00–21:00",
+   "dates": [
+    "2026-12-18",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Shag 2 + Shag 3 · Fortgeschrittene",
+   "type": "class",
+   "start": "2026-12-14T21:10",
+   "end": "2026-12-14T22:10",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Mondays 21:10–22:10",
+   "dates": [
+    "2026-12-14",
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-18"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie Woogie 1 (Block A) · Anfänger",
+   "type": "class",
+   "start": "2026-12-14T21:10",
+   "end": "2026-12-14T22:10",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "Die drei verschiedenen Themenblöcke wechseln monatlich. Um in Boogie Woogie 2 aufzusteigen, musst du die Inhalte von allen drei Themenblöcken sicher beherrschen. Ein Einstieg für absolute Neulinge ist immer nur am Anfang jedes Themenblocks möglich. Advance registration by email required.",
+   "recurrence": "Mondays 21:10–22:10",
+   "dates": [
+    "2026-12-14",
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-18"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Showgruppe · (geschlossene Gruppe)",
+   "type": "class",
+   "start": "2026-12-15T21:10",
+   "end": "2026-12-15T22:10",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Tuesdays 21:10–22:10",
+   "dates": [
+    "2026-12-15",
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Solo Jazz / Solo Charles- ton 2 · Mittelstufe",
+   "type": "class",
+   "start": "2026-12-15T21:10",
+   "end": "2026-12-15T22:10",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Tuesdays 21:10–22:10",
+   "dates": [
+    "2026-12-15",
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy for Fun / Jam Session",
+   "type": "class",
+   "start": "2026-12-16T21:10",
+   "end": "2026-12-16T22:10",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Wednesdays 21:10–22:10",
+   "dates": [
+    "2026-12-16",
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy Hop 5 · Fortge-schrittene",
+   "type": "class",
+   "start": "2026-12-16T21:10",
+   "end": "2026-12-16T22:10",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Wednesdays 21:10–22:10",
+   "dates": [
+    "2026-12-16",
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Rockabilly Dips & Tricks · ab Aufsteiger",
+   "type": "class",
+   "start": "2026-12-16T21:10",
+   "end": "2026-12-16T22:10",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Petit Palais",
+   "address": null,
+   "description": "Advance registration by email required.",
+   "recurrence": "nur Mittwoch 21:10–22:10",
+   "dates": [
+    "2026-12-16"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie For Fun · alle Level",
+   "type": "class",
+   "start": "2026-12-17T21:10",
+   "end": "2026-12-17T22:10",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Thursdays 21:10–22:10",
+   "dates": [
+    "2026-12-17",
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Hobby-Showgruppe · ab Level 2+",
+   "type": "class",
+   "start": "2026-12-17T21:10",
+   "end": "2026-12-17T22:10",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "Advance registration by email required.",
+   "recurrence": "Thursdays 21:10–22:10",
+   "dates": [
+    "2026-12-17",
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "St. Louis Shag · alle Level",
+   "type": "class",
+   "start": "2026-12-17T21:10",
+   "end": "2026-12-17T22:10",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Petit Palais",
+   "address": null,
+   "description": "Advance registration by email required.",
+   "recurrence": "nur Donnerstag 21:10–22:10",
+   "dates": [
+    "2026-12-17"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy Hop 3 · Mittelstufe 1",
+   "type": "class",
+   "start": "2026-12-18T21:10",
+   "end": "2026-12-18T22:10",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 1)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Fridays 21:10–22:10",
+   "dates": [
+    "2026-12-18",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Balboa 2 · Mittelstufe",
+   "type": "class",
+   "start": "2026-12-18T21:10",
+   "end": "2026-12-18T22:10",
+   "url": "https://www.vintage-club.de/classes.aspx",
+   "venue": "Vintage Club (VC Studio 2)",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "",
+   "recurrence": "Fridays 21:10–22:10",
+   "dates": [
+    "2026-12-18",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
   {
    "title": "Sweety Swing Night",
    "type": "social",

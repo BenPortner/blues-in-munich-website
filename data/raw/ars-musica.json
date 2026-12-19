@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-18T09:55:19+00:00",
+ "scraped_at": "2026-12-19T09:30:44+00:00",
  "status": {
   "id": "ars-musica",
   "name": "ars musica e.V.",
   "url": "https://www.ars-musica-muenchen.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 13
+  "found": 12
  },
  "events": [
-  {
-   "title": "Udo Schindler & Sebastiano Tramontana",
-   "type": "concert",
-   "start": "2026-12-18T19:30",
-   "end": null,
-   "url": "https://www.ars-musica-muenchen.de/event_details.php?id=2583&title=Udo%20Schindler%20%26amp%3B%20Sebastiano%20Tramontana",
-   "venue": "ars musica Musikladen",
-   "address": "Lindwurmstraße 201, 80337 München",
-   "description": "Die beiden Musiker Udo Schindler & Sebastiano Tramontana sind international renommierte Akteure der improvisierten experimentellen Musik und schaffen mit unkonventionellen Vorgehensweisen neue Klänge und Klangerlebnisse.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Improvisierte Musik"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "LUCERO ¡Flamenco!",
    "type": "concert",

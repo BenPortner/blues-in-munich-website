@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-18T09:54:11+00:00",
+ "scraped_at": "2026-12-19T09:29:42+00:00",
  "status": {
   "id": "village-habach",
   "name": "Village Habach",
   "url": "https://www.village-habach.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 38
+  "found": 37
  },
  "events": [
-  {
-   "title": "Ludwig Seuss Band",
-   "type": "concert",
-   "start": "2026-12-18T20:15",
-   "end": null,
-   "url": "https://village-habach.de/programm/?single=d08785a7a1f1c7ebe881aa0c95cf77f6",
-   "venue": "Village Habach",
-   "address": "Obermühle 1, 82392 Habach",
-   "description": "Klassischer Piano-Boogie mit Jump-Blues und Louisiana-Rock’n‘Roll Ludwig Seuss – bekannt als Keyboarder der Spider Murphy Band, kommt mit seiner herausragenden Allstarbesetzung. Mit unzähligen Konzerten ist seine eigene Band in den letzten Jahrzehnten zu einer der interessantesten und begehrtes...",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Vorsilvesterparty mit Village Affair und anschließender Session",
    "type": "concert",

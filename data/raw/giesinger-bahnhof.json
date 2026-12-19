@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-18T09:55:34+00:00",
+ "scraped_at": "2026-12-19T09:31:01+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 187
+  "found": 182
  },
  "events": [
   {
@@ -22,75 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "5 Tiere ein Sack",
-   "type": "concert",
-   "start": "2026-12-18T10:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/5-tiere-ein-sack-o-tobizaubert/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Kinder und Kindgebliebene erleben ein tierischen Vorweihnachts - Abenteuer · Eintritt: nach unserem Ticketmodell",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Musikalisches Zimtstern-Theater"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Mafia – Spielgruppe | «Мафия»",
-   "type": "concert",
-   "start": "2026-12-18T18:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-2-2026-01-02-2026-01-09-2026-01-16-2026-01-23-2026-01-30-2026-02-06-2026-02-13-2026-02-20-2026-02-27-2026-03-06-2026-03-13-2026-03-20-202-11-2026-12-18/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an!  Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Spieletreff"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Paranoized – Cover Rock Party",
-   "type": "social",
-   "start": "2026-12-18T20:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/paranoized-cover-rock-party/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Paranoized bereichern seit Jahren die Münchner Musikszene mit melodischem Rock von Adele bis ZZ Top. Die eingespielte Coverband begeistert ihr Publikum mit frischen Interpretationen von Klassikern der 70er bis zu aktuellen Hits, sei es bei Straßenfesten oder Club-Gigs. · Eintritt: 10 Euro",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Konzert"
    ],
    "categories": [],
    "source_id": "",
@@ -859,29 +790,6 @@
    "id": ""
   },
   {
-   "title": "OSSA-Duo",
-   "type": "concert",
-   "start": "2027-01-13T19:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/ossa-duo/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Jazz | Funk | Hip-Hop | R&B · Pianist Sebastian Osthold und Gitarrist José Salpietro verbinden ausgewählte Standards und eigene Kompositionen zu einer ebenso farbenreichen wie unterhaltsamen musikalischen Reise, die ihre große Ausdrucksvielfalt eindrucksvoll hörbar macht. ​",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Konzert"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "MUNIQUE DANÇA FORRÓ",
    "type": "concert",
    "start": "2027-01-14T19:00",
@@ -1066,29 +974,6 @@
    "id": ""
   },
   {
-   "title": "Salon Cubano",
-   "type": "concert",
-   "start": "2027-01-17T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-3-2027-01-17/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Journaling Club",
    "type": "concert",
    "start": "2027-01-17T17:00",
@@ -1101,6 +986,29 @@
    "dates": [],
    "tags": [
     "Mitmachen"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Salon Cubano",
+   "type": "concert",
+   "start": "2027-01-17T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-3-2027-01-17/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Tanz"
    ],
    "categories": [],
    "source_id": "",
@@ -1639,6 +1547,29 @@
    "id": ""
   },
   {
+   "title": "Gitarre und Singen",
+   "type": "concert",
+   "start": "2027-01-29T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/gitarre-und-singen/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Gemütlicher Gitarrenabend im Open-Mic-Format · Eintritt: 7 Euro Abendkasse",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Open Mic"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "El Milongón La 143 – Tango Argentino im Kulturzentrum Giesinger Bahnhof",
    "type": "concert",
    "start": "2027-01-29T18:00",
@@ -1674,29 +1605,6 @@
    "dates": [],
    "tags": [
     "Spieletreff"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Gitarre und Singen",
-   "type": "concert",
-   "start": "2027-01-29T18:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/gitarre-und-singen/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Gemütlicher Gitarrenabend im Open-Mic-Format · Eintritt: 7 Euro Abendkasse",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Open Mic"
    ],
    "categories": [],
    "source_id": "",
@@ -3579,29 +3487,6 @@
    "dates": [],
    "tags": [
     "Class"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Journaling Club",
-   "type": "concert",
-   "start": "2027-03-14T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-03-14/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Mitmachen"
    ],
    "categories": [],
    "source_id": "",

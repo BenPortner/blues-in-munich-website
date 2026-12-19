@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:56:02+00:00",
+  "generated_at": "2026-12-19T09:31:28+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -4589,25 +4589,29 @@
       "id": "c2cb95b1c08a"
     },
     {
-      "title": "Schwabinger Blues-Nacht",
+      "title": "Schwabinger Blues Nacht",
       "type": "concert",
       "start": "2026-12-18T20:00",
-      "end": null,
-      "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
+      "end": "2026-12-18T23:00",
+      "url": "https://www.in-muenchen.de/events/schwabinger-blues-nacht-rheinpfalz-2026.html",
       "venue": "Rheinpfalz Schwabing",
       "address": "Kurfürstenstraße 35, 80801 München",
-      "description": "Blues zu Weihnachten, passt einfach. Wir freun uns auf wunderbare Musiker – auch aus Giesing -, die den Blues in sich tragen. Im Mittelmpunkt steht Back to Zero, eine Münchner Rock-, Blues- und Gefühlsband, erstmals 1985 am Start. Tragende Säulen sind Sänger Axel (auch: „Münchner Blues-König“) und Bassist Oliver, die schon damals in der Münchner Kneipenszene einen Namen hatten. Die beiden werden seit vielen Jahren durch die Ausnahmemusiker Robby (Gitarre) und Karsten (Drums) bereichert. Sie sind auch als „ Session- Band “ bekannt, da sie häufig mit Gastmusikern improvisieren, somit entstehen ü",
+      "description": "Ein Abend mit Münchner Bluesmusikern, im Mittelpunkt die Band Back to Zero.",
       "recurrence": null,
       "dates": [],
-      "tags": [],
-      "categories": [],
-      "source_id": "rheinpfalz-schwabing",
-      "source_name": "Rheinpfalz Schwabing",
+      "tags": [
+        "Blues"
+      ],
+      "categories": [
+        "Konzerte"
+      ],
+      "source_id": "inmuenchen",
+      "source_name": "IN München",
       "school_name": null,
       "school_url": null,
       "artists": [],
       "known_artists": [],
-      "id": "c19d2cd1078c"
+      "id": "a7057b8578ee"
     },
     {
       "title": "Ludwig Seuss Band",
@@ -4763,6 +4767,52 @@
       "id": "87948ef2c27b"
     },
     {
+      "title": "JAZZZ SESSION TITUS WALDENFELS",
+      "type": "concert",
+      "start": "2026-12-21T19:00",
+      "end": null,
+      "url": "https://giesinger-bahnhof.de/programm/jazzz-session-titus-waldenfels-2026-01-26-2026-02-23-2026-03-23-2026-04-27-2026-05-25-2026-06-22-2026-07-27-2026-08-24-2026-09-28-2026-10-26-2026-11-23-2026-12-28/",
+      "venue": "Kulturzentrum Giesinger Bahnhof",
+      "address": "Giesinger Bahnhofplatz 1, 81539 München",
+      "description": "JAZZ SESSION & SWING DANCE im Giesinger Bahnhof Einmal im Monat kommt Titus Waldenfels zur Jazz Session in den Giesinger Bahnhof! Alle Instrumente, alle Levels willkommen! Wir spielen Jazz. · Eintritt: kein Eintritt - freiwillige Spende für Musiker*innen erwünscht",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Jazz Session"
+      ],
+      "categories": [],
+      "source_id": "giesinger-bahnhof",
+      "source_name": "Kulturzentrum Giesinger Bahnhof",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "80fd6ac3463c"
+    },
+    {
+      "title": "Tricia Leonard & Band",
+      "type": "concert",
+      "start": "2026-12-22T16:30",
+      "end": "2026-12-22T18:00",
+      "url": "https://www.tollwood.de/veranstaltungen/2026/tricia-leonard-band/",
+      "venue": "Tollwood – Hexenkessel",
+      "address": "Theresienwiese, 80336 München",
+      "description": "Swinging Christmas „Let it snow, let it snow, let it snow!” und weitere vorweihnachtliche Klassiker erklingen im Hexenkessel mit Tricia Leonard and The Flabbergasters. Die Jazz- und Blues-Sängerin kommt auf das Tollwood Winterfestival mit einer liebevollen Hommage an die schönsten Weihnachtslieder. Die Musiker Charly Thomass, John Brunton, Christian Schantz und Scotty Gottwald untermalen die charmante Interpretation zeitloser Songs musikalisch.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Swinging Christmas"
+      ],
+      "categories": [],
+      "source_id": "tollwood",
+      "source_name": "Tollwood",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "8e3d808cc3ca"
+    },
+    {
       "title": "Muddy What?",
       "type": "concert",
       "start": "2026-12-22T19:30",
@@ -4789,6 +4839,27 @@
       ],
       "known_artists": [],
       "id": "5e5edfb8d418"
+    },
+    {
+      "title": "Titus Waldenfels Trio",
+      "type": "concert",
+      "start": "2026-12-23T21:00",
+      "end": "2026-12-24T00:30",
+      "url": "https://reservierung.heyrosi.de/event/kilians-irish-pub/titus-waldenfels",
+      "venue": "Kilians Irish Pub",
+      "address": "Frauenplatz 11, 80331 München",
+      "description": "Präsentieren Blues und Oldies",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "kilians",
+      "source_name": "Kilians Irish Pub",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "7dfe6c20b014"
     },
     {
       "title": "Willy Michl – Isarindianer-Weihnacht",
@@ -4921,6 +4992,62 @@
       "id": "e4e4dba56531"
     },
     {
+      "title": "Solo Blues · alle Level",
+      "type": "class",
+      "start": "2026-12-16T17:30",
+      "end": "2026-12-16T18:30",
+      "url": "https://www.vintage-club.de/classes.aspx",
+      "venue": "Vintage Club (VC Studio 2)",
+      "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+      "description": "Keine Vorkenntnisse erforderlich. Erlerne die Grundlagen, wesentliche Schritte und Figuren, um dich auf der Tanzfläche sicher und wohl zu fühlen. In diesem Level werden die verschiedenen Blues-Tänze erkundet, die zu verschiedenen Musikstilen getanzt werden können. Advance registration by email required.",
+      "recurrence": "Wednesdays 17:30–18:30",
+      "dates": [
+        "2026-12-16",
+        "2027-01-06",
+        "2027-01-13",
+        "2027-01-20"
+      ],
+      "tags": [
+        "course block"
+      ],
+      "categories": [],
+      "source_id": "vintage-club",
+      "source_name": "Vintage Club",
+      "school_name": "Vintage Club",
+      "school_url": "https://www.vintage-club.de/",
+      "artists": [],
+      "known_artists": [],
+      "id": "964db4237230"
+    },
+    {
+      "title": "Blues · alle Level",
+      "type": "class",
+      "start": "2026-12-16T18:45",
+      "end": "2026-12-16T19:45",
+      "url": "https://www.vintage-club.de/classes.aspx",
+      "venue": "Vintage Club (VC Studio 2)",
+      "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+      "description": "Keine Vorkenntnisse erforderlich. Erlerne die Grundlagen, wesentliche Schritte und Figuren, um dich auf der Tanzfläche sicher und wohl zu fühlen. In diesem Level werden die verschiedenen Blues-Tänze erkundet, die zu verschiedenen Musikstilen getanzt werden können.",
+      "recurrence": "Wednesdays 18:45–19:45",
+      "dates": [
+        "2026-12-16",
+        "2027-01-06",
+        "2027-01-13",
+        "2027-01-20"
+      ],
+      "tags": [
+        "course block"
+      ],
+      "categories": [],
+      "source_id": "vintage-club",
+      "source_name": "Vintage Club",
+      "school_name": "Vintage Club",
+      "school_url": "https://www.vintage-club.de/",
+      "artists": [],
+      "known_artists": [],
+      "id": "b6aadae0dbfb"
+    },
+    {
       "title": "Saltbrennt",
       "type": "concert",
       "start": "2027-01-07T20:00",
@@ -4949,6 +5076,27 @@
       ],
       "known_artists": [],
       "id": "904656d24c18"
+    },
+    {
+      "title": "Titus Waldenfels, David Miralles & Michael Reiserer: Folk, Jazz",
+      "type": "concert",
+      "start": "2027-01-08T20:00",
+      "end": null,
+      "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
+      "venue": "Rheinpfalz Schwabing",
+      "address": "Kurfürstenstraße 35, 80801 München",
+      "description": "Titus Waldenfels: Gitarre, Geige, Pedal Steel Guitar, Banjo, Mandoline David Miralles: Gesang, Gitarre, Mandoline, Geige Michael Reiserer: Schlagzeug, Akkordeon, Gesang, Singende Säge Titus Waldenfels, David Miralles & Michael Reiserer spielen wunderschöne alte Bluegrasssongs mit positiven Messages wie „Hang me oh Hang me“ oder „I’d Rather be in Some Dark Hollow“, Western Swing mit viel Improvisation und Tunes keltischen Ursprungs auf vielen Saiteninstrumenten – Gitarre, Geige, Mandoline, Banjo, Steel Guitar. Locker im Zusammenspiel, ernst im Inhalt, mit allem Respekt vor der Tradition. Der Mü",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "rheinpfalz-schwabing",
+      "source_name": "Rheinpfalz Schwabing",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "5a466d1df9a7"
     },
     {
       "title": "Ludwig Seuss & Band",
@@ -5011,6 +5159,30 @@
       "artists": [],
       "known_artists": [],
       "id": "df3112d1a1c0"
+    },
+    {
+      "title": "Folksession mit Titus Waldenfels",
+      "type": "concert",
+      "start": "2027-01-12T20:00",
+      "end": null,
+      "url": "https://www.glockenbachwerkstatt.de/events/folksession-mit-titus-waldenfels-jan27/",
+      "venue": "Glockenbachwerkstatt",
+      "address": "Blumenstraße 7, 80331 München",
+      "description": "Kneipe ab 17:00 Uhr · kostenlos",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Konzert",
+        "Session"
+      ],
+      "categories": [],
+      "source_id": "glockenbachwerkstatt",
+      "source_name": "Glockenbachwerkstatt – Fish'n Blues",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "d267c418d9d6"
     },
     {
       "title": "RES3RVE",
@@ -5198,6 +5370,27 @@
       "id": "5b698a626402"
     },
     {
+      "title": "Bluesverschwörung Nr. 151",
+      "type": "social",
+      "start": "2027-01-21T20:30",
+      "end": "2027-01-22T01:00",
+      "url": "https://kongressbar.de/events-live-bands-djs/",
+      "venue": "Kongress Bar",
+      "address": "Theresienhöhe 15, 80339 München",
+      "description": "Blues dance night with music selected by Herr Klein & Fräulein Lehn. Free entry.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "manual",
+      "source_name": "Curated",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "31bee9a5aea7"
+    },
+    {
       "title": "BLUES CARAVAN",
       "type": "concert",
       "start": "2027-01-22T20:15",
@@ -5249,27 +5442,6 @@
       "id": "a56e8211d3fe"
     },
     {
-      "title": "The Ramblers",
-      "type": "concert",
-      "start": "2027-01-23T20:00",
-      "end": null,
-      "url": "https://www.muenchen-online.de/veranstaltung/the-ramblers-488353",
-      "venue": "Kultur-Etage Messestadt",
-      "address": null,
-      "description": "",
-      "recurrence": null,
-      "dates": [],
-      "tags": [],
-      "categories": [],
-      "source_id": "muenchen-online-jazz",
-      "source_name": "muenchen-online.de (Jazz & Co.)",
-      "school_name": null,
-      "school_url": null,
-      "artists": [],
-      "known_artists": [],
-      "id": "4fd549e5e6c2"
-    },
-    {
       "title": "UNDER ATTIC",
       "type": "concert",
       "start": "2027-01-23T20:15",
@@ -5296,6 +5468,27 @@
       "id": "bab14bcaa9e9"
     },
     {
+      "title": "Tricia Leonard & Band",
+      "type": "concert",
+      "start": "2027-01-24T10:00",
+      "end": null,
+      "url": "https://www.muenchen-online.de/veranstaltung/tricia-leonard-band-489140",
+      "venue": "Park Café",
+      "address": null,
+      "description": "",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "muenchen-online-jazz",
+      "source_name": "muenchen-online.de (Jazz & Co.)",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "efe0032490f2"
+    },
+    {
       "title": "HaberJazzBand",
       "type": "concert",
       "start": "2027-01-24T17:00",
@@ -5320,6 +5513,29 @@
       ],
       "known_artists": [],
       "id": "ce4a5f87b3bb"
+    },
+    {
+      "title": "JAZZZ SESSION TITUS WALDENFELS",
+      "type": "concert",
+      "start": "2027-01-25T19:00",
+      "end": null,
+      "url": "https://giesinger-bahnhof.de/programm/jazzz-session-titus-waldenfels-2-2027-01-25/",
+      "venue": "Kulturzentrum Giesinger Bahnhof",
+      "address": "Giesinger Bahnhofplatz 1, 81539 München",
+      "description": "JAZZ SESSION & SWING DANCE im Giesinger Bahnhof. Alle Instrumente, alle Levels willkommen! · Eintritt: kein Eintritt - freiwillige Spende für Host-Musiker*innen erwünscht",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Jazz Session"
+      ],
+      "categories": [],
+      "source_id": "giesinger-bahnhof",
+      "source_name": "Kulturzentrum Giesinger Bahnhof",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "5405e6e5ea87"
     },
     {
       "title": "Charles Pasi",
@@ -5352,6 +5568,31 @@
         "Charles Pasi"
       ],
       "id": "cc38eb81cc91"
+    },
+    {
+      "title": "Hattori Hanzi",
+      "type": "concert",
+      "start": "2027-01-26T20:00",
+      "end": null,
+      "url": "https://www.in-muenchen.de/events/hattori-hanzi-milla-2027.html",
+      "venue": "Milla",
+      "address": "Holzstraße 28, 80469 München",
+      "description": "Hammond-Organist Hansi Enzensperger verbindet Funk, Blues und Jazz mit elektronischen Sounds und Punk-Attitüde.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Jazz-Funk"
+      ],
+      "categories": [
+        "Konzerte"
+      ],
+      "source_id": "inmuenchen",
+      "source_name": "IN München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "ab940f003916"
     },
     {
       "title": "Stephan Zinner – Großstadtblues",
@@ -5920,6 +6161,51 @@
       "id": "b0e1c8042be8"
     },
     {
+      "title": "Tricia Leonard & Band",
+      "type": "concert",
+      "start": "2027-02-14T10:00",
+      "end": null,
+      "url": "https://www.muenchen-online.de/veranstaltung/tricia-leonard-band-489143",
+      "venue": "Park Café",
+      "address": null,
+      "description": "",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "muenchen-online-jazz",
+      "source_name": "muenchen-online.de (Jazz & Co.)",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "c56915287695"
+    },
+    {
+      "title": "Folksession mit Titus Waldenfels",
+      "type": "concert",
+      "start": "2027-02-16T20:00",
+      "end": null,
+      "url": "https://www.glockenbachwerkstatt.de/events/folksession-mit-titus-waldenfels-feb27/",
+      "venue": "Glockenbachwerkstatt",
+      "address": "Blumenstraße 7, 80331 München",
+      "description": "Kneipe ab 17:00 Uhr · kostenlos",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Konzert",
+        "Session"
+      ],
+      "categories": [],
+      "source_id": "glockenbachwerkstatt",
+      "source_name": "Glockenbachwerkstatt – Fish'n Blues",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "7dd12368476f"
+    },
+    {
       "title": "Stormy Wednesday",
       "type": "concert",
       "start": "2027-02-17T20:00",
@@ -5941,6 +6227,27 @@
       "artists": [],
       "known_artists": [],
       "id": "74c4c9a55ef1"
+    },
+    {
+      "title": "Bluesverschwörung Nr. 152",
+      "type": "social",
+      "start": "2027-02-18T20:30",
+      "end": "2027-02-19T01:00",
+      "url": "https://kongressbar.de/events-live-bands-djs/",
+      "venue": "Kongress Bar",
+      "address": "Theresienhöhe 15, 80339 München",
+      "description": "Blues dance night with music selected by Herr Klein & Fräulein Lehn. Free entry.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "manual",
+      "source_name": "Curated",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "2cc88b47614e"
     },
     {
       "title": "Hank Davidson & Friends",
@@ -6018,6 +6325,29 @@
       ],
       "known_artists": [],
       "id": "c51b24d38c6e"
+    },
+    {
+      "title": "JAZZZ SESSION TITUS WALDENFELS",
+      "type": "concert",
+      "start": "2027-02-22T19:00",
+      "end": null,
+      "url": "https://giesinger-bahnhof.de/programm/jazzz-session-titus-waldenfels-2-2027-02-22/",
+      "venue": "Kulturzentrum Giesinger Bahnhof",
+      "address": "Giesinger Bahnhofplatz 1, 81539 München",
+      "description": "JAZZ SESSION & SWING DANCE im Giesinger Bahnhof. Alle Instrumente, alle Levels willkommen! · Eintritt: kein Eintritt - freiwillige Spende für Host-Musiker*innen erwünscht",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Jazz Session"
+      ],
+      "categories": [],
+      "source_id": "giesinger-bahnhof",
+      "source_name": "Kulturzentrum Giesinger Bahnhof",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "e050bdaa9ef0"
     },
     {
       "title": "zerbO",
@@ -6253,6 +6583,30 @@
       "id": "156fab1abbd3"
     },
     {
+      "title": "Folksession mit Titus Waldenfels",
+      "type": "concert",
+      "start": "2027-03-09T20:00",
+      "end": null,
+      "url": "https://www.glockenbachwerkstatt.de/events/folksession-mit-titus-waldenfels-marz27/",
+      "venue": "Glockenbachwerkstatt",
+      "address": "Blumenstraße 7, 80331 München",
+      "description": "Kneipe ab 17:00 Uhr · kostenlos",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Konzert",
+        "Session"
+      ],
+      "categories": [],
+      "source_id": "glockenbachwerkstatt",
+      "source_name": "Glockenbachwerkstatt – Fish'n Blues",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "e1cdd88c21d2"
+    },
+    {
       "title": "Robert Finley",
       "type": "concert",
       "start": "2027-03-09T20:00",
@@ -6407,6 +6761,27 @@
       "id": "8b0fe5e4c983"
     },
     {
+      "title": "Tricia Leonard & Band",
+      "type": "concert",
+      "start": "2027-03-14T10:00",
+      "end": null,
+      "url": "https://www.muenchen-online.de/veranstaltung/tricia-leonard-band-489146",
+      "venue": "Park Café",
+      "address": null,
+      "description": "",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "muenchen-online-jazz",
+      "source_name": "muenchen-online.de (Jazz & Co.)",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "ce835e9084b8"
+    },
+    {
       "title": "Stormy Wednesday",
       "type": "concert",
       "start": "2027-03-17T20:00",
@@ -6478,6 +6853,29 @@
       "artists": [],
       "known_artists": [],
       "id": "0379893f5324"
+    },
+    {
+      "title": "JAZZZ SESSION TITUS WALDENFELS",
+      "type": "concert",
+      "start": "2027-03-22T19:00",
+      "end": null,
+      "url": "https://giesinger-bahnhof.de/programm/jazzz-session-titus-waldenfels-2-2027-03-22/",
+      "venue": "Kulturzentrum Giesinger Bahnhof",
+      "address": "Giesinger Bahnhofplatz 1, 81539 München",
+      "description": "JAZZ SESSION & SWING DANCE im Giesinger Bahnhof. Alle Instrumente, alle Levels willkommen! · Eintritt: kein Eintritt - freiwillige Spende für Host-Musiker*innen erwünscht",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Jazz Session"
+      ],
+      "categories": [],
+      "source_id": "giesinger-bahnhof",
+      "source_name": "Kulturzentrum Giesinger Bahnhof",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "d869ec0bcab3"
     },
     {
       "title": "Devon Allman Blues Summit - Jimmy Hall, Claudette King & Bernard Allison",
@@ -7508,9 +7906,9 @@
       "url": "https://www.vintage-club.de/",
       "kind": "school",
       "status": "ok",
-      "found": 6,
-      "updated_at": "2026-12-18T09:53:05+00:00",
-      "kept": 14
+      "found": 54,
+      "updated_at": "2026-12-19T09:28:34+00:00",
+      "kept": 16
     },
     {
       "id": "boogie-baeren",
@@ -7519,7 +7917,7 @@
       "kind": "school",
       "status": "ok",
       "found": 72,
-      "updated_at": "2026-12-18T09:53:10+00:00",
+      "updated_at": "2026-12-19T09:28:39+00:00",
       "kept": 15
     },
     {
@@ -7527,9 +7925,9 @@
       "name": "Oksana Pavlova",
       "url": "https://oksanapavlova.de/",
       "kind": "school",
-      "status": "failed",
-      "error": "ConnectionError: HTTPSConnectionPool(host='oksanapavlova.de', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?per_page=20&_fields=id%2Cdate%2Clink%2Ctitle%2Ccontent (Caused by NewConnectionError(\"HTTPSConnection(host='oksanapavlova.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "updated_at": "2026-12-17T10:11:51+00:00",
+      "status": "ok",
+      "found": 5,
+      "updated_at": "2026-12-19T09:28:43+00:00",
       "kept": 4
     },
     {
@@ -7539,7 +7937,7 @@
       "kind": "school",
       "status": "ok",
       "found": 234,
-      "updated_at": "2026-12-18T09:53:35+00:00",
+      "updated_at": "2026-12-19T09:28:54+00:00",
       "kept": 4
     },
     {
@@ -7549,8 +7947,18 @@
       "kind": "school",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-18T09:53:36+00:00",
+      "updated_at": "2026-12-19T09:28:56+00:00",
       "kept": 4
+    },
+    {
+      "id": "swing-and-the-city",
+      "name": "Swing and the City",
+      "url": "https://www.swingandthecity.com/",
+      "kind": "school",
+      "status": "ok",
+      "found": 11,
+      "updated_at": "2026-12-19T09:28:58+00:00",
+      "kept": 0
     },
     {
       "id": "glockenbachwerkstatt",
@@ -7559,17 +7967,17 @@
       "kind": "venue",
       "status": "ok",
       "found": 24,
-      "updated_at": "2026-12-18T09:53:43+00:00",
-      "kept": 54
+      "updated_at": "2026-12-19T09:29:04+00:00",
+      "kept": 57
     },
     {
       "id": "rheinpfalz-schwabing",
       "name": "Rheinpfalz Schwabing",
       "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
       "kind": "venue",
-      "status": "failed",
-      "error": "ConnectionError: HTTPSConnectionPool(host='rheinpfalz-schwabing.de', port=443): Max retries exceeded with url: /veranstaltungen/ (Caused by NewConnectionError(\"HTTPSConnection(host='rheinpfalz-schwabing.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "updated_at": "2026-12-17T10:12:18+00:00",
+      "status": "ok",
+      "found": 12,
+      "updated_at": "2026-12-19T09:29:21+00:00",
       "kept": 8
     },
     {
@@ -7579,7 +7987,7 @@
       "kind": "band",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-18T09:53:58+00:00",
+      "updated_at": "2026-12-19T09:29:25+00:00",
       "kept": 16
     },
     {
@@ -7588,8 +7996,8 @@
       "url": "https://www.unterfahrt.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 61,
-      "updated_at": "2026-12-18T09:54:01+00:00",
+      "found": 65,
+      "updated_at": "2026-12-19T09:29:29+00:00",
       "kept": 2
     },
     {
@@ -7599,7 +8007,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-12-18T09:54:03+00:00",
+      "updated_at": "2026-12-19T09:29:33+00:00",
       "kept": 0
     },
     {
@@ -7609,7 +8017,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 7,
-      "updated_at": "2026-12-18T09:54:04+00:00",
+      "updated_at": "2026-12-19T09:29:34+00:00",
       "kept": 1
     },
     {
@@ -7618,9 +8026,9 @@
       "url": "https://www.kiliansirishpub.de/de/kilians/live-music",
       "kind": "venue",
       "status": "ok",
-      "found": 8,
-      "updated_at": "2026-12-18T09:54:04+00:00",
-      "kept": 0
+      "found": 7,
+      "updated_at": "2026-12-19T09:29:34+00:00",
+      "kept": 1
     },
     {
       "id": "gans-am-wasser",
@@ -7629,7 +8037,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 25,
-      "updated_at": "2026-12-18T09:54:08+00:00",
+      "updated_at": "2026-12-19T09:29:38+00:00",
       "kept": 7
     },
     {
@@ -7638,8 +8046,8 @@
       "url": "https://www.village-habach.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 38,
-      "updated_at": "2026-12-18T09:54:11+00:00",
+      "found": 37,
+      "updated_at": "2026-12-19T09:29:42+00:00",
       "kept": 28
     },
     {
@@ -7648,9 +8056,9 @@
       "url": "https://www.tollwood.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 43,
-      "updated_at": "2026-12-18T09:55:12+00:00",
-      "kept": 9
+      "found": 36,
+      "updated_at": "2026-12-19T09:30:36+00:00",
+      "kept": 10
     },
     {
       "id": "stragula",
@@ -7658,8 +8066,8 @@
       "url": "https://stragula.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 32,
-      "updated_at": "2026-12-18T09:55:12+00:00",
+      "found": 33,
+      "updated_at": "2026-12-19T09:30:36+00:00",
       "kept": 5
     },
     {
@@ -7669,7 +8077,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 25,
-      "updated_at": "2026-12-18T09:55:17+00:00",
+      "updated_at": "2026-12-19T09:30:42+00:00",
       "kept": 0
     },
     {
@@ -7678,8 +8086,8 @@
       "url": "https://www.pasinger-fabrik.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 39,
-      "updated_at": "2026-12-18T09:55:18+00:00",
+      "found": 38,
+      "updated_at": "2026-12-19T09:30:43+00:00",
       "kept": 6
     },
     {
@@ -7688,8 +8096,8 @@
       "url": "https://www.ars-musica-muenchen.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 13,
-      "updated_at": "2026-12-18T09:55:19+00:00",
+      "found": 12,
+      "updated_at": "2026-12-19T09:30:44+00:00",
       "kept": 2
     },
     {
@@ -7699,7 +8107,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 15,
-      "updated_at": "2026-12-18T09:55:21+00:00",
+      "updated_at": "2026-12-19T09:30:47+00:00",
       "kept": 0
     },
     {
@@ -7709,7 +8117,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 2,
-      "updated_at": "2026-12-18T09:55:23+00:00",
+      "updated_at": "2026-12-19T09:30:54+00:00",
       "kept": 0
     },
     {
@@ -7719,7 +8127,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-18T09:55:24+00:00",
+      "updated_at": "2026-12-19T09:30:55+00:00",
       "kept": 0
     },
     {
@@ -7729,7 +8137,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 72,
-      "updated_at": "2026-12-18T09:55:31+00:00",
+      "updated_at": "2026-12-19T09:30:59+00:00",
       "kept": 1
     },
     {
@@ -7739,7 +8147,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-18T09:55:32+00:00",
+      "updated_at": "2026-12-19T09:30:59+00:00",
       "kept": 1
     },
     {
@@ -7748,9 +8156,9 @@
       "url": "https://giesinger-bahnhof.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 187,
-      "updated_at": "2026-12-18T09:55:34+00:00",
-      "kept": 3
+      "found": 182,
+      "updated_at": "2026-12-19T09:31:01+00:00",
+      "kept": 7
     },
     {
       "id": "minna-thiel",
@@ -7759,7 +8167,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-18T09:55:35+00:00",
+      "updated_at": "2026-12-19T09:31:02+00:00",
       "kept": 0
     },
     {
@@ -7780,7 +8188,7 @@
       "status": "failed",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.in-muenchen.de/wp-json/wp/v2/in-event-listing?search=blues&per_page=100&page=1&_embed=wp%3Aterm&_fields=id%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded",
       "updated_at": "2026-12-15T23:33:56+00:00",
-      "kept": 81
+      "kept": 83
     },
     {
       "id": "mvp",
@@ -7789,7 +8197,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-12-18T09:55:41+00:00",
+      "updated_at": "2026-12-19T09:31:09+00:00",
       "kept": 7
     },
     {
@@ -7798,9 +8206,9 @@
       "url": "https://www.muenchen-online.de/jazz/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 223,
-      "updated_at": "2026-12-18T09:56:02+00:00",
-      "kept": 8
+      "found": 219,
+      "updated_at": "2026-12-19T09:31:28+00:00",
+      "kept": 10
     },
     {
       "id": "ticketmaster",
@@ -7809,7 +8217,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-18T09:56:02+00:00",
+      "updated_at": "2026-12-19T09:31:28+00:00",
       "kept": 1
     },
     {
@@ -7818,9 +8226,9 @@
       "url": "https://github.com/",
       "kind": "manual",
       "status": "ok",
-      "found": 0,
-      "updated_at": "2026-12-18T09:56:02+00:00",
-      "kept": 0
+      "found": 2,
+      "updated_at": "2026-12-19T09:31:28+00:00",
+      "kept": 2
     }
   ]
 }

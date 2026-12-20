@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-19T09:31:01+00:00",
+ "scraped_at": "2026-12-20T09:43:15+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 182
+  "found": 181
  },
  "events": [
   {
@@ -22,29 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Schöner Warten",
-   "type": "concert",
-   "start": "2026-12-19T19:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/schoener-warten-2/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Eintritt: nach unserem Ticketmodell",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Leseshow"
    ],
    "categories": [],
    "source_id": "",
@@ -562,29 +539,6 @@
    "id": ""
   },
   {
-   "title": "Salon Cubano",
-   "type": "concert",
-   "start": "2027-01-10T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-3-2027-01-10/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Journaling Club",
    "type": "concert",
    "start": "2027-01-10T17:00",
@@ -597,6 +551,29 @@
    "dates": [],
    "tags": [
     "Mitmachen"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Salon Cubano",
+   "type": "concert",
+   "start": "2027-01-10T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-3-2027-01-10/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Tanz"
    ],
    "categories": [],
    "source_id": "",
@@ -974,29 +951,6 @@
    "id": ""
   },
   {
-   "title": "Journaling Club",
-   "type": "concert",
-   "start": "2027-01-17T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Mitmachen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Salon Cubano",
    "type": "concert",
    "start": "2027-01-17T17:00",
@@ -1009,6 +963,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Journaling Club",
+   "type": "concert",
+   "start": "2027-01-17T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Mitmachen"
    ],
    "categories": [],
    "source_id": "",

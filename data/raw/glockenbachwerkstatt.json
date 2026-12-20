@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-19T09:29:04+00:00",
+ "scraped_at": "2026-12-20T09:36:52+00:00",
  "status": {
   "id": "glockenbachwerkstatt",
   "name": "Glockenbachwerkstatt – Fish'n Blues",
   "url": "https://www.glockenbachwerkstatt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 24
+  "found": 22
  },
  "events": [
   {
@@ -191,53 +191,6 @@
    "tags": [
     "Fish'n Blues",
     "Konzert"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Psychedelic Dönerladen Funk Session",
-   "type": "concert",
-   "start": "2026-12-18T21:00",
-   "end": null,
-   "url": "https://www.glockenbachwerkstatt.de/events/psychedelic-doenerladen-funk-session-10-26-2/",
-   "venue": "Glockenbachwerkstatt",
-   "address": "Blumenstraße 7, 80331 München",
-   "description": "Kneipe ab 19 Uhr · frei",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Session"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "yavaş habibi",
-   "type": "concert",
-   "start": "2026-12-19T18:00",
-   "end": null,
-   "url": "https://www.glockenbachwerkstatt.de/events/yavas-habibi-dez-26/",
-   "venue": "Glockenbachwerkstatt",
-   "address": "Blumenstraße 7, 80331 München",
-   "description": "Spende (Vorschlag 5-10€)",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "DJ",
-    "Session"
    ],
    "categories": [],
    "source_id": "",

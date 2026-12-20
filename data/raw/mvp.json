@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-19T09:31:09+00:00",
+ "scraped_at": "2026-12-20T09:43:37+00:00",
  "status": {
   "id": "mvp",
   "name": "mvp.de (Jazz & Blues)",
@@ -9,27 +9,6 @@
   "found": 40
  },
  "events": [
-  {
-   "title": "Merry Jazzmas! Swingende Weihnachtsmusik",
-   "type": "concert",
-   "start": "2026-12-19",
-   "end": null,
-   "url": "https://www.mvp.de/muenchen/veranstaltungen/merry-jazzmas-swingende-weihnachtsmusik-muenchen/",
-   "venue": "Deutsches Theater München / Silbersaal",
-   "address": null,
-   "description": "",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Christmas in Swing - David Hermlin and his Swing Dance Orchestra",
    "type": "concert",
@@ -835,6 +814,27 @@
    "end": null,
    "url": "https://www.mvp.de/muenchen/veranstaltungen/muenchner-jazzsalon-modern-jazz-quartett-muenchen/",
    "venue": "Deutsches Theater München / Silbersaal",
+   "address": null,
+   "description": "",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Modern String Quartet - Puchheim",
+   "type": "concert",
+   "start": "2027-06-19",
+   "end": null,
+   "url": "https://www.mvp.de/bayern/veranstaltungen/modern-string-quartet-puchheim/",
+   "venue": "Puchheimer Kulturcentrum PUC",
    "address": null,
    "description": "",
    "recurrence": null,

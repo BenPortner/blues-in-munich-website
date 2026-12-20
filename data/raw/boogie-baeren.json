@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-19T09:28:39+00:00",
+ "scraped_at": "2026-12-20T09:36:18+00:00",
  "status": {
   "id": "boogie-baeren",
   "name": "Boogie-Bären München",
   "url": "https://www.boogie-baeren.de/",
   "kind": "school",
   "status": "ok",
-  "found": 72
+  "found": 71
  },
  "events": [
-  {
-   "title": "Swing & Boogie Übungsabend 12.26",
-   "type": "social",
-   "start": "2026-12-19",
-   "end": null,
-   "url": "https://www.boogie-baeren.de/eventleser/swing-boogie-uebungsabend-dezember-2026",
-   "venue": "Boogie-Bären Vereinsheim",
-   "address": "Gneisenaustraße 16, 80992 München",
-   "description": "Übungsabend für Boogie Woogie, Lindy Hop, Collegiate Shag und Balboa.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Übungsabend"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "BoFox Matinee",
    "type": "social",

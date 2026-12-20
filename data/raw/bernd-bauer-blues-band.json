@@ -5,8 +5,8 @@
   "name": "Bernd Bauer Blues Band",
   "url": "https://berndbauerbluesband.de/",
   "kind": "band",
-  "status": "ok",
-  "found": 1
+  "status": "failed",
+  "error": "ConnectionError: HTTPSConnectionPool(host='berndbauerbluesband.de', port=443): Max retries exceeded with url: /termine/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='berndbauerbluesband.de', port=443): Read timed out. (read timeout=30.0)\"))"
  },
  "events": [
   {

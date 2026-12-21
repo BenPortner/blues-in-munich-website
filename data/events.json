@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:43:57+00:00",
+  "generated_at": "2026-12-21T10:58:53+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -5185,6 +5185,37 @@
       "id": "d267c418d9d6"
     },
     {
+      "title": "Blues Open Level",
+      "type": "class",
+      "start": "2027-01-12T20:45",
+      "end": "2027-01-12T22:15",
+      "url": "https://www.boogie-baeren.de/training",
+      "venue": "Boogie-Bären Vereinsheim (Obergeschoss)",
+      "address": "Gneisenaustraße 16, 80992 München",
+      "description": "Teachers: Alice & Marcin. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+      "recurrence": "Tuesdays 20:45–22:15",
+      "dates": [
+        "2027-01-12",
+        "2027-01-19",
+        "2027-01-26",
+        "2027-02-02",
+        "2027-02-09",
+        "2027-02-16",
+        "2027-02-23"
+      ],
+      "tags": [
+        "course block"
+      ],
+      "categories": [],
+      "source_id": "boogie-baeren",
+      "source_name": "Boogie-Bären München",
+      "school_name": "Boogie-Bären München",
+      "school_url": "https://www.boogie-baeren.de/",
+      "artists": [],
+      "known_artists": [],
+      "id": "5a1d086b34a0"
+    },
+    {
       "title": "RES3RVE",
       "type": "concert",
       "start": "2027-01-13T20:30",
@@ -7927,8 +7958,8 @@
       "url": "https://www.vintage-club.de/",
       "kind": "school",
       "status": "ok",
-      "found": 53,
-      "updated_at": "2026-12-20T09:36:13+00:00",
+      "found": 45,
+      "updated_at": "2026-12-21T10:56:35+00:00",
       "kept": 16
     },
     {
@@ -7937,18 +7968,18 @@
       "url": "https://www.boogie-baeren.de/",
       "kind": "school",
       "status": "ok",
-      "found": 71,
-      "updated_at": "2026-12-20T09:36:18+00:00",
-      "kept": 15
+      "found": 108,
+      "updated_at": "2026-12-21T10:56:39+00:00",
+      "kept": 16
     },
     {
       "id": "oksana-pavlova",
       "name": "Oksana Pavlova",
       "url": "https://oksanapavlova.de/",
       "kind": "school",
-      "status": "failed",
-      "error": "ConnectionError: HTTPSConnectionPool(host='oksanapavlova.de', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?per_page=20&_fields=id%2Cdate%2Clink%2Ctitle%2Ccontent (Caused by NewConnectionError(\"HTTPSConnection(host='oksanapavlova.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "updated_at": "2026-12-19T09:28:43+00:00",
+      "status": "ok",
+      "found": 5,
+      "updated_at": "2026-12-21T10:56:44+00:00",
       "kept": 4
     },
     {
@@ -7958,7 +7989,7 @@
       "kind": "school",
       "status": "ok",
       "found": 234,
-      "updated_at": "2026-12-20T09:36:40+00:00",
+      "updated_at": "2026-12-21T10:56:56+00:00",
       "kept": 4
     },
     {
@@ -7968,7 +7999,7 @@
       "kind": "school",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-20T09:36:42+00:00",
+      "updated_at": "2026-12-21T10:56:57+00:00",
       "kept": 4
     },
     {
@@ -7978,7 +8009,7 @@
       "kind": "school",
       "status": "ok",
       "found": 11,
-      "updated_at": "2026-12-20T09:36:45+00:00",
+      "updated_at": "2026-12-21T10:56:59+00:00",
       "kept": 0
     },
     {
@@ -7988,7 +8019,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 22,
-      "updated_at": "2026-12-20T09:36:52+00:00",
+      "updated_at": "2026-12-21T10:57:07+00:00",
       "kept": 57
     },
     {
@@ -7998,7 +8029,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 11,
-      "updated_at": "2026-12-20T09:37:08+00:00",
+      "updated_at": "2026-12-21T10:57:13+00:00",
       "kept": 8
     },
     {
@@ -8006,9 +8037,9 @@
       "name": "Bernd Bauer Blues Band",
       "url": "https://berndbauerbluesband.de/",
       "kind": "band",
-      "status": "failed",
-      "error": "ConnectionError: HTTPSConnectionPool(host='berndbauerbluesband.de', port=443): Max retries exceeded with url: /termine/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='berndbauerbluesband.de', port=443): Read timed out. (read timeout=30.0)\"))",
-      "updated_at": "2026-12-19T09:29:25+00:00",
+      "status": "ok",
+      "found": 1,
+      "updated_at": "2026-12-21T10:57:17+00:00",
       "kept": 16
     },
     {
@@ -8017,8 +8048,8 @@
       "url": "https://www.unterfahrt.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 64,
-      "updated_at": "2026-12-20T09:39:26+00:00",
+      "found": 63,
+      "updated_at": "2026-12-21T10:57:20+00:00",
       "kept": 2
     },
     {
@@ -8028,7 +8059,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-12-20T09:39:28+00:00",
+      "updated_at": "2026-12-21T10:57:22+00:00",
       "kept": 0
     },
     {
@@ -8038,7 +8069,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 7,
-      "updated_at": "2026-12-20T09:39:29+00:00",
+      "updated_at": "2026-12-21T10:57:23+00:00",
       "kept": 1
     },
     {
@@ -8047,8 +8078,8 @@
       "url": "https://www.kiliansirishpub.de/de/kilians/live-music",
       "kind": "venue",
       "status": "ok",
-      "found": 6,
-      "updated_at": "2026-12-20T09:39:30+00:00",
+      "found": 8,
+      "updated_at": "2026-12-21T10:57:24+00:00",
       "kept": 1
     },
     {
@@ -8058,7 +8089,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 25,
-      "updated_at": "2026-12-20T09:39:35+00:00",
+      "updated_at": "2026-12-21T10:57:27+00:00",
       "kept": 7
     },
     {
@@ -8068,7 +8099,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 37,
-      "updated_at": "2026-12-20T09:39:39+00:00",
+      "updated_at": "2026-12-21T10:57:30+00:00",
       "kept": 28
     },
     {
@@ -8077,8 +8108,8 @@
       "url": "https://www.tollwood.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 29,
-      "updated_at": "2026-12-20T09:40:23+00:00",
+      "found": 21,
+      "updated_at": "2026-12-21T10:58:01+00:00",
       "kept": 10
     },
     {
@@ -8088,7 +8119,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 33,
-      "updated_at": "2026-12-20T09:40:24+00:00",
+      "updated_at": "2026-12-21T10:58:01+00:00",
       "kept": 5
     },
     {
@@ -8096,9 +8127,9 @@
       "name": "Ackermannbogen e.V.",
       "url": "https://ackermannbogen-ev.de/programm-alles",
       "kind": "venue",
-      "status": "failed",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='ackermannbogen-ev.de', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&categories=musik%2Cmusik-gesang&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ackermannbogen-ev.de', port=443) at 0x7f1500b0a850>, 'Connection to ackermannbogen-ev.de timed out. (connect timeout=30.0)'))",
-      "updated_at": "2026-12-19T09:30:42+00:00",
+      "status": "ok",
+      "found": 25,
+      "updated_at": "2026-12-21T10:58:06+00:00",
       "kept": 0
     },
     {
@@ -8106,9 +8137,9 @@
       "name": "Pasinger Fabrik",
       "url": "https://www.pasinger-fabrik.de/",
       "kind": "venue",
-      "status": "failed",
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.pasinger-fabrik.de', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&categories=musik&page=1 (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
-      "updated_at": "2026-12-19T09:30:43+00:00",
+      "status": "ok",
+      "found": 38,
+      "updated_at": "2026-12-21T10:58:07+00:00",
       "kept": 6
     },
     {
@@ -8118,7 +8149,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 12,
-      "updated_at": "2026-12-20T09:42:52+00:00",
+      "updated_at": "2026-12-21T10:58:08+00:00",
       "kept": 2
     },
     {
@@ -8128,7 +8159,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 14,
-      "updated_at": "2026-12-20T09:42:56+00:00",
+      "updated_at": "2026-12-21T10:58:11+00:00",
       "kept": 0
     },
     {
@@ -8138,7 +8169,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 2,
-      "updated_at": "2026-12-20T09:43:03+00:00",
+      "updated_at": "2026-12-21T10:58:14+00:00",
       "kept": 0
     },
     {
@@ -8148,7 +8179,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-20T09:43:05+00:00",
+      "updated_at": "2026-12-21T10:58:14+00:00",
       "kept": 0
     },
     {
@@ -8158,7 +8189,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 72,
-      "updated_at": "2026-12-20T09:43:09+00:00",
+      "updated_at": "2026-12-21T10:58:23+00:00",
       "kept": 1
     },
     {
@@ -8168,7 +8199,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-20T09:43:13+00:00",
+      "updated_at": "2026-12-21T10:58:24+00:00",
       "kept": 1
     },
     {
@@ -8177,8 +8208,8 @@
       "url": "https://giesinger-bahnhof.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 181,
-      "updated_at": "2026-12-20T09:43:15+00:00",
+      "found": 179,
+      "updated_at": "2026-12-21T10:58:25+00:00",
       "kept": 7
     },
     {
@@ -8186,9 +8217,9 @@
       "name": "Minna Thiel",
       "url": "https://minnathiel.de/",
       "kind": "venue",
-      "status": "failed",
-      "error": "ConnectionError: HTTPSConnectionPool(host='minnathiel.de', port=443): Max retries exceeded with url: /programm/ (Caused by NewConnectionError(\"HTTPSConnection(host='minnathiel.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "updated_at": "2026-12-19T09:31:02+00:00",
+      "status": "ok",
+      "found": 1,
+      "updated_at": "2026-12-21T10:58:27+00:00",
       "kept": 0
     },
     {
@@ -8218,7 +8249,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-12-20T09:43:37+00:00",
+      "updated_at": "2026-12-21T10:58:34+00:00",
       "kept": 7
     },
     {
@@ -8227,8 +8258,8 @@
       "url": "https://www.muenchen-online.de/jazz/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 212,
-      "updated_at": "2026-12-20T09:43:56+00:00",
+      "found": 208,
+      "updated_at": "2026-12-21T10:58:52+00:00",
       "kept": 11
     },
     {
@@ -8238,7 +8269,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-20T09:43:57+00:00",
+      "updated_at": "2026-12-21T10:58:52+00:00",
       "kept": 1
     },
     {
@@ -8248,7 +8279,7 @@
       "kind": "manual",
       "status": "ok",
       "found": 2,
-      "updated_at": "2026-12-20T09:43:57+00:00",
+      "updated_at": "2026-12-21T10:58:52+00:00",
       "kept": 2
     }
   ]

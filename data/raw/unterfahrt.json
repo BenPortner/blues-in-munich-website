@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-20T09:39:26+00:00",
+ "scraped_at": "2026-12-21T10:57:20+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 64
+  "found": 63
  },
  "events": [
-  {
-   "title": "JAM SESSION",
-   "type": "concert",
-   "start": "2026-12-20T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11731",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Im Dezember übernimmt die Posaunistin Marie Kuhar die musikalische Verantwortung für unsere beliebten Jam Sessions. Inspirierte Einsteiger:innen sind wie immer herzlichst willkommen. Unwirkliche Bilder, die im Kopf der gebürtigen Weilheimerin entstehen, aber auch selbst geschriebene Poeme dienen Marie Kuhar als Inspiration für Kompositionen, die sich stets über stilistische Grenzen hinwegsetzen und die Balance zwischen Notiertem und Improvisiertem wahren. Im letzten Jahr wurde sie mit dem BMW Young Artist Jazz Award ausgezeichnet.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "JAZZRAUSCH BIGBAND",
    "type": "concert",
@@ -171,7 +150,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11740",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Es ist zur schönen Tradition geworden, dass wir das Konzertjahr mit Auftritten der populären Formation max.bab würdevoll ausklingen lassen. Die wurde einst von Schülern im bayerischen Oberland gegründet. Damals war schon viel Enthusiasmus zu hören, aber noch nicht abzusehen, dass aus Amateuren handfeste Profis, ja Virtuosen werden und die Gymnasiasten später mal zur Kult-Truppe aufsteigen würden. Die Band hat sich mit einem wiedererkennbaren Sound und individueller Klasse Rezensionen eingehandelt, die vor Superlativen nur so strotzen. Immer wieder gab es Trennungsphasen, aus denen max.bab nur gestärkt hervorgingen und sich dann neu erfanden.",
+   "description": "Sold out. Es ist zur schönen Tradition geworden, dass wir das Konzertjahr mit Auftritten der populären Formation max.bab würdevoll ausklingen lassen. Die wurde einst von Schülern im bayerischen Oberland gegründet. Damals war schon viel Enthusiasmus zu hören, aber noch nicht abzusehen, dass aus Amateuren handfeste Profis, ja Virtuosen werden und die Gymnasiasten später mal zur Kult-Truppe aufsteigen würden. Die Band hat sich mit einem wiedererkennbaren Sound und individueller Klasse Rezensionen eingehandelt, die vor Superlativen nur so strotzen. Immer wieder gab es Trennungsphasen, aus denen max.bab nur gestärkt hervorgingen und sich dann neu erfanden.",
    "recurrence": null,
    "dates": [],
    "tags": [],
@@ -1128,7 +1107,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11069",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Dem Eva Klesse Quartett ist nach 10 Jahren musikalischer und freundschaftlicher Verbundenheit auf Songs against loneliness eine besondere künstlerische Reife anzuhören. Es wird deutlich: diese Vier sind bestens aufeinander eingespielt. Das Ensemble hat schon früh erkannt, dass es seine kollektive Stärke daraus zieht, sich gegenseitig Raum zu geben für unterschiedliche Spielhaltungen und individuelle Gestaltung. Sich zuzuhören und mit feinem Gespür gegenseitig zu bestärken und herauszufordern, macht die große Qualität dieser Band aus. Mit besonderer Schärfe und noch fokussierter als bisher beweist das Quartett damit abermals seine ästhetische Herangehensweise: die Übersetzung von Geschichten, Bildern und Gefühlen in Lieder ohne Worte. Und diese Übersetzung ist mit Songs against loneliness besonders gelungen. Tatsächlich lässt vieles an diesem Album an Gedichte denken. Jeder Ton, jede Geste, jeder Beat und Schlag ist wie Satzzeichen und Zeilenumbrüche bewusst gesetzt. Geblieben ist dabei die interaktive Spielfreude und die in Live-Konzerten so gut zu beobachtende intensive und mit Freude gelebte Interaktion der vier Musiker*innen.",
+   "description": "Einsamkeit muss nicht zwangsläufig in Tristesse enden. Manchmal setzt die Abgeschiedenheit, das mit-sich-allein-sein auch Kreativität frei. Das Quartett der Schlagzeugerin Eva Klesse übersetzt auf dem Album Songs against Loneliness in textlose sensible Musik, was unfreiwillige Isolation mit Menschen macht. Jede Melodie entspricht da irgendwie einer Zeile, jeder Schlag oder Akzent den Satzzeichen eines Gedichts. Das Schöne: die gesamte Musik, die Eva Klesse mit ihren drei Gefährten spielt, macht Mut, macht Hoffnung – und führt somit aus der Einsamkeit heraus.",
    "recurrence": null,
    "dates": [],
    "tags": [],

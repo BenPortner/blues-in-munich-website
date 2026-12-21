@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-19T09:30:43+00:00",
+ "scraped_at": "2026-12-21T10:58:07+00:00",
  "status": {
   "id": "pasinger-fabrik",
   "name": "Pasinger Fabrik",
   "url": "https://www.pasinger-fabrik.de/",
   "kind": "venue",
-  "status": "failed",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.pasinger-fabrik.de', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&categories=musik&page=1 (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
+  "status": "ok",
+  "found": 38
  },
  "events": [
   {

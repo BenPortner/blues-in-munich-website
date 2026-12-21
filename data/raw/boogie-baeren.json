@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-20T09:36:18+00:00",
+ "scraped_at": "2026-12-21T10:56:39+00:00",
  "status": {
   "id": "boogie-baeren",
   "name": "Boogie-Bären München",
   "url": "https://www.boogie-baeren.de/",
   "kind": "school",
   "status": "ok",
-  "found": 71
+  "found": 108
  },
  "events": [
-  {
-   "title": "BoFox Matinee",
-   "type": "social",
-   "start": "2026-12-20",
-   "end": null,
-   "url": "https://www.boogie-baeren.de/eventleser/discofox-boogie-matinee-dezember-2026",
-   "venue": "Boogie-Bären Vereinsheim",
-   "address": "Gneisenaustraße 16, 80992 München",
-   "description": "Matinee für Boogie und Discofox",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Übungsabend"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "X-Mas Übungsabend 2026",
    "type": "social",
@@ -771,6 +748,1169 @@
   {
    "title": "Boogie Passion",
    "type": "class",
+   "start": "2027-01-11T18:00",
+   "end": "2027-01-11T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Erdgeschoss klein)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Rita. Ab 18:00 Uhr Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Mondays 18:00–20:30",
+   "dates": [
+    "2027-01-11",
+    "2027-01-18",
+    "2027-02-01",
+    "2027-02-08",
+    "2027-02-15",
+    "2027-02-22"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie-Woogie Turnier",
+   "type": "class",
+   "start": "2027-01-11T19:00",
+   "end": "2027-01-11T22:15",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Erdgeschoss groß)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Patrick. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Mondays 19:00–22:15",
+   "dates": [
+    "2027-01-11",
+    "2027-01-18",
+    "2027-02-01",
+    "2027-02-08",
+    "2027-02-15",
+    "2027-02-22"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie-Woogie Special · Styling-Routine für Alle",
+   "type": "class",
+   "start": "2027-01-11T19:00",
+   "end": "2027-01-11T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Obergeschoss)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Petra. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Mondays 19:00–20:30",
+   "dates": [
+    "2027-01-11",
+    "2027-01-18",
+    "2027-02-01",
+    "2027-02-08",
+    "2027-02-15",
+    "2027-02-22"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie-Woogie Level 2 · Grundschritt- & Führungsvarianten",
+   "type": "class",
+   "start": "2027-01-11T19:00",
+   "end": "2027-01-11T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Untergeschoss)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Carina & Dieter. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Mondays 19:00–20:30",
+   "dates": [
+    "2027-01-11",
+    "2027-01-18",
+    "2027-02-01",
+    "2027-02-08",
+    "2027-02-15",
+    "2027-02-22"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie-Woogie Level 3 · Lead & Follow",
+   "type": "class",
+   "start": "2027-01-11T20:45",
+   "end": "2027-01-11T22:15",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Obergeschoss)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Petra. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Mondays 20:45–22:15",
+   "dates": [
+    "2027-01-11",
+    "2027-01-18",
+    "2027-02-01",
+    "2027-02-08",
+    "2027-02-15",
+    "2027-02-22"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie-Woogie Level 4 · Lead & Follow",
+   "type": "class",
+   "start": "2027-01-11T20:45",
+   "end": "2027-01-11T22:15",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Untergeschoss)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Carina & Dieter. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Mondays 20:45–22:15",
+   "dates": [
+    "2027-01-11",
+    "2027-01-18",
+    "2027-02-01",
+    "2027-02-08",
+    "2027-02-15",
+    "2027-02-22"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Soft Shoe Tap",
+   "type": "class",
+   "start": "2027-01-12T17:15",
+   "end": "2027-01-12T18:45",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Erdgeschoss groß)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Dominik L.. 18:00 - 19:00 Uhr Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Tuesdays 17:15–18:45",
+   "dates": [
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy Hop Ab Level 4",
+   "type": "class",
+   "start": "2027-01-12T19:00",
+   "end": "2027-01-12T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Erdgeschoss groß)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Denise & Dominik L.. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Tuesdays 19:00–20:30",
+   "dates": [
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Shag Ab Level 2",
+   "type": "class",
+   "start": "2027-01-12T19:00",
+   "end": "2027-01-12T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Obergeschoss)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Jens & Steffi. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Tuesdays 19:00–20:30",
+   "dates": [
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Shag Level 1",
+   "type": "class",
+   "start": "2027-01-12T19:00",
+   "end": "2027-01-12T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Erdgeschoss klein)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Valeska & Anton. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Tuesdays 19:00–20:30",
+   "dates": [
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy Hop Level 1 · Swing",
+   "type": "class",
+   "start": "2027-01-12T19:00",
+   "end": "2027-01-12T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Untergeschoss)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Anna S. & Marcin. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Tuesdays 19:00–20:30",
+   "dates": [
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy Hop Level 2 · Musicality + Jazz",
+   "type": "class",
+   "start": "2027-01-12T20:45",
+   "end": "2027-01-12T22:15",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Erdgeschoss groß)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Hanna & Peter M.. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Tuesdays 20:45–22:15",
+   "dates": [
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Blues Open Level",
+   "type": "class",
+   "start": "2027-01-12T20:45",
+   "end": "2027-01-12T22:15",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Obergeschoss)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Alice & Marcin. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Tuesdays 20:45–22:15",
+   "dates": [
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Shag Spezial St. Louis",
+   "type": "class",
+   "start": "2027-01-12T20:45",
+   "end": "2027-01-12T22:15",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Erdgeschoss klein)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Julia & Thomas H.. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Tuesdays 20:45–22:15",
+   "dates": [
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy Hop Level 3",
+   "type": "class",
+   "start": "2027-01-12T20:45",
+   "end": "2027-01-12T22:15",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Untergeschoss)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Lisa-Maria & Andrea. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Tuesdays 20:45–22:15",
+   "dates": [
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "(Groß-) Eltern-Kind-Training",
+   "type": "class",
+   "start": "2027-01-13T17:15",
+   "end": "2027-01-13T18:45",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Erdgeschoss groß)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Richy. für Kinder bis 6 Jahre (Ende gegen 18 Uhr) Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Wednesdays 17:15–18:45",
+   "dates": [
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27",
+    "2027-02-03",
+    "2027-02-17",
+    "2027-02-24"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie-Woogie Turnier",
+   "type": "class",
+   "start": "2027-01-13T17:15",
+   "end": "2027-01-13T18:45",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Untergeschoss)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Ralph. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Wednesdays 17:15–18:45",
+   "dates": [
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27",
+    "2027-02-03",
+    "2027-02-17",
+    "2027-02-24"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Balboa Level 3 · Spezial 3 (invitational)",
+   "type": "class",
+   "start": "2027-01-13T19:00",
+   "end": "2027-01-13T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Erdgeschoss groß)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Amey & Andrew. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Wednesdays 19:00–20:30",
+   "dates": [
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27",
+    "2027-02-03",
+    "2027-02-17",
+    "2027-02-24"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Balboa Level 3",
+   "type": "class",
+   "start": "2027-01-13T19:00",
+   "end": "2027-01-13T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Obergeschoss)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Natalie G. & Erich. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Wednesdays 19:00–20:30",
+   "dates": [
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27",
+    "2027-02-03",
+    "2027-02-17",
+    "2027-02-24"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Jugend Ab Level 3 · Boogie-Woogie Twens",
+   "type": "class",
+   "start": "2027-01-13T19:00",
+   "end": "2027-01-13T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Erdgeschoss klein)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Jenni & Ricardo. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Wednesdays 19:00–20:30",
+   "dates": [
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27",
+    "2027-02-03",
+    "2027-02-17",
+    "2027-02-24"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Jugend Level 2 · Boogie-Woogie Twens",
+   "type": "class",
+   "start": "2027-01-13T19:00",
+   "end": "2027-01-13T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Untergeschoss)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Dani & Flo. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Wednesdays 19:00–20:30",
+   "dates": [
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27",
+    "2027-02-03",
+    "2027-02-17",
+    "2027-02-24"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Jugend Level 1 · Boogie-Woogie Twens",
+   "type": "class",
+   "start": "2027-01-13T19:00",
+   "end": "2027-01-13T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Untergeschoss klein)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Alina & Ralph. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Wednesdays 19:00–20:30",
+   "dates": [
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27",
+    "2027-02-03",
+    "2027-02-17",
+    "2027-02-24"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Balboa Guided Practice",
+   "type": "class",
+   "start": "2027-01-13T20:45",
+   "end": "2027-01-13T22:15",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Erdgeschoss groß)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Wechselnde Trainer Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Wednesdays 20:45–22:15",
+   "dates": [
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27",
+    "2027-02-03",
+    "2027-02-17",
+    "2027-02-24"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Balboa Level 1 - Fortsetzung · Einstieg nur mit Vorkenntnissen",
+   "type": "class",
+   "start": "2027-01-13T20:45",
+   "end": "2027-01-13T22:15",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Obergeschoss)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Amey & Erich. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Wednesdays 20:45–22:15",
+   "dates": [
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27",
+    "2027-02-03",
+    "2027-02-17",
+    "2027-02-24"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie Passion",
+   "type": "class",
+   "start": "2027-01-14T17:15",
+   "end": "2027-01-14T18:45",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Erdgeschoss groß)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Rita. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Thursdays 17:15–18:45",
+   "dates": [
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28",
+    "2027-02-04",
+    "2027-02-11",
+    "2027-02-18",
+    "2027-02-25"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "West Coast Swing Level 1",
+   "type": "class",
+   "start": "2027-01-14T17:15",
+   "end": "2027-01-14T18:45",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Erdgeschoss klein)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Kirsten & Moni. START erst 17.45 Uhr! Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Thursdays 17:15–18:45",
+   "dates": [
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28",
+    "2027-02-04",
+    "2027-02-11",
+    "2027-02-18",
+    "2027-02-25"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "West Coast Swing Level 1+",
+   "type": "class",
+   "start": "2027-01-14T17:15",
+   "end": "2027-01-14T18:45",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Untergeschoss)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Nici & Tabea. START erst 17.45 Uhr! Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Thursdays 17:15–18:45",
+   "dates": [
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28",
+    "2027-02-04",
+    "2027-02-11",
+    "2027-02-18",
+    "2027-02-25"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie Passion · Schnuppertraining ab Level 2",
+   "type": "class",
+   "start": "2027-01-14T19:00",
+   "end": "2027-01-14T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Erdgeschoss groß)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Rita & Team. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Thursdays 19:00–20:30",
+   "dates": [
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28",
+    "2027-02-04",
+    "2027-02-11",
+    "2027-02-18",
+    "2027-02-25"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy Hop Level 5",
+   "type": "class",
+   "start": "2027-01-14T19:00",
+   "end": "2027-01-14T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Obergeschoss)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Natalie G. & Dominik L.. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Thursdays 19:00–20:30",
+   "dates": [
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28",
+    "2027-02-04",
+    "2027-02-11",
+    "2027-02-18",
+    "2027-02-25"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie-Woogie Turnier",
+   "type": "class",
+   "start": "2027-01-14T19:00",
+   "end": "2027-01-14T22:15",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Erdgeschoss klein)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Patrick. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Thursdays 19:00–22:15",
+   "dates": [
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28",
+    "2027-02-04",
+    "2027-02-11",
+    "2027-02-18",
+    "2027-02-25"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Lindy Hop Level 2 + 3 · Swing Out",
+   "type": "class",
+   "start": "2027-01-14T19:00",
+   "end": "2027-01-14T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Untergeschoss)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Caroline & Thomas M.. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Thursdays 19:00–20:30",
+   "dates": [
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28",
+    "2027-02-04",
+    "2027-02-11",
+    "2027-02-18",
+    "2027-02-25"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "West Coast Swing · Train-the-Trainer",
+   "type": "class",
+   "start": "2027-01-14T19:00",
+   "end": "2027-01-14T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Untergeschoss klein)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Kirsten. Nur nach vorheriger Absprache mit Kirsten Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Thursdays 19:00–20:30",
+   "dates": [
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28",
+    "2027-02-04",
+    "2027-02-11",
+    "2027-02-18",
+    "2027-02-25"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "West Coast Swing Level 2",
+   "type": "class",
+   "start": "2027-01-14T20:45",
+   "end": "2027-01-14T22:15",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Erdgeschoss groß)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Wechselnde Trainer Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Thursdays 20:45–22:15",
+   "dates": [
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28",
+    "2027-02-04",
+    "2027-02-11",
+    "2027-02-18",
+    "2027-02-25"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie-Woogie Level 3 · Grundschritt- & Führungsvarianten",
+   "type": "class",
+   "start": "2027-01-15T19:00",
+   "end": "2027-01-15T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Erdgeschoss groß)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Maria & Marcus. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Fridays 19:00–20:30",
+   "dates": [
+    "2027-01-15",
+    "2027-01-22",
+    "2027-01-29",
+    "2027-02-05",
+    "2027-02-12",
+    "2027-02-19",
+    "2027-02-26"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie-Woogie Hobby · ab Level 3",
+   "type": "class",
+   "start": "2027-01-15T19:00",
+   "end": "2027-01-15T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Obergeschoss)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Eva & Ralph. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Fridays 19:00–20:30",
+   "dates": [
+    "2027-01-15",
+    "2027-01-22",
+    "2027-01-29",
+    "2027-02-05",
+    "2027-02-12",
+    "2027-02-19",
+    "2027-02-26"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie-Woogie Level 1+ · mit Vorkenntnissen",
+   "type": "class",
+   "start": "2027-01-15T19:00",
+   "end": "2027-01-15T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Erdgeschoss klein)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Rita & Sabine. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Fridays 19:00–20:30",
+   "dates": [
+    "2027-01-15",
+    "2027-01-22",
+    "2027-01-29",
+    "2027-02-05",
+    "2027-02-12",
+    "2027-02-19",
+    "2027-02-26"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie-Woogie Level 2 · Musikalität/Musicality",
+   "type": "class",
+   "start": "2027-01-15T19:00",
+   "end": "2027-01-15T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Untergeschoss)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Sonja & Robert. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Fridays 19:00–20:30",
+   "dates": [
+    "2027-01-15",
+    "2027-01-22",
+    "2027-01-29",
+    "2027-02-05",
+    "2027-02-12",
+    "2027-02-19",
+    "2027-02-26"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie-Woogie Turnier",
+   "type": "class",
+   "start": "2027-01-17T17:15",
+   "end": "2027-01-17T20:30",
+   "url": "https://www.boogie-baeren.de/training",
+   "venue": "Boogie-Bären Vereinsheim (Obergeschoss)",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Teachers: Ralph. ACHTUNG: Start 18.00 Uhr Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+   "recurrence": "Sundays 17:15–20:30",
+   "dates": [
+    "2027-01-17",
+    "2027-01-24",
+    "2027-01-31",
+    "2027-02-07",
+    "2027-02-14",
+    "2027-02-21",
+    "2027-02-28"
+   ],
+   "tags": [
+    "course block"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie Passion",
+   "type": "class",
    "start": "2026-11-02T18:00",
    "end": "2026-11-02T20:30",
    "url": "https://www.boogie-baeren.de/training",
@@ -782,6 +1922,7 @@
     "2026-11-02",
     "2026-11-09",
     "2026-11-16",
+    "2026-11-23",
     "2026-11-30",
     "2026-12-07",
     "2026-12-14"
@@ -812,6 +1953,7 @@
     "2026-11-02",
     "2026-11-09",
     "2026-11-16",
+    "2026-11-23",
     "2026-11-30",
     "2026-12-07",
     "2026-12-14"
@@ -842,6 +1984,7 @@
     "2026-11-02",
     "2026-11-09",
     "2026-11-16",
+    "2026-11-23",
     "2026-11-30",
     "2026-12-07",
     "2026-12-14"
@@ -872,6 +2015,7 @@
     "2026-11-02",
     "2026-11-09",
     "2026-11-16",
+    "2026-11-23",
     "2026-11-30",
     "2026-12-07",
     "2026-12-14"
@@ -902,6 +2046,7 @@
     "2026-11-02",
     "2026-11-09",
     "2026-11-16",
+    "2026-11-23",
     "2026-11-30",
     "2026-12-07",
     "2026-12-14"
@@ -932,6 +2077,7 @@
     "2026-11-02",
     "2026-11-09",
     "2026-11-16",
+    "2026-11-23",
     "2026-11-30",
     "2026-12-07",
     "2026-12-14"
@@ -1240,6 +2386,7 @@
    "dates": [
     "2026-11-04",
     "2026-11-11",
+    "2026-11-18",
     "2026-11-25",
     "2026-12-02",
     "2026-12-09",
@@ -1270,6 +2417,7 @@
    "dates": [
     "2026-11-04",
     "2026-11-11",
+    "2026-11-18",
     "2026-11-25",
     "2026-12-02",
     "2026-12-09",
@@ -1300,6 +2448,7 @@
    "dates": [
     "2026-11-04",
     "2026-11-11",
+    "2026-11-18",
     "2026-11-25",
     "2026-12-02",
     "2026-12-09",
@@ -1330,6 +2479,7 @@
    "dates": [
     "2026-11-04",
     "2026-11-11",
+    "2026-11-18",
     "2026-11-25",
     "2026-12-02",
     "2026-12-09",
@@ -1360,6 +2510,7 @@
    "dates": [
     "2026-11-04",
     "2026-11-11",
+    "2026-11-18",
     "2026-11-25",
     "2026-12-02",
     "2026-12-09",
@@ -1390,6 +2541,7 @@
    "dates": [
     "2026-11-04",
     "2026-11-11",
+    "2026-11-18",
     "2026-11-25",
     "2026-12-02",
     "2026-12-09",
@@ -1420,6 +2572,7 @@
    "dates": [
     "2026-11-04",
     "2026-11-11",
+    "2026-11-18",
     "2026-11-25",
     "2026-12-02",
     "2026-12-09",
@@ -1450,6 +2603,7 @@
    "dates": [
     "2026-11-04",
     "2026-11-11",
+    "2026-11-18",
     "2026-11-25",
     "2026-12-02",
     "2026-12-09",
@@ -1480,6 +2634,7 @@
    "dates": [
     "2026-11-04",
     "2026-11-11",
+    "2026-11-18",
     "2026-11-25",
     "2026-12-02",
     "2026-12-09",
@@ -1912,6 +3067,8 @@
    "recurrence": "Sundays 17:15–20:30",
    "dates": [
     "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
     "2026-11-29",
     "2026-12-06",
     "2026-12-13",

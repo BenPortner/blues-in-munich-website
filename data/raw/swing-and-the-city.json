@@ -5,8 +5,8 @@
   "name": "Swing and the City",
   "url": "https://www.swingandthecity.com/",
   "kind": "school",
-  "status": "ok",
-  "found": 11
+  "status": "failed",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.swingandthecity.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.swingandthecity.com', port=443) at 0x7f47048dda90>, 'Connection to www.swingandthecity.com timed out. (connect timeout=30.0)'))"
  },
  "events": [
   {

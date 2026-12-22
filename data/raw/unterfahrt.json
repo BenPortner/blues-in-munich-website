@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-21T10:57:20+00:00",
+ "scraped_at": "2026-12-22T10:35:35+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
@@ -9,30 +9,6 @@
   "found": 63
  },
  "events": [
-  {
-   "title": "JAZZRAUSCH BIGBAND",
-   "type": "concert",
-   "start": "2026-12-21T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11732",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Sold out. Irgendwann kann man sie alle nicht mehr hören, diese Klassiker, denen man in der staden Zeit kaum entkommen kann, die einem in den Ohren liegen und dann auch bald auf die Nerven gehen. Warum also nicht mal neues Material schreiben, das frischen Wind und satten Swing unter die Kufen vom Weihnachtsmannschlitten bläst? Die kultige Jazzrausch Big Band macht XMas nun zur ausgelassenen Sause, mischt Evergreens mit erfrischendem neuen Material aus der Feder von Leonhard Kuhn, das er zu Texten von Tucholsky, Theodor Storm, Theodor Fontane oder Hoffmann von Fallerleben schrieb.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Bigband Night",
-    "German Jazz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "AZOLIA",
    "type": "concert",
@@ -150,7 +126,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11740",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Sold out. Es ist zur schönen Tradition geworden, dass wir das Konzertjahr mit Auftritten der populären Formation max.bab würdevoll ausklingen lassen. Die wurde einst von Schülern im bayerischen Oberland gegründet. Damals war schon viel Enthusiasmus zu hören, aber noch nicht abzusehen, dass aus Amateuren handfeste Profis, ja Virtuosen werden und die Gymnasiasten später mal zur Kult-Truppe aufsteigen würden. Die Band hat sich mit einem wiedererkennbaren Sound und individueller Klasse Rezensionen eingehandelt, die vor Superlativen nur so strotzen. Immer wieder gab es Trennungsphasen, aus denen max.bab nur gestärkt hervorgingen und sich dann neu erfanden.",
+   "description": "Es ist zur schönen Tradition geworden, dass wir das Konzertjahr mit Auftritten der populären Formation max.bab würdevoll ausklingen lassen. Die wurde einst von Schülern im bayerischen Oberland gegründet. Damals war schon viel Enthusiasmus zu hören, aber noch nicht abzusehen, dass aus Amateuren handfeste Profis, ja Virtuosen werden und die Gymnasiasten später mal zur Kult-Truppe aufsteigen würden. Die Band hat sich mit einem wiedererkennbaren Sound und individueller Klasse Rezensionen eingehandelt, die vor Superlativen nur so strotzen. Immer wieder gab es Trennungsphasen, aus denen max.bab nur gestärkt hervorgingen und sich dann neu erfanden.",
    "recurrence": null,
    "dates": [],
    "tags": [],
@@ -1111,6 +1087,29 @@
    "recurrence": null,
    "dates": [],
    "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "JULIEN PIDANCIER QUARTET",
+   "type": "concert",
+   "start": "2027-02-27T20:00",
+   "end": null,
+   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=16669",
+   "venue": "Einstein Kultur",
+   "address": "Einsteinstraße 42, 81675 München",
+   "description": "Dieses Konzert der Reihe Swing Manouche findet in der Halle 4 des Einstein statt. Die Musik des Geigers Julien Pidancier ist auch deshalb so ereignisreich und spannend, weil sie sich aus sehr unterschiedlichen Einflüssen speist. So mischen sich Farben aus der ungarischen und rumänischen Folklore in seinen Swing Manouche, ebenso Western Swing, Fusion-Jazz, Modern Jazz und die Melismen und die Ornamentik aus der orientalischen Klangwelt. Dieser Mann bietet neben Authentizität und Tradition neue Perspektiven.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Einstein Kultur"
+   ],
    "categories": [],
    "source_id": "",
    "source_name": "",

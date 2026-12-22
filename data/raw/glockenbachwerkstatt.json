@@ -5,8 +5,8 @@
   "name": "Glockenbachwerkstatt – Fish'n Blues",
   "url": "https://www.glockenbachwerkstatt.de/",
   "kind": "venue",
-  "status": "ok",
-  "found": 22
+  "status": "failed",
+  "error": "RuntimeError: adapter found no events at all — page layout may have changed"
  },
  "events": [
   {

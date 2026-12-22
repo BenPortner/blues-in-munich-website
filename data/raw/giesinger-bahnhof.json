@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-21T10:58:25+00:00",
+ "scraped_at": "2026-12-22T10:45:14+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 179
+  "found": 177
  },
  "events": [
   {
@@ -22,52 +22,6 @@
    "dates": [],
    "tags": [
     "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Giesinger Handarbeitsrunde",
-   "type": "concert",
-   "start": "2026-12-21T16:00",
-   "end": "2026-12-21T18:00",
-   "url": "https://giesinger-bahnhof.de/programm/giesinger-handarbeitsrunde-2026-12-21/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Die Handarbeitsrunde geht auch nach dem Bundesfreiwilligendienst weiter. Unsere Ehrenamtliche Dorothea ist für Euch da!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Gemütliches Treffen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "JAZZZ SESSION TITUS WALDENFELS",
-   "type": "concert",
-   "start": "2026-12-21T19:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/jazzz-session-titus-waldenfels-2026-01-26-2026-02-23-2026-03-23-2026-04-27-2026-05-25-2026-06-22-2026-07-27-2026-08-24-2026-09-28-2026-10-26-2026-11-23-2026-12-28/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "JAZZ SESSION & SWING DANCE im Giesinger Bahnhof Einmal im Monat kommt Titus Waldenfels zur Jazz Session in den Giesinger Bahnhof! Alle Instrumente, alle Levels willkommen! Wir spielen Jazz. · Eintritt: kein Eintritt - freiwillige Spende für Musiker*innen erwünscht",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Jazz Session"
    ],
    "categories": [],
    "source_id": "",
@@ -493,29 +447,6 @@
    "id": ""
   },
   {
-   "title": "Salon Cubano",
-   "type": "concert",
-   "start": "2027-01-10T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-3-2027-01-10/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Journaling Club",
    "type": "concert",
    "start": "2027-01-10T17:00",
@@ -528,6 +459,29 @@
    "dates": [],
    "tags": [
     "Mitmachen"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Salon Cubano",
+   "type": "concert",
+   "start": "2027-01-10T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-3-2027-01-10/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Tanz"
    ],
    "categories": [],
    "source_id": "",
@@ -1478,29 +1432,6 @@
    "id": ""
   },
   {
-   "title": "Gitarre und Singen",
-   "type": "concert",
-   "start": "2027-01-29T18:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/gitarre-und-singen/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Gemütlicher Gitarrenabend im Open-Mic-Format · Eintritt: 7 Euro Abendkasse",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Open Mic"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "El Milongón La 143 – Tango Argentino im Kulturzentrum Giesinger Bahnhof",
    "type": "concert",
    "start": "2027-01-29T18:00",
@@ -1536,6 +1467,29 @@
    "dates": [],
    "tags": [
     "Spieletreff"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Gitarre und Singen",
+   "type": "concert",
+   "start": "2027-01-29T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/gitarre-und-singen/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Gemütlicher Gitarrenabend im Open-Mic-Format · Eintritt: 7 Euro Abendkasse",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Open Mic"
    ],
    "categories": [],
    "source_id": "",
@@ -2534,29 +2488,6 @@
    "id": ""
   },
   {
-   "title": "Salon Cubano",
-   "type": "concert",
-   "start": "2027-02-21T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-3-2027-02-21/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Journaling Club",
    "type": "concert",
    "start": "2027-02-21T17:00",
@@ -2569,6 +2500,29 @@
    "dates": [],
    "tags": [
     "Mitmachen"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Salon Cubano",
+   "type": "concert",
+   "start": "2027-02-21T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-3-2027-02-21/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Tanz"
    ],
    "categories": [],
    "source_id": "",

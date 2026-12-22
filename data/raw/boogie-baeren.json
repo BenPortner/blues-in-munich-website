@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-21T10:56:39+00:00",
+ "scraped_at": "2026-12-22T10:32:48+00:00",
  "status": {
   "id": "boogie-baeren",
   "name": "Boogie-Bären München",
   "url": "https://www.boogie-baeren.de/",
   "kind": "school",
   "status": "ok",
-  "found": 108
+  "found": 123
  },
  "events": [
   {
@@ -263,6 +263,52 @@
    "id": ""
   },
   {
+   "title": "Münchner Tanznacht 2027 | Deutsches Theater",
+   "type": "social",
+   "start": "2027-01-23",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/muenchner-tanznacht-2027-deutsches-theater",
+   "venue": null,
+   "address": null,
+   "description": "Erlebe einen Ballabend der besonderen Art mit zahlreichen Shows und Auftritten!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Extern"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "HUI Tag Januar 2027",
+   "type": "social",
+   "start": "2027-01-23",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/hui-tag-januar-2027",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Haus- und Inventar Tag",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Vereinsheim"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Social Dance Sunday",
    "type": "social",
    "start": "2027-01-24",
@@ -355,6 +401,52 @@
    "id": ""
   },
   {
+   "title": "Boogie-Woogie 1-tägiger Level 1 Workshop",
+   "type": "workshop",
+   "start": "2027-02-13",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/boogie-woogie-1-taegiger-level-1-workshop-2",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Boogie-Woogie Workshop Veranstaltungsort: Boogie-Bären Vereinsheim",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Workshop"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "HUI Tag Februar 2027",
+   "type": "social",
+   "start": "2027-02-20",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/hui-tag-februar-2027",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Haus- und Inventar Tag",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Vereinsheim"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Social Dance Sunday",
    "type": "social",
    "start": "2027-02-21",
@@ -424,6 +516,29 @@
    "id": ""
   },
   {
+   "title": "HUI Tag März 2027",
+   "type": "social",
+   "start": "2027-03-20",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/hui-tag-maerz-2027",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Haus- und Inventar Tag",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Vereinsheim"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Social Dance Sunday",
    "type": "social",
    "start": "2027-03-21",
@@ -459,6 +574,29 @@
    "dates": [],
    "tags": [
     "Übungsabend"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "HUI Tag April 2027",
+   "type": "social",
+   "start": "2027-04-10",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/hui-tag-april-2027",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Haus- und Inventar Tag",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Vereinsheim"
    ],
    "categories": [],
    "source_id": "",
@@ -585,6 +723,29 @@
    "id": ""
   },
   {
+   "title": "HUI Tag Juni 2027",
+   "type": "social",
+   "start": "2027-06-05",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/hui-tag-juni-2027",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Haus- und Inventar Tag",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Vereinsheim"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Swing & Boogie Übungsabend",
    "type": "social",
    "start": "2027-06-12",
@@ -597,6 +758,52 @@
    "dates": [],
    "tags": [
     "Übungsabend"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie-Woogie 1-tägiger Level 1 Workshop",
+   "type": "workshop",
+   "start": "2027-06-12",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/boogie-woogie-1-taegiger-level-1-workshop-3",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Boogie-Woogie Workshop Veranstaltungsort: Boogie-Bären Vereinsheim",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Workshop"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "HUI Tag Juli 2027",
+   "type": "social",
+   "start": "2027-07-24",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/hui-tag-juli-2027",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Haus- und Inventar Tag",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Vereinsheim"
    ],
    "categories": [],
    "source_id": "",
@@ -654,6 +861,29 @@
    "id": ""
   },
   {
+   "title": "HUI Tag August 2027",
+   "type": "social",
+   "start": "2027-08-28",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/hui-tag-august-2027",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Haus- und Inventar Tag",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Vereinsheim"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Season of the Switch Festival",
    "type": "concert",
    "start": "2027-09-10",
@@ -662,6 +892,29 @@
    "venue": "Boogie-Bären Vereinsheim",
    "address": "Gneisenaustraße 16, 80992 München",
    "description": "Join 'Season of the Switch 2027' - the second edition of our lindy hop switch festival in Munich! 10. - 12. September 2027",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Vereinsheim"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "HUI Tag September 2027",
+   "type": "social",
+   "start": "2027-09-25",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/hui-tag-september-2027",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Haus- und Inventar Tag",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -700,6 +953,52 @@
    "id": ""
   },
   {
+   "title": "HUI Tag Oktober 2027",
+   "type": "social",
+   "start": "2027-10-23",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/hui-tag-oktober-2027",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Haus- und Inventar Tag",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Vereinsheim"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Boogie-Woogie 1-tägiger Level 1 Workshop",
+   "type": "workshop",
+   "start": "2027-10-30",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/boogie-woogie-1-taegiger-level-1-workshop-4",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Boogie-Woogie Workshop Veranstaltungsort: Boogie-Bären Vereinsheim",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Workshop"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Turnier: Weltmeisterschaft Boogie-Woogie Prag, Tschechien",
    "type": "social",
    "start": "2027-11-20",
@@ -723,6 +1022,29 @@
    "id": ""
   },
   {
+   "title": "HUI Tag November 2027",
+   "type": "social",
+   "start": "2027-11-20",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/hui-tag-november-2027",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Haus- und Inventar Tag",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Vereinsheim"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
    "title": "Turnier: World Cup Finale Krakau, Polen",
    "type": "social",
    "start": "2027-12-04",
@@ -735,6 +1057,29 @@
    "dates": [],
    "tags": [
     "Turnier"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "HUI Tag Dezember 2027",
+   "type": "social",
+   "start": "2027-12-18",
+   "end": null,
+   "url": "https://www.boogie-baeren.de/eventleser/hui-tag-dezember-2027",
+   "venue": "Boogie-Bären Vereinsheim",
+   "address": "Gneisenaustraße 16, 80992 München",
+   "description": "Haus- und Inventar Tag",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Vereinsheim"
    ],
    "categories": [],
    "source_id": "",

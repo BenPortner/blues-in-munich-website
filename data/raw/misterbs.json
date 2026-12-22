@@ -5,8 +5,8 @@
   "name": "Mister B's",
   "url": "https://mister-bs.bar/",
   "kind": "venue",
-  "status": "ok",
-  "found": 7
+  "status": "failed",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='mister-bs.bar', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='mister-bs.bar', port=443) at 0x7f4704a03610>, 'Connection to mister-bs.bar timed out. (connect timeout=30.0)'))"
  },
  "events": [
   {

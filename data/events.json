@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:58:53+00:00",
+  "generated_at": "2026-12-22T10:50:04+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -4767,27 +4767,29 @@
       "id": "87948ef2c27b"
     },
     {
-      "title": "JAZZZ SESSION TITUS WALDENFELS",
+      "title": "Jazzz Session Titus Waldenfels",
       "type": "concert",
       "start": "2026-12-21T19:00",
-      "end": null,
-      "url": "https://giesinger-bahnhof.de/programm/jazzz-session-titus-waldenfels-2026-01-26-2026-02-23-2026-03-23-2026-04-27-2026-05-25-2026-06-22-2026-07-27-2026-08-24-2026-09-28-2026-10-26-2026-11-23-2026-12-28/",
+      "end": "2026-12-21T22:30",
+      "url": "https://www.in-muenchen.de/events/jazzz-session-titus-waldenfels.html",
       "venue": "Kulturzentrum Giesinger Bahnhof",
       "address": "Giesinger Bahnhofplatz 1, 81539 München",
-      "description": "JAZZ SESSION & SWING DANCE im Giesinger Bahnhof Einmal im Monat kommt Titus Waldenfels zur Jazz Session in den Giesinger Bahnhof! Alle Instrumente, alle Levels willkommen! Wir spielen Jazz. · Eintritt: kein Eintritt - freiwillige Spende für Musiker*innen erwünscht",
+      "description": "Monatliche Jazz Session mit Titus Waldenfels im Giesinger Bahnhof. Spontanes Repertoire, Swing Dance, offene Bühne für alle.",
       "recurrence": null,
       "dates": [],
       "tags": [
-        "Jazz Session"
+        "Jam Session"
       ],
-      "categories": [],
-      "source_id": "giesinger-bahnhof",
-      "source_name": "Kulturzentrum Giesinger Bahnhof",
+      "categories": [
+        "Konzerte"
+      ],
+      "source_id": "inmuenchen",
+      "source_name": "IN München",
       "school_name": null,
       "school_url": null,
       "artists": [],
       "known_artists": [],
-      "id": "80fd6ac3463c"
+      "id": "ac6687409a74"
     },
     {
       "title": "Tricia Leonard & Band",
@@ -5471,27 +5473,6 @@
       "artists": [],
       "known_artists": [],
       "id": "a56e8211d3fe"
-    },
-    {
-      "title": "The Ramblers",
-      "type": "concert",
-      "start": "2027-01-23T20:00",
-      "end": null,
-      "url": "https://www.muenchen-online.de/veranstaltung/the-ramblers-488353",
-      "venue": "Kultur-Etage Messestadt",
-      "address": null,
-      "description": "",
-      "recurrence": null,
-      "dates": [],
-      "tags": [],
-      "categories": [],
-      "source_id": "muenchen-online-jazz",
-      "source_name": "muenchen-online.de (Jazz & Co.)",
-      "school_name": null,
-      "school_url": null,
-      "artists": [],
-      "known_artists": [],
-      "id": "4fd549e5e6c2"
     },
     {
       "title": "UNDER ATTIC",
@@ -7959,7 +7940,7 @@
       "kind": "school",
       "status": "ok",
       "found": 45,
-      "updated_at": "2026-12-21T10:56:35+00:00",
+      "updated_at": "2026-12-22T10:32:41+00:00",
       "kept": 16
     },
     {
@@ -7968,8 +7949,8 @@
       "url": "https://www.boogie-baeren.de/",
       "kind": "school",
       "status": "ok",
-      "found": 108,
-      "updated_at": "2026-12-21T10:56:39+00:00",
+      "found": 123,
+      "updated_at": "2026-12-22T10:32:48+00:00",
       "kept": 16
     },
     {
@@ -7979,7 +7960,7 @@
       "kind": "school",
       "status": "ok",
       "found": 5,
-      "updated_at": "2026-12-21T10:56:44+00:00",
+      "updated_at": "2026-12-22T10:32:52+00:00",
       "kept": 4
     },
     {
@@ -7989,7 +7970,7 @@
       "kind": "school",
       "status": "ok",
       "found": 234,
-      "updated_at": "2026-12-21T10:56:56+00:00",
+      "updated_at": "2026-12-22T10:33:03+00:00",
       "kept": 4
     },
     {
@@ -7999,7 +7980,7 @@
       "kind": "school",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-21T10:56:57+00:00",
+      "updated_at": "2026-12-22T10:33:05+00:00",
       "kept": 4
     },
     {
@@ -8007,8 +7988,8 @@
       "name": "Swing and the City",
       "url": "https://www.swingandthecity.com/",
       "kind": "school",
-      "status": "ok",
-      "found": 11,
+      "status": "failed",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.swingandthecity.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.swingandthecity.com', port=443) at 0x7f47048dda90>, 'Connection to www.swingandthecity.com timed out. (connect timeout=30.0)'))",
       "updated_at": "2026-12-21T10:56:59+00:00",
       "kept": 0
     },
@@ -8017,8 +7998,8 @@
       "name": "Glockenbachwerkstatt – Fish'n Blues",
       "url": "https://www.glockenbachwerkstatt.de/",
       "kind": "venue",
-      "status": "ok",
-      "found": 22,
+      "status": "failed",
+      "error": "RuntimeError: adapter found no events at all — page layout may have changed",
       "updated_at": "2026-12-21T10:57:07+00:00",
       "kept": 57
     },
@@ -8029,7 +8010,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 11,
-      "updated_at": "2026-12-21T10:57:13+00:00",
+      "updated_at": "2026-12-22T10:35:29+00:00",
       "kept": 8
     },
     {
@@ -8039,7 +8020,7 @@
       "kind": "band",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-21T10:57:17+00:00",
+      "updated_at": "2026-12-22T10:35:32+00:00",
       "kept": 16
     },
     {
@@ -8049,7 +8030,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 63,
-      "updated_at": "2026-12-21T10:57:20+00:00",
+      "updated_at": "2026-12-22T10:35:35+00:00",
       "kept": 2
     },
     {
@@ -8059,7 +8040,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-12-21T10:57:22+00:00",
+      "updated_at": "2026-12-22T10:35:37+00:00",
       "kept": 0
     },
     {
@@ -8067,8 +8048,8 @@
       "name": "Mister B's",
       "url": "https://mister-bs.bar/",
       "kind": "venue",
-      "status": "ok",
-      "found": 7,
+      "status": "failed",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='mister-bs.bar', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='mister-bs.bar', port=443) at 0x7f4704a03610>, 'Connection to mister-bs.bar timed out. (connect timeout=30.0)'))",
       "updated_at": "2026-12-21T10:57:23+00:00",
       "kept": 1
     },
@@ -8078,8 +8059,8 @@
       "url": "https://www.kiliansirishpub.de/de/kilians/live-music",
       "kind": "venue",
       "status": "ok",
-      "found": 8,
-      "updated_at": "2026-12-21T10:57:24+00:00",
+      "found": 7,
+      "updated_at": "2026-12-22T10:37:50+00:00",
       "kept": 1
     },
     {
@@ -8089,7 +8070,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 25,
-      "updated_at": "2026-12-21T10:57:27+00:00",
+      "updated_at": "2026-12-22T10:37:54+00:00",
       "kept": 7
     },
     {
@@ -8099,7 +8080,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 37,
-      "updated_at": "2026-12-21T10:57:30+00:00",
+      "updated_at": "2026-12-22T10:37:56+00:00",
       "kept": 28
     },
     {
@@ -8108,8 +8089,8 @@
       "url": "https://www.tollwood.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 21,
-      "updated_at": "2026-12-21T10:58:01+00:00",
+      "found": 14,
+      "updated_at": "2026-12-22T10:38:17+00:00",
       "kept": 10
     },
     {
@@ -8119,7 +8100,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 33,
-      "updated_at": "2026-12-21T10:58:01+00:00",
+      "updated_at": "2026-12-22T10:38:17+00:00",
       "kept": 5
     },
     {
@@ -8127,8 +8108,8 @@
       "name": "Ackermannbogen e.V.",
       "url": "https://ackermannbogen-ev.de/programm-alles",
       "kind": "venue",
-      "status": "ok",
-      "found": 25,
+      "status": "failed",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='ackermannbogen-ev.de', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&categories=musik%2Cmusik-gesang&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ackermannbogen-ev.de', port=443) at 0x7f47048dd1d0>, 'Connection to ackermannbogen-ev.de timed out. (connect timeout=30.0)'))",
       "updated_at": "2026-12-21T10:58:06+00:00",
       "kept": 0
     },
@@ -8137,8 +8118,8 @@
       "name": "Pasinger Fabrik",
       "url": "https://www.pasinger-fabrik.de/",
       "kind": "venue",
-      "status": "ok",
-      "found": 38,
+      "status": "failed",
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.pasinger-fabrik.de', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&categories=musik&page=1 (Caused by NewConnectionError(\"HTTPSConnection(host='www.pasinger-fabrik.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "updated_at": "2026-12-21T10:58:07+00:00",
       "kept": 6
     },
@@ -8149,7 +8130,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 12,
-      "updated_at": "2026-12-21T10:58:08+00:00",
+      "updated_at": "2026-12-22T10:42:43+00:00",
       "kept": 2
     },
     {
@@ -8159,7 +8140,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 14,
-      "updated_at": "2026-12-21T10:58:11+00:00",
+      "updated_at": "2026-12-22T10:42:46+00:00",
       "kept": 0
     },
     {
@@ -8169,7 +8150,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 2,
-      "updated_at": "2026-12-21T10:58:14+00:00",
+      "updated_at": "2026-12-22T10:42:54+00:00",
       "kept": 0
     },
     {
@@ -8177,8 +8158,8 @@
       "name": "Bürgersaal Fürstenried",
       "url": "https://www.buergersaal-fuerstenried.de/",
       "kind": "venue",
-      "status": "ok",
-      "found": 1,
+      "status": "failed",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.buergersaal-fuerstenried.de', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.buergersaal-fuerstenried.de', port=443) at 0x7f47048de0d0>, 'Connection to www.buergersaal-fuerstenried.de timed out. (connect timeout=30.0)'))",
       "updated_at": "2026-12-21T10:58:14+00:00",
       "kept": 0
     },
@@ -8189,7 +8170,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 72,
-      "updated_at": "2026-12-21T10:58:23+00:00",
+      "updated_at": "2026-12-22T10:45:11+00:00",
       "kept": 1
     },
     {
@@ -8199,7 +8180,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-21T10:58:24+00:00",
+      "updated_at": "2026-12-22T10:45:12+00:00",
       "kept": 1
     },
     {
@@ -8208,17 +8189,17 @@
       "url": "https://giesinger-bahnhof.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 179,
-      "updated_at": "2026-12-21T10:58:25+00:00",
-      "kept": 7
+      "found": 177,
+      "updated_at": "2026-12-22T10:45:14+00:00",
+      "kept": 6
     },
     {
       "id": "minna-thiel",
       "name": "Minna Thiel",
       "url": "https://minnathiel.de/",
       "kind": "venue",
-      "status": "ok",
-      "found": 1,
+      "status": "failed",
+      "error": "ConnectionError: HTTPSConnectionPool(host='minnathiel.de', port=443): Max retries exceeded with url: /programm/ (Caused by NewConnectionError(\"HTTPSConnection(host='minnathiel.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "updated_at": "2026-12-21T10:58:27+00:00",
       "kept": 0
     },
@@ -8228,7 +8209,7 @@
       "url": "https://www.swinginmunich.de/en",
       "kind": "aggregator",
       "status": "failed",
-      "error": "RuntimeError: adapter found no events at all — page layout may have changed",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.swinginmunich.de', port=443): Max retries exceeded with url: /de/kalender (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.swinginmunich.de', port=443) at 0x7f47048dd1d0>, 'Connection to www.swinginmunich.de timed out. (connect timeout=30.0)'))",
       "updated_at": "2026-10-21T08:54:23+00:00",
       "kept": 2
     },
@@ -8240,7 +8221,7 @@
       "status": "failed",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.in-muenchen.de/wp-json/wp/v2/in-event-listing?search=blues&per_page=100&page=1&_embed=wp%3Aterm&_fields=id%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded",
       "updated_at": "2026-12-15T23:33:56+00:00",
-      "kept": 83
+      "kept": 84
     },
     {
       "id": "mvp",
@@ -8249,7 +8230,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-12-21T10:58:34+00:00",
+      "updated_at": "2026-12-22T10:49:45+00:00",
       "kept": 7
     },
     {
@@ -8258,9 +8239,9 @@
       "url": "https://www.muenchen-online.de/jazz/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 208,
-      "updated_at": "2026-12-21T10:58:52+00:00",
-      "kept": 11
+      "found": 206,
+      "updated_at": "2026-12-22T10:50:03+00:00",
+      "kept": 10
     },
     {
       "id": "ticketmaster",
@@ -8269,7 +8250,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-21T10:58:52+00:00",
+      "updated_at": "2026-12-22T10:50:04+00:00",
       "kept": 1
     },
     {
@@ -8279,7 +8260,7 @@
       "kind": "manual",
       "status": "ok",
       "found": 2,
-      "updated_at": "2026-12-21T10:58:52+00:00",
+      "updated_at": "2026-12-22T10:50:04+00:00",
       "kept": 2
     }
   ]

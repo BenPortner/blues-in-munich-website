@@ -6,7 +6,7 @@
   "url": "https://www.swinginmunich.de/en",
   "kind": "aggregator",
   "status": "failed",
-  "error": "RuntimeError: adapter found no events at all — page layout may have changed"
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.swinginmunich.de', port=443): Max retries exceeded with url: /de/kalender (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.swinginmunich.de', port=443) at 0x7f47048dd1d0>, 'Connection to www.swinginmunich.de timed out. (connect timeout=30.0)'))"
  },
  "events": [
   {

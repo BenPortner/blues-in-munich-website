@@ -21,6 +21,10 @@ def test_numeric_range_with_year_at_end():
     assert find_dates("Freitag, 23.10. – Sonntag, 25.10.2026") == [date(2026, 10, 23), date(2026, 10, 25)]
 
 
+def test_numeric_range_year_wraps_backwards():
+    assert find_dates("28.12. – 02.01.2027") == [date(2026, 12, 28), date(2027, 1, 2)]
+
+
 def test_slash_separated_days():
     assert find_dates("21./28. Oktober + 04./11. November", default_year=2026) == [
         date(2026, 10, 21), date(2026, 10, 28), date(2026, 11, 4), date(2026, 11, 11)]

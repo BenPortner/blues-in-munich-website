@@ -46,20 +46,15 @@ def find_dates(text: str, default_year: int | None = None, today: date | None = 
             if m.group("mon"):
                 yr = m.group("yr")
                 year = None if not yr else int(yr) + (2000 if len(yr) == 2 else 0)
-                found.append([day, int(m.group("mon")), year])
+                month = int(m.group("mon"))
+                if year is not None:
+                    _apply_year_backwards(found, year, month)
+                found.append([day, month, year])
                 pending = []
             else:
                 pending.append(day)
         elif m.group("year"):
-            # Apply the year backwards; stepping back over a month wrap
-            # ("14. Dezember – 15. Januar 2027") means the previous year.
-            year, later_month = int(m.group("year")), 13
-            for item in reversed(found):
-                if item[2] is not None:
-                    break
-                if item[1] > later_month:
-                    year -= 1
-                item[2], later_month = year, item[1]
+            _apply_year_backwards(found, int(m.group("year")))
         else:
             word = m.group("word").lower()
             month = MONTHS.get(word)
@@ -78,6 +73,19 @@ def find_dates(text: str, default_year: int | None = None, today: date | None = 
         except ValueError:
             continue  # e.g. "Übungsabend 10.26" is not a date
     return result
+
+
+def _apply_year_backwards(found: list[list], year: int, later_month: int = 13) -> None:
+    """Give `year` to the yearless dates just before it ("23.10. – 25.10.2026").
+
+    Stepping back over a month wrap ("14. Dezember – 15. Januar 2027") means the previous year.
+    """
+    for item in reversed(found):
+        if item[2] is not None:
+            break
+        if item[1] > later_month:
+            year -= 1
+        item[2], later_month = year, item[1]
 
 
 def _infer_year(day: int, month: int, today: date) -> int:

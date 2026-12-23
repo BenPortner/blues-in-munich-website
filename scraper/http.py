@@ -1,7 +1,9 @@
 """Polite HTTP client shared by all adapters."""
 from __future__ import annotations
 
+import html
 import os
+import re
 import time
 from urllib.parse import urlparse
 
@@ -37,7 +39,7 @@ class Http:
         """`delay` raises the pause between hits on this host (e.g. a robots.txt Crawl-delay)."""
         self._wait(url, delay)
         resp = self.session.get(url, params=params, timeout=self.timeout)
-        resp.raise_for_status()
+        check(resp)
         return resp
 
     def text(self, url: str, params: dict | None = None, delay: float | None = None) -> str:
@@ -50,10 +52,36 @@ class Http:
         """POST a form (e.g. a WordPress admin-ajax call) and return the response body."""
         self._wait(url)
         resp = self.session.post(url, data=data, timeout=self.timeout)
-        resp.raise_for_status()
+        check(resp)
         if not resp.encoding or resp.encoding.lower() == "iso-8859-1":
             resp.encoding = resp.apparent_encoding
         return resp.text
 
     def json(self, url: str, params: dict | None = None):
         return self.get(url, params).json()
+
+
+def check(resp: requests.Response) -> None:
+    """raise_for_status, but a 403 also says who refused: a site behind Cloudflare may block
+    GitHub's runners while it answers everyone else, and only the reply tells the two apart."""
+    try:
+        resp.raise_for_status()
+    except requests.HTTPError as exc:
+        if resp.status_code != 403:
+            raise
+        raise requests.HTTPError(f"{exc} [{refusal(resp)}]", response=resp) from None
+
+
+def refusal(resp: requests.Response) -> str:
+    """'server=cloudflare; cf-mitigated=challenge; cf-ray=…; page: "Just a moment..."'"""
+    parts = [f"{name}={resp.headers[name]}" for name in ("server", "cf-mitigated", "cf-ray")
+             if resp.headers.get(name)]
+    body = resp.text[:50_000]
+    code = re.search(r"Error code:?\s*(?:<[^>]+>\s*)*(\d{3,4})", body, re.I)
+    if code:
+        parts.append(f"error code {code[1]}")
+    title = re.search(r"<title[^>]*>(.*?)</title>", body, re.I | re.S)
+    page = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", title[1] if title else body))).strip()
+    if page:
+        parts.append(f'page: "{page[:150]}"')
+    return "; ".join(parts) or "no details in the reply"

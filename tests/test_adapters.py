@@ -136,35 +136,27 @@ def test_boogie_baeren_training_skips_holidays_and_cancellations():
 
 # --- SwinginMunich.de (swing calendar) ---------------------------------------
 
-SIM = "https://www.swinginmunich.de/"
-
-
-def test_swinginmunich_listing():
-    entries = swinginmunich.parse_listing(fixture("sim_kalender.html"), SIM + "de/kalender")
-    assert len(entries) == 15
-    assert entries[0] == (SIM + "de/node/2755/20261107", date(2026, 11, 7))
-
-
-def test_swinginmunich_scrape_keeps_only_blues(make_ctx):
-    ids = ["2608", "2710", "2711", "2733", "2749", "2750", "2755", "2763", "2767", "2774", "2775"]
-    ctx = make_ctx({SIM + "de/kalender": "sim_kalender.html",
-                    **{f"{SIM}de/node/{i}/": f"sim/node_{i}.html" for i in ids}})
-    events = swinginmunich.scrape({"id": "sim", "url": SIM + "en", "params": {"max_pages": 1}}, ctx)
-    assert len(events) == 15
-    assert len(ctx.http.calls) == 1 + len(ids)  # recurring events share one detail page
+def test_swinginmunich_feed_keeps_only_blues():
+    events = swinginmunich.parse(fixture("sim_events.ics").encode(), "social", TODAY)
+    assert len(events) == 5
 
     kept = blues(events)
-    assert [(e.title, e.start) for e in kept] == [
-        ("Bluesverschwörung Nr. 149", "2026-11-19T20:30"),
-        ("Bluesverschwörung Nr. 150", "2026-12-03T20:30"),
-    ]
+    assert [(e.title, e.start, e.end) for e in kept] == [
+        ("Bluesverschwörung Nr. 151", "2027-01-21T20:30", "2027-01-22T01:00")]
     jam = kept[0]
-    assert (jam.type, jam.venue, jam.address) == ("social", "Kongress Bar", "Theresienhöhe 15, 80339 München")
-    assert jam.url == "https://kongressbar.de/events-live-bands-djs/"
-    assert "Bluestanzen" in jam.description
+    assert (jam.type, jam.venue, jam.address) == ("social", "Kongress Bar", "Theresienhöhe 15, München, 80339")
+    assert jam.url == "https://kongressbar.de/events-live-bands-djs/"  # the venue's page, not the calendar's
+    assert jam.tags == ["DJ:ane", "Kostenlos", "Social Dance"]
+    # Events Manager HTML-escapes its text
+    assert "Rhythm & Blues" in jam.description
+    gig = next(e for e in events if e.title.startswith("Martha Miller"))
+    assert gig.title == "Martha Miller & The Jitterbugs (Live) // Tag der offenen Türe"
+    assert gig.url == "https://swinginmunich.de/?event=martha-miller-the-jitterbugs-live-tag-der-offenen-tuere"
+    assert "&nbsp;" not in gig.description
     # The weekly Record Hop lists "Rhythm'n'Blues" in its description; that is not blues dancing
-    record_hops = [e for e in events if e.title == "Fifties Record Hop"]
-    assert record_hops and "Rhythm'n'Blues" in record_hops[0].description
+    record_hop = next(e for e in events if e.title == "Fifties Record Hop")
+    assert "Rhythm'n'Blues" in record_hop.description
+
 
 # --- Venues & bands -----------------------------------------------------------
 

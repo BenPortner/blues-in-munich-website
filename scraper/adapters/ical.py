@@ -3,7 +3,8 @@
 Recurring events (RRULE) are expanded for the next params.horizon_days days. CATEGORIES become tags
 and count toward the event type (a "Workshop" category). Venue and address come from
 X-APPLE-STRUCTURED-LOCATION (X-TITLE, X-ADDRESS) when the feed has it (WordPress Events Manager does),
-otherwise LOCATION is the venue.
+otherwise LOCATION is the venue. Events Manager also HTML-escapes its text ("Rhythm &amp; Blues",
+"&nbsp;"), so text fields are unescaped.
 """
 from __future__ import annotations
 
@@ -54,7 +55,7 @@ def parse(raw: bytes, default_type: str, today: date, horizon_days: int = 120) -
                 starts = rule.between(lo, hi, inc=True)
             else:
                 starts = [d.date() for d in rule.between(lo, hi, inc=True)]
-        title = clean_text(str(comp.get("SUMMARY", "")))
+        title = _text(comp.get("SUMMARY"))
         tags = _categories(comp)
         venue, address = _location(comp)
         for occurrence in starts:
@@ -66,17 +67,21 @@ def parse(raw: bytes, default_type: str, today: date, horizon_days: int = 120) -
                 url=str(comp.get("URL")) if comp.get("URL") else None,
                 venue=venue,
                 address=address,
-                description=clean_text(str(comp.get("DESCRIPTION", ""))),
+                description=_text(comp.get("DESCRIPTION")),
                 tags=tags,
             ))
     return events
+
+
+def _text(value) -> str:
+    return clean_text(html.unescape(str(value))) if value is not None else ""
 
 
 def _categories(comp) -> list[str]:
     value = comp.get("CATEGORIES")
     props = value if isinstance(value, list) else [value] if value is not None else []
     # Events Manager escapes "&" in category names ("Musik &amp; Tanz")
-    return [clean_text(html.unescape(str(c))) for prop in props for c in prop.cats]
+    return [_text(c) for prop in props for c in prop.cats]
 
 
 def _location(comp) -> tuple[str | None, str | None]:
@@ -85,5 +90,5 @@ def _location(comp) -> tuple[str | None, str | None]:
     if structured is not None and structured.params.get("X-TITLE"):
         parts = [p.strip() for p in structured.params.get("X-ADDRESS", "").split(",")]
         address = ", ".join(p for p in parts if p and p not in ("Deutschland", "Germany"))
-        return clean_text(structured.params["X-TITLE"]), clean_text(address) or None
-    return clean_text(str(comp.get("LOCATION", ""))) or None, None
+        return _text(structured.params["X-TITLE"]), _text(address) or None
+    return _text(comp.get("LOCATION")) or None, None

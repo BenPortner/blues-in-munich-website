@@ -1,0 +1,112 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//wp-events-plugin.com//7.10.2//EN
+TZID:Europe/Berlin
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:2443@swinginmunich.de
+DTSTART;TZID=Europe/Berlin:20261225T200000
+DTEND;TZID=Europe/Berlin:20261225T230000
+DTSTAMP:20261222T172358Z
+URL:https://swinginmunich.de/?event=balboa-shag-night-maratonga-14
+SUMMARY:Balboa / Shag Night - Update: Dieses Mal Haus Boogie Bären\, Raum 
+ OBEN
+DESCRIPTION:UPDATE – Verlegung des Events vom 24.12. auf den 25.12.26\, d
+ a das Maratonga am 24.12. geschlossen hat.\n\nOG im Vereinsheim der Boogie
+ -Bären\, Gneisenaustraße 16\n\n20-23 Uhr.\n\nEintritt 5\,-€ : bitte be
+ i der DJ:ane bezahlen.\n\n————————————————
+ ———–\n\nBalboa &amp\; Shag im Maratonga! Im UG des Hofbräukellers
+ .\n\nAnfahrt: U4/U5 Max-Weber-Platz\n\nZeit: 20-23 Uhr
+CATEGORIES:DJ:ane,Eintritt,München,Social Dance
+LOCATION:Maratonga\, Innere-Wiener-Straße 19\, München\, 81667\, Deutschl
+ and
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Innere-Wiener-Straße 19\, 
+ München\, 81667\, Deutschland;X-APPLE-RADIUS=100;X-TITLE=Maratonga:geo:0,
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:2401@swinginmunich.de
+DTSTART;TZID=Europe/Berlin:20261227T191500
+DTEND;TZID=Europe/Berlin:20261227T231500
+DTSTAMP:20261221T111821Z
+URL:https://swinginmunich.de/?event=fifties-record-hop-archiv-2749-2026-12
+ -27
+SUMMARY:Fifties Record Hop
+DESCRIPTION:You are never to old to Rock ’n’ Roll! Die 50er Jahre Tradi
+ tionsveranstaltung!\n\nSeit 1972 jeden Sonntag Fifties Record Hop mit wech
+ selnden DJs. Rock'n'Roll\, Boogie Woogie\, Rockabilly\, Jive\, Bop\, Rhyth
+ m'n'Blues\, Western Swing\, Neoswing\, Soul-Cha-Cha etc. – alles ist dab
+ ei!\n\n19:15 – 23:15 Uhr DJ-Musik\n\nEintritt: 10 €
+CATEGORIES:DJ:ane,Eintritt,München,Social Dance
+LOCATION:Vintage Club\, Sonnenstr. 12b / 3. OG\, München\, 80331\, Deutsch
+ land
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Sonnenstr. 12b / 3. OG\, M
+ ünchen\, 80331\, Deutschland;X-APPLE-RADIUS=100;X-TITLE=Vintage Club:geo:
+ 0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:2462@swinginmunich.de
+DTSTART;TZID=Europe/Berlin:20270109T153000
+DTEND;TZID=Europe/Berlin:20270109T234500
+DTSTAMP:20261221T182934Z
+URL:https://swinginmunich.de/?event=martha-miller-the-jitterbugs-live-tag-
+ der-offenen-tuere
+SUMMARY:Martha Miller &amp\; The Jitterbugs (Live) // Tag der offenen Türe
+DESCRIPTION:Tag der offenen Türe im Hep Cat Club! Mit Schnupperkursen und 
+ Party mit Live-Musik von Martha Miller &amp\; The Jitterbugs. Zweiter Danc
+ efloor für West Coast Swing.\n\nEintritt auf Spendenbasis – Pay what yo
+ u can!\n\n&nbsp\;
+CATEGORIES:Augsburg,Live Musik,Social Dance,Spende
+LOCATION:Hep Cat Club\, Viktoriastraße 3b\, Augsburg\, 86150\, Deutschland
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Viktoriastraße 3b\, Augsbu
+ rg\, 86150\, Deutschland;X-APPLE-RADIUS=100;X-TITLE=Hep Cat Club:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:2444@swinginmunich.de
+DTSTART;TZID=Europe/Berlin:20270121T203000
+DTEND;TZID=Europe/Berlin:20270122T010000
+DTSTAMP:20261221T132332Z
+URL:https://swinginmunich.de/?event=bluesverschwoerung-nr-151
+SUMMARY:Bluesverschwörung Nr. 151
+DESCRIPTION:Zu Rhythm &amp\; Blues fühlt das schmeichelnde Parkett unter E
+ uren Sohlen\, schmiegt Euch an das rote Leder\, schaut tief in die Gläser
+  und umgarnt diesen magischen Ort.Mit einer Musikauswahl von Herrn Klein u
+ nd Fräulein Lehn. Eintritt frei!
+CATEGORIES:DJ:ane,Kostenlos,Social Dance
+LOCATION:Kongress Bar\, Theresienhöhe 15\, München\, 80339\, Deutschland
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Theresienhöhe 15\, Münche
+ n\, 80339\, Deutschland;X-APPLE-RADIUS=100;X-TITLE=Kongress Bar:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:2464@swinginmunich.de
+DTSTART;TZID=Europe/Berlin:20270305T210000
+DTEND;TZID=Europe/Berlin:20270305T234500
+DTSTAMP:20261221T182910Z
+URL:https://swinginmunich.de/?event=stardust-syncopators-live-sweet-bal-we
+ ekend-slow-bal-balboa-2
+SUMMARY:Sweet Bal Weekend - Welcome Party (Slow Bal &amp\; Balboa)
+DESCRIPTION:Welcome Party (Slow meets Fast Rhythms) beim Sweet Bal Weekend 
+ mit Workshops für Slow Balboa &amp\; Balboa mit Anni &amp\; Gasper\, Mel 
+ &amp\; Jo.
+CATEGORIES:Augsburg,DJ:ane,Eintritt,Social Dance
+LOCATION:Hep Cat Club\, Viktoriastraße 3b\, Augsburg\, 86150\, Deutschland
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Viktoriastraße 3b\, Augsbu
+ rg\, 86150\, Deutschland;X-APPLE-RADIUS=100;X-TITLE=Hep Cat Club:geo:0,0
+END:VEVENT
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+X-LIC-LOCATION:Europe/Berlin
+BEGIN:STANDARD
+DTSTART:20261025T020000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270328T030000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+END:VTIMEZONE
+END:VCALENDAR

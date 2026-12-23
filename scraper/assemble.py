@@ -95,6 +95,27 @@ def _title_words(title: str) -> set[str]:
     return {w for w in slug(title).split("-") if len(w) > 1 and w not in _FILLER}
 
 
+# Words that say what kind of place it is, not which: "Backstage Club" and "Hep Cat Club" are two places
+_VENUE_FILLER = {
+    "club", "bar", "cafe", "theater", "theatre", "haus", "saal", "halle", "buhne", "stage", "studio", "raum",
+    "kultur", "kulturzentrum", "kulturhaus", "burgerhaus", "vereinsheim", "wirtshaus", "kirche", "schloss",
+    "hof", "night", "live", "musik", "music", "alte", "alter", "altes", "neue", "neuer", "neues", "kleine",
+    "kleiner", "klein", "gro", "grosse", "grosser", "erdgeschoss", "mitte", "deutsches", "munchen", "munchner",
+    "und", "and", "the", "der", "die", "das", "dem", "den", "des", "im", "am", "an", "auf", "bei", "zum", "zur",
+}
+
+
+def _venue_words(venue: str | None) -> set[str]:
+    """'Technikum (im Werksviertel Mitte)' -> {'technikum', 'werksviertel'}"""
+    return {w for w in slug(venue or "").split("-") if len(w) > 2 and w not in _VENUE_FILLER}
+
+
+def _street(address: str | None) -> str:
+    """'Zellstraße 4, 81667 München' and 'Zellstr. 4' -> 'zellstr-4'"""
+    street = (address or "").split(",")[0].lower().replace("ß", "ss")
+    return slug(re.sub(r"strasse\b|str\.", "str", street))
+
+
 def same_event(a: Event, b: Event) -> bool:
     """The same event listed by two sources under different titles, e.g. "Bernd Bauer Blues Band:
     Stormy Wednesday" and "Session Stormy Wednesday": same day, same place (or, without a venue on
@@ -106,11 +127,13 @@ def same_event(a: Event, b: Event) -> bool:
         return False
     va, vb = slug(a.venue or ""), slug(b.venue or "")
     if va and vb:
-        # sources also name the same place differently ("Groundlift Ammersee Live Studios" vs "Alte
-        # Brauerei Stegen"): the same street address counts as the same place
-        street_a, street_b = slug((a.address or "").split(",")[0]), slug((b.address or "").split(",")[0])
+        # sources also name the same place differently: in another order or with the room ("Ampere /
+        # Muffatwerk" vs "Muffatwerk / Ampere", "Technikum (im Werksviertel Mitte)" vs "Werksviertel /
+        # Technikum"), so a shared telling word will do; or by another name altogether ("Groundlift Ammersee
+        # Live Studios" vs "Alte Brauerei Stegen"), so the same street address counts as the same place
+        street_a, street_b = _street(a.address), _street(b.address)
         same_street = bool(street_a) and street_a == street_b
-        if va not in vb and vb not in va and not same_street:
+        if va not in vb and vb not in va and not same_street and not _venue_words(a.venue) & _venue_words(b.venue):
             return False
     elif "T" not in a.start or a.start != b.start:
         return False

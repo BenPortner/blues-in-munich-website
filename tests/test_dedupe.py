@@ -28,6 +28,27 @@ def test_different_events_stay_apart():
     assert not same_event(ev("Louis Ville"), ev("Pete Gavin"))                                # other act
     # titles of nothing but filler say nothing about which event it is
     assert not same_event(ev("Bernd Bauer Blues Band: Live-Konzert"), ev("Blues Session live"))
+    # a word that only says what kind of place it is doesn't make two places one
+    assert not same_event(ev("Chris Kramer", venue="Backstage Club"), ev("Chris Kramer", venue="Hep Cat Club"))
+    assert not same_event(ev("Chris Kramer", venue="Lustspielhaus", address="Occamstraße 8"),
+                          ev("Chris Kramer", venue="Fraunhofer Theater", address="Fraunhoferstr. 9"))
+
+
+def test_one_place_named_differently():
+    # MVP and IN München, 2027: the rooms in another order, then a street written out
+    a = ev("Devon Allman Blues Summit - Jimmy Hall, Claudette King & Bernard Allison", start="2027-03-27T20:00",
+           venue="Ampere / Muffatwerk", address="Zellstr. 4, 81667 München")
+    b = ev("Devon Allman Blues Summit feat. Jimmy Hall, Claudette King, Bernard Allison", start="2027-03-27T20:00",
+           venue="Muffatwerk / Ampere", address="Zellstraße 4, 81667 München")
+    assert same_event(a, b)
+    # the hall and its quarter, one listing without a time or an address
+    assert same_event(ev("The Robert Cray Band - All Over Again", start="2027-06-15",
+                         venue="Technikum (im Werksviertel Mitte)"),
+                      ev("The Robert Cray Band", start="2027-06-15T20:00", venue="Werksviertel / Technikum",
+                         address="Speicherstraße 26, 81671 München"))
+    # another name altogether, but "Straße" and "Str." are one street
+    assert same_event(ev("Chris Kramer", venue="Alte Brauerei Stegen", address="Landsberger Straße 78"),
+                      ev("Chris Kramer", venue="Groundlift Ammersee Live Studios", address="Landsberger Str. 78"))
 
 
 def test_generic_series_listing_yields_to_the_specific_one():

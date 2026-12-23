@@ -41,7 +41,7 @@ class Event:
     id: str = ""
 
     def finalize(self, source: dict) -> "Event":
-        self.title = clean_text(self.title)
+        self.title = tidy_caps(clean_text(self.title))
         self.description = clean_text(self.description)[:600]
         self.source_id = source["id"]
         self.source_name = source["name"]
@@ -90,6 +90,31 @@ def clean_text(text: str | None) -> str:
         return ""
     text = text.replace("\xa0", " ")
     return re.sub(r"\s+", " ", text).strip()
+
+
+# A word in a capitalised title that stays capitalised: no vowel ("FFB", "LBT"; "DJ", "NY": short ones may have
+# a Y), a dotted abbreviation ("F.E.S."), a Roman numeral ("III", "I"). Abbreviations with a vowel ("SFMO")
+# can't be told from words.
+_KEEP_CAPS = re.compile(r"[^AEIOUYÄÖÜÉÈÀÁÍÓÚ\W\d_]+|[^AEIOUÄÖÜÉÈÀÁÍÓÚ\W\d_]{1,2}|(?:\w\.)+\w?|[IVX]+")
+_WORD = re.compile(r"\w+(?:['’´`.]\w+)*\.?")
+
+
+def tidy_caps(title: str) -> str:
+    """'LUDWIG SEUSS TRIO & ABI WALLENSTEIN' -> 'Ludwig Seuss Trio & Abi Wallenstein'. Some venues write every
+    title in capitals. A title with a lowercase letter is left as it is ("SAN2 live", "BB King Tribute"), and
+    so is a short one ("ZEP", "SAN2"), which is more likely a name styled that way."""
+    letters = [c for c in title if c.isalpha()]
+    if len(letters) < 4 or any(c.islower() for c in letters):
+        return title
+
+    def word(m: re.Match) -> str:
+        w = m.group()
+        if _KEEP_CAPS.fullmatch(w):
+            return w
+        # "MAX.BAB" -> "Max.Bab"; after an apostrophe it goes on in lowercase ("JUMPIN'" -> "Jumpin'")
+        return ".".join(part[:1] + part[1:].lower() for part in w.split("."))
+
+    return _WORD.sub(word, title)
 
 
 def slug(text: str) -> str:

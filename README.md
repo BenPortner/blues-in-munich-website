@@ -27,6 +27,9 @@ The scrape targets are listed in [`sources.yaml`](sources.yaml). Currently enabl
 | Village Habach | venue | programme of the blues club in the Kulturtal Obermühle near Murnau, gigs that mention blues |
 | Tollwood | venue | concerts in the summer and winter festival calendars whose billed genre is blues |
 | Stragula | venue | Saturday stage programme of the Westend restaurant, gigs billed as blues |
+| Wirtshaus im Schlachthof | venue | cabaret and roots stage (The Events Calendar API), gigs whose blurb says blues (not just "bluesig") |
+| Hofspielhaus | venue | small theatre off Marienplatz, dates whose title or subtitle says blues |
+| KOM Olching | venue | Olching's culture centre, dates whose title or tagline says blues |
 | SwinginMunich.de | aggregator | swing dance calendar, filtered to events that mention blues |
 | IN München | aggregator | city magazine listings whose title or genre says blues (WordPress API) |
 | Ticketmaster | aggregator | genre "Blues" within 30 km of Munich (needs a free API key) |

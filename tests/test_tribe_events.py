@@ -1,6 +1,9 @@
 import json
 
+import yaml
+
 from scraper.adapters import tribe_events
+from scraper.assemble import ROOT
 from scraper.filters import keep
 
 from .conftest import fixture
@@ -45,3 +48,26 @@ def test_tribe_events_fixed_venue():
     events = tribe_events.parse(json.loads(fixture("ackermannbogen_events.json")),
                                 fixed_venue="Ackermannbogen", fixed_address="Rosa-Aschenbrenner-Bogen 9, 80797 München")
     assert {(e.venue, e.address) for e in events} == {("Ackermannbogen", "Rosa-Aschenbrenner-Bogen 9, 80797 München")}
+
+
+def test_schlachthof_excludes_blues_as_a_colour():
+    """The real config: sources.yaml's filter and exclude list for the Schlachthof."""
+    source = next(s for s in yaml.safe_load((ROOT / "sources.yaml").read_text(encoding="utf-8"))["sources"]
+                  if s["id"] == "schlachthof")
+    params = source["params"]
+    events = tribe_events.parse(json.loads(fixture("schlachthof_events.json")), "concert", None,
+                                params["venue"], params["address"])
+    kept = [(e.start[:10], e.title) for e in events if keep(e, source["filter"], source["exclude"])]
+    assert kept == [
+        ("2027-01-07", "SALTBRENNT"),         # "sich vor den Wurzeln des Blues zu verbeugen"
+        ("2027-02-09", "Blues Briederchen®"),
+        ("2027-03-13", "Edwin Kimmler"),      # "aus dem großen Stilbereich Blues, Boogie Woogie, Soul"
+        ("2027-05-29", "Franz Offergeld"),    # "seine Wurzeln im Blues und insbesondere im Prewar Blues"
+        ("2027-10-02", "Edwin Kimmler"),
+        ("2027-10-06", "Stephan Zinner"),     # the "Großstadtblues" programme
+    ]
+    # dropped: "soulig-bluesigem Sound", "bearded bluespunk", "mit auch bluesigen Anklängen", and a Johnny
+    # Cash tribute naming "Folsom Prison Blues"
+    dropped = {e.title for e in events if keep(e, source["filter"]) and not keep(e, source["filter"], source["exclude"])}
+    assert dropped == {"ALFONS HASENKNOPF & BAND", "The Black Elephant Band", "Mira Cardui", "Roman Hofbauer"}
+    assert {(e.venue, e.address) for e in events} == {("Wirtshaus im Schlachthof", "Zenettistraße 9, 80337 München")}

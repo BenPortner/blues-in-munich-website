@@ -251,6 +251,42 @@ sources:
       venue_prefix: Pasinger Fabrik   # the API names only the room ("Wagenhalle", "Kleine Bühne")
       address: August-Exter-Str. 1, 81245 München   # missing on some rooms
 
+  - id: schlachthof
+    name: Wirtshaus im Schlachthof
+    kind: venue
+    url: https://im-schlachthof.de/
+    adapter: tribe_events
+    enabled: true
+    default_type: concert
+    filter: blues          # Bavarian cabaret and roots stage; blues acts (Edwin Kimmler, Franz Offergeld) say so in the blurb
+    exclude:               # blurbs that only use blues as a colour or name a song
+      - bluesig            # "soulig-bluesigem Sound", "mit auch bluesigen Anklängen"
+      - bluespunk          # "angry antifolk // bearded bluespunk"
+      - Folsom Prison Blues   # a Johnny Cash tribute
+    params:
+      max_pages: 8         # ~320 dates, two years ahead (7 pages of 50)
+      venue: Wirtshaus im Schlachthof
+      address: Zenettistraße 9, 80337 München
+
+  - id: hofspielhaus
+    name: Hofspielhaus
+    kind: venue
+    url: https://www.hofspielhaus.de/
+    adapter: hofspielhaus
+    enabled: true
+    default_type: concert
+    filter: blues          # small theatre off Marienplatz: cabaret and comedy, now and then a blues act
+    concert_categories: [Konzert]   # blues numbers in cabaret or music theatre are listed as "other"
+
+  - id: kom-olching
+    name: KOM Olching
+    kind: venue
+    url: https://www.kom-olching.de/
+    adapter: kom_olching
+    enabled: true
+    default_type: concert
+    filter: blues          # Olching's culture centre: matinees, music school, cabaret, now and then a blues act
+
   - id: ars-musica
     name: ars musica e.V.
     kind: venue

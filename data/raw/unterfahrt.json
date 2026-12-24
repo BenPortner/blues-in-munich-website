@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-22T10:35:35+00:00",
+ "scraped_at": "2026-12-24T10:44:36+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
@@ -9,29 +9,6 @@
   "found": 63
  },
  "events": [
-  {
-   "title": "AZOLIA",
-   "type": "concert",
-   "start": "2026-12-22T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11733",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "In einer Woche, am 29. Dezember also, jährt sich der Todestag von Rainer Maria Rilke zum 100. Mal. Das Quartett Azolia, das sich seit fünfzehn Jahren die Aufgabe stellt, Poesie in feinsinnige Kammermusik zu übersetzen, verneigt sich vor diesem Dichter, der mit seinen Texten, mit seinen Versen Generationen prägte. Laut eigener Aussage versuchen die belgische Sängerin Sophie Tassignon, die deutsch-amerikanische Klarinettistin/ Altsaxofonistin Susanne Folk, der deutsche Bassklarinettist/ Sopransaxofonist Lothar Ohlmeier und der Schweizer Bassist Andreas Waelti Tiefgehendes spürbar und hörbar zu machen.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Vocal Jazz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "CHRISTMAS JAM",
    "type": "concert",
@@ -103,7 +80,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11739",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Die Zeit zwischen den Jahren ist eine seltsame. Irgendwie hängt immer noch die Besinnlichkeit des Weihnachtsfests in der Luft, aber es ist auch schon die Vorfreude auf die ungehemmte Silvestersause da. Die Munich Lounge Lizards unter der Ägide des Baritonsaxofonisten Michael Lutzeier werden den gemischten Gefühlen zwischen Xmas und Neujahr gerecht und spielen ein mal sanft, mal heftig swingendes Programm, das sowohl ziemlich feierlich als auch ganz schön ausgelassen tönt.",
+   "description": "Sold out. Die Zeit zwischen den Jahren ist eine seltsame. Irgendwie hängt immer noch die Besinnlichkeit des Weihnachtsfests in der Luft, aber es ist auch schon die Vorfreude auf die ungehemmte Silvestersause da. Die Munich Lounge Lizards unter der Ägide des Baritonsaxofonisten Michael Lutzeier werden den gemischten Gefühlen zwischen Xmas und Neujahr gerecht und spielen ein mal sanft, mal heftig swingendes Programm, das sowohl ziemlich feierlich als auch ganz schön ausgelassen tönt.",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -126,7 +103,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11740",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Es ist zur schönen Tradition geworden, dass wir das Konzertjahr mit Auftritten der populären Formation max.bab würdevoll ausklingen lassen. Die wurde einst von Schülern im bayerischen Oberland gegründet. Damals war schon viel Enthusiasmus zu hören, aber noch nicht abzusehen, dass aus Amateuren handfeste Profis, ja Virtuosen werden und die Gymnasiasten später mal zur Kult-Truppe aufsteigen würden. Die Band hat sich mit einem wiedererkennbaren Sound und individueller Klasse Rezensionen eingehandelt, die vor Superlativen nur so strotzen. Immer wieder gab es Trennungsphasen, aus denen max.bab nur gestärkt hervorgingen und sich dann neu erfanden.",
+   "description": "Sold out. Es ist zur schönen Tradition geworden, dass wir das Konzertjahr mit Auftritten der populären Formation max.bab würdevoll ausklingen lassen. Die wurde einst von Schülern im bayerischen Oberland gegründet. Damals war schon viel Enthusiasmus zu hören, aber noch nicht abzusehen, dass aus Amateuren handfeste Profis, ja Virtuosen werden und die Gymnasiasten später mal zur Kult-Truppe aufsteigen würden. Die Band hat sich mit einem wiedererkennbaren Sound und individueller Klasse Rezensionen eingehandelt, die vor Superlativen nur so strotzen. Immer wieder gab es Trennungsphasen, aus denen max.bab nur gestärkt hervorgingen und sich dann neu erfanden.",
    "recurrence": null,
    "dates": [],
    "tags": [],
@@ -692,6 +669,29 @@
    "recurrence": null,
    "dates": [],
    "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "DAVID LINX",
+   "type": "concert",
+   "start": "2027-01-30T20:30",
+   "end": null,
+   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11042",
+   "venue": "Jazzclub Unterfahrt",
+   "address": "Einsteinstraße 42, 81675 München",
+   "description": "Das Duo aus David Linx (Gesang) und Leonardo Montana (Klavier) eröffnet einen musikalischen Dialog, der sich durch bemerkenswerte Freiheit auszeichnet. David Linx, seit 40 Jahren eine der führenden Persönlichkeiten der europäischen und internationalen Vocal-Jazz-Szene, hat im Jazz neue Wege beschritten und dabei Virtuosität, ein tiefes Gespür für Texte und rhythmische Kühnheit bewiesen. An seiner Seite steht das einfühlsame Spiel Leonardo Montanas, der den idealen Rahmen für eine Verbindung bereitet, die subtil, lebendig und ausdrucksstark kulturelle Räume musikalisch eröffnet.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Vocal Jazz"
+   ],
    "categories": [],
    "source_id": "",
    "source_name": "",

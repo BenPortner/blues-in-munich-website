@@ -6,7 +6,7 @@
   "url": "https://www.in-muenchen.de/",
   "kind": "aggregator",
   "status": "failed",
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.in-muenchen.de/wp-json/wp/v2/in-event-listing?search=blues&per_page=100&page=1&_embed=wp%3Aterm&_fields=id%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.in-muenchen.de/wp-json/wp/v2/in-event-listing?search=blues&per_page=100&page=1&_embed=wp%3Aterm&_fields=id%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded [server=cloudflare; cf-ray=a6ef0475dd2baf22-DFW; page: \"Attention Required! | Cloudflare\"]"
  },
  "events": [
   {

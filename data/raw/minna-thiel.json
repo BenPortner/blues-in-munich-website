@@ -1,34 +1,12 @@
 {
- "scraped_at": "2026-12-21T10:58:27+00:00",
+ "scraped_at": "2026-12-24T10:45:34+00:00",
  "status": {
   "id": "minna-thiel",
   "name": "Minna Thiel",
   "url": "https://minnathiel.de/",
   "kind": "venue",
-  "status": "failed",
-  "error": "ConnectionError: HTTPSConnectionPool(host='minnathiel.de', port=443): Max retries exceeded with url: /programm/ (Caused by NewConnectionError(\"HTTPSConnection(host='minnathiel.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+  "status": "ok",
+  "found": 0
  },
- "events": [
-  {
-   "title": "Pub Quiz Night – München Edition",
-   "type": "concert",
-   "start": "2026-12-17T19:30",
-   "end": "2026-12-17T22:00",
-   "url": "https://minnathiel.de/programm/#:~:text=Pub%20Quiz%20Night%20%E2%80%93%20M%C3%BCnchen%20Edition",
-   "venue": "Minna Thiel",
-   "address": "Bernd-Eichinger-Platz 1, 80333 München",
-   "description": "Ob Münchner Kindl oder Neu-Münchner*in: Am letzten Donnerstag vor Weihnachten geht unser Pub Quiz für dieses Jahr in die letzte Runde und zwar mit dem großen München-Special. Das Thema des Abends: unsere Stadt! Euch erwartet ein bunter Mix aus kniffligen Fragen zu Wahrzeichen und Stadtgeschichte, von der Isar bis zum Englischen Garten, vom Olympiapark bis zum Oktoberfest. Dazu gibt’s Wissenswertes zu Traditionen, Essen & Trinken, legendären Münchner Eigenheiten und spannenden Schätzrunden. Alteingesessene können beweisen, dass sie ihre Stadt in- und auswendig kennen, Zugezogene erfahren nebenbei Neues über ihre Wahlheimat. Schnappt euch euer Team (2-6 Personen) und lasst uns sehen, wer das meiste Münchner Wissen mitbringt. Das Gewinner-Team, alias die Münchner Quiz-König*innen, bekommt am Ende einen feschen Preis. Wir freuen uns auf einen lustigen Abend mit euch in unserem gemütlichen Schienenbus! Anmeldung/Reservierung: Holt euch hier ein Gratis Ticket und sichert euch so euren Platz.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  }
- ]
+ "events": []
 }

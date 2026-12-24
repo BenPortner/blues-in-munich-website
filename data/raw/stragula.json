@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-22T10:38:17+00:00",
+ "scraped_at": "2026-12-24T10:44:47+00:00",
  "status": {
   "id": "stragula",
   "name": "Stragula",
   "url": "https://stragula.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 33
+  "found": 32
  },
  "events": [
-  {
-   "title": "Anton and the Antibodys",
-   "type": "concert",
-   "start": "2026-12-19T20:00",
-   "end": null,
-   "url": "https://stragula.de/events.html#:~:text=Anton%20and%20the%20Antibodys",
-   "venue": "Stragula",
-   "address": "Bergmannstr. 66, 80339 München",
-   "description": "Ab wann beginnt eine Tradition? Sicher noch nicht ab zwei Terminen, aber verdächtig ist es schon, dass Anton and the Antibodies sich wieder den letzten Samstag vor Weihnachten ausgesucht haben, um im Stargula ihr Bestes zum Besten zu geben. Dieses Jahr werden Sie Zeuge, wie sich das Verhältnis von Covern und eigenen Songs dramatisch dreht und Anton and the Antibodies mit seiner eigenen Songmischung aus jazzigen Stücken über Indiekracher bis hin zu Hardrockstatements den Saal zum träumen, trillern, trampeln, toben und tanzen bringt. · Eintritt: Frei (Hutspende)",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "die k:pelle",
    "type": "concert",

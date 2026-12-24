@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-22T10:45:11+00:00",
+ "scraped_at": "2026-12-24T10:45:30+00:00",
  "status": {
   "id": "einewelthaus",
   "name": "EineWeltHaus",
   "url": "https://www.einewelthaus.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 72
+  "found": 73
  },
  "events": [
   {
@@ -17,7 +17,7 @@
    "url": "https://www.einewelthaus.de/events/ausstellung-mit-menschenrechten-unsere-zukunft-gestalten/",
    "venue": "EineWeltHaus München",
    "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Hunger und Unterernährung sind für viele Menschen tagtägliche Realität. Millionen von Menschen haben keinen Zugang zu Land, um für sich Nahrungsmittel anzubauen. Täglich werden Menschen von dem Land, auf dem sie oft schon seit mehreren Generationen leben, vertrieben. Seit nunmehr 40 Jahren nimmt sich die Menschenrechtsorganisation FIAN (= FoodFirst Information &amp; Action Network) dieser Probleme an. Die Wanderausstellung „Mit Menschenrechten unsere Zukunft gestalten“ veranschaulicht, wie Menschenrechte konkret dazu beitragen, eine gerechte und lebenswerte Zukunft zu schaffen – für heutige und kommende Generationen. Anhand ausgewählter Beispiele aus der Fallarbeit von FIAN wird deutlich, wie die Folgen von Rohstoffabbau und Klimakrise die Lebensgrundlagen von Menschen weltweit gefährden: • Seit vielen Jahren leiden die Menschen rund um eine Bauxit-Mine in Guinea unter Landraub und der Zerstörung ihrer Lebensgrundlagen. • In Honduras verlieren Küstengemeinden durch den Klimawandel und durch Monokulturen und Garnelenzucht schrittweise Land und Fischbestände. Gleichzeitig zeigt die Ausstellung, warum die Stärkung der Menschenrechte auch in Deutschland von zentraler Bedeutung ist. Sie lädt dazu ein, eigene Handlungsmöglichkeiten zu entdecken und ermutigt insbesondere junge Menschen, sich aktiv für eine gerechtere Zukunft einzusetzen. Die Münchner FIAN-Gruppe lädt dazu ein, sich mit Hilfe der 7 Rollups und einiger interaktiver Elemente (Mapstories) mit dem Menschenrecht auf Nahrung vertraut zu machen. Gerne können auch Termine für eine kurze Führung vereinbart werden unter: fian@muenchen-mail.de Am 10.12.2026 um 19 Uhr im Großen Saal stellt FIAN unter dem Veranstaltungstitel „60 Jahre Menschenrechtspakte“ mit Film und Gesprächen ihre Arbeit vor, mit anschließender Führung durch die Ausstellung. &nbsp;",
+   "description": "Hunger und Unterernährung sind für viele Menschen tagtägliche Realität. Millionen von Menschen haben keinen Zugang zu Land, um für sich Nahrungsmittel anzubauen. Täglich werden Menschen von dem Land, auf dem sie oft schon seit mehreren Generationen leben, vertrieben. Seit nunmehr 40 Jahren nimmt sich die Menschenrechtsorganisation FIAN (= FoodFirst Information & Action Network) dieser Probleme an. Die Wanderausstellung „Mit Menschenrechten unsere Zukunft gestalten“ veranschaulicht, wie Menschenrechte konkret dazu beitragen, eine gerechte und lebenswerte Zukunft zu schaffen – für heutige und kommende Generationen. Anhand ausgewählter Beispiele aus der Fallarbeit von FIAN wird deutlich, wie die Folgen von Rohstoffabbau und Klimakrise die Lebensgrundlagen von Menschen weltweit gefährden: • Seit vielen Jahren leiden die Menschen rund um eine Bauxit-Mine in Guinea unter Landraub und der Zerstörung ihrer Lebensgrundlagen. • In Honduras verlieren Küstengemeinden durch den Klimawandel und durch Monokulturen und Garnelenzucht schrittweise Land und Fischbestände. Gleichzeitig zeigt die Ausstellung, warum die Stärkung der Menschenrechte auch in Deutschland von zentraler Bedeutung ist. Sie lädt dazu ein, eigene Handlungsmöglichkeiten zu entdecken und ermutigt insbesondere junge Menschen, sich aktiv für eine gerechtere Zukunft einzusetzen. Die Münchner FIAN-Gruppe lädt dazu ein, sich mit Hilfe der 7 Rollups und einiger interaktiver Elemente (Mapstories) mit dem Menschenrecht auf Nahrung vertraut zu machen. Gerne können auch Termine für eine kurze Führung vereinbart werden unter: fian@muenchen-mail.de Am 10.12.2026 um 19 Uhr im Großen Saal stellt FIAN unter dem Veranstaltungstitel „60 Jahre Menschenrechtspakte“ mit Film und Gesprächen ihre Arbeit vor, mit anschließender Führung durch die Ausstellung.",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -68,6 +68,29 @@
    "dates": [],
    "tags": [
     "Workshop"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Das orthodoxe Weihnachtsfest",
+   "type": "concert",
+   "start": "2027-01-07T19:00",
+   "end": "2027-01-07T21:00",
+   "url": "https://www.einewelthaus.de/events/das-orthodoxe-weihnachtsfest/",
+   "venue": "EineWeltHaus München",
+   "address": "Schwanthalerstr. 80, München, 80336",
+   "description": "Das traditionelle Weihnachtsfest mit den Geschichten, Musik, Liedern, orthodoxen Bräuchen – mit dem Väterchen Frost und Snegurotschka! Mitwirkende: Viktoria und Andrey Lein, Julia Nikolajewa, Karin Wirz, Michael Tschernow, Olga Koslova, Olga Hofmann, David Nikolajew u. a.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Konzert"
    ],
    "categories": [],
    "source_id": "",
@@ -132,7 +155,7 @@
    "url": "https://www.einewelthaus.de/events/wanderreisen-mit-michael-kleemann-2027/",
    "venue": "EineWeltHaus München",
    "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Erleben Sie unvergessliche Wandertage in herrlichen Landschaften – sorgfältig geplant, persönlich geführt und mit viel Zeit für Natur, Genuss und Begegnung. Hier erfahren Sie mehr über die Touren. Michael Kleemann: - 3-Insel-Woche: Insel Föhr, Amrum, Hallig Hooge - Vinschgau: Waalwege im Naturpark Texelgruppe zur Apfelblüte - Mittelfranken: Hesselberg, Dinkelsbühl, Steinerne Rinne - Insel Usedom: Strände unter weites Hinterland - Vulkaneifel mit Gerolsteiner Dolomiten - Kroatien: Insel Krk Wandern und Baden - Dahner Felsenland - Insel Rügen Margit Kleemann: Paddeln, Wandern &amp; Radeln im Altmühltal, Insel Amrum auf Wunsch mit kostenloser physiotherapeutischer Begleitung. Referent: Michael Kleemann Anmeldung unter: info@wandern-berg.com, telefonisch 08061/5041 oder 0175/350059 [caption id=\"attachment_23054\" align=\"alignnone\" width=\"300\"] Altmühltal-Mittelfranken[/caption] [caption id=\"attachment_23055\" align=\"alignnone\" width=\"300\"] Vinschgau[/caption] [caption id=\"attachment_23056\" align=\"alignnone\" width=\"300\"] Warei-Eifel-Schalkenmehren[/caption] [caption id=\"attachment_23057\" align=\"alignnone\" width=\"300\"] Warei-Insel-Amrum[/caption]",
+   "description": "Erleben Sie unvergessliche Wandertage in herrlichen Landschaften – sorgfältig geplant, persönlich geführt und mit viel Zeit für Natur, Genuss und Begegnung. Hier erfahren Sie mehr über die Touren. Michael Kleemann: - 3-Insel-Woche: Insel Föhr, Amrum, Hallig Hooge - Vinschgau: Waalwege im Naturpark Texelgruppe zur Apfelblüte - Mittelfranken: Hesselberg, Dinkelsbühl, Steinerne Rinne - Insel Usedom: Strände unter weites Hinterland - Vulkaneifel mit Gerolsteiner Dolomiten - Kroatien: Insel Krk Wandern und Baden - Dahner Felsenland - Insel Rügen Margit Kleemann: Paddeln, Wandern & Radeln im Altmühltal, Insel Amrum auf Wunsch mit kostenloser physiotherapeutischer Begleitung. Referent: Michael Kleemann Anmeldung unter: info@wandern-berg.com, telefonisch 08061/5041 oder 0175/350059 [caption id=\"attachment_23054\" align=\"alignnone\" width=\"300\"] Altmühltal-Mittelfranken[/caption] [caption id=\"attachment_23055\" align=\"alignnone\" width=\"300\"] Vinschgau[/caption] [caption id=\"attachment_23056\" align=\"alignnone\" width=\"300\"] Warei-Eifel-Schalkenmehren[/caption] [caption id=\"attachment_23057\" align=\"alignnone\" width=\"300\"] Warei-Insel-Amrum[/caption]",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -176,7 +199,7 @@
    "url": "https://www.einewelthaus.de/events/filmvorfuehrung-toechter-leben-freiheit-von-uli-bez/",
    "venue": "EineWeltHaus München",
    "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Sechs Münchner Frauen aus Chile, Uganda, Palästina, Libanon Kurdistan und Rumänien erzählen ihre Lebensgeschichten. So unterschiedlich wie ihre Hintergründe sind auch ihre Perspektiven und Ziele. Gemeinsam ist ihnen, dass sie alle in Deutschland gute und schlechte Erfahrungen gesammelt haben und dass sie durch ihre Fähigkeiten und Talente die hiesige Gesellschaft bereichern. Mehr noch, sie machen sie erst zu dem, worauf wir alle hierzulande stolz sein können und sollen: Unsere Vielfalt und die darin liegende Schönheit, die uns alle miteinander verbindet. Es ist Uli Bez´letzter Film aus der Töchter-Serie, der aus TÖCHTER des AUFBRUCH (2012), HEIMATEN der TÖCHTER( 2023), TÖCHTER.LEBEN.FREIHEIT. (2026) und dem Kurzfim WO die TRÄUME WARTEN (2023) besteht. D 2026, 70 Min. Buch &amp; Regie Uli Bez, www.toechterdesaufbruchs.de Trailer: https://youtu.be/R3Bs7jwA3lQ?si=uqB1R_YM_dwJybBu Die Filmemacherin und einige Protagonistinnen sind anwesend. Moderation: Carmen Romano, Petra-Kelly-Stiftung",
+   "description": "Sechs Münchner Frauen aus Chile, Uganda, Palästina, Libanon Kurdistan und Rumänien erzählen ihre Lebensgeschichten. So unterschiedlich wie ihre Hintergründe sind auch ihre Perspektiven und Ziele. Gemeinsam ist ihnen, dass sie alle in Deutschland gute und schlechte Erfahrungen gesammelt haben und dass sie durch ihre Fähigkeiten und Talente die hiesige Gesellschaft bereichern. Mehr noch, sie machen sie erst zu dem, worauf wir alle hierzulande stolz sein können und sollen: Unsere Vielfalt und die darin liegende Schönheit, die uns alle miteinander verbindet. Es ist Uli Bez´letzter Film aus der Töchter-Serie, der aus TÖCHTER des AUFBRUCH (2012), HEIMATEN der TÖCHTER( 2023), TÖCHTER.LEBEN.FREIHEIT. (2026) und dem Kurzfim WO die TRÄUME WARTEN (2023) besteht. D 2026, 70 Min. Buch & Regie Uli Bez, www.toechterdesaufbruchs.de Trailer: https://youtu.be/R3Bs7jwA3lQ?si=uqB1R_YM_dwJybBu Die Filmemacherin und einige Protagonistinnen sind anwesend. Moderation: Carmen Romano, Petra-Kelly-Stiftung",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -245,7 +268,7 @@
    "url": "https://www.einewelthaus.de/events/pannonmaffia-chicago-1930/",
    "venue": "EineWeltHaus",
    "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Willkommen in der geheimnisvollen Unterwelt Chicagos! In diesem interaktiven Mini-Krimi-LARP schlüpfen die Teilnehmenden in ihre Rollen, sammeln Hinweise, decken Intrigen auf und lösen einen spannenden Kriminalfall. Wer sagt die Wahrheit? Wer verbirgt ein dunkles Geheimnis? &nbsp;",
+   "description": "Willkommen in der geheimnisvollen Unterwelt Chicagos! In diesem interaktiven Mini-Krimi-LARP schlüpfen die Teilnehmenden in ihre Rollen, sammeln Hinweise, decken Intrigen auf und lösen einen spannenden Kriminalfall. Wer sagt die Wahrheit? Wer verbirgt ein dunkles Geheimnis?",
    "recurrence": null,
    "dates": [],
    "tags": [],
@@ -289,7 +312,7 @@
    "url": "https://www.einewelthaus.de/events/baulaerm-benefizkonzert-fuer-ingenieure-ohne-grenzen-23-01-2027-muenchen-kostenfrei/",
    "venue": "EineWeltHaus München",
    "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "10 Jahre Baulärm - Jubiläums-Benefizkonzert Am Samstag, den 23. Januar 2027, spielt die mit vielen Kammermitgliedern besetzte Band BAULÄRM anlässlich ihres 10-jährigen Band-Jubiläums ein Benefizkonzert für „Ingenieure ohne Grenzen“ im EineWeltHaus in der Schwanthalerstraße 80 in München. Einlass ist um 19 Uhr, Beginn um 19:45 Uhr. Der Eintritt ist frei - die Band freut sich über eine freiwillige Spende an Ingenieure ohne Grenzen. Die Band BAULÄRM Baulärm, eine Band von Bauingenieur:innen, einem Architekten und einem anderen Menschen mit zum Teil wilder Musikervergangenheit um die Sängerin Dr. March O´Laine, spielt einen wilden Mix an Musik, die alle kennen und die einfach Spaß macht. Dazu gehören Songs von Tina Turner, Wilson Picket, Elvis Presley, Supercharge, The Blues Brothers, Blood Sweat and Tears, James Brown, The Bangels, Lenny Kravitz, Rose Royce, Diane Birch, Lena, Jan Delay, Moop Mama und vielen mehr. Das geht natürlich nur mit grooviger Rhythmusgruppe und fettem Bläsersound! ​Genau richtig zum Feiern, Tanzen und Genießen! In der Band spielen die Kammermitglieder Prof. Dr.-Ing. Martin Mensinger, Prof. Dr. Oliver Fischer, Jakob Forster, Magdalena Fuchs M.Sc., Dr.-Ing. Marjolaine Pfaffinger und Dipl.-Ing.Univ. Christian Wendlandt. Besetzung: Gesang: Marjolaine Pfaffinger (D/F) – Lässt mit ihrem zarten Stimmchen Bauarbeiter dahinschmelzen. Falls es laut wird, kann sie aber auch anders. Davon werdet ihr noch was zu hören bekommen!​ Trompete: Sören Faustmann (Schwaben) – Der einzige Massivbauer, der sich auch mit Blech auskennt. Ab und zu muss er auch Songs mit zweifelhaften Lyrics singen.​ Altsaxophon: Magdalena Fuchs (I) - Unsere Ex-Jüngste. Viel besser als unsere jüngste Ex (Upps). Bauingenieurin und Powerhorn aus Südtirol!​ Tenor- und Baritonsaxophon: Christian Wendtland (D) - Bauingenieur mit Sinn für historische Blechlamellenkonstruktionen. Geht das als Holzbläser überhaupt?​ Posaune: Martin Mensinger (D/CH) – Steht auf Blech und schweißt die Band zusammen.​ Klavier: Jakob Forster (D) – Mit der typischen Feinfühligkeit eines Bauingenieurkükens unterwegs - Mercy, Mercy, Mercy!​ Gitarre: Markus Jesinghausen (D) - Armer Kerl. Hat nix mit Bauen am Hut, aber immerhin eine Gitarre in seinen Händen. ​ Bass: Carles Camos (Es) - Spielt, trotz Tunnel(bauer)blick, den Bass mit dem Drive einer U-Bahn ​Schlagzeug: Oliver Fischer (D) – Der einzig wahre Massivhauer unter den Drummern. http://baulärm-band.de/ Das Benefizkonzert ist kostenfrei - um eine Spende für Ingenieure ohne Grenzen e.V. wird gebeten. Ingenieure ohne Grenzen Die gemeinnützig anerkannte private Hilfsorganisation setzt sich aus Studierenden, Absolventen/innen und Ingenieuren/innen mit langjähriger Berufserfahrung zusammen. Mit dem Ziel, die Lebensbedingungen notleidender und benachteiligter Menschen langfristig zu verbessern, führt Ingenieure ohne Grenzen ingenieur-wissenschaftliche Projekte in der Entwicklungszusammenarbeit durch. www.ingenieure-ohne-grenzen.org &nbsp;",
+   "description": "10 Jahre Baulärm - Jubiläums-Benefizkonzert Am Samstag, den 23. Januar 2027, spielt die mit vielen Kammermitgliedern besetzte Band BAULÄRM anlässlich ihres 10-jährigen Band-Jubiläums ein Benefizkonzert für „Ingenieure ohne Grenzen“ im EineWeltHaus in der Schwanthalerstraße 80 in München. Einlass ist um 19 Uhr, Beginn um 19:45 Uhr. Der Eintritt ist frei - die Band freut sich über eine freiwillige Spende an Ingenieure ohne Grenzen. Die Band BAULÄRM Baulärm, eine Band von Bauingenieur:innen, einem Architekten und einem anderen Menschen mit zum Teil wilder Musikervergangenheit um die Sängerin Dr. March O´Laine, spielt einen wilden Mix an Musik, die alle kennen und die einfach Spaß macht. Dazu gehören Songs von Tina Turner, Wilson Picket, Elvis Presley, Supercharge, The Blues Brothers, Blood Sweat and Tears, James Brown, The Bangels, Lenny Kravitz, Rose Royce, Diane Birch, Lena, Jan Delay, Moop Mama und vielen mehr. Das geht natürlich nur mit grooviger Rhythmusgruppe und fettem Bläsersound! ​Genau richtig zum Feiern, Tanzen und Genießen! In der Band spielen die Kammermitglieder Prof. Dr.-Ing. Martin Mensinger, Prof. Dr. Oliver Fischer, Jakob Forster, Magdalena Fuchs M.Sc., Dr.-Ing. Marjolaine Pfaffinger und Dipl.-Ing.Univ. Christian Wendlandt. Besetzung: Gesang: Marjolaine Pfaffinger (D/F) – Lässt mit ihrem zarten Stimmchen Bauarbeiter dahinschmelzen. Falls es laut wird, kann sie aber auch anders. Davon werdet ihr noch was zu hören bekommen!​ Trompete: Sören Faustmann (Schwaben) – Der einzige Massivbauer, der sich auch mit Blech auskennt. Ab und zu muss er auch Songs mit zweifelhaften Lyrics singen.​ Altsaxophon: Magdalena Fuchs (I) - Unsere Ex-Jüngste. Viel besser als unsere jüngste Ex (Upps). Bauingenieurin und Powerhorn aus Südtirol!​ Tenor- und Baritonsaxophon: Christian Wendtland (D) - Bauingenieur mit Sinn für historische Blechlamellenkonstruktionen. Geht das als Holzbläser überhaupt?​ Posaune: Martin Mensinger (D/CH) – Steht auf Blech und schweißt die Band zusammen.​ Klavier: Jakob Forster (D) – Mit der typischen Feinfühligkeit eines Bauingenieurkükens unterwegs - Mercy, Mercy, Mercy!​ Gitarre: Markus Jesinghausen (D) - Armer Kerl. Hat nix mit Bauen am Hut, aber immerhin eine Gitarre in seinen Händen. ​ Bass: Carles Camos (Es) - Spielt, trotz Tunnel(bauer)blick, den Bass mit dem Drive einer U-Bahn ​Schlagzeug: Oliver Fischer (D) – Der einzig wahre Massivhauer unter den Drummern. http://baulärm-band.de/ Das Benefizkonzert ist kostenfrei - um eine Spende für Ingenieure ohne Grenzen e.V. wird gebeten. Ingenieure ohne Grenzen Die gemeinnützig anerkannte private Hilfsorganisation setzt sich aus Studierenden, Absolventen/innen und Ingenieuren/innen mit langjähriger Berufserfahrung zusammen. Mit dem Ziel, die Lebensbedingungen notleidender und benachteiligter Menschen langfristig zu verbessern, führt Ingenieure ohne Grenzen ingenieur-wissenschaftliche Projekte in der Entwicklungszusammenarbeit durch. www.ingenieure-ohne-grenzen.org",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -360,7 +383,7 @@
    "url": "https://www.einewelthaus.de/events/englische-stand-up-comedy-the-american-apology-tour/",
    "venue": "EineWeltHaus München",
    "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "New country. New culture. New dog. Same confused American. Sold out across five countries — Germany, Denmark, Austria, Switzerland and Luxembourg. Now Munich, one night only. I know it's a risk to see a comedian you don't know. So here's what the people who took that chance said: \"I was cracking up the entire time. If this tour is your way of apologizing, apology fully accepted.\" — Maria, Frankfurt \"Two full hours of nonstop laughter and amazing vibes.\" — Yepakh, Dresden \"Highly recommend to US expats, Germans, or honestly anyone who has ever tried to navigate cultural differences without losing their mind.\" — Lukas, Berlin \"The price was surprisingly low. I would have paid more.\" — Andreia, Luxembourg Sold-out shows so far in Cologne, Frankfurt, Dresden, Nuremberg and Heidelberg. From a small town in America to a Berlin apartment with a German wife and a very needy dog, this is a personal, punchy show about getting lost — literally and emotionally — in a new country. No German, no volume control, no national pride. Pat Moore digs into the strange, funny and occasionally humiliating business of being an American trying to adapt to life in Germany. From Cross-cultural relationships, to German Bureaucracy, and Dog-related trauma. It's for anyone who's ever moved abroad, dated across cultures, or wanted a personal apology from an American. Tickets: https://ticketsmart.ai/events/munich-the-american-apology-tour-english-stand-up-comedyhttps://www.patmoorecomedy.com/events/munich-the-american-apology-tour-english-stand-up-comedytm_source=share&amp;utm_medium=copy&amp;utm_campaign=event-share",
+   "description": "New country. New culture. New dog. Same confused American. Sold out across five countries — Germany, Denmark, Austria, Switzerland and Luxembourg. Now Munich, one night only. I know it's a risk to see a comedian you don't know. So here's what the people who took that chance said: \"I was cracking up the entire time. If this tour is your way of apologizing, apology fully accepted.\" — Maria, Frankfurt \"Two full hours of nonstop laughter and amazing vibes.\" — Yepakh, Dresden \"Highly recommend to US expats, Germans, or honestly anyone who has ever tried to navigate cultural differences without losing their mind.\" — Lukas, Berlin \"The price was surprisingly low. I would have paid more.\" — Andreia, Luxembourg Sold-out shows so far in Cologne, Frankfurt, Dresden, Nuremberg and Heidelberg. From a small town in America to a Berlin apartment with a German wife and a very needy dog, this is a personal, punchy show about getting lost — literally and emotionally — in a new country. No German, no volume control, no national pride. Pat Moore digs into the strange, funny and occasionally humiliating business of being an American trying to adapt to life in Germany. From Cross-cultural relationships, to German Bureaucracy, and Dog-related trauma. It's for anyone who's ever moved abroad, dated across cultures, or wanted a personal apology from an American. Tickets: https://ticketsmart.ai/events/munich-the-american-apology-tour-english-stand-up-comedyhttps://www.patmoorecomedy.com/events/munich-the-american-apology-tour-english-stand-up-comedytm_source=share&utm_medium=copy&utm_campaign=event-share",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -399,7 +422,7 @@
    "id": ""
   },
   {
-   "title": "Künstlertreffen des REALTRAUM e. V. (Diskussion über eigene Literatur &amp; bildende Kunst)",
+   "title": "Künstlertreffen des REALTRAUM e. V. (Diskussion über eigene Literatur & bildende Kunst)",
    "type": "concert",
    "start": "2027-02-07T17:30",
    "end": "2027-02-07T19:00",
@@ -452,7 +475,7 @@
    "url": "https://www.einewelthaus.de/events/mein-weg-vom-kongo-nach-europa-zwischen-widerstand-flucht-und-exil-lesung-mit-emmanuel-mbolela/",
    "venue": "EineWeltHaus München",
    "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "Emmanuel Mbolela schreibt in seiner autobiographischen Erzählung über seine politische Aktivität in der Demokratischen Republik Kongo und die brutale Repression staatlicher Sicherheitsorgane, die ihn in die Emigration zwingt. Viele Jahre lang kämpfte Mbolela gegen die wirtschaftliche Ausbeutung des Kongo und gegen die Diktaturen. Auf eindrückliche Weise berichtet er von der Gewalt, die er während der Flucht erlebt. Quer durch die Sahara gelangt er bis nach Marokko, wo er eine Organisation subsaharischer Geflüchteter mitbegründet. Nach vier Jahren kann er in die Niederlande ausreisen, als neue Erfahrung erweisen sich dort die extrem ausbeuterischen Arbeitsbedingungen, denen vor allem migrantische Arbeitskräfte unterliegen. Im Zuge der zahlreichen Lesereisen mit dem Buch ist es gelungen, in der marokkanischen Stadt Rabat ein Schutzhaus für Flüchtlingsfrauen und ihre Kinder aufzubauen. Beim Vortrag wird auch über die Aktivitäten in Marokko berichtet. Der Autor ist Vortragender und antirassistischer Aktivist im Netzwerk Afrique Europe Interact. &nbsp; Bei der Lesung wird der Übersetzer des Buches, Alexander Behr, Autor des Buches GLOBALE SOLIDARITÄT, mit dabei sein und den Vortrag von Emmanuel Mbolela von französisch auf deutsch übersetzen. Sprache: Französisch - Deutsch Übersetzer: Alexander Behr, Autor Moderation: Laura Meschede, Journalistin »Emmanuel Mbolelas Buch ist deshalb so beeindruckend, weil es nicht nur ein Buch der mutigen, detailgenauen Brandmarkung ist, sondern auch ein Buch der unausrottbaren Hoffnung. Ein Buch des Widerstandes, des Aufstandes des Gewissens.« JEAN ZIEGLER Nähere Infos zum Buch, Pressestimmen sowie Bestellmöglichkeit finden Sie auf der Homepage des Mandelbaum Verlags: http://www.mandelbaum.at https://www.youtube.com/watch?v=QYofCqQJONQ&amp;t=168s GLOBALE SOLIDARITÄT von Alexander Behr: https://www.oekom.de/buch/globale-solidaritaet-9783962383701 Veranstaltung gefördert durch den Katholischen Fonds sowie über Mission EineWelt aus Mitteln der Evang.- Luth. Kirche in Bayern.",
+   "description": "Emmanuel Mbolela schreibt in seiner autobiographischen Erzählung über seine politische Aktivität in der Demokratischen Republik Kongo und die brutale Repression staatlicher Sicherheitsorgane, die ihn in die Emigration zwingt. Viele Jahre lang kämpfte Mbolela gegen die wirtschaftliche Ausbeutung des Kongo und gegen die Diktaturen. Auf eindrückliche Weise berichtet er von der Gewalt, die er während der Flucht erlebt. Quer durch die Sahara gelangt er bis nach Marokko, wo er eine Organisation subsaharischer Geflüchteter mitbegründet. Nach vier Jahren kann er in die Niederlande ausreisen, als neue Erfahrung erweisen sich dort die extrem ausbeuterischen Arbeitsbedingungen, denen vor allem migrantische Arbeitskräfte unterliegen. Im Zuge der zahlreichen Lesereisen mit dem Buch ist es gelungen, in der marokkanischen Stadt Rabat ein Schutzhaus für Flüchtlingsfrauen und ihre Kinder aufzubauen. Beim Vortrag wird auch über die Aktivitäten in Marokko berichtet. Der Autor ist Vortragender und antirassistischer Aktivist im Netzwerk Afrique Europe Interact. Bei der Lesung wird der Übersetzer des Buches, Alexander Behr, Autor des Buches GLOBALE SOLIDARITÄT, mit dabei sein und den Vortrag von Emmanuel Mbolela von französisch auf deutsch übersetzen. Sprache: Französisch - Deutsch Übersetzer: Alexander Behr, Autor Moderation: Laura Meschede, Journalistin »Emmanuel Mbolelas Buch ist deshalb so beeindruckend, weil es nicht nur ein Buch der mutigen, detailgenauen Brandmarkung ist, sondern auch ein Buch der unausrottbaren Hoffnung. Ein Buch des Widerstandes, des Aufstandes des Gewissens.« JEAN ZIEGLER Nähere Infos zum Buch, Pressestimmen sowie Bestellmöglichkeit finden Sie auf der Homepage des Mandelbaum Verlags: http://www.mandelbaum.at https://www.youtube.com/watch?v=QYofCqQJONQ&t=168s GLOBALE SOLIDARITÄT von Alexander Behr: https://www.oekom.de/buch/globale-solidaritaet-9783962383701 Veranstaltung gefördert durch den Katholischen Fonds sowie über Mission EineWelt aus Mitteln der Evang.- Luth. Kirche in Bayern.",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -537,7 +560,7 @@
    "id": ""
   },
   {
-   "title": "Künstlertreffen des REALTRAUM e. V. (Diskussion über eigene Literatur &amp; bildende Kunst)",
+   "title": "Künstlertreffen des REALTRAUM e. V. (Diskussion über eigene Literatur & bildende Kunst)",
    "type": "concert",
    "start": "2027-03-07T17:30",
    "end": "2027-03-07T19:00",
@@ -652,7 +675,7 @@
    "id": ""
   },
   {
-   "title": "Künstlertreffen des REALTRAUM e. V. (Diskussion über eigene Literatur &amp; bildende Kunst)",
+   "title": "Künstlertreffen des REALTRAUM e. V. (Diskussion über eigene Literatur & bildende Kunst)",
    "type": "concert",
    "start": "2027-04-04T18:30",
    "end": "2027-04-04T20:00",
@@ -790,7 +813,7 @@
    "id": ""
   },
   {
-   "title": "Künstlertreffen des REALTRAUM e. V. (Diskussion über eigene Literatur &amp; bildende Kunst)",
+   "title": "Künstlertreffen des REALTRAUM e. V. (Diskussion über eigene Literatur & bildende Kunst)",
    "type": "concert",
    "start": "2027-05-02T18:30",
    "end": "2027-05-02T20:00",
@@ -928,7 +951,7 @@
    "id": ""
   },
   {
-   "title": "Künstlertreffen des REALTRAUM e. V. (Diskussion über eigene Literatur &amp; bildende Kunst)",
+   "title": "Künstlertreffen des REALTRAUM e. V. (Diskussion über eigene Literatur & bildende Kunst)",
    "type": "concert",
    "start": "2027-06-06T18:30",
    "end": "2027-06-06T20:00",
@@ -1043,7 +1066,7 @@
    "id": ""
   },
   {
-   "title": "Künstlertreffen des REALTRAUM e. V. (Diskussion über eigene Literatur &amp; bildende Kunst)",
+   "title": "Künstlertreffen des REALTRAUM e. V. (Diskussion über eigene Literatur & bildende Kunst)",
    "type": "concert",
    "start": "2027-07-04T18:30",
    "end": "2027-07-04T20:00",
@@ -1273,7 +1296,7 @@
    "id": ""
   },
   {
-   "title": "Künstlertreffen des REALTRAUM e. V. (Diskussion über eigene Literatur &amp; bildende Kunst)",
+   "title": "Künstlertreffen des REALTRAUM e. V. (Diskussion über eigene Literatur & bildende Kunst)",
    "type": "concert",
    "start": "2027-09-05T18:30",
    "end": "2027-09-05T20:00",

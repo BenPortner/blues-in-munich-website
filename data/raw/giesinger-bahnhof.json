@@ -1,129 +1,14 @@
 {
- "scraped_at": "2026-12-22T10:45:14+00:00",
+ "scraped_at": "2026-12-24T10:45:33+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 177
+  "found": 172
  },
  "events": [
-  {
-   "title": "Magie des Augenblicks",
-   "type": "other",
-   "start": "2026-11-16T11:00",
-   "end": "2026-12-22T17:00",
-   "url": "https://giesinger-bahnhof.de/programm/magie-des-augenblicks/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Die Liebe zu Formen, Details und den unterschiedlichen Farblichtspielen begeistern mich als natürlichen Schöngeist (Khalil Gibran: \"Schönheit ist das, was Deine Seele anzieht\") seit meiner Jugend mit großer Leidenschaft.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Ausstellung"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Schöner Warten",
-   "type": "concert",
-   "start": "2026-12-22T19:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/schoener-warten-3/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Eintritt: nach unserem Ticketmodell",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Leseshow"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Kompania Omniglotti München",
-   "type": "concert",
-   "start": "2026-12-23T16:15",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/kompania-omniglotti-muenchen-2026-12-23/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Kindertheater-Gruppe in Slowakisch und Tschechisch · Kompánia Omniglotti Mníchov je unikátny detský divadelný projekt slovákov v zahraničí na vysokej umeleckej a kvalitatívnej úrovni pod taktovkou profesionálneho režiséra a pedagóga Tatiany Timkovej. Die Omniglotti Munich Company ist ein einzigartiges Kindertheaterprojekt von Auslandsslowaken auf hohem künstlerischem und qualitativem Niveau unter der Leitung der professionellen Regisseurin und Pädagogin Tatiana Timková.  · Eintritt: Information zu Kursgebühren bei Veranstalterin",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Theater"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Kathak Beginner Class",
-   "type": "class",
-   "start": "2026-12-23T18:00",
-   "end": "2026-12-23T20:00",
-   "url": "https://giesinger-bahnhof.de/programm/kathak-beginner-class-2-2026-01-07-2026-01-14-2026-01-21-2026-01-28-2026-02-04-2026-02-11-2026-02-18-2026-02-25-2026-03-04-2026-03-11-2026-03-18-2026-03-25-2026-04-01-2026-04-08-2026-04-16-2026-12-23/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Indischer Tanz mit Anisha Subramaniam · Kathak is an Indian classical dance meant to enhance your grace and stamina . You can also understand rhythm and use song and dance to express your emotions . The dance involves complex footwork and swift spins to make a beautiful picture to the audience · Eintritt: Kontakt über die Website: https://www.kathakraagagermany.com/",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Dialogcafé",
-   "type": "concert",
-   "start": "2026-12-23T18:30",
-   "end": "2026-12-23T19:30",
-   "url": "https://giesinger-bahnhof.de/programm/dialogcafe-2-2026-01-21-2026-01-28-2026-02-04-2026-02-11-2026-02-18-2026-02-25-2026-03-04-2026-03-11-2026-03-18-2026-03-25-2026-04-01-2026-04-08-2026-04-15-2026-04-22-2026-04-29-2026-05-16-2026-12-23/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Offen für Alle! Kommt einfach vorbei. Wir freuen uns auf Euch. · Das Dialogcafé ist",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Offener Treff"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Kasperl und das verirrte Christkind",
    "type": "concert",
@@ -447,29 +332,6 @@
    "id": ""
   },
   {
-   "title": "Journaling Club",
-   "type": "concert",
-   "start": "2027-01-10T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-01-10/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Mitmachen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Salon Cubano",
    "type": "concert",
    "start": "2027-01-10T17:00",
@@ -482,6 +344,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Journaling Club",
+   "type": "concert",
+   "start": "2027-01-10T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-01-10/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Mitmachen"
    ],
    "categories": [],
    "source_id": "",
@@ -1432,29 +1317,6 @@
    "id": ""
   },
   {
-   "title": "El Milongón La 143 – Tango Argentino im Kulturzentrum Giesinger Bahnhof",
-   "type": "concert",
-   "start": "2027-01-29T18:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/el-milongon-la-143-tango-argentino-im-kulturzentrum-giesinger-bahnhof/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Wenn du Lust auf eine richtig schöne, entspannte Milonga hast, bist du im Kulturzentrum Giesinger Bahnhof genau richtig. · Eintritt: Workshop: 30 € Milonga: 10 € Kombi-Ticket (Workshop & Milonga): 35 € Studierenden-Special (mit gültigem Ausweis) : Workshop 25 € | Milonga 8 € | Kombi-Ticket 30 €",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Mafia – Spielgruppe | «Мафия»",
    "type": "concert",
    "start": "2027-01-29T18:00",
@@ -1490,6 +1352,29 @@
    "dates": [],
    "tags": [
     "Open Mic"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "El Milongón La 143 – Tango Argentino im Kulturzentrum Giesinger Bahnhof",
+   "type": "concert",
+   "start": "2027-01-29T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/el-milongon-la-143-tango-argentino-im-kulturzentrum-giesinger-bahnhof/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Wenn du Lust auf eine richtig schöne, entspannte Milonga hast, bist du im Kulturzentrum Giesinger Bahnhof genau richtig. · Eintritt: Workshop: 30 € Milonga: 10 € Kombi-Ticket (Workshop & Milonga): 35 € Studierenden-Special (mit gültigem Ausweis) : Workshop 25 € | Milonga 8 € | Kombi-Ticket 30 €",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Tanz"
    ],
    "categories": [],
    "source_id": "",
@@ -2488,29 +2373,6 @@
    "id": ""
   },
   {
-   "title": "Journaling Club",
-   "type": "concert",
-   "start": "2027-02-21T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-02-21/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Mitmachen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Salon Cubano",
    "type": "concert",
    "start": "2027-02-21T17:00",
@@ -2523,6 +2385,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Journaling Club",
+   "type": "concert",
+   "start": "2027-02-21T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-02-21/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Mitmachen"
    ],
    "categories": [],
    "source_id": "",
@@ -3659,29 +3544,6 @@
    "id": ""
   },
   {
-   "title": "Salon Cubano",
-   "type": "concert",
-   "start": "2027-03-21T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-3-2027-03-21/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Journaling Club",
    "type": "concert",
    "start": "2027-03-21T17:00",
@@ -3694,6 +3556,29 @@
    "dates": [],
    "tags": [
     "Mitmachen"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Salon Cubano",
+   "type": "concert",
+   "start": "2027-03-21T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-3-2027-03-21/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Tanz"
    ],
    "categories": [],
    "source_id": "",

@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-21T10:56:59+00:00",
+ "scraped_at": "2026-12-24T10:44:14+00:00",
  "status": {
   "id": "swing-and-the-city",
   "name": "Swing and the City",
   "url": "https://www.swingandthecity.com/",
   "kind": "school",
-  "status": "failed",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.swingandthecity.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.swingandthecity.com', port=443) at 0x7f47048dda90>, 'Connection to www.swingandthecity.com timed out. (connect timeout=30.0)'))"
+  "status": "ok",
+  "found": 12
  },
  "events": [
   {
@@ -31,14 +31,14 @@
    "id": ""
   },
   {
-   "title": "Lindy Hop 1 / Refresh WS",
+   "title": "Lindy Hop 2 WS",
    "type": "workshop",
    "start": "2027-01-10T16:00",
    "end": "2027-01-10T19:00",
-   "url": "https://www.swingandthecity.com/produkt/lindy-hop-1-refresher-einsteiger-workshop/",
+   "url": "https://www.swingandthecity.com/produkt/lindy-hop-2-aufsteiger-workshop/",
    "venue": "Vijnana Yoga Studio",
    "address": "Orleansstraße 45a, 81667 München",
-   "description": "16:00-19.00 Uhr: Alles nochmal wiederholen!",
+   "description": "16:00-19.00 Uhr: Block A –",
    "recurrence": null,
    "dates": [],
    "tags": [],
@@ -60,6 +60,27 @@
    "venue": "Vijnana Yoga Studio",
    "address": "Orleansstraße 45a, 81667 München",
    "description": "10:30-13:30 Uhr: Es geht zurück in die 20er Jahre. Mit Swing und Charleston machen wir neben Warm-up und Basics eine Choreo zu „All that Jazz“ aus dem Film Chicago.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Bluesverschwörung",
+   "type": "social",
+   "start": "2027-01-21T20:30",
+   "end": "2027-01-22T01:00",
+   "url": "https://www.swingandthecity.com/",
+   "venue": "Kongress Bar",
+   "address": "Theresienhöhe 15, 80339 München",
+   "description": "Musik von Herrn Klein & Fräulein Lehn · Kongressbar 20:30-1:00 Uhr, nächster Termin 28.02.",
    "recurrence": null,
    "dates": [],
    "tags": [],

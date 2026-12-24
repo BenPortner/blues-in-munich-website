@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:50:04+00:00",
+  "generated_at": "2026-12-24T10:46:00+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -4843,27 +4843,6 @@
       "id": "5e5edfb8d418"
     },
     {
-      "title": "Titus Waldenfels Trio",
-      "type": "concert",
-      "start": "2026-12-23T21:00",
-      "end": "2026-12-24T00:30",
-      "url": "https://reservierung.heyrosi.de/event/kilians-irish-pub/titus-waldenfels",
-      "venue": "Kilians Irish Pub",
-      "address": "Frauenplatz 11, 80331 München",
-      "description": "Präsentieren Blues und Oldies",
-      "recurrence": null,
-      "dates": [],
-      "tags": [],
-      "categories": [],
-      "source_id": "kilians",
-      "source_name": "Kilians Irish Pub",
-      "school_name": null,
-      "school_url": null,
-      "artists": [],
-      "known_artists": [],
-      "id": "7dfe6c20b014"
-    },
-    {
       "title": "Willy Michl – Isarindianer-Weihnacht",
       "type": "concert",
       "start": "2026-12-25T20:00",
@@ -4917,7 +4896,7 @@
       "id": "c2c3e76bfaa9"
     },
     {
-      "title": "AL JONES BLUES BAND",
+      "title": "Al Jones Blues Band",
       "type": "concert",
       "start": "2026-12-26T20:30",
       "end": null,
@@ -4994,7 +4973,7 @@
       "id": "e4e4dba56531"
     },
     {
-      "title": "Solo Blues · alle Level",
+      "title": "Solo Blues (Electro Swing ab 20.1.) · alle Level",
       "type": "class",
       "start": "2026-12-16T17:30",
       "end": "2026-12-16T18:30",
@@ -5019,10 +4998,10 @@
       "school_url": "https://www.vintage-club.de/",
       "artists": [],
       "known_artists": [],
-      "id": "964db4237230"
+      "id": "ad14fbd4a22a"
     },
     {
-      "title": "Blues · alle Level",
+      "title": "Blues (California Blues ab 20.1.) · alle Level",
       "type": "class",
       "start": "2026-12-16T18:45",
       "end": "2026-12-16T19:45",
@@ -5047,27 +5026,23 @@
       "school_url": "https://www.vintage-club.de/",
       "artists": [],
       "known_artists": [],
-      "id": "b6aadae0dbfb"
+      "id": "a6f0f0722350"
     },
     {
       "title": "Saltbrennt",
       "type": "concert",
       "start": "2027-01-07T20:00",
       "end": null,
-      "url": "https://www.in-muenchen.de/events/saltbrennt.html",
-      "venue": "Schlachthof – Ox",
+      "url": "https://im-schlachthof.de/programm/saltbrennt/",
+      "venue": "Wirtshaus im Schlachthof",
       "address": "Zenettistraße 9, 80337 München",
-      "description": "Die Tiroler Band Saltbrennt präsentiert eine Mischung aus Alpengroove und Blues. Mit Tuba, Mundharmonika, Schlagzeug, Gitarre, Bass, Piano und vierstimmigem Gesang entführen sie in eine Welt ungeschminkten und ehrlichen Klangs. Herzhafte Texte mit österreichischem Schmäh sorgen für eine besondere Atmosphäre.",
+      "description": "„ Saltbrennt “ ist, wenn in Tirol aus erlesenen Äpfeln, Birnen und Zwetschgen eigenhändig ein Schnaps gebrannt wird . Der wirkt besonders gut , um Magenschmerzen vor- und geregelten Auseinandersetzungen nachzubeugen . „ Saltbrennt “ ist aber auch, wenn vier bis fünf junge Tiroler Musiker aus erlesenen Melodien und groovigen Rhythmen auf sorgsam ausgewählten Instrumenten eigenhändig Songs destillier en. Und die wirken besonders gut , um schlechter Laune vor zu – und sich vor den Wurzeln des Blues zu verbeugen. Die Tiroler Band „ Saltbrennt “ hat sich zu einer Konzertsäle und Tonträger füllenden",
       "recurrence": null,
       "dates": [],
-      "tags": [
-        "Alpengrooveblues"
-      ],
-      "categories": [
-        "Konzerte"
-      ],
-      "source_id": "inmuenchen",
-      "source_name": "IN München",
+      "tags": [],
+      "categories": [],
+      "source_id": "schlachthof",
+      "source_name": "Wirtshaus im Schlachthof",
       "school_name": null,
       "school_url": null,
       "artists": [
@@ -5077,7 +5052,7 @@
         }
       ],
       "known_artists": [],
-      "id": "904656d24c18"
+      "id": "d6476cddc6b7"
     },
     {
       "title": "Titus Waldenfels, David Miralles & Michael Reiserer: Folk, Jazz",
@@ -5218,7 +5193,7 @@
       "id": "5a1d086b34a0"
     },
     {
-      "title": "RES3RVE",
+      "title": "Res3rve",
       "type": "concert",
       "start": "2027-01-13T20:30",
       "end": null,
@@ -5356,6 +5331,27 @@
       "id": "4ed7f30c5409"
     },
     {
+      "title": "Sweety Swing Night",
+      "type": "social",
+      "start": "2027-01-16T20:00",
+      "end": "2027-01-16T24:00",
+      "url": "https://www.vintage-club.de/parties.aspx",
+      "venue": "Vintage Club",
+      "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+      "description": "Lindy Hop, Balboa, Shag & Blues – Erlebe einen Abend voller Swing, Energie & guter Vibes! Lindy Hop, Shag, Balboa & Blues auf einer Tanzfläche – für Anfänger & Profis gleichermaßen 💃🕺 🕗 20:00 – 24:00 Uhr 🎵 DJ Dr. No 🎟 Eintritt: 10 Euro Let the music move you! 🎶✨ --------------------",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "vintage-club",
+      "source_name": "Vintage Club",
+      "school_name": "Vintage Club",
+      "school_url": "https://www.vintage-club.de/",
+      "artists": [],
+      "known_artists": [],
+      "id": "f95515066cf4"
+    },
+    {
       "title": "Stormy Wednesday",
       "type": "concert",
       "start": "2027-01-20T20:00",
@@ -5409,22 +5405,26 @@
       "end": "2027-01-22T01:00",
       "url": "https://kongressbar.de/events-live-bands-djs/",
       "venue": "Kongress Bar",
-      "address": "Theresienhöhe 15, 80339 München",
-      "description": "Blues dance night with music selected by Herr Klein & Fräulein Lehn. Free entry.",
+      "address": "Theresienhöhe 15, München, 80339",
+      "description": "Zu Rhythm & Blues fühlt das schmeichelnde Parkett unter Euren Sohlen, schmiegt Euch an das rote Leder, schaut tief in die Gläser und umgarnt diesen magischen Ort.Mit einer Musikauswahl von Herrn Klein und Fräulein Lehn. Eintritt frei!",
       "recurrence": null,
       "dates": [],
-      "tags": [],
+      "tags": [
+        "DJ:ane",
+        "Kostenlos",
+        "Social Dance"
+      ],
       "categories": [],
-      "source_id": "manual",
-      "source_name": "Curated",
+      "source_id": "swinginmunich",
+      "source_name": "SwinginMunich.de",
       "school_name": null,
       "school_url": null,
       "artists": [],
       "known_artists": [],
-      "id": "31bee9a5aea7"
+      "id": "811363caa168"
     },
     {
-      "title": "BLUES CARAVAN",
+      "title": "Blues Caravan",
       "type": "concert",
       "start": "2027-01-22T20:15",
       "end": null,
@@ -5475,7 +5475,28 @@
       "id": "a56e8211d3fe"
     },
     {
-      "title": "UNDER ATTIC",
+      "title": "The Ramblers",
+      "type": "concert",
+      "start": "2027-01-23T20:00",
+      "end": null,
+      "url": "https://www.muenchen-online.de/veranstaltung/the-ramblers-488353",
+      "venue": "Kultur-Etage Messestadt",
+      "address": null,
+      "description": "",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "muenchen-online-jazz",
+      "source_name": "muenchen-online.de (Jazz & Co.)",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "4fd549e5e6c2"
+    },
+    {
+      "title": "Under Attic",
       "type": "concert",
       "start": "2027-01-23T20:15",
       "end": null,
@@ -5548,7 +5569,7 @@
       "id": "ce4a5f87b3bb"
     },
     {
-      "title": "JAZZZ SESSION TITUS WALDENFELS",
+      "title": "Jazzz Session Titus Waldenfels",
       "type": "concert",
       "start": "2027-01-25T19:00",
       "end": null,
@@ -5653,24 +5674,20 @@
       "id": "90ae7942419f"
     },
     {
-      "title": "Christian Christl",
+      "title": "Christian Christl – Bayoogie Masters",
       "type": "concert",
       "start": "2027-01-27T20:00",
       "end": null,
-      "url": "https://www.in-muenchen.de/events/christian-christl-bayoogie-masters-2027.html",
+      "url": "https://www.hofspielhaus.de/stuecke/christian-christl-bayoogie-masters/",
       "venue": "Hofspielhaus",
       "address": "Falkenturmstraße 8, 80331 München",
-      "description": "Ein Abend mit Boogie-Woogie-Piano und Vaudeville Blues der 1920er Jahre mit zwei Gastmusikerinnen.",
+      "description": "Bayoogie Masters – die Meister aus Blues und Boogie Woogie",
       "recurrence": null,
       "dates": [],
-      "tags": [
-        "Blues und Boogie Woogie"
-      ],
-      "categories": [
-        "Konzerte"
-      ],
-      "source_id": "inmuenchen",
-      "source_name": "IN München",
+      "tags": [],
+      "categories": [],
+      "source_id": "hofspielhaus",
+      "source_name": "Hofspielhaus",
       "school_name": null,
       "school_url": null,
       "artists": [
@@ -5680,10 +5697,10 @@
         }
       ],
       "known_artists": [],
-      "id": "7ed416bc6fb1"
+      "id": "52c3dcaa6463"
     },
     {
-      "title": "LOWDOWN",
+      "title": "Lowdown",
       "type": "concert",
       "start": "2027-01-27T20:30",
       "end": null,
@@ -5993,7 +6010,7 @@
       "url": "https://www.mvp.de/muenchen/veranstaltungen/blues-briederchen-blues-brothers-tribute-schlachthof-saal/",
       "venue": "Schlachthof - Saal",
       "address": "Zenettistraße 9, 80337 München",
-      "description": "Die elfköpfige Showband spielt die Songs der Blues Brothers samt Bläsersatz, Blues-Harp und Tanzeinlagen.",
+      "description": "Die Blues Briederchen® sind derzeit die wohl coolste Blues Brothers Tribute- und Showband Bayerns. Seit Anfang 2004 ist die elfköpfige Formation „im Auftrag des Herrn“ auf den großen und kleinen Bühnen in Deutschland, Österreich, der Schweiz und Irland unterwegs. Die energiegeladene Show lässt nichts vermissen, was an die kultigen Originale Jake und Elwood erinnert: Ob es die rotzige Chicago Blues-Harp oder der gewaltige Bläsersatz ist, die Band lässt kein Detail aus und sorgt nicht zuletzt mit Jake und Elwood für ein begeisterndes Rhythm&Blues-Erlebnis. Neben den Songs der Blues Brothers ergä",
       "recurrence": null,
       "dates": [],
       "tags": [],
@@ -6168,6 +6185,27 @@
       "id": "7e679b78a5d3"
     },
     {
+      "title": "Sweety Swing Night",
+      "type": "social",
+      "start": "2027-02-13T20:00",
+      "end": "2027-02-13T24:00",
+      "url": "https://www.vintage-club.de/parties.aspx",
+      "venue": "Vintage Club",
+      "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+      "description": "Lindy Hop, Balboa, Shag & Blues – Erlebe einen Abend voller Swing, Energie & guter Vibes! Lindy Hop, Shag, Balboa & Blues auf einer Tanzfläche – für Anfänger & Profis gleichermaßen 💃🕺 🕗 20:00 – 24:00 Uhr 🎵 DJ 🎟 Eintritt: 10 Euro Let the music move you! 🎶✨ --------------------",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "vintage-club",
+      "source_name": "Vintage Club",
+      "school_name": "Vintage Club",
+      "school_url": "https://www.vintage-club.de/",
+      "artists": [],
+      "known_artists": [],
+      "id": "85f952d2f17c"
+    },
+    {
       "title": "Schwarzenberger Band",
       "type": "concert",
       "start": "2027-02-13T20:15",
@@ -6268,19 +6306,23 @@
       "end": "2027-02-19T01:00",
       "url": "https://kongressbar.de/events-live-bands-djs/",
       "venue": "Kongress Bar",
-      "address": "Theresienhöhe 15, 80339 München",
-      "description": "Blues dance night with music selected by Herr Klein & Fräulein Lehn. Free entry.",
+      "address": "Theresienhöhe 15, München, 80339",
+      "description": "Zu Rhythm & Blues fühlt das schmeichelnde Parkett unter Euren Sohlen, schmiegt Euch an das rote Leder, schaut tief in die Gläser und umgarnt diesen magischen Ort.Mit einer Musikauswahl von Herrn Klein und Fräulein Lehn. Eintritt frei!",
       "recurrence": null,
       "dates": [],
-      "tags": [],
+      "tags": [
+        "DJ:ane",
+        "Kostenlos",
+        "Social Dance"
+      ],
       "categories": [],
-      "source_id": "manual",
-      "source_name": "Curated",
+      "source_id": "swinginmunich",
+      "source_name": "SwinginMunich.de",
       "school_name": null,
       "school_url": null,
       "artists": [],
       "known_artists": [],
-      "id": "2cc88b47614e"
+      "id": "109126d14c51"
     },
     {
       "title": "Hank Davidson & Friends",
@@ -6313,7 +6355,7 @@
       "id": "ca6f9197dcf5"
     },
     {
-      "title": "STIFF HIPS",
+      "title": "Stiff Hips",
       "type": "concert",
       "start": "2027-02-20T20:00",
       "end": null,
@@ -6360,7 +6402,7 @@
       "id": "c51b24d38c6e"
     },
     {
-      "title": "JAZZZ SESSION TITUS WALDENFELS",
+      "title": "Jazzz Session Titus Waldenfels",
       "type": "concert",
       "start": "2027-02-22T19:00",
       "end": null,
@@ -6676,20 +6718,16 @@
       "type": "concert",
       "start": "2027-03-12T20:00",
       "end": "2027-03-12T22:00",
-      "url": "https://www.in-muenchen.de/events/ludwig-seuss-trio-abi-wallenstein-olching-2027.html",
-      "venue": "Kulturwerkstatt am Olchinger Mühlbach – KOM",
+      "url": "https://www.kom-olching.de/besucher/veranstaltungskalender/detail?ludwig-seuss-trio-abi-wallenstein-737901",
+      "venue": "KOM Olching",
       "address": "Hauptstraße 68, 82140 Olching",
-      "description": "Rauer Delta Blues trifft auf Piano-Boogie-Woogie und Zydeco-Klänge, wenn der Münchner Pianist und der Hamburger Blues-Gitarrist zusammen auf der Bühne stehen.",
+      "description": "GROOVIN´ THE BLUES",
       "recurrence": null,
       "dates": [],
-      "tags": [
-        "Blues"
-      ],
-      "categories": [
-        "Konzerte"
-      ],
-      "source_id": "inmuenchen",
-      "source_name": "IN München",
+      "tags": [],
+      "categories": [],
+      "source_id": "kom-olching",
+      "source_name": "KOM Olching",
       "school_name": null,
       "school_url": null,
       "artists": [
@@ -6703,7 +6741,7 @@
         }
       ],
       "known_artists": [],
-      "id": "5c652cd18054"
+      "id": "bc7177b91826"
     },
     {
       "title": "Allen Forrester Band (USA)",
@@ -6731,20 +6769,16 @@
       "type": "concert",
       "start": "2027-03-13T20:00",
       "end": null,
-      "url": "https://www.in-muenchen.de/events/edwin-kimmler-2027.html",
-      "venue": "Schlachthof",
+      "url": "https://im-schlachthof.de/programm/edwin-kimmler/",
+      "venue": "Wirtshaus im Schlachthof",
       "address": "Zenettistraße 9, 80337 München",
-      "description": "Der Musiker spielt Stücke aus seinem Album „Pearls“ und neue Songs zwischen Blues, Boogie, Soul und Karibik.",
+      "description": "Edwin wird für sein Konzert im Schlachthof sein Programm neu zusammenstellen und sowohl einige brandneue Stücke (derzeit in Arbeit) als auch bewährtes Material aus seinen nun schon 49 Bühnenjahren präsentieren. Seine aktuelle CD „Pearls“ von 2026 wird dabei nicht unberücksichtigt bleiben! Wie immer erwartet die Gäste ein sehr abwechslungsreiches Programm aus dem großen Stilbereich Blues, Boogie Woogie, Soul und Karibik. Eine markante Stimme, 3 fantastische Gitarren sowie 1 Piano und 1 Mundharmonika bieten zudem ein breit gefächertes Klangerlebnis! Wer Edwin mit seiner witzigen und authentische",
       "recurrence": null,
       "dates": [],
-      "tags": [
-        "Blues"
-      ],
-      "categories": [
-        "Konzerte"
-      ],
-      "source_id": "inmuenchen",
-      "source_name": "IN München",
+      "tags": [],
+      "categories": [],
+      "source_id": "schlachthof",
+      "source_name": "Wirtshaus im Schlachthof",
       "school_name": null,
       "school_url": null,
       "artists": [
@@ -6754,7 +6788,7 @@
         }
       ],
       "known_artists": [],
-      "id": "64b55bfa77e8"
+      "id": "8c69c08e70ec"
     },
     {
       "title": "Graveyard + Blues Pills",
@@ -6888,7 +6922,7 @@
       "id": "0379893f5324"
     },
     {
-      "title": "JAZZZ SESSION TITUS WALDENFELS",
+      "title": "Jazzz Session Titus Waldenfels",
       "type": "concert",
       "start": "2027-03-22T19:00",
       "end": null,
@@ -6909,32 +6943,6 @@
       "artists": [],
       "known_artists": [],
       "id": "d869ec0bcab3"
-    },
-    {
-      "title": "Devon Allman Blues Summit - Jimmy Hall, Claudette King & Bernard Allison",
-      "type": "concert",
-      "start": "2027-03-27T20:00",
-      "end": null,
-      "url": "https://www.mvp.de/muenchen/veranstaltungen/devon-allman-blues-summit-jimmy-hall-claudette-king-bernard/",
-      "venue": "Ampere / Muffatwerk",
-      "address": "Zellstr. 4, 81667 München",
-      "description": "",
-      "recurrence": null,
-      "dates": [],
-      "tags": [],
-      "categories": [],
-      "source_id": "mvp",
-      "source_name": "mvp.de (Jazz & Blues)",
-      "school_name": null,
-      "school_url": null,
-      "artists": [
-        {
-          "name": "Devon Allman",
-          "url": "https://www.last.fm/music/Devon+Allman"
-        }
-      ],
-      "known_artists": [],
-      "id": "a653a79f8f59"
     },
     {
       "title": "Devon Allman Blues Summit feat. Jimmy Hall, Claudette King, Bernard Allison",
@@ -7305,7 +7313,7 @@
       "id": "70f1eb4e43ad"
     },
     {
-      "title": "THE RAMBLERS",
+      "title": "The Ramblers",
       "type": "concert",
       "start": "2027-04-28T20:30",
       "end": null,
@@ -7438,7 +7446,7 @@
       "id": "206dda01cf64"
     },
     {
-      "title": "RO CLAUSMAN BAND",
+      "title": "Ro Clausman Band",
       "type": "concert",
       "start": "2027-05-08T20:15",
       "end": null,
@@ -7501,7 +7509,7 @@
       "url": "https://www.mvp.de/muenchen/veranstaltungen/franz-offergeld-blues-rags-swing/",
       "venue": "Schlachthof - Ku(h)bar",
       "address": "Zenettistr. 9, 80337 München",
-      "description": "Der Münchner Fingerstyle-Gitarrist spielt Ragtime Blues, Swing, Delta Blues und Country, dazu eigene Nummern.",
+      "description": "Offergeld ist das neue American Roots Music orientierte Soloprojekt von Franz Offergeld. Nach vielen Jahren Erfahrung und Auftritten als Gitarrist und Songwriter im Bereich Country, Folk und Rock macht der Münchner nun den Schritt zur Mitte der Bühne. Seine perlende Fingerstyle Gitarre brachte ihm viele begeisterte Kommentare und Zusammenarbeit mit legendären Produzenten wie Chuck Ainlay (Dire Straits, Mark Knopfler) oder David Kalmusky (Joe Bonamassa, Keb´ Mo´) ein. Auch wenn sein musikalischer Weg nach Nashville führte, liegen seine Wurzeln im Blues und insbesondere im Prewar Blues. Die Kuns",
       "recurrence": null,
       "dates": [],
       "tags": [],
@@ -7602,34 +7610,6 @@
       ],
       "known_artists": [],
       "id": "dabed20b6d51"
-    },
-    {
-      "title": "The Robert Cray Band - All Over Again",
-      "type": "concert",
-      "start": "2027-06-15",
-      "end": null,
-      "url": "https://www.mvp.de/muenchen/veranstaltungen/the-robert-cray-band-all-over-again-muenchen/",
-      "venue": "Technikum (im Werksviertel Mitte)",
-      "address": null,
-      "description": "",
-      "recurrence": null,
-      "dates": [],
-      "tags": [],
-      "categories": [],
-      "source_id": "mvp",
-      "source_name": "mvp.de (Jazz & Blues)",
-      "school_name": null,
-      "school_url": null,
-      "artists": [
-        {
-          "name": "The Robert Cray Band",
-          "url": "https://www.last.fm/music/The+Robert+Cray+Band"
-        }
-      ],
-      "known_artists": [
-        "The Robert Cray Band"
-      ],
-      "id": "3990be77b0cf"
     },
     {
       "title": "The Robert Cray Band",
@@ -7826,6 +7806,32 @@
       "id": "8c2df22e346c"
     },
     {
+      "title": "Edwin Kimmler",
+      "type": "concert",
+      "start": "2027-10-02T20:00",
+      "end": null,
+      "url": "https://im-schlachthof.de/programm/edwin-kimmler-0210/",
+      "venue": "Wirtshaus im Schlachthof",
+      "address": "Zenettistraße 9, 80337 München",
+      "description": "Edwin wird für sein Konzert im Schlachthof sein Programm neu zusammenstellen und sowohl einige brandneue Stücke (derzeit in Arbeit) als auch bewährtes Material aus seinen nun schon 49 Bühnenjahren präsentieren. Seine aktuelle CD „Pearls“ von 2026 wird dabei nicht unberücksichtigt bleiben! Wie immer erwartet die Gäste ein sehr abwechslungsreiches Programm aus dem großen Stilbereich Blues, Boogie Woogie, Soul und Karibik. Eine markante Stimme, 3 fantastische Gitarren sowie 1 Piano und 1 Mundharmonika bieten zudem ein breit gefächertes Klangerlebnis! Wer Edwin mit seiner witzigen und authentische",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "schlachthof",
+      "source_name": "Wirtshaus im Schlachthof",
+      "school_name": null,
+      "school_url": null,
+      "artists": [
+        {
+          "name": "Edwin Kimmler",
+          "url": "https://www.last.fm/music/Edwin+Kimmler"
+        }
+      ],
+      "known_artists": [],
+      "id": "75c90025805c"
+    },
+    {
       "title": "Stephan Zinner – Großstadtblues",
       "type": "other",
       "start": "2027-10-06T20:00",
@@ -7939,9 +7945,9 @@
       "url": "https://www.vintage-club.de/",
       "kind": "school",
       "status": "ok",
-      "found": 45,
-      "updated_at": "2026-12-22T10:32:41+00:00",
-      "kept": 16
+      "found": 58,
+      "updated_at": "2026-12-24T10:43:47+00:00",
+      "kept": 18
     },
     {
       "id": "boogie-baeren",
@@ -7950,7 +7956,7 @@
       "kind": "school",
       "status": "ok",
       "found": 123,
-      "updated_at": "2026-12-22T10:32:48+00:00",
+      "updated_at": "2026-12-24T10:43:54+00:00",
       "kept": 16
     },
     {
@@ -7960,7 +7966,7 @@
       "kind": "school",
       "status": "ok",
       "found": 5,
-      "updated_at": "2026-12-22T10:32:52+00:00",
+      "updated_at": "2026-12-24T10:43:58+00:00",
       "kept": 4
     },
     {
@@ -7970,7 +7976,7 @@
       "kind": "school",
       "status": "ok",
       "found": 234,
-      "updated_at": "2026-12-22T10:33:03+00:00",
+      "updated_at": "2026-12-24T10:44:10+00:00",
       "kept": 4
     },
     {
@@ -7980,7 +7986,7 @@
       "kind": "school",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-22T10:33:05+00:00",
+      "updated_at": "2026-12-24T10:44:12+00:00",
       "kept": 4
     },
     {
@@ -7988,9 +7994,9 @@
       "name": "Swing and the City",
       "url": "https://www.swingandthecity.com/",
       "kind": "school",
-      "status": "failed",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.swingandthecity.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.swingandthecity.com', port=443) at 0x7f47048dda90>, 'Connection to www.swingandthecity.com timed out. (connect timeout=30.0)'))",
-      "updated_at": "2026-12-21T10:56:59+00:00",
+      "status": "ok",
+      "found": 12,
+      "updated_at": "2026-12-24T10:44:14+00:00",
       "kept": 0
     },
     {
@@ -8009,8 +8015,8 @@
       "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
       "kind": "venue",
       "status": "ok",
-      "found": 11,
-      "updated_at": "2026-12-22T10:35:29+00:00",
+      "found": 12,
+      "updated_at": "2026-12-24T10:44:28+00:00",
       "kept": 8
     },
     {
@@ -8020,7 +8026,7 @@
       "kind": "band",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-22T10:35:32+00:00",
+      "updated_at": "2026-12-24T10:44:32+00:00",
       "kept": 16
     },
     {
@@ -8030,7 +8036,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 63,
-      "updated_at": "2026-12-22T10:35:35+00:00",
+      "updated_at": "2026-12-24T10:44:36+00:00",
       "kept": 2
     },
     {
@@ -8040,7 +8046,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-12-22T10:35:37+00:00",
+      "updated_at": "2026-12-24T10:44:37+00:00",
       "kept": 0
     },
     {
@@ -8048,9 +8054,9 @@
       "name": "Mister B's",
       "url": "https://mister-bs.bar/",
       "kind": "venue",
-      "status": "failed",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='mister-bs.bar', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='mister-bs.bar', port=443) at 0x7f4704a03610>, 'Connection to mister-bs.bar timed out. (connect timeout=30.0)'))",
-      "updated_at": "2026-12-21T10:57:23+00:00",
+      "status": "ok",
+      "found": 7,
+      "updated_at": "2026-12-24T10:44:39+00:00",
       "kept": 1
     },
     {
@@ -8059,9 +8065,9 @@
       "url": "https://www.kiliansirishpub.de/de/kilians/live-music",
       "kind": "venue",
       "status": "ok",
-      "found": 7,
-      "updated_at": "2026-12-22T10:37:50+00:00",
-      "kept": 1
+      "found": 6,
+      "updated_at": "2026-12-24T10:44:39+00:00",
+      "kept": 0
     },
     {
       "id": "gans-am-wasser",
@@ -8069,8 +8075,8 @@
       "url": "https://www.gansamwasser.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 25,
-      "updated_at": "2026-12-22T10:37:54+00:00",
+      "found": 11,
+      "updated_at": "2026-12-24T10:44:43+00:00",
       "kept": 7
     },
     {
@@ -8080,7 +8086,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 37,
-      "updated_at": "2026-12-22T10:37:56+00:00",
+      "updated_at": "2026-12-24T10:44:46+00:00",
       "kept": 28
     },
     {
@@ -8089,8 +8095,8 @@
       "url": "https://www.tollwood.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 14,
-      "updated_at": "2026-12-22T10:38:17+00:00",
+      "found": 0,
+      "updated_at": "2026-12-24T10:44:46+00:00",
       "kept": 10
     },
     {
@@ -8099,8 +8105,8 @@
       "url": "https://stragula.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 33,
-      "updated_at": "2026-12-22T10:38:17+00:00",
+      "found": 32,
+      "updated_at": "2026-12-24T10:44:47+00:00",
       "kept": 5
     },
     {
@@ -8108,9 +8114,9 @@
       "name": "Ackermannbogen e.V.",
       "url": "https://ackermannbogen-ev.de/programm-alles",
       "kind": "venue",
-      "status": "failed",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='ackermannbogen-ev.de', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&categories=musik%2Cmusik-gesang&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ackermannbogen-ev.de', port=443) at 0x7f47048dd1d0>, 'Connection to ackermannbogen-ev.de timed out. (connect timeout=30.0)'))",
-      "updated_at": "2026-12-21T10:58:06+00:00",
+      "status": "ok",
+      "found": 23,
+      "updated_at": "2026-12-24T10:44:52+00:00",
       "kept": 0
     },
     {
@@ -8118,10 +8124,40 @@
       "name": "Pasinger Fabrik",
       "url": "https://www.pasinger-fabrik.de/",
       "kind": "venue",
-      "status": "failed",
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.pasinger-fabrik.de', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&categories=musik&page=1 (Caused by NewConnectionError(\"HTTPSConnection(host='www.pasinger-fabrik.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "updated_at": "2026-12-21T10:58:07+00:00",
+      "status": "ok",
+      "found": 38,
+      "updated_at": "2026-12-24T10:44:54+00:00",
       "kept": 6
+    },
+    {
+      "id": "schlachthof",
+      "name": "Wirtshaus im Schlachthof",
+      "url": "https://im-schlachthof.de/",
+      "kind": "venue",
+      "status": "ok",
+      "found": 314,
+      "updated_at": "2026-12-24T10:45:01+00:00",
+      "kept": 3
+    },
+    {
+      "id": "hofspielhaus",
+      "name": "Hofspielhaus",
+      "url": "https://www.hofspielhaus.de/",
+      "kind": "venue",
+      "status": "ok",
+      "found": 70,
+      "updated_at": "2026-12-24T10:45:03+00:00",
+      "kept": 1
+    },
+    {
+      "id": "kom-olching",
+      "name": "KOM Olching",
+      "url": "https://www.kom-olching.de/",
+      "kind": "venue",
+      "status": "ok",
+      "found": 47,
+      "updated_at": "2026-12-24T10:45:06+00:00",
+      "kept": 1
     },
     {
       "id": "ars-musica",
@@ -8130,7 +8166,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 12,
-      "updated_at": "2026-12-22T10:42:43+00:00",
+      "updated_at": "2026-12-24T10:45:07+00:00",
       "kept": 2
     },
     {
@@ -8140,7 +8176,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 14,
-      "updated_at": "2026-12-22T10:42:46+00:00",
+      "updated_at": "2026-12-24T10:45:09+00:00",
       "kept": 0
     },
     {
@@ -8150,7 +8186,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 2,
-      "updated_at": "2026-12-22T10:42:54+00:00",
+      "updated_at": "2026-12-24T10:45:11+00:00",
       "kept": 0
     },
     {
@@ -8158,9 +8194,9 @@
       "name": "Bürgersaal Fürstenried",
       "url": "https://www.buergersaal-fuerstenried.de/",
       "kind": "venue",
-      "status": "failed",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.buergersaal-fuerstenried.de', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.buergersaal-fuerstenried.de', port=443) at 0x7f47048de0d0>, 'Connection to www.buergersaal-fuerstenried.de timed out. (connect timeout=30.0)'))",
-      "updated_at": "2026-12-21T10:58:14+00:00",
+      "status": "ok",
+      "found": 1,
+      "updated_at": "2026-12-24T10:45:13+00:00",
       "kept": 0
     },
     {
@@ -8169,8 +8205,8 @@
       "url": "https://www.einewelthaus.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 72,
-      "updated_at": "2026-12-22T10:45:11+00:00",
+      "found": 73,
+      "updated_at": "2026-12-24T10:45:30+00:00",
       "kept": 1
     },
     {
@@ -8180,7 +8216,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-22T10:45:12+00:00",
+      "updated_at": "2026-12-24T10:45:31+00:00",
       "kept": 1
     },
     {
@@ -8189,8 +8225,8 @@
       "url": "https://giesinger-bahnhof.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 177,
-      "updated_at": "2026-12-22T10:45:14+00:00",
+      "found": 172,
+      "updated_at": "2026-12-24T10:45:33+00:00",
       "kept": 6
     },
     {
@@ -8198,20 +8234,20 @@
       "name": "Minna Thiel",
       "url": "https://minnathiel.de/",
       "kind": "venue",
-      "status": "failed",
-      "error": "ConnectionError: HTTPSConnectionPool(host='minnathiel.de', port=443): Max retries exceeded with url: /programm/ (Caused by NewConnectionError(\"HTTPSConnection(host='minnathiel.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "updated_at": "2026-12-21T10:58:27+00:00",
+      "status": "ok",
+      "found": 0,
+      "updated_at": "2026-12-24T10:45:34+00:00",
       "kept": 0
     },
     {
       "id": "swinginmunich",
       "name": "SwinginMunich.de",
-      "url": "https://www.swinginmunich.de/en",
+      "url": "https://swinginmunich.de/",
       "kind": "aggregator",
-      "status": "failed",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.swinginmunich.de', port=443): Max retries exceeded with url: /de/kalender (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.swinginmunich.de', port=443) at 0x7f47048dd1d0>, 'Connection to www.swinginmunich.de timed out. (connect timeout=30.0)'))",
-      "updated_at": "2026-10-21T08:54:23+00:00",
-      "kept": 2
+      "status": "ok",
+      "found": 50,
+      "updated_at": "2026-12-24T10:45:36+00:00",
+      "kept": 4
     },
     {
       "id": "inmuenchen",
@@ -8219,9 +8255,9 @@
       "url": "https://www.in-muenchen.de/",
       "kind": "aggregator",
       "status": "failed",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.in-muenchen.de/wp-json/wp/v2/in-event-listing?search=blues&per_page=100&page=1&_embed=wp%3Aterm&_fields=id%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.in-muenchen.de/wp-json/wp/v2/in-event-listing?search=blues&per_page=100&page=1&_embed=wp%3Aterm&_fields=id%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded [server=cloudflare; cf-ray=a6ef0475dd2baf22-DFW; page: \"Attention Required! | Cloudflare\"]",
       "updated_at": "2026-12-15T23:33:56+00:00",
-      "kept": 84
+      "kept": 80
     },
     {
       "id": "mvp",
@@ -8230,8 +8266,8 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-12-22T10:49:45+00:00",
-      "kept": 7
+      "updated_at": "2026-12-24T10:45:41+00:00",
+      "kept": 5
     },
     {
       "id": "muenchen-online-jazz",
@@ -8239,9 +8275,9 @@
       "url": "https://www.muenchen-online.de/jazz/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 206,
-      "updated_at": "2026-12-22T10:50:03+00:00",
-      "kept": 10
+      "found": 205,
+      "updated_at": "2026-12-24T10:46:00+00:00",
+      "kept": 11
     },
     {
       "id": "ticketmaster",
@@ -8250,7 +8286,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-22T10:50:04+00:00",
+      "updated_at": "2026-12-24T10:46:00+00:00",
       "kept": 1
     },
     {
@@ -8259,9 +8295,9 @@
       "url": "https://github.com/",
       "kind": "manual",
       "status": "ok",
-      "found": 2,
-      "updated_at": "2026-12-22T10:50:04+00:00",
-      "kept": 2
+      "found": 0,
+      "updated_at": "2026-12-24T10:46:00+00:00",
+      "kept": 0
     }
   ]
 }

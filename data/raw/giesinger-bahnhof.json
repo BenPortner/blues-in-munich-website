@@ -1,60 +1,14 @@
 {
- "scraped_at": "2026-12-24T10:45:33+00:00",
+ "scraped_at": "2026-12-25T10:53:44+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 172
+  "found": 170
  },
  "events": [
-  {
-   "title": "Kasperl und das verirrte Christkind",
-   "type": "concert",
-   "start": "2026-12-24T11:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/kasperl-und-das-verirrte-christkind/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Für Menschen von 3 - 99 Jahren | Chiemsee Kasperltheater · Kasperl-Spaß für die ganze Familie: Das Chiemsee Kasperltheater, Träger des Siegels „Regionale Vielfalt der Mundarttheater in Deutschland“, kommt zu uns. · Eintritt: Vorverkauf: Kinder (2–14 Jahre): 10 € Familienkarte (4 Personen): 40 € Erwachsene: 12 € Tageskasse: Alle Personen ab 2 Jahren: 13 € Tickets sind vor Ort erhältlich. Kinder unter 2 Jahren, die auf dem Schoß eines Erwachsenen sitzen, zahlen keinen Eintritt. Frühbucher-Tickets sind bis 5 Werktage vor der Veranstaltung online erhältlich. Keine telefonische Reservierung:",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "EIN BAIRISCHES KASPERLSPIEL"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Kasperl und das verirrte Christkind",
-   "type": "concert",
-   "start": "2026-12-24T12:45",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/kasperl-und-das-verirrte-christkind-2/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Für Menschen von 3 - 99 Jahren | Chiemsee Kasperltheater · Kasperl-Spaß für die ganze Familie: Das Chiemsee Kasperltheater, Träger des Siegels „Regionale Vielfalt der Mundarttheater in Deutschland“, kommt zu uns. · Eintritt: Vorverkauf: Kinder (2–14 Jahre): 10 € Familienkarte (4 Personen): 40 € Erwachsene: 12 € Tageskasse: Alle Personen ab 2 Jahren: 13 € Tickets sind vor Ort erhältlich. Kinder unter 2 Jahren, die auf dem Schoß eines Erwachsenen sitzen, zahlen keinen Eintritt. Frühbucher-Tickets sind bis 5 Werktage vor der Veranstaltung online erhältlich. Keine telefonische Reservierung:",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "EIN BAIRISCHES KASPERLSPIEL"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Indischer Tanz für Kinder und Erwachsene",
    "type": "class",
@@ -744,29 +698,6 @@
    "id": ""
   },
   {
-   "title": "Salon Cubano",
-   "type": "concert",
-   "start": "2027-01-17T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-3-2027-01-17/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Journaling Club",
    "type": "concert",
    "start": "2027-01-17T17:00",
@@ -779,6 +710,29 @@
    "dates": [],
    "tags": [
     "Mitmachen"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Salon Cubano",
+   "type": "concert",
+   "start": "2027-01-17T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-3-2027-01-17/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Tanz"
    ],
    "categories": [],
    "source_id": "",

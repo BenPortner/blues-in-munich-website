@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-24T10:44:36+00:00",
+ "scraped_at": "2026-12-25T10:53:00+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 63
+  "found": 62
  },
  "events": [
-  {
-   "title": "CHRISTMAS JAM",
-   "type": "concert",
-   "start": "2026-12-24T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11735",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Sold out. Na, das gibt ja eine schöne Bescherung: nach dem Geschenke-Einkaufs-Marathon, dem Krippenspiel und der Messe ist unsere Christmas Jam Session genau das Richtige, um abzuschalten, aber auch, um die fette Weihnachtsgans, die leergefutterten Plätzchenteller und die schief vorgetragenen Weihnachtslieder unserer Lieben zu verdauen. Zwar wird auch in der Unterfahrt das Fest der Liebe gefeiert, das dann aber ohne allzu viel Pathos und Besinnlichkeit. Mit groovigen, jazzigen und swingenden Nummern lassen wir den Heilig Abend ausklingen. Die diesjährige Session leitet der Schlagzeuger Guido May. Inspirierte Einsteiger sind willkommen. Merry Christmas everyone!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "AL JONES BLUES BAND",
    "type": "concert",
@@ -124,7 +103,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11741",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Es ist zur schönen Tradition geworden, dass wir das Konzertjahr mit Auftritten der populären Formation „max.bab“ würdevoll ausklingen lassen. „Kraft, Dynamik und Feinfühligkeit: wie entfesselt spielt das preisgekrönte Quartett...“, urteilte die Süddeutsche Zeitung einst. Bis sich „max.bab“ solche Presse-Elogen einfangen konnte, hat es allerdings etwas gedauert, denn das, was wir heute als Act von internationalem Format kennen, ist einst aus einer anfangs noch etwas ungelenken, aber sehr unbefangenen wie enthusiastischen Schüler-Band aus dem bayerischen Oberland hervorgegangen. Doch die wurde schnell immer professioneller, immer ausgereifter, immer wagemutiger, immer virtuoser und erspielte sich nach und nach Kultstatus. Eine ganze Reihe überragender Alben und ungezählte Konzert-Auftritte machten das Quartett zu einem Aushängeschild des deutschen, ja des europäischen Jazz.",
+   "description": "Sold out. Es ist zur schönen Tradition geworden, dass wir das Konzertjahr mit Auftritten der populären Formation „max.bab“ würdevoll ausklingen lassen. „Kraft, Dynamik und Feinfühligkeit: wie entfesselt spielt das preisgekrönte Quartett...“, urteilte die Süddeutsche Zeitung einst. Bis sich „max.bab“ solche Presse-Elogen einfangen konnte, hat es allerdings etwas gedauert, denn das, was wir heute als Act von internationalem Format kennen, ist einst aus einer anfangs noch etwas ungelenken, aber sehr unbefangenen wie enthusiastischen Schüler-Band aus dem bayerischen Oberland hervorgegangen. Doch die wurde schnell immer professioneller, immer ausgereifter, immer wagemutiger, immer virtuoser und erspielte sich nach und nach Kultstatus. Eine ganze Reihe überragender Alben und ungezählte Konzert-Auftritte machten das Quartett zu einem Aushängeschild des deutschen, ja des europäischen Jazz.",
    "recurrence": null,
    "dates": [],
    "tags": [],

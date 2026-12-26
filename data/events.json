@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:25:05+00:00",
+  "generated_at": "2026-12-26T23:17:40+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -5352,6 +5352,31 @@
       "id": "f95515066cf4"
     },
     {
+      "title": "Willy Michl – Isarindianer-Weihnacht",
+      "type": "concert",
+      "start": "2027-01-19T20:00",
+      "end": null,
+      "url": "https://www.in-muenchen.de/events/willy-michl-isarindianer-weihnacht.html",
+      "venue": "Lustspielhaus",
+      "address": "Occamstr. 8, 80802 München",
+      "description": "Im Lustspielhaus präsentiert Willy Michl die traditionelle Isarindianer-Weihnacht. Mit Blues, Rock’n’Roll und bayerischen Klängen verzaubert er das Publikum. Seine unverkennbare Stimme und die ungeschliffene Poesie seiner Texte schaffen eine einzigartige Atmosphäre.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Musiktheater"
+      ],
+      "categories": [
+        "Konzerte"
+      ],
+      "source_id": "inmuenchen",
+      "source_name": "IN München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "98f6ea7f6e56"
+    },
+    {
       "title": "Stormy Wednesday",
       "type": "concert",
       "start": "2027-01-20T20:00",
@@ -5397,6 +5422,31 @@
       "artists": [],
       "known_artists": [],
       "id": "5b698a626402"
+    },
+    {
+      "title": "Wolfgang Kalb",
+      "type": "concert",
+      "start": "2027-01-21T20:00",
+      "end": "2027-01-21T22:00",
+      "url": "https://www.in-muenchen.de/events/wolfgang-kalb-kulturhaus-neuperlach-2027.html",
+      "venue": "Kulturhaus Neuperlach – KulturBunt",
+      "address": "Albert-Schweitzer-Straße 62, 81735 München",
+      "description": "Ein Gitarrist spielt Country Blues mit Fingerpicking und Slide auf Resonatorgitarren.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues"
+      ],
+      "categories": [
+        "Konzerte"
+      ],
+      "source_id": "inmuenchen",
+      "source_name": "IN München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "54342e4263ea"
     },
     {
       "title": "Bluesverschwörung Nr. 151",
@@ -5479,21 +5529,25 @@
       "type": "concert",
       "start": "2027-01-23T20:00",
       "end": null,
-      "url": "https://www.muenchen-online.de/veranstaltung/the-ramblers-488353",
+      "url": "https://www.in-muenchen.de/events/the-ramblers-back-to-the-roots-kultur-etage-2027.html",
       "venue": "Kultur-Etage Messestadt",
-      "address": null,
-      "description": "",
+      "address": "Erika-Cremer-Straße 8, 81829 München",
+      "description": "Eine Münchner Bluesband spielt handgemachte Klassiker und Neuauflagen bekannter Stücke.",
       "recurrence": null,
       "dates": [],
-      "tags": [],
-      "categories": [],
-      "source_id": "muenchen-online-jazz",
-      "source_name": "muenchen-online.de (Jazz & Co.)",
+      "tags": [
+        "Blues"
+      ],
+      "categories": [
+        "Konzerte"
+      ],
+      "source_id": "inmuenchen",
+      "source_name": "IN München",
       "school_name": null,
       "school_url": null,
       "artists": [],
       "known_artists": [],
-      "id": "4fd549e5e6c2"
+      "id": "db1d1966ce79"
     },
     {
       "title": "Under Attic",
@@ -7215,6 +7269,36 @@
       "id": "03c5839afbdb"
     },
     {
+      "title": "Axel Zwingenberger",
+      "type": "concert",
+      "start": "2027-04-13T20:00",
+      "end": null,
+      "url": "https://www.in-muenchen.de/events/axel-zwingenberger-lustspielhaus.html",
+      "venue": "Lustspielhaus",
+      "address": "Occamstr. 8, 80802 München",
+      "description": "Auf der Bühne steht ein Mann am Klavier und verzaubert das Publikum mit Boogie-Woogie. Rollende Bässe und sehnsuchtsvolle Bluesklänge evozieren Erinnerungen. Axel Zwingenberger begeistert seit fast 50 Jahren Fans weltweit mit seiner Hingabe zu Blues und Boogie.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Boogie-Woogie"
+      ],
+      "categories": [
+        "Konzerte"
+      ],
+      "source_id": "inmuenchen",
+      "source_name": "IN München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [
+        {
+          "name": "Axel Zwingenberger",
+          "url": "https://www.last.fm/music/Axel+Zwingenberger"
+        }
+      ],
+      "known_artists": [],
+      "id": "815d9c1ad00c"
+    },
+    {
       "title": "Friday Special: Blues",
       "type": "workshop",
       "start": "2027-04-16T18:45",
@@ -7446,6 +7530,56 @@
       "id": "206dda01cf64"
     },
     {
+      "title": "Cardinal Black",
+      "type": "concert",
+      "start": "2027-05-05T20:00",
+      "end": null,
+      "url": "https://www.in-muenchen.de/events/cardinal-black-2027.html",
+      "venue": "Muffatwerk / Ampere",
+      "address": "Zellstraße 4, 81667 München",
+      "description": "Das walisische Trio stellt auf seiner bislang größten Headliner-Tour das neue Album vor.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Rock und Blues"
+      ],
+      "categories": [
+        "Konzerte"
+      ],
+      "source_id": "inmuenchen",
+      "source_name": "IN München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "2e5eac1c7807"
+    },
+    {
+      "title": "Matt Andersen",
+      "type": "concert",
+      "start": "2027-05-07T20:30",
+      "end": "2027-05-07T23:45",
+      "url": "https://www.in-muenchen.de/events/matt-andersen.html",
+      "venue": "Strom",
+      "address": "Lindwurmstr. 88, 80337 München",
+      "description": "Der kanadische Songwriter verbindet sanfte und krachende Töne mit soul-getränkter Stimme und bringt sein aktuelles Album für fünf Konzerte nach Deutschland.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues-Rock"
+      ],
+      "categories": [
+        "Konzerte"
+      ],
+      "source_id": "inmuenchen",
+      "source_name": "IN München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "7ff3d45cbc57"
+    },
+    {
       "title": "Ro Clausman Band",
       "type": "concert",
       "start": "2027-05-08T20:15",
@@ -7642,6 +7776,31 @@
         "The Robert Cray Band"
       ],
       "id": "98559b3dfe52"
+    },
+    {
+      "title": "Asaf Avidan",
+      "type": "concert",
+      "start": "2027-06-26T20:00",
+      "end": null,
+      "url": "https://www.in-muenchen.de/events/asaf-avidan-dachau-2027.html",
+      "venue": "Rathausplatz Dachau",
+      "address": "Konrad-Adenauer-Straße 2-6, 85221 Dachau",
+      "description": "Der Sänger mit der unverwechselbaren Stimme kommt mit Band zum Open Air nach Dachau, mit alten und neuen Songs.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Folk, Blues, Pop"
+      ],
+      "categories": [
+        "Konzerte"
+      ],
+      "source_id": "inmuenchen",
+      "source_name": "IN München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "943f4424ca21"
     },
     {
       "title": "Joe Bonamassa & Marc Broussard",
@@ -7936,6 +8095,31 @@
       "artists": [],
       "known_artists": [],
       "id": "d21450ceb779"
+    },
+    {
+      "title": "Günter Grünwald & Rad Gumbo",
+      "type": "other",
+      "start": "2027-11-20T19:00",
+      "end": "2027-11-20T21:45",
+      "url": "https://www.in-muenchen.de/events/gunter-grunwald-rad-gumbo-aula-der-mittelschule-landsberg-am-lech.html",
+      "venue": "Aula der Mittelschule Landsberg am Lech",
+      "address": "Hindenburgring 48, 86899 Landsberg",
+      "description": "Ein außergewöhnlicher Abend mit bayerischem Kabarett und Southern Blues. Günter Grünwald, bekannt für seinen einzigartigen Humor, tritt gemeinsam mit der Band RAD GUMBO auf. Die Show verbindet Witz mit musikalischer Leidenschaft und garantiert einen vergnüglichen Abend.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Kabarett"
+      ],
+      "categories": [
+        "Kabarett / Comedy"
+      ],
+      "source_id": "inmuenchen",
+      "source_name": "IN München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "e6c042d42d06"
     }
   ],
   "sources": [
@@ -8254,10 +8438,10 @@
       "name": "IN München",
       "url": "https://www.in-muenchen.de/",
       "kind": "aggregator",
-      "status": "failed",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.in-muenchen.de/wp-json/wp/v2/in-event-listing?search=blues&per_page=100&page=1&_embed=wp%3Aterm&_fields=id%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded [server=cloudflare; cf-ray=a6ff60965cbdb754-IAD; page: \"Attention Required! | Cloudflare\"]",
-      "updated_at": "2026-12-15T23:33:56+00:00",
-      "kept": 80
+      "status": "ok",
+      "found": 155,
+      "updated_at": "2026-12-26T23:17:39+00:00",
+      "kept": 88
     },
     {
       "id": "mvp",
@@ -8277,7 +8461,7 @@
       "status": "ok",
       "found": 204,
       "updated_at": "2026-12-26T10:25:05+00:00",
-      "kept": 11
+      "kept": 10
     },
     {
       "id": "ticketmaster",

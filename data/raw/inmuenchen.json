@@ -1,14 +1,315 @@
 {
- "scraped_at": "2026-12-15T23:33:56+00:00",
+ "scraped_at": "2026-12-26T23:17:39+00:00",
  "status": {
   "id": "inmuenchen",
   "name": "IN München",
   "url": "https://www.in-muenchen.de/",
   "kind": "aggregator",
-  "status": "failed",
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.in-muenchen.de/wp-json/wp/v2/in-event-listing?search=blues&per_page=100&page=1&_embed=wp%3Aterm&_fields=id%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded [server=cloudflare; cf-ray=a6ff60965cbdb754-IAD; page: \"Attention Required! | Cloudflare\"]"
+  "status": "ok",
+  "found": 155
  },
  "events": [
+  {
+   "title": "Original Prague Syncopated Orchestra",
+   "type": "concert",
+   "start": "2027-07-18T19:30",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/original-prague-syncopated-orchestra.html",
+   "venue": "Schloss Nymphenburg / Hubertussaal im Schloss Nymphenburg",
+   "address": "80638 München",
+   "description": "Das Ensemble spielt amerikanischen Jazz, Blues und Tanzmusik der 1920er und frühen 1930er Jahre.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Jazz"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "The Ramblers",
+   "type": "concert",
+   "start": "2027-01-23T20:00",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/the-ramblers-back-to-the-roots-kultur-etage-2027.html",
+   "venue": "Kultur-Etage Messestadt",
+   "address": "Erika-Cremer-Straße 8, 81829 München",
+   "description": "Eine Münchner Bluesband spielt handgemachte Klassiker und Neuauflagen bekannter Stücke.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Blues"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Norbert Göttler & Martin Off",
+   "type": "concert",
+   "start": "2027-01-30T20:00",
+   "end": "2027-01-30T21:30",
+   "url": "https://www.in-muenchen.de/events/norbert-gottler-martin-off.html",
+   "venue": "Kulturkreiskneipe Haimhausen",
+   "address": "Hauptstraße 46B, 85778 Haimhausen",
+   "description": "Humorvolle, freche und nachdenkliche Texte in bairischem Dialekt und Hochsprache treffen auf Gitarrenmusik. Norbert Göttler präsentiert schräge Gedichte und Prosa, während Martin Off als Solist mit mehreren Gitarren begleitet und illustriert. Die Veranstaltung widmet sich den Außenseitern der Gesellschaft.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Lyrik, Prosa"
+   ],
+   "categories": [
+    "Literatur"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "KulturBunter Treffpunkt – Freier Musiktreff",
+   "type": "concert",
+   "start": "2027-01-27T15:30",
+   "end": "2027-01-27T18:00",
+   "url": "https://www.in-muenchen.de/events/kulturbunter-treffpunkt-freier-musiktreff-kulturhaus-neuperlach-2027.html",
+   "venue": "Kulturhaus Neuperlach – KulturBunt",
+   "address": "Albert-Schweitzer-Straße 62, 81735 München",
+   "description": "Hobbymusiker*innen jeden Alters musizieren und improvisieren gemeinsam, ohne Noten und ohne Leistungsdruck.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Jam Session"
+   ],
+   "categories": [
+    "Sonstige"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Wolfgang Kalb",
+   "type": "concert",
+   "start": "2027-01-21T20:00",
+   "end": "2027-01-21T22:00",
+   "url": "https://www.in-muenchen.de/events/wolfgang-kalb-kulturhaus-neuperlach-2027.html",
+   "venue": "Kulturhaus Neuperlach – KulturBunt",
+   "address": "Albert-Schweitzer-Straße 62, 81735 München",
+   "description": "Ein Gitarrist spielt Country Blues mit Fingerpicking und Slide auf Resonatorgitarren.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Blues"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "The Original Golden Voices of Gospel",
+   "type": "concert",
+   "start": "2027-11-22T19:30",
+   "end": "2027-11-22T21:45",
+   "url": "https://www.in-muenchen.de/events/the-original-golden-voices-of-gospel-deutsches-theater-2027.html",
+   "venue": "Deutsches Theater Theatersaal",
+   "address": "Schwanthalerstraße 13, 80336 München",
+   "description": "Der Chor von Reverend Dwight Robson singt Spirituals, Traditionals und Gospels aus einem Jahrhundert, von „Go Down Moses“ bis „Oh Happy Day“.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Gospel"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Günter Grünwald & Rad Gumbo",
+   "type": "concert",
+   "start": "2027-11-20T19:00",
+   "end": "2027-11-20T21:45",
+   "url": "https://www.in-muenchen.de/events/gunter-grunwald-rad-gumbo-aula-der-mittelschule-landsberg-am-lech.html",
+   "venue": "Aula der Mittelschule Landsberg am Lech",
+   "address": "Hindenburgring 48, 86899 Landsberg",
+   "description": "Ein außergewöhnlicher Abend mit bayerischem Kabarett und Southern Blues. Günter Grünwald, bekannt für seinen einzigartigen Humor, tritt gemeinsam mit der Band RAD GUMBO auf. Die Show verbindet Witz mit musikalischer Leidenschaft und garantiert einen vergnüglichen Abend.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Kabarett"
+   ],
+   "categories": [
+    "Kabarett / Comedy"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Getsuyou",
+   "type": "concert",
+   "start": "2027-02-12T20:00",
+   "end": "2027-02-12T22:00",
+   "url": "https://www.in-muenchen.de/events/getsuyou-kulturhaus-neuperlach-2027.html",
+   "venue": "Kulturhaus Neuperlach – KulturBunt",
+   "address": "Albert-Schweitzer-Straße 62, 81735 München",
+   "description": "Ein Duo spielt Jazz Standards und japanische Pop Hits und mischt Blues, Swing und Bossa Nova mit Live Looping und elektronischen Sounds.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Jazz"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Jazz Kids",
+   "type": "concert",
+   "start": "2027-01-05T19:00",
+   "end": "2027-01-05T21:30",
+   "url": "https://www.in-muenchen.de/events/jazz-kids-wirtshaus-zum-isartal-2027.html",
+   "venue": "Wirtshaus zum Isartal",
+   "address": "Brudermühlstr. 2, 81371 München",
+   "description": "Sechs Musiker spielen traditionellen Jazz aus New Orleans mit Swing, Blues und eigenen Arrangements.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Jazz"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Jazz in allen Gassen",
+   "type": "concert",
+   "start": "2027-06-04T19:30",
+   "end": "2027-06-04T03:00",
+   "url": "https://www.in-muenchen.de/events/jazz-in-allen-gassen-dachau-2027.html",
+   "venue": "Dachau, Altstadt",
+   "address": "Altstadt, 85221 Dachau",
+   "description": "Zum Auftakt eines Konzertsommers verwandeln zahlreiche Bühnen Straßen und Gassen in ein großes Straßenfestival.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Straßenfestival"
+   ],
+   "categories": [
+    "Festivals",
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Asaf Avidan",
+   "type": "concert",
+   "start": "2027-06-26T20:00",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/asaf-avidan-dachau-2027.html",
+   "venue": "Rathausplatz Dachau",
+   "address": "Konrad-Adenauer-Straße 2-6, 85221 Dachau",
+   "description": "Der Sänger mit der unverwechselbaren Stimme kommt mit Band zum Open Air nach Dachau, mit alten und neuen Songs.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Folk, Blues, Pop"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Liam St. John",
+   "type": "concert",
+   "start": "2027-05-04T19:00",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/liam-st-john-feierwerk-2027.html",
+   "venue": "Feierwerk München / Feierwerk Kranhalle",
+   "address": "Hansastraße 39-41, 81373 München",
+   "description": "Der Songwriter aus Nashville verbindet bluesigen Rock mit Alt-Country und stellt sein Debütalbum vor.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Rock, Americana"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
   {
    "title": "Walter Trout",
    "type": "concert",
@@ -493,31 +794,6 @@
    "venue": "Glockenbachwerkstatt",
    "address": "Blumenstraße 7, 80331 München",
    "description": "Eine Band spielt Country Blues, Ragtime und Delta Blues im Stil der 1930er Jahre.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Blues"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Schwabinger Blues Nacht",
-   "type": "concert",
-   "start": "2026-12-18T20:00",
-   "end": "2026-12-18T23:00",
-   "url": "https://www.in-muenchen.de/events/schwabinger-blues-nacht-rheinpfalz-2026.html",
-   "venue": "Rheinpfalz Schwabing",
-   "address": "Kurfürstenstraße 35, 80801 München",
-   "description": "Ein Abend mit Münchner Bluesmusikern, im Mittelpunkt die Band Back to Zero.",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -1139,31 +1415,6 @@
    "id": ""
   },
   {
-   "title": "What about BOB?",
-   "type": "concert",
-   "start": "2026-12-18T20:00",
-   "end": null,
-   "url": "https://www.in-muenchen.de/events/what-about-bob-sugar-shack-2026.html",
-   "venue": "Sugar Shack",
-   "address": "Atelierstraße 16, 81671 München",
-   "description": "Zwei Rockbands zum letzten Live-Konzert des Jahres: eine eigenwillige Coverband und eine Hardrock-Formation im modernen Metal-Stil, danach DJ-Set.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Cover-Rock"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Ida Sand",
    "type": "concert",
    "start": "2027-06-03T20:30",
@@ -1589,31 +1840,6 @@
    "id": ""
   },
   {
-   "title": "Mateo Navarro + Osono",
-   "type": "concert",
-   "start": "2026-12-16T20:30",
-   "end": null,
-   "url": "https://www.in-muenchen.de/events/fishn-blues-weihnachtssession-2026-mateo-navarro-osono.html",
-   "venue": "Glockenbachwerkstatt",
-   "address": "Blumenstraße 7, 80331 München",
-   "description": "Kurz vor Weihnachten gibt es Fisch aus der Küche und Blues auf der Bühne.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Blues"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Three Wise Men",
    "type": "concert",
    "start": "2027-03-12T20:00",
@@ -1862,31 +2088,6 @@
    "id": ""
   },
   {
-   "title": "Al Jones Blues Band",
-   "type": "concert",
-   "start": "2026-12-26T20:30",
-   "end": "2026-12-26T22:30",
-   "url": "https://www.in-muenchen.de/events/al-jones-blues-band.html",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstr. 42, 81675 München",
-   "description": "Der Gitarrist und Sänger Al Jones präsentiert eine kraftvolle und leidenschaftliche Variante des Blues, die trotz ernster Texte aufbaut und belebt. Seine Musik kämpft mit Lebenslust und Energie gegen Niederlagen und Schattenseiten des Seins.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Blues"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Rad Gumbo & Günter Grünwald",
    "type": "concert",
    "start": "2027-03-05T20:00",
@@ -1949,31 +2150,6 @@
    "dates": [],
    "tags": [
     "Gothic Americana"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Vlado Grizelj Quartett",
-   "type": "concert",
-   "start": "2026-12-17T20:00",
-   "end": "2026-12-17T22:30",
-   "url": "https://www.in-muenchen.de/events/vlado-grizelj-quartett.html",
-   "venue": "Pasinger Fabrik – Kleine Bühne",
-   "address": "August-Exter-Straße 1, 81245 München",
-   "description": "Funk und Soul der 60er und 70er, Rock- und Blues-Einflüsse und jazzige Gitarre mit Hammond-Orgel und Rhodes-Piano.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Jazz"
    ],
    "categories": [
     "Konzerte"
@@ -2537,31 +2713,6 @@
    "id": ""
   },
   {
-   "title": "Uli Wunner & John Brunton",
-   "type": "concert",
-   "start": "2026-12-17T20:00",
-   "end": "2026-12-17T22:00",
-   "url": "https://www.in-muenchen.de/events/from-new-orleans-to-brasil-and-beyond.html",
-   "venue": "Galli Theater",
-   "address": "in der Amalienpassage 86, 80799 München",
-   "description": "Klarinette, Saxofon und Gitarre auf Reisen von New Orleans nach Rio: Uli Wunner und John Brunton spielen Jazz, Choro und Samba mit britisch-bayrischem Humor.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Jazz und Blues"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Michelle David & The True-Tones",
    "type": "concert",
    "start": "2027-03-07T20:00",
@@ -3063,31 +3214,6 @@
    "id": ""
   },
   {
-   "title": "Merry Jazzmas! Swingende Weihnachtsmusik",
-   "type": "concert",
-   "start": "2026-12-19T17:00",
-   "end": "2026-12-19T19:15",
-   "url": "https://www.in-muenchen.de/events/merry-jazzmas-swingende-weihnachtsmusik.html",
-   "venue": "Deutsches Theater Silbersaal",
-   "address": "Schwanthalerstraße 13, 80336 München",
-   "description": "Blues, Spirituals und Swing treffen auf alpenländische Folklore, gemixt mit Soul und Funk. Bekannte Weihnachtslieder werden überraschend neu interpretiert. Der Silbersaal bietet mit barockem Ambiente einen stimmungsvollen Rahmen.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Jazz"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Saltbrennt",
    "type": "concert",
    "start": "2027-01-07T20:00",
@@ -3218,36 +3344,11 @@
    "url": "https://www.in-muenchen.de/events/foreigner-olympiahalle.html",
    "venue": "Olympiapark München / Olympiahalle",
    "address": "Spiridon-Louis-Ring 21, 80809 München",
-   "description": "Die 50th Anniversary Arena Tour von Foreigner bringt zwei Giganten des Classic Rock zusammen. Mit Europe als Special Guest wird eine unvergessliche Nacht voller Hits und Rock-Legenden geboten. Diese Tour markiert das erste Mal, dass diese Besetzung in den größten Hallen Deutschlands auftritt. Special Guest: Europe!",
+   "description": "Die britisch-amerikanische Rockband feiert ihr 50-jähriges Bestehen mit einer Arena-Tour, begleitet von der schwedischen Hardrockband Europe.",
    "recurrence": null,
    "dates": [],
    "tags": [
     "Classic Rock"
-   ],
-   "categories": [
-    "Konzerte"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "13. American Bar Night – „Midlife or Crisis?“ & Friends",
-   "type": "concert",
-   "start": "2026-12-19T18:00",
-   "end": null,
-   "url": "https://www.in-muenchen.de/events/13-american-bar-night-midlife-or-crisis-friends.html",
-   "venue": "Lindenkeller Freising",
-   "address": "Veitsmüllerweg 2, 85354 Freising",
-   "description": "Im Lindenkeller erwartet Besucher eine musikalische Reise durch die USA. Zwischen Folk und Country über Rock ’n‘ Roll bis hin zu Blues-Rock versprechen vier Live-Acts einen abwechslungsreichen Abend. Die Atmosphäre einer ‚good old American Bar‘, begleitet von Live-Videoprojektionen und einer USA-Slideshow, taucht das Publikum in amerikanische Stimmung.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Blues-Rock"
    ],
    "categories": [
     "Konzerte"
@@ -3338,7 +3439,7 @@
   {
    "title": "Axel Zwingenberger",
    "type": "concert",
-   "start": "2026-12-20T19:30",
+   "start": "2027-04-13T20:00",
    "end": null,
    "url": "https://www.in-muenchen.de/events/axel-zwingenberger-lustspielhaus.html",
    "venue": "Lustspielhaus",
@@ -3363,7 +3464,7 @@
   {
    "title": "Willy Michl – Isarindianer-Weihnacht",
    "type": "concert",
-   "start": "2026-12-25T20:00",
+   "start": "2027-01-19T20:00",
    "end": null,
    "url": "https://www.in-muenchen.de/events/willy-michl-isarindianer-weihnacht.html",
    "venue": "Lustspielhaus",
@@ -3588,7 +3689,7 @@
   {
    "title": "Bin I Kini?! – Der Prinzregenten-Blues",
    "type": "concert",
-   "start": "2026-12-16T20:00",
+   "start": "2027-02-18T20:00",
    "end": null,
    "url": "https://www.in-muenchen.de/events/prinzregenten-blues-iberl-buhne.html",
    "venue": "Iberl Bühne",
@@ -3663,8 +3764,8 @@
   {
    "title": "Jazzz Session Titus Waldenfels",
    "type": "concert",
-   "start": "2026-12-21T19:00",
-   "end": "2026-12-21T22:30",
+   "start": "2027-01-25T19:00",
+   "end": null,
    "url": "https://www.in-muenchen.de/events/jazzz-session-titus-waldenfels.html",
    "venue": "Kulturzentrum Giesinger Bahnhof",
    "address": "Giesinger Bahnhofplatz 1, 81539 München",
@@ -3688,7 +3789,7 @@
   {
    "title": "Weiberwirtschaft",
    "type": "concert",
-   "start": "2026-12-20T14:00",
+   "start": "2026-12-27T14:00",
    "end": null,
    "url": "https://www.in-muenchen.de/events/weiberwirtschaft-iberl-buhne.html",
    "venue": "Iberl Bühne",
@@ -3723,6 +3824,56 @@
    "dates": [],
    "tags": [
     "Hard Rock"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Cardinal Black",
+   "type": "concert",
+   "start": "2027-05-05T20:00",
+   "end": null,
+   "url": "https://www.in-muenchen.de/events/cardinal-black-2027.html",
+   "venue": "Muffatwerk / Ampere",
+   "address": "Zellstraße 4, 81667 München",
+   "description": "Das walisische Trio stellt auf seiner bislang größten Headliner-Tour das neue Album vor.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Rock und Blues"
+   ],
+   "categories": [
+    "Konzerte"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Matt Andersen",
+   "type": "concert",
+   "start": "2027-05-07T20:30",
+   "end": "2027-05-07T23:45",
+   "url": "https://www.in-muenchen.de/events/matt-andersen.html",
+   "venue": "Strom",
+   "address": "Lindwurmstr. 88, 80337 München",
+   "description": "Der kanadische Songwriter verbindet sanfte und krachende Töne mit soul-getränkter Stimme und bringt sein aktuelles Album für fünf Konzerte nach Deutschland.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Blues-Rock"
    ],
    "categories": [
     "Konzerte"

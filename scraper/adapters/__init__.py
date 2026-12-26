@@ -14,6 +14,7 @@ from . import (  # noqa: F401
     kom_olching,
     kultcafe,
     manual,
+    mario_spelthan,
     mfgigcal,
     minnathiel,
     muenchen_online,

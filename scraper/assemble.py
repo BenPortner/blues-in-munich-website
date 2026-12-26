@@ -137,6 +137,8 @@ def same_event(a: Event, b: Event) -> bool:
             return False
     elif "T" not in a.start or a.start != b.start:
         return False
+    if slug(a.title).replace("-", "") == slug(b.title).replace("-", ""):
+        return True  # the same name spaced differently: "Blue 4 Two" and "Blue4Two"
     small, big = sorted((_title_words(a.title), _title_words(b.title)), key=len)
     return bool(small) and small <= big
 

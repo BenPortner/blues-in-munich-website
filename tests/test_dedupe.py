@@ -22,6 +22,10 @@ def test_differently_titled_listings_of_one_session():
     assert not same_event(ev(BAND, venue=None), ev("Session Stormy Wednesday", start="2026-10-21T21:00"))
 
 
+def test_one_name_spaced_differently():
+    assert same_event(ev("Blue 4 Two", venue="Café Gans am Wasser"), ev("Blue4Two", venue="Gans am Wasser"))
+
+
 def test_different_events_stay_apart():
     assert not same_event(ev(BAND), ev("Session Stormy Wednesday", start="2026-11-18T20:00"))  # other day
     assert not same_event(ev(BAND), ev("Session Stormy Wednesday", venue="Unterfahrt"))       # other place

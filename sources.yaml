@@ -13,7 +13,7 @@
 #                          glockenbachwerkstatt, misterbs, swinginmunich, ticketmaster,
 #                          inmuenchen,
 #                          oksanapavlova, rheinpfalz_schwabing, gansamwasser,
-#                          antons, kultcafe, village, hepcat, tollwood, stragula, arsmusica,
+#                          antons, mario_spelthan, kultcafe, village, hepcat, tollwood, stragula, arsmusica,
 #                          truderinger_kulturkreis, mvp, minnathiel, giesinger_bahnhof, rockthatswing,
 #                          swingandthecity,
 #                          muenchen_online (a venue page or category on muenchen-online.de)
@@ -458,6 +458,21 @@ sources:
       latlon: [48.1372, 11.5755]
       radius_km: 30
 
+  - id: mario-spelthan
+    name: Mario Spelthan
+    kind: aggregator       # one site for several bands: as a `band`, its name would go before every title
+    url: https://marios-music.de/
+    adapter: mario_spelthan
+    enabled: true
+    default_type: concert
+    filter: none           # blues guitarist; dates of The Ramblers, The Bootleg Twins and Blue4Two. Listed last, so
+                           # that the venues' and magazines' own listings of a gig win
+    params:
+      only_postcodes: "8[0-6]\\d{3}"   # they also play the Bavarian Forest
+      postcodes: {Fürstenfeldbruck: 82256}   # missing in one address, which would make it a Munich gig
+      skip_venues:
+        - Kultcafe         # scraped above; it announces the Hubert Hofherr Band for 19.02.2027, he The Ramblers
+
   # --- Hand-curated --------------------------------------------------------
   - id: manual
     name: Curated
@@ -555,10 +570,6 @@ sources:
 #      welcome; Sportgaststätte Agilolfinger, Agilolfingerstr. 6) — http://bluesharp-muenchen.de/termine.html
 #      found 2026-12-26. Static HTML with all dates of 2027 (14.01., 11.02., 11.03., 15.04. ... 09.12.), no times or venue
 #      on that page. Not in the scrape; eleven dates a year, so manual_events.yaml is enough.
-#  - Mario Spelthan (blues guitarist; dates of his bands The Ramblers and Blue4Two) — https://marios-music.de/
-#      found 2026-12-26. Static HTML with date, venue and address. Lists gigs the scrape lacks (Kleines Theater Haar 13.01.2027,
-#      Central Café Fürstenfeldbruck 22.05.2027, Alte Utting 24.06. and 01.07.2027) next to ones it has (Kultur-Etage
-#      Messestadt, Glockenbachwerkstatt).
 #  - Central Café Fürstenfeldbruck (bar with live music most Saturdays, mostly rock covers) — https://central-cafe-ffb.de/
 #      found 2026-12-26. Has The Events Calendar API, so the tribe_events adapter should read it without new code. No gig
 #      billed as blues among 13 upcoming; two mention it in the blurb (Told you so 13.02., The Creeping Candies 20.02.2027).

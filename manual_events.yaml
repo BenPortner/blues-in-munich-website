@@ -11,3 +11,13 @@
 #   description: Three days of blues dance workshops and parties.
 #   school_name: Some School      # optional: links the school on the card
 #   school_url: https://example.org
+
+- title: "Cordoba78 (Muffat Winterfest)"
+  type: concert
+  start: 2027-01-05T20:30
+  url: https://www.muffatwerk.de/de/events/muffat-winterfest-2027-01-05
+  venue: Muffatwerk
+  address: Zellstraße 4, 81667 München
+  description: >-
+    Blues-Gitarren, Soul-Klavier und deutscher Indie-Pop: Cordoba78 sind Headliner des Muffat Winterfests.
+    Außerdem: Fruchtiger Beigeschmack, Kobrakasino; zweite Bühne mit Elena Rud, NIKRA, Fahrlænd.

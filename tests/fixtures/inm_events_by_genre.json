@@ -1,0 +1,33 @@
+[
+ {
+  "id": 1122964,
+  "link": "https://www.in-muenchen.de/events/cardinal-black-2027.html",
+  "title": {
+   "rendered": "Cardinal Black"
+  },
+  "content": {
+   "rendered": "<!-- event-legacy-head:start -->\n\n<div class=\"event-legacy-head\">\n<p class=\"event-legacy-when\"><strong>Mittwoch, 05.05.2027, 20:00 Uhr</strong> <a href=\"#tickets\">Tickets</a></p>\n<p class=\"event-legacy-where\"><strong>Muffatwerk / Ampere</strong>, Zellstraße 4, 81667 München</p>\n<p class=\"event-legacy-theme\"><a href=\"/konzerte\">Konzerte</a></p>\n<h2 class=\"event-legacy-title\">Cardinal Black</h2>\n</div>\n\n<!-- event-legacy-head:end -->\n\n\n<div class=\"event-description\" id=\"beschreibung\">\n<h3>The Second Sign of Life Tour</h3><p></p><p>2027 geht das walisische Trio auf seine bislang größte Headliner-Tour und bringt das neue Album „Second Sign of Life“ mit, das am 29. Januar 2027 bei Thirty Tigers erscheint. Aufgenommen hat die Band es zwischen den Terminen einer Europatournee in den Clouds Hill Studios in Hamburg, selbst produziert und selbst aufgenommen.</p><p></p><p>Bisher spielte die Band ausverkaufte Konzerte im Londoner Shepherd&#8217;s Bush Empire, im Gramercy Theatre in New York und im Troubadour in Los Angeles und stand als Support von Peter Frampton in der Royal Albert Hall auf der Bühne.</p><p></p><p>Einlass ab 19 Uhr.</p><p></p><h3>Reinhören</h3><iframe title=\"Spotify Embed: Cardinal Black\" style=\"border-radius: 12px\" width=\"100%\" height=\"352\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\" src=\"https://open.spotify.com/embed/artist/39oKFGoKzTEZlc8PMP7kQ3?utm_source=oembed\"></iframe><iframe loading=\"lazy\" title=\"Cardinal Black - Morning Light (Live)\" width=\"640\" height=\"360\" src=\"https://www.youtube.com/embed/xU_dg-yieLk?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>\n</div>"
+  },
+  "excerpt": {
+   "rendered": "<p>Das walisische Trio stellt auf seiner bislang größten Headliner-Tour das neue Album vor.</p>\n",
+   "protected": false
+  },
+  "_embedded": {
+   "wp:term": [
+    [
+     {
+      "name": "Konzerte",
+      "taxonomy": "event_category"
+     }
+    ],
+    [],
+    [
+     {
+      "name": "Rock und Blues",
+      "taxonomy": "event_genre"
+     }
+    ]
+   ]
+  }
+ }
+]

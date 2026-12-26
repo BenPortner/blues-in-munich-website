@@ -257,11 +257,45 @@ def test_inmuenchen_records_categories():
     assert events["Neuhauser Musiknacht"].categories == ["Festivals", "Konzerte"]
 
 
-def test_inmuenchen_stops_after_short_page(make_ctx):
-    ctx = make_ctx({"https://www.in-muenchen.de/wp-json/": "inm_events.json"})
-    events = inmuenchen.scrape({"id": "inm", "url": "https://www.in-muenchen.de/"}, ctx)
-    assert len(events) == 4 and len(ctx.http.calls) == 1
-    assert ctx.http.calls[0][1]["search"] == "blues"
+class InMuenchenApi:
+    """Answers the text search, the genre lookup and the listings by genre."""
+
+    def __init__(self, genres):
+        self.genres, self.calls = genres, []
+
+    def text(self, url, params=None, delay=None):
+        self.calls.append((url.rsplit("/", 1)[-1], params))
+        if url.endswith("/event_genre"):
+            return json.dumps([{"id": g} for g in self.genres])
+        found = json.loads(fixture("inm_events.json"))
+        if "event_genre" in params:  # one listing the search has too, one it misses
+            found = [e for e in found if "Peter Karp" in e["title"]["rendered"]]
+            found += json.loads(fixture("inm_events_by_genre.json"))
+        return json.dumps(found)
+
+
+def scrape_inmuenchen(make_ctx, genres):
+    ctx = make_ctx()
+    ctx.http = InMuenchenApi(genres)
+    return inmuenchen.scrape({"id": "inm", "url": "https://www.in-muenchen.de/"}, ctx), ctx.http.calls
+
+
+def test_inmuenchen_searches_text_and_genres(make_ctx):
+    events, calls = scrape_inmuenchen(make_ctx, [8450, 10873])
+    # short pages: one request per query
+    assert [name for name, _ in calls] == ["in-event-listing", "event_genre", "in-event-listing"]
+    assert calls[0][1]["search"] == calls[1][1]["search"] == "blues"
+    assert calls[2][1]["event_genre"] == "8450,10873" and "search" not in calls[2][1]
+    # "Cardinal Black" never says blues in its text; Peter Karp comes from both queries but is listed once
+    assert len(events) == 5 and len({e.url for e in events}) == 5
+    [cardinal] = [e for e in events if e.title == "Cardinal Black"]
+    assert (cardinal.start, cardinal.venue) == ("2027-05-05T20:00", "Muffatwerk / Ampere")
+    assert cardinal.tags == ["Rock und Blues"] and keep(cardinal, "blues_title")
+
+
+def test_inmuenchen_without_blues_genres_skips_the_second_query(make_ctx):
+    events, calls = scrape_inmuenchen(make_ctx, [])
+    assert len(events) == 4 and len(calls) == 2
 
 
 def test_jsonld_events():

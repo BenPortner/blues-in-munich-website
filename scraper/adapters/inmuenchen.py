@@ -10,6 +10,9 @@ blues anywhere (~170, almost all upcoming; past listings drop out). Each has:
                      before: "<strong>Freitag, 16.10.2026<br>19:30 Uhr – 23:00 Uhr</strong>"
                      or "Samstag, 24.10.2026 20:00 Uhr bis Sonntag, 25.10.2026 02:00 Uhr",
                      then "<p><strong>Venue</strong> / <strong>Room</strong>, Street 1, 80331 München<br>…"
+The search reads only the title and text, not the genres: "Cardinal Black" (genre "Rock und Blues", 05/2027) never
+says blues. So a second query asks for the listings of every genre with blues in its name (/event_genre?search=blues,
+~40 of them, from "Bluesrock" to "Akustische Blues Session"); ~40 listings, nearly all of them known from the search.
 Genres become tags, so `filter: blues_title` keeps listings whose title or genre
 says blues and drops ones that only mention it in the description.
 Listings saying "Aktuell keine Termine" (no dates) are skipped.
@@ -19,7 +22,7 @@ Listings saying "Aktuell keine Termine" (no dates) are skipped.
 Categories are only recorded here; when events.json is built, the source's `concert_categories`
 decide which listings are concerts (the others, e.g. musical cabaret, become "other").
 
-params.max_pages: pages of 100 listings to read (default 3).
+params.max_pages: pages of 100 listings to read per query (default 3).
 """
 from __future__ import annotations
 
@@ -39,22 +42,33 @@ _TIME = re.compile(r"(?<!\d)(\d{1,2}):(\d{2})(?!\d)")
 
 @adapter("inmuenchen")
 def scrape(source, ctx):
-    api = urljoin(source["url"], "/wp-json/wp/v2/in-event-listing")
+    api = urljoin(source["url"], "/wp-json/wp/v2/")
     params = source.get("params", {})
-    events = []
-    for page in range(1, params.get("max_pages", 3) + 1):
-        raw = ctx.http.text(api, {
-            "search": params.get("search", "blues"),
+    search, max_pages = params.get("search", "blues"), params.get("max_pages", 3)
+    items = _listings(ctx, api, {"search": search}, max_pages)
+    genres = json.loads(ctx.http.text(api + "event_genre", {
+        "search": search, "per_page": PER_PAGE, "_fields": "id"}))
+    if genres:  # an empty list of ids would match every listing
+        ids = ",".join(str(g["id"]) for g in genres)
+        items += _listings(ctx, api, {"event_genre": ids}, max_pages)
+    unique = {item["link"]: item for item in items}
+    return parse(list(unique.values()), source.get("default_type", "concert"))
+
+
+def _listings(ctx, api: str, query: dict, max_pages: int) -> list[dict]:
+    items = []
+    for page in range(1, max_pages + 1):
+        batch = json.loads(ctx.http.text(api + "in-event-listing", {
+            **query,
             "per_page": PER_PAGE,
             "page": page,
             "_embed": "wp:term",
             "_fields": "id,link,title,content,excerpt,_links,_embedded",
-        })
-        items = json.loads(raw)
-        events.extend(parse(items, source.get("default_type", "concert")))
-        if len(items) < PER_PAGE:
+        }))
+        items.extend(batch)
+        if len(batch) < PER_PAGE:
             break
-    return events
+    return items
 
 
 def parse(items: list[dict], default_type: str = "concert") -> list[Event]:

@@ -404,7 +404,7 @@ sources:
     adapter: inmuenchen
     enabled: true
     default_type: concert
-    filter: blues_title    # API search matches any mention; keep blues in title or genre
+    filter: blues_title    # read by text search and by blues genres; keep blues in title or genre
     concert_categories: [Konzerte]  # blues cabaret, shows and plays are listed as "other"
     exclude:
       - Prinzregenten-Blues  # "Bin I Kini?!", a comedy play

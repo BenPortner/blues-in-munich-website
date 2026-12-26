@@ -30,6 +30,7 @@ The scrape targets are listed in [`sources.yaml`](sources.yaml). Currently enabl
 | Wirtshaus im Schlachthof | venue | cabaret and roots stage (The Events Calendar API), gigs whose blurb says blues (not just "bluesig") |
 | Hofspielhaus | venue | small theatre off Marienplatz, dates whose title or subtitle says blues |
 | KOM Olching | venue | Olching's culture centre, dates whose title or tagline says blues |
+| KultCafe Gilching | venue | live music most evenings (WordPress API), gigs filed under the genre Blues |
 | SwinginMunich.de | aggregator | swing dance calendar, filtered to events that mention blues |
 | IN München | aggregator | city magazine listings whose title or genre says blues (WordPress API) |
 | Ticketmaster | aggregator | genre "Blues" within 30 km of Munich (needs a free API key) |

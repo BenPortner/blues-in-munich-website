@@ -13,7 +13,7 @@
 #                          glockenbachwerkstatt, misterbs, swinginmunich, ticketmaster,
 #                          inmuenchen,
 #                          oksanapavlova, rheinpfalz_schwabing, gansamwasser,
-#                          village, hepcat, tollwood, stragula, arsmusica,
+#                          kultcafe, village, hepcat, tollwood, stragula, arsmusica,
 #                          truderinger_kulturkreis, mvp, minnathiel, giesinger_bahnhof, rockthatswing,
 #                          swingandthecity,
 #                          muenchen_online (a venue page or category on muenchen-online.de)
@@ -287,6 +287,15 @@ sources:
     default_type: concert
     filter: blues          # Olching's culture centre: matinees, music school, cabaret, now and then a blues act
 
+  - id: kultcafe-gilching
+    name: KultCafe Gilching
+    kind: venue
+    url: https://kult.cafe/
+    adapter: kultcafe
+    enabled: true
+    default_type: concert
+    filter: blues_title    # small stage ~20 km W, live music most evenings; the genres (Blues, Classic Rock, ...) are tags
+
   - id: ars-musica
     name: ars musica e.V.
     kind: venue
@@ -512,6 +521,9 @@ sources:
 #      found 2026-12-04 via the Rheinpfalz Schwabing blurb for the Schwabinger Blues-Nacht (18.12.). The site did not
 #      respond (connection failed); no session dates found online (one past blues gig, 11.10.2025, on Shazam). Not
 #      scrapable as of now; worth rechecking or asking for dates for manual_events.yaml.
+#      checked 2026-12-26: the site answers again, over plain http — http://antons-online.de/veranstaltungen (static HTML,
+#      li.event with the full date and time in a title attribute); easy custom adapter. Upcoming: Sir Oliver Mally &
+#      Peter Schneider (16.01.2027), Munich Blues Session (30.01.2027; last Saturday of the month). Not in the scrape.
 #  - Freies Musikzentrum München (music school with a concert series, Ismaninger Str. 29; hosted Westend Blues Band's
 #      "Woman in Blues") — https://www.freies-musikzentrum.de/programm/konzerte.html
 #      found 2026-12-04. Static HTML with dated entries (Sa., 05.12.2026 ...). No blues among the upcoming concerts
@@ -520,3 +532,18 @@ sources:
 #      Fliegauf, Dr. Will & Saschmo) — https://www.barschwein.de/
 #      found 2026-12-18. Own site is only an imprint page, no programme; its gigs already come in through IN München
 #      (Körber Krohn Fliegauf 28.10./25.11.2026). No upcoming dates seen. Not scrapable; covered via IN München.
+#  - Brennerei Pentenried (Krailling, ~20 km SW; event location with a public "Live!" programme) —
+#      https://www.brennerei-pentenried.de/live
+#      found 2026-12-26. Squarespace: /live?format=json lists the events with start times. One blues gig among 9 upcoming
+#      (Jakarta Blues Band, 31.01.2027, 18:00), not in the scrape. Low yield; manual_events.yaml may do.
+#  - Bluesharp Stammtisch München (monthly blues harp players' meet-up with a guest guitarist, music from 20:00, listeners
+#      welcome; Sportgaststätte Agilolfinger, Agilolfingerstr. 6) — http://bluesharp-muenchen.de/termine.html
+#      found 2026-12-26. Static HTML with all dates of 2027 (14.01., 11.02., 11.03., 15.04. ... 09.12.), no times or venue
+#      on that page. Not in the scrape; eleven dates a year, so manual_events.yaml is enough.
+#  - Mario Spelthan (blues guitarist; dates of his bands The Ramblers and Blue4Two) — https://marios-music.de/
+#      found 2026-12-26. Static HTML with date, venue and address. Lists gigs the scrape lacks (Kleines Theater Haar 13.01.2027,
+#      Central Café Fürstenfeldbruck 22.05.2027, Alte Utting 24.06. and 01.07.2027) next to ones it has (Kultur-Etage
+#      Messestadt, Glockenbachwerkstatt).
+#  - Central Café Fürstenfeldbruck (bar with live music most Saturdays, mostly rock covers) — https://central-cafe-ffb.de/
+#      found 2026-12-26. Has The Events Calendar API, so the tribe_events adapter should read it without new code. No gig
+#      billed as blues among 13 upcoming; two mention it in the blurb (Told you so 13.02., The Creeping Candies 20.02.2027).

@@ -11,6 +11,7 @@ from . import (  # noqa: F401
     inmuenchen,
     jsonld,
     kom_olching,
+    kultcafe,
     manual,
     mfgigcal,
     minnathiel,

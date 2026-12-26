@@ -2,6 +2,7 @@
 from . import (  # noqa: F401
     antons,
     arsmusica,
+    bluesharp_stammtisch,
     boogie_baeren,
     gansamwasser,
     giesinger_bahnhof,

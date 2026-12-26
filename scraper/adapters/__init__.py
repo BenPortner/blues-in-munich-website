@@ -32,4 +32,5 @@ from . import (  # noqa: F401
     unterfahrt,
     village,
     vintage_club,
+    wix_events,
 )

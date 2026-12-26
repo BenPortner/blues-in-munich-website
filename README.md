@@ -32,6 +32,7 @@ The scrape targets are listed in [`sources.yaml`](sources.yaml). Currently enabl
 | KOM Olching | venue | Olching's culture centre, dates whose title or tagline says blues |
 | KultCafe Gilching | venue | live music most evenings (WordPress API), gigs filed under the genre Blues |
 | Antons | venue | Giesing bar (monthly Munich Blues Session, blues duos), dates whose title or blurb says blues |
+| Kulturkeller | venue | Westend jam and gig cellar (Wix Events), dates whose title or blurb says blues |
 | SwinginMunich.de | aggregator | swing dance calendar, filtered to events that mention blues |
 | IN München | aggregator | city magazine listings whose title or genre says blues (WordPress API) |
 | Ticketmaster | aggregator | genre "Blues" within 30 km of Munich (needs a free API key) |

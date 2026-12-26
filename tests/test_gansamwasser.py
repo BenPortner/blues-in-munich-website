@@ -17,6 +17,29 @@ def test_gansamwasser_subpages():
         OCTOBER, PROG + "herbstfest/", PROG + "kinderprogramm/", PROG + "open-stages/"]
 
 
+def test_gansamwasser_subpages_only_in_the_menu():
+    # end of 2026: the overview's buttons still named November and December, the menu had January/February
+    html = """<nav><a href="/kulturprogramm/">Kulturprogramm</a>
+        <a href="/kulturprogramm/programm-dezember/">Dezember</a>
+        <a href="/kulturprogramm/programm-januar-februar/">Januar/Februar</a><a href="/speisekarte/">Speisekarte</a></nav>
+        <div id="content_area"><a href="/kulturprogramm/programm-november/">November</a>
+        <a href="/kulturprogramm/programm-dezember/">Dezember</a></div>"""
+    assert gansamwasser.subpages(html, PROG) == [
+        PROG + "programm-november/", PROG + "programm-dezember/", PROG + "programm-januar-februar/"]
+
+
+def test_gansamwasser_skips_a_date_with_the_wrong_weekday():
+    def event(day, act):
+        return f"""<div class="j-module j-callToAction"><a>{day}</a></div>
+            <div class="j-module j-header"><h2>Livemusik: {act}</h2></div>
+            <div class="j-module j-text"><p>14:00 - 16:00 Uhr</p></div><div class="j-module j-hr"></div>"""
+    html = '<div id="content_area">' + event("Fr, 01. Januar 2027", "Blue 4 Two") \
+        + event("So, 02. März 2027", "Chicken & Rice") + event("Mi, 06. Januar 2027", "Mo Skeeto") + "</div>"
+    events = gansamwasser.parse(html, PROG + "programm-januar-februar/", TODAY)
+    assert [(e.title, e.start) for e in events] == [
+        ("Blue 4 Two", "2027-01-01T14:00"), ("Mo Skeeto", "2027-01-06T14:00")]
+
+
 def test_gansamwasser_month_page():
     events = parse("gaw_programm.html")
     assert [(e.title, e.start, e.end) for e in events] == [

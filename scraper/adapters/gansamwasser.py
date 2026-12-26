@@ -2,8 +2,8 @@
 
 The free culture programme (organised by LUMA e.V.) lives on Jimdo pages under
 /kulturprogramm/: one page per month (/kulturprogramm/programm-<monat>/) plus specials
-(/herbstfest/, /kinderprogramm/, /open-stages/), all linked from the overview; the
-Christmas market /winterzauber/ gets its own page. Inside #content_area each event is a
+(/herbstfest/, /kinderprogramm/, /open-stages/), linked from the overview's buttons or only
+from the site menu (/kulturprogramm/programm-januar-februar/, 12/2026); the Christmas market /winterzauber/ gets its own page. Inside #content_area each event is a
 run of Jimdo modules, separated by j-hr rules. Two layouts:
   - month and series pages: a.j-calltoaction-link "So, 18. Oktober 2026" (a button linking
     to "/"), h2 "Livemusik: Parkoustics", a j-text "14:00 - 16:00 Uhr", then j-text blurbs;
@@ -12,10 +12,13 @@ run of Jimdo modules, separated by j-hr rules. Two layouts:
   - one-day specials (Herbstfest): the date is a heading at the top ("Samstag, den
     17. Oktober 2026", or a range "27.11.2026 - 01.01.2027"); the sections below have no
     date of their own, only a heading and a j-text time, and take the page's date.
+A date whose weekday doesn't fit is a typo ("So, 02. März 2027", a Tuesday, listed between 1 and
+6 January): the event is left out rather than listed on the wrong day.
 There are no detail pages, so events link to the page they are on.
 """
 from __future__ import annotations
 
+import logging
 import re
 from urllib.parse import unquote, urljoin
 
@@ -24,12 +27,15 @@ from ..models import Event, guess_type
 from ..registry import adapter
 from ._html import soup, text
 
+log = logging.getLogger("scraper")
 VENUE = "Café Gans am Wasser"
 ADDRESS = "Mollsee im Westpark, 81373 München"
 SUBPAGE = re.compile(r"^/kulturprogramm/[^/]+/?$")
 EXTRA_PAGES = ["/winterzauber/"]
 LIVE_MUSIC = re.compile(r"^live\s*musik\s*:\s*", re.I)
 CANCELLED = re.compile(r"\babgesagt\b", re.I)
+_WEEKDAY = re.compile(r"\s*(Mo|Di|Mi|Do|Fr|Sa|So)\b")
+_WEEKDAYS = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
 # decoration around headings ("🍁 HERBSTFEST 🍁")
 TITLE_TRIM = re.compile(r"^[^\w(„\"]+|[^\w).!?“\"]+$")
 
@@ -46,9 +52,10 @@ def scrape(source, ctx):
 
 
 def subpages(html, base_url):
-    """Programme pages linked from the overview, in order, without duplicates."""
+    """Programme pages linked from the overview's content, then from the site menu, without duplicates."""
     pages = []
-    for a in soup(html).select("#content_area a[href]"):
+    page = soup(html)
+    for a in page.select("#content_area a[href]") + page.select("nav a[href]"):
         if SUBPAGE.match(unquote(a["href"])):
             url = urljoin(base_url, a["href"])
             if url not in pages:
@@ -79,6 +86,9 @@ def parse(html, base_url, today=None):
             days = find_dates(body, today=today)
             if days:  # a date button starts the next event
                 flush()
+                if not _weekday_fits(body, days[0]):
+                    log.warning("gansamwasser: skipped an event, weekday and date don't match: %s", body)
+                    days = []
                 current = _block(days)
             elif body.isdigit() and len(body) == 4:  # a "2026" button heads a series' date list
                 year = int(body)
@@ -109,6 +119,11 @@ def parse(html, base_url, today=None):
                 current["text"].append(body)
     flush()
     return events
+
+
+def _weekday_fits(label, day):
+    m = _WEEKDAY.match(label)
+    return not m or _WEEKDAYS[day.weekday()] == m[1]
 
 
 def _dated_lines(module, block, base_url, year, today):

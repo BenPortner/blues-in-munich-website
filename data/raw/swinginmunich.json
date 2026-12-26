@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-25T10:53:47+00:00",
+ "scraped_at": "2026-12-26T10:24:41+00:00",
  "status": {
   "id": "swinginmunich",
   "name": "SwinginMunich.de",
@@ -9,32 +9,6 @@
   "found": 50
  },
  "events": [
-  {
-   "title": "Balboa / Shag Night - Update: Dieses Mal Haus Boogie Bären, Raum OBEN",
-   "type": "social",
-   "start": "2026-12-25T20:00",
-   "end": "2026-12-25T23:00",
-   "url": "https://swinginmunich.de/?event=balboa-shag-night-maratonga-14",
-   "venue": "Maratonga",
-   "address": "Innere-Wiener-Straße 19, München, 81667",
-   "description": "UPDATE – Verlegung des Events vom 24.12. auf den 25.12.26, da das Maratonga am 24.12. geschlossen hat. OG im Vereinsheim der Boogie-Bären, Gneisenaustraße 16 20-23 Uhr. Eintritt 5,-€ : bitte bei der DJ:ane bezahlen. ———————————————————– Balboa & Shag im Maratonga! Im UG des Hofbräukellers. Anfahrt: U4/U5 Max-Weber-Platz Zeit: 20-23 Uhr",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "DJ:ane",
-    "Eintritt",
-    "München",
-    "Social Dance"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Fifties Record Hop",
    "type": "social",
@@ -1278,6 +1252,31 @@
    "start": "2027-05-30T19:15",
    "end": "2027-05-30T23:15",
    "url": "https://swinginmunich.de/?event=fifties-record-hop-archiv-2723-2027-05-30",
+   "venue": "Vintage Club",
+   "address": "Sonnenstr. 12b / 3. OG, München, 80331",
+   "description": "Fifties Record Hop mit wechselnden DJs. Bitte den aktuellen Termin und Eintritt im Programm des Vintage Club prüfen.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "DJ:ane",
+    "München",
+    "Social Dance"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Fifties Record Hop",
+   "type": "social",
+   "start": "2027-06-06T19:15",
+   "end": "2027-06-06T23:15",
+   "url": "https://swinginmunich.de/?event=fifties-record-hop-archiv-2723-2027-06-06",
    "venue": "Vintage Club",
    "address": "Sonnenstr. 12b / 3. OG, München, 80331",
    "description": "Fifties Record Hop mit wechselnden DJs. Bitte den aktuellen Termin und Eintritt im Programm des Vintage Club prüfen.",

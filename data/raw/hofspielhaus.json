@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-25T10:53:28+00:00",
+ "scraped_at": "2026-12-26T10:24:26+00:00",
  "status": {
   "id": "hofspielhaus",
   "name": "Hofspielhaus",
   "url": "https://www.hofspielhaus.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 70
+  "found": 69
  },
  "events": [
-  {
-   "title": "Und morgen kommt der Hartmann",
-   "type": "concert",
-   "start": "2026-12-25T20:00",
-   "end": null,
-   "url": "https://www.hofspielhaus.de/stuecke/und-morgen-kommt-der-hartmann/",
-   "venue": "Hofspielhaus",
-   "address": "Falkenturmstraße 8, 80331 München",
-   "description": "Mit André Hartmann",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [
-    "Musikkabarett"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Loriots dramatische Werke",
    "type": "concert",

@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-26T10:24:07+00:00",
+ "scraped_at": "2026-12-27T10:33:55+00:00",
  "status": {
   "id": "gans-am-wasser",
   "name": "Café Gans am Wasser",
   "url": "https://www.gansamwasser.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 11
+  "found": 17
  },
  "events": [
   {
@@ -221,6 +221,144 @@
    "venue": "Café Gans am Wasser",
    "address": "Mollsee im Westpark, 81373 München",
    "description": "Gypsy Swing meets Chet Baker. Zurücklehnen, genießen, tanzen. Die JamKitchen kocht heißen Swing für euch.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Livemusik"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Blue 4 Two",
+   "type": "concert",
+   "start": "2027-01-01T14:00",
+   "end": "2027-01-01T16:00",
+   "url": "https://www.gansamwasser.de/kulturprogramm/programm-januar-februar/",
+   "venue": "Café Gans am Wasser",
+   "address": "Mollsee im Westpark, 81373 München",
+   "description": "Ein Blues-Folk-Duo mit Mario Spelthan und Holger Marco Lang, das Geschichten erzählt, die direkt ins Herz gehen. Sie sind ein Blues-Folk-Duo, das mit Gitarren, Mundharmonika und zweistimmigem Gesang Klassiker und Filetstücke des Genres neu interpretiert. Mal melancholisch, mal dynamisch, aber immer mit Hingabe spielen wir für Euch bekannte und weniger bekannte Stücke großer Blues-, Folk- und Pop-Interpret*innen. Webseite",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Livemusik"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Mo Skeeto",
+   "type": "concert",
+   "start": "2027-01-06T14:00",
+   "end": "2027-01-06T16:00",
+   "url": "https://www.gansamwasser.de/kulturprogramm/programm-januar-februar/",
+   "venue": "Café Gans am Wasser",
+   "address": "Mollsee im Westpark, 81373 München",
+   "description": "MO SKEETO, unter bürgerlichem Namen als Daniel bekannt, ist ein Musiker und Produzent aus München. Seine Musik lässt sich am besten ins Genre Elektro-Pop / Pop einordnen. Neben tiefen Bass- und prägnanten Lead-Synths setzt er bei seinen Kompositionen auch Gitarren und natürlich seine Stimme gekonnt in Szene. Aktuell tritt er überwiegend Solo auf und gibt dabei seine Songs in rein akustischer Form zum Besten. Auch in dieser ruhigeren, akustischen Version sind seine Songs genau so energetisch, mitreisend und mitsingbar. Instagram",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Livemusik"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Azur",
+   "type": "concert",
+   "start": "2027-02-07T14:00",
+   "end": "2027-02-07T16:00",
+   "url": "https://www.gansamwasser.de/kulturprogramm/programm-januar-februar/",
+   "venue": "Café Gans am Wasser",
+   "address": "Mollsee im Westpark, 81373 München",
+   "description": "Wir sind Jonas und Kathi und mit unserem Akustik Duo Azur spielen wir Cover-Songs für verschiedenste Anlässe. Unsere musikalische Reise begann 2018 beim Film-Konzert des Musikzentrums Petershausen. Einige Jahre später entstand daraus unser Duo Azur und seither begleiten wir unterschiedlichste Feierlichkeiten oder Konzerte. Unser Repertoire ist vielseitig und reicht von klassischen deutschen Oldies bis hin zu modernen Pop-Songs. Je nach Anlass gestalten wir unsere Musik mit Akustik-Gitarre und zweistimmigem Gesang – mal gefühlvoll, mal peppig. Mit unserer Musik möchten wir Menschen berühren und legen daher viel Wert darauf , dass unsere Versionen der Songs authentisch und mit Herz gespielt werden. Instagram",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Livemusik"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Crazy Pony",
+   "type": "concert",
+   "start": "2027-02-14T14:00",
+   "end": "2027-02-14T16:00",
+   "url": "https://www.gansamwasser.de/kulturprogramm/programm-januar-februar/",
+   "venue": "Café Gans am Wasser",
+   "address": "Mollsee im Westpark, 81373 München",
+   "description": "Die Künstler entführen Sie in eine intensive und unterhaltsame Show, in der virtuoses Banjo, ein charmant gespielter Kontrabass und wunderschöne Harmonien auf Akrobatik und unglaubliche Nummern treffen, die niemanden unberührt lassen. Das Ganze wird mit einer guten Portion englischem Humor gewürzt. Das 2011 gegründete Duo besteht aus der Westschweizerin Léa Rovero am Kontrabass und Gesang sowie dem Engländer Frank Powlesland an Banjo, Gitarre, Slide-Gitarre und Gesang. Gemeinsam verbinden sie ihre Talente und ihre Liebe zum Bluegrass und schaffen so eine einzigartige Formation. Crazy Pony ist bereits in mehr als 25 Ländern auf vier Kontinenten aufgetreten und hat bei zwei internationalen Wettbewerben den ersten Preis gewonnen. « Ein unglaublich talentiertes Duo « sie verfehlen keinen einzigen Ton, ganz egal, in welcher Position! ». Die Gruppe, die ihr 15-jähriges Bestehen feiert, hat soeben ihr viertes Album «Röstigraben Express» veröffentlicht, eine Mischung aus traditioneller Musik, die vom Duo neu arrangiert wurde, und eigenen Kompositionen. Der Röstigraben ist eine symbolische Grenze, die die französisch- und deutschsprachigen Regionen der Schweiz voneinander trennt. Diese Grenze verläuft ganz in der Nähe des Ortes, an dem das Duo seinen Sitz hat. Der Regionalzug «Röstigraben Express», der Neuenburg mit Biel verbindet, überquert diese Grenze. Auch wenn es sich nicht um eine offizielle Grenze handelt, hat sie durchaus reale Auswirkungen auf den Alltag… Ein perfektes Symbol für ein Duo, das mit seiner Musik Kulturen miteinander ins Gespräch bringt. Webseite",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Livemusik"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "That Friday Feeling",
+   "type": "concert",
+   "start": "2027-02-21T14:00",
+   "end": "2027-02-21T16:00",
+   "url": "https://www.gansamwasser.de/kulturprogramm/programm-januar-februar/",
+   "venue": "Café Gans am Wasser",
+   "address": "Mollsee im Westpark, 81373 München",
+   "description": "Das Hinter dem Namen „THAT FRIDAY FEELING“ verbirgt sich ein neues Singer/Songwriter-Duo, bestehend aus der talentierten Sängerin und Gitarristin Kristina McClave sowie dem Bluesgitarristen und Songwriter Robert Richter. Neben einigen Cover-Versionen bekannter und weniger bekannter Titel liegt der Schwerpunkt des Duos auf eigenen Songs. Die Lieder decken ein breites Spektrum ab – von humorvoll erzählten Alltagssorgen bis hin zu politischen Protestsongs. Musikalisch bewegen sich die beiden zwischen Blues und Folk, mit Einflüssen aus Rock, und orientieren sich an der Tradition der Singer/Songwriter. Handgemacht und ohne Schnörkel: Zwei Gitarren, zwei Stimmen, eine Bluesharp und jede Menge Groove – das ist das Markenzeichen dieses Duos. Robert Richter ist in der Musikszene kein Unbekannter und schreibt seit vielen Jahren. Er hat bereits zwei CDs veröffentlicht, sowohl solo als auch mit Band. Kristina McClave hat in ihrer früheren Heimat in verschiedenen Musikprojekten und Bands mitgewirkt und sich so ihren eigenen, einzigartigen Stil erarbeitet. Nach einer längeren Pause steht sie jetzt auch in ihrer neuen Heimat musikalisch am Start. Gemeinsam sind sie ein abwechslungsreiches und charismatisches Team, das mit viel Leidenschaft und Authentizität auf der Bühne steht. Webseite",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Livemusik"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Blue Rabbit Jazzband",
+   "type": "concert",
+   "start": "2027-02-28T14:00",
+   "end": "2027-02-28T16:00",
+   "url": "https://www.gansamwasser.de/kulturprogramm/programm-januar-februar/",
+   "venue": "Café Gans am Wasser",
+   "address": "Mollsee im Westpark, 81373 München",
+   "description": "Seit 2014, dem Jahr des ersten Auftritts der BLUE RABBIT JAZZ BAND bei der Firma MAN, haben sich die fünf Musiker dem Ziel verschrieben, bei Konzerten und Veranstaltungen das zu bieten, was sie selbst begeistert: Gute Musik aus dem vergangenen Jahrhundert. Wie schon der Name der Band sagt, geht es dabei um Jazz, aber nicht nur. Jedes Stück wird sorgfältig ausgewählt. Es soll eingängig und gefühlvoll sein aber auch Niveau haben. Es reicht vom St. Louis Blues und legendären Musicalmelodien der 1930er Jahren (z. B. von George Gershwin) bis hin zu den eingängigen, funkigen Nummern des Saxophonisten Groover Washington Junior aus den 1980ern. Bekannt wurden die allermeisten Stücke durch Solisten und Bands bzw. Big Bands aus den USA, aber auch aus Brasilien, Kuba und Argentinien – Bossa, Samba und Tango sind unüberhörbare Elemente jedes Auftritts der BLUE RABBIT JAZZ BAND. Die Besetzung der BLUE RABBIT JAZZ BAND ist für eine klassische Jazz Combo untypisch: Die Rhythmusgruppe besteht aus Schlagzeug (Günther Basmann), Bass (Manfred Soller) und statt Klavier einer Rhythmusgitarre, gespielt von Thomas Bauer. Das Ergebnis ist ein luftiger Sound, der bisweilen an Django Reinhardt’s Aufnahmen aus den frühen 1950er-Jahre erinnert. Dies ist die die Basis für Melodien, Riffs und Improvisationen von Michael Schmidt-Ott (Tenor- und Altsaxophon) und Akkordeon (Frank Aumann). Webseite",
    "recurrence": null,
    "dates": [],
    "tags": [

@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-26T10:23:20+00:00",
+ "scraped_at": "2026-12-27T10:33:12+00:00",
  "status": {
   "id": "boogie-baeren",
   "name": "Boogie-Bären München",
   "url": "https://www.boogie-baeren.de/",
   "kind": "school",
   "status": "ok",
-  "found": 122
+  "found": 121
  },
  "events": [
-  {
-   "title": "West Coast Swing Party",
-   "type": "social",
-   "start": "2026-12-26",
-   "end": null,
-   "url": "https://www.boogie-baeren.de/eventleser/wcs-party-26122026",
-   "venue": "Boogie-Bären Vereinsheim",
-   "address": "Gneisenaustraße 16, 80992 München",
-   "description": "West Coast Swing Party von der Community für die Community - powered by Boogie-Bären",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Übungsabend"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Social Dance Sunday",
    "type": "social",

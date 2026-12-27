@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:17:40+00:00",
+  "generated_at": "2026-12-27T10:35:01+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -1747,6 +1747,27 @@
       "id": "ef501198ad6f"
     },
     {
+      "title": "The Bootleg Twins feat. Reinhard Soll",
+      "type": "concert",
+      "start": "2026-10-03T14:00",
+      "end": "2026-10-03T16:00",
+      "url": "https://marios-music.de/auftritte/",
+      "venue": "Gans am Wasser",
+      "address": "Mollsee im Westpark, 81373 München",
+      "description": "Mit Mario Spelthan",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "mario-spelthan",
+      "source_name": "Mario Spelthan",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "8df977e6d61e"
+    },
+    {
       "title": "Blues Intensive | Jukin' & Ballroomin' with Eva & Sergio",
       "type": "workshop",
       "start": "2026-10-10",
@@ -1908,6 +1929,27 @@
       "artists": [],
       "known_artists": [],
       "id": "fa6f6db21fcd"
+    },
+    {
+      "title": "The Ramblers",
+      "type": "concert",
+      "start": "2026-10-17T20:00",
+      "end": null,
+      "url": "https://marios-music.de/auftritte/",
+      "venue": "Antons",
+      "address": "St.-Martin-Str. 7, 81541 München",
+      "description": "Mit Mario Spelthan",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "mario-spelthan",
+      "source_name": "Mario Spelthan",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "8ed32811a601"
     },
     {
       "title": "Henrik Freischlader",
@@ -2119,6 +2161,30 @@
       "artists": [],
       "known_artists": [],
       "id": "d070fb212e3a"
+    },
+    {
+      "title": "Paul Daly Band",
+      "type": "concert",
+      "start": "2026-10-23",
+      "end": null,
+      "url": "https://kult.cafe/events/paul-daly-band/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Irish Folk & Singer-Songwriter-Sound vom Feinsten! Irish Pub-Vibes im KultCafé: Am 23.10.2026 verzaubert uns die Paul Daly Band mit traditionellem irischem Folk, eigenen Songs und wunderschönen Melodien. Kommt vorbei, schnappt Euch ein kühles Bier oder Drink an der Bar und erlebt ehrliche Live-Musik, die Herz und Seele wärmt!",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues",
+        "Irish Folk"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "3ac8c2f3a328"
     },
     {
       "title": "3. Wolfratshauser Blues Festival",
@@ -2492,6 +2558,31 @@
       "id": "2a3ee4cfd49e"
     },
     {
+      "title": "Starnberg BluesRock",
+      "type": "concert",
+      "start": "2026-10-30",
+      "end": null,
+      "url": "https://kult.cafe/events/starnberg-bluesrock/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Blues & Rock direkt aus der Nachbarschaft! Am Freitag, den 30. Oktober 2026, steht das Wochenende im KultCafé im Zeichen von erdigem Blues und kraftvollem Rock! Starnberg BluesRock bringt genau die richtige Mischung aus seelenvollem Blues-Feeling, treibendem Rhythmus und packenden Gitarrensoli auf die Bühne. Die regional verankerten Musiker verstehen es meisterhaft, die Hits und Klassiker des Genres mit eigener Note und unbändiger Live-Energie zu zelebrieren. Packt Eure Freunde ein, schnappt Euch ein kühles Bier an der Bar und startet mit bester Live-Musik ins Wochenende!",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues",
+        "Rock & Pop",
+        "Soul"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "6d5c9593236b"
+    },
+    {
       "title": "Andreas Diehlmann Band",
       "type": "concert",
       "start": "2026-10-30T20:00",
@@ -2592,6 +2683,31 @@
       "id": "782bf71bc080"
     },
     {
+      "title": "Starnberg BluesRock",
+      "type": "concert",
+      "start": "2026-10-31T20:00",
+      "end": null,
+      "url": "https://kult.cafe/events/starnberg-bluesrock-2/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Doppel-Pack im Kult.Cafe: Starnberg BluesRock geht in die Verlängerung Weil ein Abend einfach nicht reicht: Nach dem Auftakt am Freitag legt Starnberg BluesRock am Samstag, den 31. Oktober 2026 ab 20:00 Uhr gleich nochmal nach! Freut Euch auf die zweite Runde mit seelenvollem Blues-Feeling, erdigen Rhythmen und packenden Gitarrensoli. Die regionalen BluesRock-Größen sorgen auch am Samstagabend für beste Stimmung, saftige Grooves und echte Club-Atmosphäre auf knapp 60 Plätzen. Wer am Freitag nicht dabei sein konnte – oder einfach direkt weitermachen möchte – sollte sich diesen Zusatztermin sich",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues",
+        "Rock & Pop",
+        "Soul"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "40234f40781d"
+    },
+    {
       "title": "Aynsley Lister (GBR)",
       "type": "concert",
       "start": "2026-10-31T20:15",
@@ -2646,6 +2762,30 @@
       ],
       "known_artists": [],
       "id": "2b490c7cd538"
+    },
+    {
+      "title": "Eric Berthold",
+      "type": "concert",
+      "start": "2026-11-03",
+      "end": null,
+      "url": "https://kult.cafe/events/eric-berthold/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Handgemachter Acoustic Rock, Folk & Westcoast-Sound! Seit 30 Jahren, mit über 200 Auftritten pro Jahr ist der Deutsch Amerikaner unermüdlich auf internationalen Bühnen on tour. Das endlose Programm des mehrfachen Musikpreisträgers umfasst Songs und Geschichten eines ganzen Jahrhunderts. Coversongs, bekanntes und unbekanntes werden authentisch und unverfälscht gerockt und auf besondere Art gespielt und präsentiert. Genießen sie ein unvergessliches Konzert voller Melodie, Energie und guter Laune und vor allem 100% -unplugged, ohne playback. Come Again Guaranteed. English Version Get ready to be ",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues",
+        "Country"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "dadaa39b8139"
     },
     {
       "title": "The Temperance Movement",
@@ -2758,6 +2898,30 @@
       ],
       "known_artists": [],
       "id": "213d535e9210"
+    },
+    {
+      "title": "Lewis Glover´s Rock Steady Blues Band",
+      "type": "concert",
+      "start": "2026-11-05T20:00",
+      "end": null,
+      "url": "https://kult.cafe/events/kultcafe-rock-festival/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Donnerstagabend ist BluesRock-Zeit mit der Rock Steady Blues Band Packender Live-Sound im KultCafe: Am 05.11.2026 ab 20:00 Uhr heizt uns die Rock Steady Blues Band ordentlich ein! Freut Euch auf ehrliche Beats, packende Soli und erstklassige Stimmung im intimen Club-Ambiente. Kommt vorbei, sichert Euch einen Platz und genießt echten Blues & Rock hautnah!",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues",
+        "Rock´n´Roll"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "1a23fb370ba2"
     },
     {
       "title": "Uli Wunner & John Brunton",
@@ -3242,6 +3406,27 @@
       "id": "8ee51229236f"
     },
     {
+      "title": "The Bootleg Twins, feat. Reinhard Soll",
+      "type": "concert",
+      "start": "2026-11-21T15:00",
+      "end": "2026-11-21T17:00",
+      "url": "https://marios-music.de/auftritte/",
+      "venue": "Ganswoanders",
+      "address": "Pilgersheimer Straße 13, 81543 München",
+      "description": "Mit Mario Spelthan",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "mario-spelthan",
+      "source_name": "Mario Spelthan",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "2f00993574d9"
+    },
+    {
       "title": "Justina Lee Brown + Biber Herrmann",
       "type": "concert",
       "start": "2026-11-21T19:30",
@@ -3452,6 +3637,34 @@
       ],
       "known_artists": [],
       "id": "9199cb9d9603"
+    },
+    {
+      "title": "Black Patti",
+      "type": "concert",
+      "start": "2026-11-24T19:00",
+      "end": null,
+      "url": "https://kult.cafe/events/fonzy-amo-albert-788-929-443/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Festival-Auftakt im KultCafe: Old-School-Blues hautnah! Start des KultCafe Blues Festivals: Am Dienstag, 24.11.2026 ab 19:00 Uhr, bringt das renommierte Duo Black Patti feinsten Roots-Blues, Ragtime und Country-Blues der 20er/30er Jahre auf die Bühne! Zweistimmiger Gesang, Akustik-Gitarren und pure Leidenschaft im intimen Club-Ambiente. Kommt vorbei, sichert Euch einen Platz und feiert mit uns den Festivalauftakt!",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [
+        {
+          "name": "Black Patti",
+          "url": "https://www.last.fm/music/Black+Patti"
+        }
+      ],
+      "known_artists": [],
+      "id": "dc8c0ef1b8e4"
     },
     {
       "title": "Black Patti",
@@ -4242,6 +4455,29 @@
       "id": "e63fc74695b6"
     },
     {
+      "title": "Mr. Blues",
+      "type": "concert",
+      "start": "2026-12-10",
+      "end": null,
+      "url": "https://kult.cafe/events/fonzy-amo-albert-788-929-443-267-772-592-402-198-803-572-578/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Blues-Power mit „Mr. Blues“ Claus Angerbauer & Band live! Perfect Blues, Folk & Rock Besetzung Claus Angerbauer: Vocals, Acoustic- and Resonatorguitars, Blues Harp Jürgen Reuter: E-Bass, Kontrabass Klaus Reichardt: Piano Über das Trio Claus Angerbauer hatte 1973 seinen ersten öffentlichen Auftritt als Sänger und Gitarrist – damals noch mit einem von ihm umgebauten Röhrenradio als Gitarrenverstärker. Seit dieser Zeit tourte der blinde Musiker mit beinahe unzähligen Band- und Soloprojekten über all die Jahrzehnte hinweg durch die Lande und wird auch in den kommenden Jahren weiterhin mit beeindru",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "ef220c0d62de"
+    },
+    {
       "title": "Saschmo",
       "type": "concert",
       "start": "2026-12-11T19:30",
@@ -4296,6 +4532,27 @@
       ],
       "known_artists": [],
       "id": "c95393ea1ae8"
+    },
+    {
+      "title": "Blue4Two",
+      "type": "concert",
+      "start": "2026-12-12T13:30",
+      "end": null,
+      "url": "https://marios-music.de/auftritte/",
+      "venue": "Sendlinger Bergweihnacht",
+      "address": "Am Harras, 81373 München",
+      "description": "Mit Mario Spelthan",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "mario-spelthan",
+      "source_name": "Mario Spelthan",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "4a1921b6bb43"
     },
     {
       "title": "Boogiemen’s Friends",
@@ -4471,6 +4728,52 @@
       "id": "332b11a83313"
     },
     {
+      "title": "Lost in Bavaria",
+      "type": "concert",
+      "start": "2026-12-15",
+      "end": null,
+      "url": "https://kult.cafe/events/fonzy-amo-albert-788-929-443-267-772-592-402-198-803-572-578-664-315-217/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Feinste Akustik-Klänge im Kult Cafe: „Lost in Bavaria“ – Finest Acoustic Music! Im Oktober 2026 wäre der grossartige SingerSongwriter und zweifache Grammy – Preisträger John Prine aus Chicago 80 Jahre alt geworden. „Lost in Bavaria“ widmen ihrem Lieblingskomponisten aus diesem Anlass ihr aktuelles Programm mit vielen seiner schönsten Songs, arrangiert für zwei Akustikgitarren, Bass und dreistimmigen Gesang. „ Ehrlicher Sound, locker und geil “ titelte die Süddeutsche Zeitung nach einem Konzert der Band aus München, dem ist wenig hinzuzufügen.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Acoustic",
+        "Classic Rock",
+        "Country"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "740bdc3e0ffd"
+    },
+    {
+      "title": "Blue4Two",
+      "type": "concert",
+      "start": "2026-12-15T17:00",
+      "end": "2026-12-15T18:30",
+      "url": "https://marios-music.de/auftritte/",
+      "venue": "Märchenbasar",
+      "address": "Olympiapark Süd, Spiridon-Louis-Ring 100, 80809 München",
+      "description": "Mit Mario Spelthan",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "mario-spelthan",
+      "source_name": "Mario Spelthan",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "c9d2cb7ced69"
+    },
+    {
       "title": "Mateo Navarro + Osono",
       "type": "concert",
       "start": "2026-12-16T20:30",
@@ -4589,6 +4892,31 @@
       "id": "c2cb95b1c08a"
     },
     {
+      "title": "Starnberg BluesRock",
+      "type": "concert",
+      "start": "2026-12-18",
+      "end": null,
+      "url": "https://kult.cafe/events/fonzy-amo-albert-788-929-443-267-772-592-402-198-803-572-578-664-315-217-438-461/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Genre-Mix voller Energie im KULT CAFE: „Starnberg BluesRock“ – Blues, Rock, Soul & Reggae! Am Freitag, den 18. Dezember 2026, bringt „Starnberg BluesRock“ geballte musikalische Vielfalt auf die Bühne des Kult Cafes! Die Band vom Starnberger See serviert einen mitreißenden Mix aus erdigem Blues, kraftvollem Rock, gefühlvollem Soul und entspannten Reggae-Grooves. Freut euch auf leidenschaftlich gespielte Klassiker und abwechslungsreiche Rhythmen, die sofort ins Blut gehen. Schnappt euch eure Freunde, genießt kühle Drinks an der Bar und feiert mit uns einen vielseitigen, stimmungsvollen Freitagab",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues",
+        "Classic Rock",
+        "Rock & Pop"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "4ac211ceb50b"
+    },
+    {
       "title": "Schwabinger Blues Nacht",
       "type": "concert",
       "start": "2026-12-18T20:00",
@@ -4638,6 +4966,34 @@
       ],
       "known_artists": [],
       "id": "62c8b6e8743a"
+    },
+    {
+      "title": "Jakarta Blues Band",
+      "type": "concert",
+      "start": "2026-12-19",
+      "end": null,
+      "url": "https://kult.cafe/events/fonzy-amo-albert-788-929-443-267-772-592-402-198-803-572-578-664-315-217-438-461-272/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Chicago Blues vom Feinsten mit der Jakarta Blues Band Am Samstag, den 19. Dezember 2026, verwandelt die „Jakarta Blues Band“ das Kult Cafe in einen echten Chicagoer Blues-Club! Unter dem Motto „Chicago Blues at its Best“ erwartet euch ein Abend voller elektrisierender Gitarren-Riffs, treibender Shuffles und authentischer Blues-Atmosphäre. Mit jeder Menge Spielfreude, satten Grooves und echter Leidenschaft für den klassischen Electric Blues bringt die Band die Bühne zum Beben. Schnappt euch ein kühles Getränk an der Bar, lasst euch vom unverfälschten Chicago-Sound mitreißen und feiert mit uns e",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [
+        {
+          "name": "Jakarta Blues Band",
+          "url": "https://www.last.fm/music/Jakarta+Blues+Band"
+        }
+      ],
+      "known_artists": [],
+      "id": "5660394b1b38"
     },
     {
       "title": "Tricia und Band",
@@ -4767,6 +5123,27 @@
       "id": "87948ef2c27b"
     },
     {
+      "title": "Blue4Two",
+      "type": "concert",
+      "start": "2026-12-21T19:00",
+      "end": null,
+      "url": "https://marios-music.de/auftritte/",
+      "venue": "Ganswoanders",
+      "address": "Pilgersheimer Straße 13, 81543 München",
+      "description": "Mit Mario Spelthan",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "mario-spelthan",
+      "source_name": "Mario Spelthan",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "fabcbbda7351"
+    },
+    {
       "title": "Jazzz Session Titus Waldenfels",
       "type": "concert",
       "start": "2026-12-21T19:00",
@@ -4790,6 +5167,31 @@
       "artists": [],
       "known_artists": [],
       "id": "ac6687409a74"
+    },
+    {
+      "title": "Mr. Zig Zag & Band",
+      "type": "concert",
+      "start": "2026-12-22",
+      "end": null,
+      "url": "https://kult.cafe/events/fonzy-amo-albert-788-929-443-267-772-592-402-198-803-572-578-664-315-217-438-461-272-756/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Groove-Feuerwerk kurz vor Weihnachten im KULT CAFE: „Mr. Zig Zag & Band“ live! Am Dienstag, den 22. Dezember 2026, wird es im KULT Café noch einmal richtig lebendig und tanzbar, bevor die ruhigen Feiertage beginnen! „Mr. Zig Zag & Band“ bringen einen mitreißenden Cocktail aus Old School Rhythm & Blues, gefühlvollem Soul, erdigem BluesRock, eingängigem Pop und beschwingtem Swing auf unsere Bühne. Mit jeder Menge Spielfreude, charmantem Entertainment und packenden Rhythmen sorgt die Band dafür, dass garantiert niemand stillsitzen kann. Schnappt euch einen Drink an der Bar, stoßt gemeinsam auf di",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues",
+        "Funk",
+        "Rock´n´Roll"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "2f85da6fa53d"
     },
     {
       "title": "Tricia Leonard & Band",
@@ -4943,6 +5345,29 @@
       "id": "f10ddc8015b6"
     },
     {
+      "title": "Blue 4 Two",
+      "type": "concert",
+      "start": "2027-01-01T14:00",
+      "end": "2027-01-01T16:00",
+      "url": "https://www.gansamwasser.de/kulturprogramm/programm-januar-februar/",
+      "venue": "Café Gans am Wasser",
+      "address": "Mollsee im Westpark, 81373 München",
+      "description": "Ein Blues-Folk-Duo mit Mario Spelthan und Holger Marco Lang, das Geschichten erzählt, die direkt ins Herz gehen. Sie sind ein Blues-Folk-Duo, das mit Gitarren, Mundharmonika und zweistimmigem Gesang Klassiker und Filetstücke des Genres neu interpretiert. Mal melancholisch, mal dynamisch, aber immer mit Hingabe spielen wir für Euch bekannte und weniger bekannte Stücke großer Blues-, Folk- und Pop-Interpret*innen. Webseite",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Livemusik"
+      ],
+      "categories": [],
+      "source_id": "gans-am-wasser",
+      "source_name": "Café Gans am Wasser",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "bf9be5ca3121"
+    },
+    {
       "title": "Zwoa Bier",
       "type": "concert",
       "start": "2027-01-02T19:30",
@@ -4971,6 +5396,27 @@
       ],
       "known_artists": [],
       "id": "e4e4dba56531"
+    },
+    {
+      "title": "Cordoba78 (Muffat Winterfest)",
+      "type": "concert",
+      "start": "2027-01-05T20:30",
+      "end": null,
+      "url": "https://www.muffatwerk.de/de/events/muffat-winterfest-2027-01-05",
+      "venue": "Muffatwerk",
+      "address": "Zellstraße 4, 81667 München",
+      "description": "Blues-Gitarren, Soul-Klavier und deutscher Indie-Pop: Cordoba78 sind Headliner des Muffat Winterfests. Außerdem: Fruchtiger Beigeschmack, Kobrakasino; zweite Bühne mit Elena Rud, NIKRA, Fahrlænd.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "manual",
+      "source_name": "Curated",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "9a9cafe779d7"
     },
     {
       "title": "Solo Blues (Electro Swing ab 20.1.) · alle Level",
@@ -5055,6 +5501,30 @@
       "id": "d6476cddc6b7"
     },
     {
+      "title": "Zed Mitchell",
+      "type": "concert",
+      "start": "2027-01-08T19:00",
+      "end": null,
+      "url": "https://kult.cafe/events/zed-mitchell-2027-01-08/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Blues-Rock zum Jahresauftakt: Zed Mitchell live im KultCafe Am Freitag, den 8. Januar 2027, startet das KultCafe mit Zed Mitchell ins neue Konzertjahr. Der Gitarrist, Sänger und Komponist stammt aus Belgrad und ist seit 1970 Berufsmusiker. Sein Blues-Rock klingt entspannt und lebt von seiner Gitarre. Ein schöner Grund, nach den Feiertagen wieder unter Leute zu gehen. Beginn ist um 19:00 Uhr. Der Eintritt ist frei, für die Künstler geht der Hut herum.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues",
+        "Classic Rock"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "db4a0a43aabd"
+    },
+    {
       "title": "Titus Waldenfels, David Miralles & Michael Reiserer: Folk, Jazz",
       "type": "concert",
       "start": "2027-01-08T20:00",
@@ -5074,6 +5544,30 @@
       "artists": [],
       "known_artists": [],
       "id": "5a466d1df9a7"
+    },
+    {
+      "title": "Rock Lounge Orchestra",
+      "type": "concert",
+      "start": "2027-01-09T19:00",
+      "end": null,
+      "url": "https://kult.cafe/events/rock-lounge-orchestra-2027-01-09/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Rock-Klassiker mit entspanntem Groove: Rock Lounge Orchestra Am Samstag, den 9. Januar 2027, spielt das Rock Lounge Orchestra Classic Rock und BluesRock im KultCafe. Die Band arrangiert bekannte Rock-Hymnen neu, mit lässigem Groove und einer Prise Jazz. Ihr werdet die Songs erkennen und trotzdem neu hören. Holt euch einen Drink an der Bar und macht es euch bequem. Beginn ist um 19:00 Uhr. Der Eintritt ist frei, für die Künstler geht der Hut herum.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues",
+        "Classic Rock"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "0c72a20d797c"
     },
     {
       "title": "Ludwig Seuss & Band",
@@ -5104,6 +5598,30 @@
       ],
       "known_artists": [],
       "id": "0cc75a5b208a"
+    },
+    {
+      "title": "BluesBusters",
+      "type": "concert",
+      "start": "2027-01-12T19:00",
+      "end": null,
+      "url": "https://kult.cafe/events/blues-busters-2027-01-12/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Jumpin’ Rockin’ Swing Blues mit den BluesBusters Am Dienstag, den 12. Januar 2027, bringen die BluesBusters Schwung in die Woche. „Jumpin’ Rockin’ Swing Blues“ steht auf dem Programm, also Blues, bei dem die Füße mitwippen. Wer Swing und Rock’n’Roll mag, ist an diesem Abend im KultCafe richtig. Beginn ist um 19:00 Uhr. Der Eintritt ist frei, für die Künstler geht der Hut herum.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues",
+        "Rock´n´Roll"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "81d0e48c0082"
     },
     {
       "title": "Blues 2 mit Clara",
@@ -5193,6 +5711,27 @@
       "id": "5a1d086b34a0"
     },
     {
+      "title": "The Ramblers",
+      "type": "concert",
+      "start": "2027-01-13T19:00",
+      "end": null,
+      "url": "https://marios-music.de/auftritte/",
+      "venue": "Kleines Theater Haar",
+      "address": "Casinostr. 6, 85540 Haar",
+      "description": "Mit Mario Spelthan",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "mario-spelthan",
+      "source_name": "Mario Spelthan",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "3a28c5682945"
+    },
+    {
       "title": "Res3rve",
       "type": "concert",
       "start": "2027-01-13T20:30",
@@ -5220,6 +5759,27 @@
       ],
       "known_artists": [],
       "id": "d50c0f7462c9"
+    },
+    {
+      "title": "Bluesharp Stammtisch mit Boris Ruge",
+      "type": "concert",
+      "start": "2027-01-14T20:00",
+      "end": null,
+      "url": "https://bluesharp-muenchen.de/termine.html",
+      "venue": "Sportgaststätte Agilolfinger",
+      "address": "Agilolfingerstr. 6, 81543 München",
+      "description": "Monatliches Treffen der Münchner Bluesharp-Spieler, zum Mitspielen oder Zuhören. Treffen ab 19 Uhr, Musik ab 20 Uhr.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "bluesharp-stammtisch",
+      "source_name": "Bluesharp Stammtisch München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "6746a5b1d166"
     },
     {
       "title": "Sir Oliver Mally Group & Peter Schneider",
@@ -5254,6 +5814,34 @@
       ],
       "known_artists": [],
       "id": "d7d20598c716"
+    },
+    {
+      "title": "Dr. Will & The Wizards",
+      "type": "concert",
+      "start": "2027-01-15T19:00",
+      "end": null,
+      "url": "https://kult.cafe/events/dr-will-und-the-wizards-2027-01-15/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Voodoo-Blues im KultCafe: Dr. Will & The Wizards Am Freitag, den 15. Januar 2027, hält der Doktor Sprechstunde. Dr. Will gehört fest zur Münchner Bluesszene, sitzt am Schlagzeug und singt. Mit seinen Wizards mischt er Blues, New-Orleans-Klänge, Roots und Rock mit viel Humor. Auch Banjo, Kontrabass und Megafon kommen zum Einsatz. Das gibt es so nur bei ihm. Beginn ist um 19:00 Uhr. Der Eintritt ist frei, für die Künstler geht der Hut herum.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [
+        {
+          "name": "Dr. Will & The Wizards",
+          "url": "https://www.last.fm/music/Dr.+Will+&+The+Wizards"
+        }
+      ],
+      "known_artists": [],
+      "id": "8ea11017f1a2"
     },
     {
       "title": "Morblus (I) - Dieter feiert seinen Geburtstag",
@@ -5352,6 +5940,32 @@
       "id": "f95515066cf4"
     },
     {
+      "title": "»Sir« Oliver Mally & Peter Schneider",
+      "type": "concert",
+      "start": "2027-01-16T20:30",
+      "end": null,
+      "url": "http://antons-online.de/veranstaltungen#:~:text=%C2%BBSir%C2%AB%20Oliver%20Mally%20%26%20Peter%20Schneider",
+      "venue": "Antons",
+      "address": "St.-Martin-Straße 7, 81541 München",
+      "description": "Das Blues Duo der Extraklasse! Zwei akkustische Gitarren, eine Harp und eine rauhe, kraftvolle Stimme von »Sir« Oliver Malley. Die Chemie zwischen Malley und Schneider ist fanzinierend und ihre musikalische Interaktion auf der Bühne ist eine Genuß für alle Sinne. Ein Muss für alle Blues-Fans!",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "antons",
+      "source_name": "Antons",
+      "school_name": null,
+      "school_url": null,
+      "artists": [
+        {
+          "name": "Sir Oliver Mally & Peter Schneider",
+          "url": "https://www.last.fm/music/Sir+Oliver+Mally+&+Peter+Schneider"
+        }
+      ],
+      "known_artists": [],
+      "id": "1819e6c661d2"
+    },
+    {
       "title": "Willy Michl – Isarindianer-Weihnacht",
       "type": "concert",
       "start": "2027-01-19T20:00",
@@ -5372,7 +5986,12 @@
       "source_name": "IN München",
       "school_name": null,
       "school_url": null,
-      "artists": [],
+      "artists": [
+        {
+          "name": "Willy Michl",
+          "url": "https://www.last.fm/music/Willy+Michl"
+        }
+      ],
       "known_artists": [],
       "id": "98f6ea7f6e56"
     },
@@ -5498,6 +6117,52 @@
       ],
       "known_artists": [],
       "id": "22d7b353aef7"
+    },
+    {
+      "title": "✨ Soul Lindy & Rhythm'n'Blues Night ✨",
+      "type": "social",
+      "start": "2027-01-23",
+      "end": null,
+      "url": "https://www.vintage-club.de/parties.aspx",
+      "venue": "Vintage Club",
+      "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+      "description": "🎶 Soul Lindy & Rhythm'n'Blues Night – Hunter is back in town! 🎧🔥 Hunter ist zurück – und legt gleich wieder am DJ-Pult los! 🎉 Freut euch auf einen unvergesslichen Abend voller Energie, großartiger Musik und bester Stimmung bei unserer Soul Lindy & Rhythm'n'Blues Night! Egal ob Lindy Hop, Boogie Woogie, Collegiate Shag, Balboa, Blues oder Soul – an diesem Abend ist für jeden Swing-Tänzer etwas dabei. Genießt eine abwechslungsreiche Mischung aus Rhythm'n'Blues, Swing & Soul , die euch garantiert nicht stillstehen lässt. 🕗 20:00 – 24:00 Uhr 🎵 DJ Hunter 🎟 Eintritt: 10 Euro Ob langjähriger Tänzer o",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "vintage-club",
+      "source_name": "Vintage Club",
+      "school_name": "Vintage Club",
+      "school_url": "https://www.vintage-club.de/",
+      "artists": [],
+      "known_artists": [],
+      "id": "28bb37200038"
+    },
+    {
+      "title": "Starnberg BluesRock",
+      "type": "concert",
+      "start": "2027-01-23T19:00",
+      "end": null,
+      "url": "https://kult.cafe/events/starnberg-bluesrock-2027-01-23/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Musicians for KultCafe: Heimspiel für Starnberg BluesRock Am Samstag, den 23. Januar 2027, kommen gute Bekannte zurück ins KultCafe. Starnberg BluesRock spielen Blues, Rock, Soul und Reggae, mit erdigen Rhythmen und ausgiebigen Gitarrensoli. Der Abend gehört zur Reihe „Musicians for KultCafe – Musiker feiern ihre Bühne“, mit der Musikerinnen und Musiker ihre Lieblingsbühne unterstützen. Beginn ist um 19:00 Uhr. Der Eintritt ist frei, für die Künstler geht der Hut herum.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues",
+        "Classic Rock",
+        "Soul"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "9627d9fc5ff1"
     },
     {
       "title": "Malis Swing Connection",
@@ -5728,6 +6393,35 @@
       "id": "90ae7942419f"
     },
     {
+      "title": "Black Patti",
+      "type": "concert",
+      "start": "2027-01-27T19:00",
+      "end": null,
+      "url": "https://kult.cafe/events/black-patti-2027-01-27/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Musicians for KultCafe: Old School Blues mit Black Patti Am Mittwoch, den 27. Januar 2027, reisen Black Patti mit euch in die 20er und 30er Jahre. Das Duo spielt Roots-Blues, Ragtime und Country-Blues mit akustischen Gitarren und zweistimmigem Gesang. Der Abend gehört zur Reihe „Musicians for KultCafe – Musiker feiern ihre Bühne“, mit der Musikerinnen und Musiker ihre Lieblingsbühne unterstützen. Beginn ist um 19:00 Uhr. Der Eintritt ist frei, für die Künstler geht der Hut herum.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Acoustic",
+        "Blues"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [
+        {
+          "name": "Black Patti",
+          "url": "https://www.last.fm/music/Black+Patti"
+        }
+      ],
+      "known_artists": [],
+      "id": "2842844c0448"
+    },
+    {
       "title": "Christian Christl – Bayoogie Masters",
       "type": "concert",
       "start": "2027-01-27T20:00",
@@ -5783,6 +6477,30 @@
       "id": "610d9cb44a0c"
     },
     {
+      "title": "RevoltBrew",
+      "type": "concert",
+      "start": "2027-01-29T19:00",
+      "end": null,
+      "url": "https://kult.cafe/events/revoltbrew-2027-01-29/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Musicians for KultCafe: Blues und Southern Rock mit RevoltBrew Am Freitag, den 29. Januar 2027, drehen RevoltBrew auf. Die vier Musiker spielen Classic Rock, Blues und Southern Rock, erdig und direkt. Dazu passt ein kühles Bier. Der Abend gehört zur Reihe „Musicians for KultCafe – Musiker feiern ihre Bühne“, mit der Musikerinnen und Musiker ihre Lieblingsbühne unterstützen. Beginn ist um 19:00 Uhr. Der Eintritt ist frei, für die Künstler geht der Hut herum.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues",
+        "Classic Rock"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "bd6270eacb30"
+    },
+    {
       "title": "Sean Athens Band",
       "type": "concert",
       "start": "2027-01-29T20:15",
@@ -5807,6 +6525,48 @@
       ],
       "known_artists": [],
       "id": "db9403c7a399"
+    },
+    {
+      "title": "LUMBERJACK special guest BlueS X",
+      "type": "concert",
+      "start": "2027-01-30T20:00",
+      "end": "2027-01-30T23:00",
+      "url": "https://www.kulturkeller.com/event-details/lumberjack-special-guest-blues-x",
+      "venue": "Kulturkeller",
+      "address": "Westendstraße 76/im Hinterhof, 80339 München",
+      "description": "Handmade Blues und Southern Rock Einlass 19:30 Eintritt frei",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "kulturkeller",
+      "source_name": "Kulturkeller",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "48654d801f6b"
+    },
+    {
+      "title": "Munich Blues Session",
+      "type": "concert",
+      "start": "2027-01-30T20:30",
+      "end": null,
+      "url": "http://antons-online.de/veranstaltungen#:~:text=Munich%20Blues%20Session",
+      "venue": "Antons",
+      "address": "St.-Martin-Straße 7, 81541 München",
+      "description": "Session-Leitung: Axel Seifert Einsteiger willkommen, Eintritt frei!",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "antons",
+      "source_name": "Antons",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "8b3a2d95c39a"
     },
     {
       "title": "Michael Armann Trio: Winterreise",
@@ -5859,6 +6619,31 @@
       ],
       "known_artists": [],
       "id": "93fbd681843b"
+    },
+    {
+      "title": "Sunset Rhythm",
+      "type": "concert",
+      "start": "2027-02-02T19:00",
+      "end": null,
+      "url": "https://kult.cafe/events/sunset-rhythm-2027-02-02/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Rock, Country und Blues mit Sunset Rhythm Am Dienstag, den 2. Februar 2027, sind Sunset Rhythm im KultCafe zu hören. Die vierköpfige Band aus München spielt Rock-, Country- und Blues-Klassiker. Neben bekannten Hits hat sie auch Songs dabei, die ihr vielleicht erst an diesem Abend entdeckt. Beginn ist um 19:00 Uhr. Der Eintritt ist frei, für die Künstler geht der Hut herum.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues",
+        "Classic Rock",
+        "Country"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "d4c444dc861a"
     },
     {
       "title": "Muddy What?",
@@ -6158,6 +6943,56 @@
       "id": "5dd6d97c0afc"
     },
     {
+      "title": "Black Patti",
+      "type": "concert",
+      "start": "2027-02-11T19:00",
+      "end": null,
+      "url": "https://kult.cafe/events/black-patti-2027-02-11/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Old School Blues zu zweit: Black Patti im KultCafe Am Donnerstag, den 11. Februar 2027, sind Black Patti erneut bei uns. Zwei Stimmen, akustische Gitarren und der Blues der 20er und 30er Jahre: Mehr braucht das Duo nicht. Auf unserer kleinen Bühne kommt diese Musik besonders gut zur Geltung. Beginn ist um 19:00 Uhr. Der Eintritt ist frei, für die Künstler geht der Hut herum.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Acoustic",
+        "Blues"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [
+        {
+          "name": "Black Patti",
+          "url": "https://www.last.fm/music/Black+Patti"
+        }
+      ],
+      "known_artists": [],
+      "id": "5ac334783819"
+    },
+    {
+      "title": "Bluesharp Stammtisch mit Chicken Pete",
+      "type": "concert",
+      "start": "2027-02-11T20:00",
+      "end": null,
+      "url": "https://bluesharp-muenchen.de/termine.html",
+      "venue": "Sportgaststätte Agilolfinger",
+      "address": "Agilolfingerstr. 6, 81543 München",
+      "description": "Monatliches Treffen der Münchner Bluesharp-Spieler, zum Mitspielen oder Zuhören. Treffen ab 19 Uhr, Musik ab 20 Uhr.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "bluesharp-stammtisch",
+      "source_name": "Bluesharp Stammtisch München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "f1434c72f438"
+    },
+    {
       "title": "Kai Strauss & The Electric Blues Allstars (GER/USA/UK)",
       "type": "concert",
       "start": "2027-02-11T20:15",
@@ -6182,6 +7017,29 @@
       ],
       "known_artists": [],
       "id": "0d127aedfcdd"
+    },
+    {
+      "title": "Sebastian Schwarzenberger Band",
+      "type": "concert",
+      "start": "2027-02-12T19:00",
+      "end": null,
+      "url": "https://kult.cafe/events/sebastian-schwarzenberger-band-2027-02-12/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Blues am Freitagabend: Sebastian Schwarzenberger Band Am Freitag, den 12. Februar 2027, spielt die Sebastian Schwarzenberger Band im KultCafe. Es gibt Blues, live und aus nächster Nähe. Sucht euch einen guten Platz, bestellt euch etwas Feines und lasst die Woche hinter euch. Beginn ist um 19:00 Uhr. Der Eintritt ist frei, für die Künstler geht der Hut herum.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "3374dc35f41e"
     },
     {
       "title": "Studio Eisbach",
@@ -6379,6 +7237,29 @@
       "id": "109126d14c51"
     },
     {
+      "title": "Hubert Hofherr Band",
+      "type": "concert",
+      "start": "2027-02-19T19:00",
+      "end": null,
+      "url": "https://kult.cafe/events/hubert-hofherr-band-2027-02-19/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Chicago Blues aus erster Hand: Hubert Hofherr Band Am Freitag, den 19. Februar 2027, kommt Hubert Hofherr mit seiner Band ins KultCafe. Der gebürtige Niederbayer entdeckte früh den Chicago Blues, ging in die USA und tourte dort mit Größen wie Buster Benton. Diese Erfahrung hört man in jedem Ton. Beginn ist um 19:00 Uhr. Der Eintritt ist frei, für die Künstler geht der Hut herum.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "98a6b15181de"
+    },
+    {
       "title": "Hank Davidson & Friends",
       "type": "concert",
       "start": "2027-02-19T20:00",
@@ -6409,6 +7290,30 @@
       "id": "ca6f9197dcf5"
     },
     {
+      "title": "Tscheky & The Blues Kings",
+      "type": "concert",
+      "start": "2027-02-20T19:00",
+      "end": null,
+      "url": "https://kult.cafe/events/tscheky-und-the-blues-kings-2027-02-20/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Fetter Texas Blues trifft Rock’n’Roll: Tscheky & The Blues Kings Am Samstag, den 20. Februar 2027, wird es laut und lässig. Tscheky & The Blues Kings aus dem Chiemgau spielen fetten Texas Blues, gepaart mit Rock’n’Roll. Bandleader Michael „Tscheky“ Sedlatschek gründete die Band 2011, sein frühes Vorbild war Stevie Ray Vaughan. Beginn ist um 19:00 Uhr. Der Eintritt ist frei, für die Künstler geht der Hut herum.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues",
+        "Rock´n´Roll"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "184e44cbc65f"
+    },
+    {
       "title": "Stiff Hips",
       "type": "concert",
       "start": "2027-02-20T20:00",
@@ -6428,6 +7333,34 @@
       "artists": [],
       "known_artists": [],
       "id": "8385421c76b1"
+    },
+    {
+      "title": "That Friday Feeling",
+      "type": "concert",
+      "start": "2027-02-21T14:00",
+      "end": "2027-02-21T16:00",
+      "url": "https://www.gansamwasser.de/kulturprogramm/programm-januar-februar/",
+      "venue": "Café Gans am Wasser",
+      "address": "Mollsee im Westpark, 81373 München",
+      "description": "Das Hinter dem Namen „THAT FRIDAY FEELING“ verbirgt sich ein neues Singer/Songwriter-Duo, bestehend aus der talentierten Sängerin und Gitarristin Kristina McClave sowie dem Bluesgitarristen und Songwriter Robert Richter. Neben einigen Cover-Versionen bekannter und weniger bekannter Titel liegt der Schwerpunkt des Duos auf eigenen Songs. Die Lieder decken ein breites Spektrum ab – von humorvoll erzählten Alltagssorgen bis hin zu politischen Protestsongs. Musikalisch bewegen sich die beiden zwischen Blues und Folk, mit Einflüssen aus Rock, und orientieren sich an der Tradition der Singer/Songwri",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Livemusik"
+      ],
+      "categories": [],
+      "source_id": "gans-am-wasser",
+      "source_name": "Café Gans am Wasser",
+      "school_name": null,
+      "school_url": null,
+      "artists": [
+        {
+          "name": "That Friday Feeling",
+          "url": "https://www.last.fm/music/That+Friday+Feeling"
+        }
+      ],
+      "known_artists": [],
+      "id": "2e71f5fdf98b"
     },
     {
       "title": "Meena Cryle & Chris Fillmore Band (AUT)",
@@ -6503,6 +7436,30 @@
       "id": "51addde60ada"
     },
     {
+      "title": "Nine Lives",
+      "type": "concert",
+      "start": "2027-02-26T19:00",
+      "end": null,
+      "url": "https://kult.cafe/events/nine-lives-2027-02-26/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Rockabilly und Blues mit Nine Lives Am Freitag, den 26. Februar 2027, läuten Nine Lives das Wochenende ein. Rockabilly und Blues stehen auf dem Programm, die richtige Mischung zum Mitwippen, Mittanzen oder einfach Zuhören an der Bar. Beginn ist um 19:00 Uhr. Der Eintritt ist frei, für die Künstler geht der Hut herum.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues",
+        "Rockabilly"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "7febb1f28477"
+    },
+    {
       "title": "San2 & His Soul Patrol",
       "type": "concert",
       "start": "2027-02-27T19:00",
@@ -6559,6 +7516,29 @@
       "id": "77ee9b5e552f"
     },
     {
+      "title": "Blue Rabbit Jazzband",
+      "type": "concert",
+      "start": "2027-02-28T14:00",
+      "end": "2027-02-28T16:00",
+      "url": "https://www.gansamwasser.de/kulturprogramm/programm-januar-februar/",
+      "venue": "Café Gans am Wasser",
+      "address": "Mollsee im Westpark, 81373 München",
+      "description": "Seit 2014, dem Jahr des ersten Auftritts der BLUE RABBIT JAZZ BAND bei der Firma MAN, haben sich die fünf Musiker dem Ziel verschrieben, bei Konzerten und Veranstaltungen das zu bieten, was sie selbst begeistert: Gute Musik aus dem vergangenen Jahrhundert. Wie schon der Name der Band sagt, geht es dabei um Jazz, aber nicht nur. Jedes Stück wird sorgfältig ausgewählt. Es soll eingängig und gefühlvoll sein aber auch Niveau haben. Es reicht vom St. Louis Blues und legendären Musicalmelodien der 1930er Jahren (z. B. von George Gershwin) bis hin zu den eingängigen, funkigen Nummern des Saxophoniste",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Livemusik"
+      ],
+      "categories": [],
+      "source_id": "gans-am-wasser",
+      "source_name": "Café Gans am Wasser",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "faeb8cb93da5"
+    },
+    {
       "title": "Raphael Wressnig & Soul Gift",
       "type": "concert",
       "start": "2027-03-04T20:00",
@@ -6587,6 +7567,30 @@
       ],
       "known_artists": [],
       "id": "e9d1b0b9f4ea"
+    },
+    {
+      "title": "Black Hat Blues Band",
+      "type": "concert",
+      "start": "2027-03-05T19:00",
+      "end": null,
+      "url": "https://kult.cafe/events/black-hat-blues-band-2027-03-05/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "BluesRock aus München: Black Hat Blues Band Am Freitag, den 5. März 2027, kommt die Black Hat Blues Band ins KultCafe. Die vier Münchner verbinden modernen Blues mit Boogie und melodischem Southern Rock. 2025 waren sie auf dem Tollwood zu hören, jetzt erlebt ihr sie bei uns aus nächster Nähe. Beginn ist um 19:00 Uhr. Der Eintritt ist frei, für die Künstler geht der Hut herum.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues",
+        "Classic Rock"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "94c878ca5109"
     },
     {
       "title": "Bluesfestival - Tag 1",
@@ -6682,6 +7686,27 @@
       "id": "e007cf78261c"
     },
     {
+      "title": "Swamp ‚N‘ Roll Ambassadors",
+      "type": "concert",
+      "start": "2027-03-06T20:00",
+      "end": "2027-03-06T23:00",
+      "url": "https://www.kulturkeller.com/event-details/swamp-n-roll-ambassadors-1",
+      "venue": "Kulturkeller",
+      "address": "Westendstraße 76/im Hinterhof, 80339 München",
+      "description": "Blues-Rock im 70s-Stil mit einem gelegentlichen Schuss Louisiana-Feeling. Handverlesene Blues-Nuggets, Swamp-Rock & Boogie von John Fogerty, Dr. Feelgood, Savoy Brown & Co. und einige O.G.-Originale, gespielt mit viel Energie und Emotion - und einem Augenzwinkern. Einlass 19:30 Eintritt 10€",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "kulturkeller",
+      "source_name": "Kulturkeller",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "ed5ecc9ada5b"
+    },
+    {
       "title": "Daisychain",
       "type": "concert",
       "start": "2027-03-08T20:00",
@@ -6768,6 +7793,52 @@
       "id": "614bc99bc7eb"
     },
     {
+      "title": "Udo Meller",
+      "type": "concert",
+      "start": "2027-03-11T19:00",
+      "end": null,
+      "url": "https://kult.cafe/events/udo-meller-2027-03-11/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Folk, Blues, Rock und Funk: Udo Meller Am Donnerstag, den 11. März 2027, ist Udo Meller zu Gast im KultCafe. Er spielt Folk, Blues, Rock und Funk. Auf einen Stil müsst ihr euch an diesem Abend also nicht festlegen. Beginn ist um 19:00 Uhr. Der Eintritt ist frei, für die Künstler geht der Hut herum.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues",
+        "Folk",
+        "Funk"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "2397082f0f03"
+    },
+    {
+      "title": "Bluesharp Stammtisch mit Saschmo Bibergeil",
+      "type": "concert",
+      "start": "2027-03-11T20:00",
+      "end": null,
+      "url": "https://bluesharp-muenchen.de/termine.html",
+      "venue": "Sportgaststätte Agilolfinger",
+      "address": "Agilolfingerstr. 6, 81543 München",
+      "description": "Monatliches Treffen der Münchner Bluesharp-Spieler, zum Mitspielen oder Zuhören. Treffen ab 19 Uhr, Musik ab 20 Uhr.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "bluesharp-stammtisch",
+      "source_name": "Bluesharp Stammtisch München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "408d1e463d1f"
+    },
+    {
       "title": "Ludwig Seuss Trio & Abi Wallenstein",
       "type": "concert",
       "start": "2027-03-12T20:00",
@@ -6817,6 +7888,30 @@
       "artists": [],
       "known_artists": [],
       "id": "9232375ffb47"
+    },
+    {
+      "title": "Rock Lounge Orchestra",
+      "type": "concert",
+      "start": "2027-03-13T19:00",
+      "end": null,
+      "url": "https://kult.cafe/events/rock-lounge-orchestra-2027-03-13/",
+      "venue": "KultCafe Gilching",
+      "address": "Am Bahnhof 3, 82205 Gilching",
+      "description": "Zurück im KultCafe: Rock Lounge Orchestra Am Samstag, den 13. März 2027, ist das Rock Lounge Orchestra zum zweiten Mal in diesem Jahr bei uns. Classic Rock und BluesRock bekommen hier neue Arrangements, lässig gespielt und mit viel Groove. Wer im Januar keinen Platz bekommen hat, sollte diesmal früh kommen. Beginn ist um 19:00 Uhr. Der Eintritt ist frei, für die Künstler geht der Hut herum.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [
+        "Blues",
+        "Classic Rock"
+      ],
+      "categories": [],
+      "source_id": "kultcafe-gilching",
+      "source_name": "KultCafe Gilching",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "e403ac87e59c"
     },
     {
       "title": "Edwin Kimmler",
@@ -7299,6 +8394,27 @@
       "id": "815d9c1ad00c"
     },
     {
+      "title": "Bluesharp Stammtisch mit Robert Wildfeuer",
+      "type": "concert",
+      "start": "2027-04-15T20:00",
+      "end": null,
+      "url": "https://bluesharp-muenchen.de/termine.html",
+      "venue": "Sportgaststätte Agilolfinger",
+      "address": "Agilolfingerstr. 6, 81543 München",
+      "description": "Monatliches Treffen der Münchner Bluesharp-Spieler, zum Mitspielen oder Zuhören. Treffen ab 19 Uhr, Musik ab 20 Uhr.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "bluesharp-stammtisch",
+      "source_name": "Bluesharp Stammtisch München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "547998df9199"
+    },
+    {
       "title": "Friday Special: Blues",
       "type": "workshop",
       "start": "2027-04-16T18:45",
@@ -7606,6 +8722,27 @@
       "id": "e6727bdbcd82"
     },
     {
+      "title": "Bluesharp Stammtisch mit Olaf Lenke",
+      "type": "concert",
+      "start": "2027-05-13T20:00",
+      "end": null,
+      "url": "https://bluesharp-muenchen.de/termine.html",
+      "venue": "Sportgaststätte Agilolfinger",
+      "address": "Agilolfingerstr. 6, 81543 München",
+      "description": "Monatliches Treffen der Münchner Bluesharp-Spieler, zum Mitspielen oder Zuhören. Treffen ab 19 Uhr, Musik ab 20 Uhr.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "bluesharp-stammtisch",
+      "source_name": "Bluesharp Stammtisch München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "14a3637c5bd6"
+    },
+    {
       "title": "Hans Theessink",
       "type": "concert",
       "start": "2027-05-20T20:00",
@@ -7636,6 +8773,27 @@
       "id": "1ccbf127a0ff"
     },
     {
+      "title": "The Ramblers",
+      "type": "concert",
+      "start": "2027-05-22",
+      "end": null,
+      "url": "https://marios-music.de/auftritte/",
+      "venue": "Central Café",
+      "address": "Augsburger Str. 12, 82256 Fürstenfeldbruck",
+      "description": "Mit Mario Spelthan",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "mario-spelthan",
+      "source_name": "Mario Spelthan",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "4cf8820ff0af"
+    },
+    {
       "title": "Franz Offergeld - Blues, Rags & Swing",
       "type": "concert",
       "start": "2027-05-29T20:00",
@@ -7655,6 +8813,27 @@
       "artists": [],
       "known_artists": [],
       "id": "bfa33410ee77"
+    },
+    {
+      "title": "Rock Lounge Orchestra",
+      "type": "concert",
+      "start": "2027-05-29T20:00",
+      "end": null,
+      "url": "https://stragula.de/events.html#:~:text=Rock%20Lounge%20Orchestra",
+      "venue": "Stragula",
+      "address": "Bergmannstr. 66, 80339 München",
+      "description": "Rock Lounge Orchestra - Classic- und Blues Rock vom Feinsten, gemischt aus eigenen Songs mit Ohrwurm-Gefahr und dazu passenden Covers. Gegründet vor 10 Jahren im Münchner Südwesten sind RLO seitdem auf kleineren und manchmal auch größeren Bühnen rund um München unterwegs und veröffentlichten · Eintritt: Frei (Hutspende)",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "stragula",
+      "source_name": "Stragula",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "39ba1cd328d1"
     },
     {
       "title": "Canned Heat & Ten Years After",
@@ -7746,6 +8925,27 @@
       "id": "dabed20b6d51"
     },
     {
+      "title": "Bluesharp Stammtisch mit Peter Crow C.",
+      "type": "concert",
+      "start": "2027-06-10T20:00",
+      "end": null,
+      "url": "https://bluesharp-muenchen.de/termine.html",
+      "venue": "Sportgaststätte Agilolfinger",
+      "address": "Agilolfingerstr. 6, 81543 München",
+      "description": "Monatliches Treffen der Münchner Bluesharp-Spieler, zum Mitspielen oder Zuhören. Treffen ab 19 Uhr, Musik ab 20 Uhr.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "bluesharp-stammtisch",
+      "source_name": "Bluesharp Stammtisch München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "563f96280e12"
+    },
+    {
       "title": "The Robert Cray Band",
       "type": "concert",
       "start": "2027-06-15T20:00",
@@ -7778,6 +8978,27 @@
       "id": "98559b3dfe52"
     },
     {
+      "title": "Blue4Two",
+      "type": "concert",
+      "start": "2027-06-24T19:00",
+      "end": null,
+      "url": "https://marios-music.de/auftritte/",
+      "venue": "Alte Utting",
+      "address": "Lagerhausstraße 15, 81371 München",
+      "description": "Mit Mario Spelthan",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "mario-spelthan",
+      "source_name": "Mario Spelthan",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "8a5a26a39221"
+    },
+    {
       "title": "Asaf Avidan",
       "type": "concert",
       "start": "2027-06-26T20:00",
@@ -7801,6 +9022,27 @@
       "artists": [],
       "known_artists": [],
       "id": "943f4424ca21"
+    },
+    {
+      "title": "The Bootleg Twins featuring Reinhard Soll",
+      "type": "concert",
+      "start": "2027-07-01T19:00",
+      "end": null,
+      "url": "https://marios-music.de/auftritte/",
+      "venue": "Alte Utting",
+      "address": "Lagerhausstraße 15, 81371 München",
+      "description": "Mit Mario Spelthan",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "mario-spelthan",
+      "source_name": "Mario Spelthan",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "7ae2b37ec4bd"
     },
     {
       "title": "Joe Bonamassa & Marc Broussard",
@@ -7861,6 +9103,27 @@
       ],
       "known_artists": [],
       "id": "9ede35c84290"
+    },
+    {
+      "title": "Bluesharp Stammtisch: Sommerfest mit Bernd Bauer",
+      "type": "concert",
+      "start": "2027-07-15T20:00",
+      "end": null,
+      "url": "https://bluesharp-muenchen.de/termine.html",
+      "venue": "Sportgaststätte Agilolfinger",
+      "address": "Agilolfingerstr. 6, 81543 München",
+      "description": "Monatliches Treffen der Münchner Bluesharp-Spieler, zum Mitspielen oder Zuhören. Treffen ab 19 Uhr, Musik ab 20 Uhr.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "bluesharp-stammtisch",
+      "source_name": "Bluesharp Stammtisch München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "3bdfe552831b"
     },
     {
       "title": "Bernd Bauer Blues Band: Fish’n’Blues",
@@ -7942,6 +9205,27 @@
       ],
       "known_artists": [],
       "id": "96e9253fbe47"
+    },
+    {
+      "title": "Bluesharp Stammtisch mit Robert Richter",
+      "type": "concert",
+      "start": "2027-09-23T20:00",
+      "end": null,
+      "url": "https://bluesharp-muenchen.de/termine.html",
+      "venue": "Sportgaststätte Agilolfinger",
+      "address": "Agilolfingerstr. 6, 81543 München",
+      "description": "Monatliches Treffen der Münchner Bluesharp-Spieler, zum Mitspielen oder Zuhören. Treffen ab 19 Uhr, Musik ab 20 Uhr.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "bluesharp-stammtisch",
+      "source_name": "Bluesharp Stammtisch München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "a5f8fb0989f6"
     },
     {
       "title": "Blues Control",
@@ -8046,6 +9330,48 @@
       "id": "129fb11f2680"
     },
     {
+      "title": "Bluesharp Stammtisch mit Landi Landinger",
+      "type": "concert",
+      "start": "2027-10-14T20:00",
+      "end": null,
+      "url": "https://bluesharp-muenchen.de/termine.html",
+      "venue": "Sportgaststätte Agilolfinger",
+      "address": "Agilolfingerstr. 6, 81543 München",
+      "description": "Monatliches Treffen der Münchner Bluesharp-Spieler, zum Mitspielen oder Zuhören. Treffen ab 19 Uhr, Musik ab 20 Uhr.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "bluesharp-stammtisch",
+      "source_name": "Bluesharp Stammtisch München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "af3aaf383b73"
+    },
+    {
+      "title": "The Bootleg Twins",
+      "type": "concert",
+      "start": "2027-10-15T20:00",
+      "end": null,
+      "url": "https://marios-music.de/auftritte/",
+      "venue": "Kulturbunt Neuperlach",
+      "address": "Kulturhaus Neuperlach, Albert-Schweitzer-Straße 62, 81735 München",
+      "description": "Mit Mario Spelthan",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "mario-spelthan",
+      "source_name": "Mario Spelthan",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "74522aece1ae"
+    },
+    {
       "title": "Martin Moro",
       "type": "concert",
       "start": "2027-10-17T18:00",
@@ -8097,6 +9423,48 @@
       "id": "d21450ceb779"
     },
     {
+      "title": "RevoltBrew",
+      "type": "concert",
+      "start": "2027-10-23T19:30",
+      "end": null,
+      "url": "https://stragula.de/events.html#:~:text=RevoltBrew",
+      "venue": "Stragula",
+      "address": "Bergmannstr. 66, 80339 München",
+      "description": "Revoltbrew ist ein international besetztes Classic-Rock-Projekt: Lead Guitar: Erdem Yalcinkaya: Ausgebildet an der klassischen Gitarre, hat er seit 2001 hunderte Shows in Clubs v.a. in Ankara und Istanbul gespielt. 2014 und 2023 hat er jeweils Aben mit eigenem Material veröffentlicht. Bass: Fran Holigan hat blickt auf ein breitgefächertes Betätigungsfeld in den Bereichen Rock,, Jazz, Prog, C&W, Latin American und Blues in England und den USA zurück. Rhythm Guitar & Vocals: Alfons „Fonsi“ Schönwetter wurde vor im oberbayerischen Raum als frontman der Beat-Coverband „Three & One& bekannt (u.a. r",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "stragula",
+      "source_name": "Stragula",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "ea38258363a0"
+    },
+    {
+      "title": "Bluesharp Stammtisch mit Marc Tepelmann",
+      "type": "concert",
+      "start": "2027-11-11T20:00",
+      "end": null,
+      "url": "https://bluesharp-muenchen.de/termine.html",
+      "venue": "Sportgaststätte Agilolfinger",
+      "address": "Agilolfingerstr. 6, 81543 München",
+      "description": "Monatliches Treffen der Münchner Bluesharp-Spieler, zum Mitspielen oder Zuhören. Treffen ab 19 Uhr, Musik ab 20 Uhr.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "bluesharp-stammtisch",
+      "source_name": "Bluesharp Stammtisch München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "bb491f370ab2"
+    },
+    {
       "title": "Günter Grünwald & Rad Gumbo",
       "type": "other",
       "start": "2027-11-20T19:00",
@@ -8120,6 +9488,53 @@
       "artists": [],
       "known_artists": [],
       "id": "e6c042d42d06"
+    },
+    {
+      "title": "Blue4Two",
+      "type": "concert",
+      "start": "2027-11-27",
+      "end": null,
+      "url": "https://marios-music.de/auftritte/",
+      "venue": "Café Bar Herzog",
+      "address": "Herzogplatz 17, 85604 Zorneding",
+      "description": "Mit Mario Spelthan",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "mario-spelthan",
+      "source_name": "Mario Spelthan",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "3b7d05235380"
+    },
+    {
+      "title": "Bluesharp Stammtisch mit Schorsch Hampel",
+      "type": "concert",
+      "start": "2027-12-09T20:00",
+      "end": null,
+      "url": "https://bluesharp-muenchen.de/termine.html",
+      "venue": "Sportgaststätte Agilolfinger",
+      "address": "Agilolfingerstr. 6, 81543 München",
+      "description": "Monatliches Treffen der Münchner Bluesharp-Spieler, zum Mitspielen oder Zuhören. Treffen ab 19 Uhr, Musik ab 20 Uhr.",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "bluesharp-stammtisch",
+      "source_name": "Bluesharp Stammtisch München",
+      "school_name": null,
+      "school_url": null,
+      "artists": [
+        {
+          "name": "Schorsch Hampel",
+          "url": "https://www.last.fm/music/Schorsch+Hampel"
+        }
+      ],
+      "known_artists": [],
+      "id": "2a52e8e34d47"
     }
   ],
   "sources": [
@@ -8130,8 +9545,8 @@
       "kind": "school",
       "status": "ok",
       "found": 58,
-      "updated_at": "2026-12-26T10:23:14+00:00",
-      "kept": 18
+      "updated_at": "2026-12-27T10:33:05+00:00",
+      "kept": 19
     },
     {
       "id": "boogie-baeren",
@@ -8139,8 +9554,8 @@
       "url": "https://www.boogie-baeren.de/",
       "kind": "school",
       "status": "ok",
-      "found": 122,
-      "updated_at": "2026-12-26T10:23:20+00:00",
+      "found": 121,
+      "updated_at": "2026-12-27T10:33:12+00:00",
       "kept": 16
     },
     {
@@ -8150,7 +9565,7 @@
       "kind": "school",
       "status": "ok",
       "found": 5,
-      "updated_at": "2026-12-26T10:23:25+00:00",
+      "updated_at": "2026-12-27T10:33:16+00:00",
       "kept": 4
     },
     {
@@ -8160,7 +9575,7 @@
       "kind": "school",
       "status": "ok",
       "found": 234,
-      "updated_at": "2026-12-26T10:23:38+00:00",
+      "updated_at": "2026-12-27T10:33:27+00:00",
       "kept": 4
     },
     {
@@ -8170,7 +9585,7 @@
       "kind": "school",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-26T10:23:40+00:00",
+      "updated_at": "2026-12-27T10:33:29+00:00",
       "kept": 4
     },
     {
@@ -8180,7 +9595,7 @@
       "kind": "school",
       "status": "ok",
       "found": 12,
-      "updated_at": "2026-12-26T10:23:42+00:00",
+      "updated_at": "2026-12-27T10:33:31+00:00",
       "kept": 0
     },
     {
@@ -8199,8 +9614,8 @@
       "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
       "kind": "venue",
       "status": "ok",
-      "found": 11,
-      "updated_at": "2026-12-26T10:23:55+00:00",
+      "found": 10,
+      "updated_at": "2026-12-27T10:33:41+00:00",
       "kept": 8
     },
     {
@@ -8210,7 +9625,7 @@
       "kind": "band",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-26T10:23:58+00:00",
+      "updated_at": "2026-12-27T10:33:44+00:00",
       "kept": 16
     },
     {
@@ -8219,8 +9634,8 @@
       "url": "https://www.unterfahrt.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 62,
-      "updated_at": "2026-12-26T10:24:01+00:00",
+      "found": 61,
+      "updated_at": "2026-12-27T10:33:48+00:00",
       "kept": 2
     },
     {
@@ -8230,7 +9645,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-12-26T10:24:03+00:00",
+      "updated_at": "2026-12-27T10:33:49+00:00",
       "kept": 0
     },
     {
@@ -8240,7 +9655,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 7,
-      "updated_at": "2026-12-26T10:24:04+00:00",
+      "updated_at": "2026-12-27T10:33:51+00:00",
       "kept": 1
     },
     {
@@ -8249,8 +9664,8 @@
       "url": "https://www.kiliansirishpub.de/de/kilians/live-music",
       "kind": "venue",
       "status": "ok",
-      "found": 6,
-      "updated_at": "2026-12-26T10:24:04+00:00",
+      "found": 5,
+      "updated_at": "2026-12-27T10:33:51+00:00",
       "kept": 0
     },
     {
@@ -8259,9 +9674,9 @@
       "url": "https://www.gansamwasser.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 11,
-      "updated_at": "2026-12-26T10:24:07+00:00",
-      "kept": 7
+      "found": 17,
+      "updated_at": "2026-12-27T10:33:55+00:00",
+      "kept": 10
     },
     {
       "id": "village-habach",
@@ -8270,7 +9685,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 37,
-      "updated_at": "2026-12-26T10:24:10+00:00",
+      "updated_at": "2026-12-27T10:33:58+00:00",
       "kept": 28
     },
     {
@@ -8280,7 +9695,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-26T10:24:11+00:00",
+      "updated_at": "2026-12-27T10:33:59+00:00",
       "kept": 10
     },
     {
@@ -8290,8 +9705,8 @@
       "kind": "venue",
       "status": "ok",
       "found": 32,
-      "updated_at": "2026-12-26T10:24:11+00:00",
-      "kept": 5
+      "updated_at": "2026-12-27T10:33:59+00:00",
+      "kept": 7
     },
     {
       "id": "ackermannbogen",
@@ -8300,7 +9715,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 23,
-      "updated_at": "2026-12-26T10:24:16+00:00",
+      "updated_at": "2026-12-27T10:34:04+00:00",
       "kept": 0
     },
     {
@@ -8310,7 +9725,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 38,
-      "updated_at": "2026-12-26T10:24:17+00:00",
+      "updated_at": "2026-12-27T10:34:06+00:00",
       "kept": 6
     },
     {
@@ -8320,7 +9735,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 314,
-      "updated_at": "2026-12-26T10:24:24+00:00",
+      "updated_at": "2026-12-27T10:34:13+00:00",
       "kept": 3
     },
     {
@@ -8329,8 +9744,8 @@
       "url": "https://www.hofspielhaus.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 69,
-      "updated_at": "2026-12-26T10:24:26+00:00",
+      "found": 68,
+      "updated_at": "2026-12-27T10:34:14+00:00",
       "kept": 1
     },
     {
@@ -8340,8 +9755,48 @@
       "kind": "venue",
       "status": "ok",
       "found": 47,
-      "updated_at": "2026-12-26T10:24:28+00:00",
+      "updated_at": "2026-12-27T10:34:16+00:00",
       "kept": 1
+    },
+    {
+      "id": "kultcafe-gilching",
+      "name": "KultCafe Gilching",
+      "url": "https://kult.cafe/",
+      "kind": "venue",
+      "status": "ok",
+      "found": 68,
+      "updated_at": "2026-12-27T10:34:19+00:00",
+      "kept": 27
+    },
+    {
+      "id": "antons",
+      "name": "Antons",
+      "url": "http://antons-online.de/",
+      "kind": "venue",
+      "status": "ok",
+      "found": 3,
+      "updated_at": "2026-12-27T10:34:19+00:00",
+      "kept": 2
+    },
+    {
+      "id": "kulturkeller",
+      "name": "Kulturkeller",
+      "url": "https://www.kulturkeller.com/",
+      "kind": "venue",
+      "status": "ok",
+      "found": 18,
+      "updated_at": "2026-12-27T10:34:20+00:00",
+      "kept": 2
+    },
+    {
+      "id": "bluesharp-stammtisch",
+      "name": "Bluesharp Stammtisch München",
+      "url": "https://bluesharp-muenchen.de/",
+      "kind": "venue",
+      "status": "ok",
+      "found": 11,
+      "updated_at": "2026-12-27T10:34:21+00:00",
+      "kept": 11
     },
     {
       "id": "ars-musica",
@@ -8350,7 +9805,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 12,
-      "updated_at": "2026-12-26T10:24:29+00:00",
+      "updated_at": "2026-12-27T10:34:22+00:00",
       "kept": 2
     },
     {
@@ -8360,7 +9815,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 14,
-      "updated_at": "2026-12-26T10:24:30+00:00",
+      "updated_at": "2026-12-27T10:34:24+00:00",
       "kept": 0
     },
     {
@@ -8370,7 +9825,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 2,
-      "updated_at": "2026-12-26T10:24:32+00:00",
+      "updated_at": "2026-12-27T10:34:26+00:00",
       "kept": 0
     },
     {
@@ -8380,7 +9835,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-26T10:24:33+00:00",
+      "updated_at": "2026-12-27T10:34:27+00:00",
       "kept": 0
     },
     {
@@ -8390,7 +9845,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 73,
-      "updated_at": "2026-12-26T10:24:37+00:00",
+      "updated_at": "2026-12-27T10:34:31+00:00",
       "kept": 1
     },
     {
@@ -8400,7 +9855,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-26T10:24:37+00:00",
+      "updated_at": "2026-12-27T10:34:34+00:00",
       "kept": 1
     },
     {
@@ -8410,7 +9865,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 170,
-      "updated_at": "2026-12-26T10:24:39+00:00",
+      "updated_at": "2026-12-27T10:34:35+00:00",
       "kept": 6
     },
     {
@@ -8420,7 +9875,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-26T10:24:40+00:00",
+      "updated_at": "2026-12-27T10:34:37+00:00",
       "kept": 0
     },
     {
@@ -8430,7 +9885,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 50,
-      "updated_at": "2026-12-26T10:24:41+00:00",
+      "updated_at": "2026-12-27T10:34:38+00:00",
       "kept": 4
     },
     {
@@ -8438,8 +9893,8 @@
       "name": "IN München",
       "url": "https://www.in-muenchen.de/",
       "kind": "aggregator",
-      "status": "ok",
-      "found": 155,
+      "status": "failed",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.in-muenchen.de/wp-json/wp/v2/in-event-listing?search=blues&per_page=100&page=1&_embed=wp%3Aterm&_fields=id%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded [server=cloudflare; cf-ray=a707ac85df8badd0-IAD; page: \"Attention Required! | Cloudflare\"]",
       "updated_at": "2026-12-26T23:17:39+00:00",
       "kept": 88
     },
@@ -8450,7 +9905,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-12-26T10:24:47+00:00",
+      "updated_at": "2026-12-27T10:34:43+00:00",
       "kept": 5
     },
     {
@@ -8459,8 +9914,8 @@
       "url": "https://www.muenchen-online.de/jazz/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 204,
-      "updated_at": "2026-12-26T10:25:05+00:00",
+      "found": 202,
+      "updated_at": "2026-12-27T10:35:00+00:00",
       "kept": 10
     },
     {
@@ -8470,8 +9925,18 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-26T10:25:05+00:00",
+      "updated_at": "2026-12-27T10:35:00+00:00",
       "kept": 1
+    },
+    {
+      "id": "mario-spelthan",
+      "name": "Mario Spelthan",
+      "url": "https://marios-music.de/",
+      "kind": "aggregator",
+      "status": "ok",
+      "found": 16,
+      "updated_at": "2026-12-27T10:35:01+00:00",
+      "kept": 12
     },
     {
       "id": "manual",
@@ -8479,9 +9944,9 @@
       "url": "https://github.com/",
       "kind": "manual",
       "status": "ok",
-      "found": 0,
-      "updated_at": "2026-12-26T10:25:05+00:00",
-      "kept": 0
+      "found": 1,
+      "updated_at": "2026-12-27T10:35:01+00:00",
+      "kept": 1
     }
   ]
 }

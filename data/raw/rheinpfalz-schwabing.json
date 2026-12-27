@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-26T10:23:55+00:00",
+ "scraped_at": "2026-12-27T10:33:41+00:00",
  "status": {
   "id": "rheinpfalz-schwabing",
   "name": "Rheinpfalz Schwabing",
   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
   "kind": "venue",
   "status": "ok",
-  "found": 11
+  "found": 10
  },
  "events": [
-  {
-   "title": "The Quintet Christmas at Rheinpfalz",
-   "type": "concert",
-   "start": "2026-12-26T20:00",
-   "end": null,
-   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
-   "venue": "Rheinpfalz Schwabing",
-   "address": "Kurfürstenstraße 35, 80801 München",
-   "description": "Es ist uns eine große Ehre und Freude, dass diese grandiosen Musiker Weihnachten in der Rheinpfalz bereichern. „Wenn die staade Zeit vorüber ist, dann wird’s auch wieder ruhiger.“ Auch wenn dieses Zitat wohl nicht von Karl Valentin ist, steckt doch viel Wahrheit drin. Nach Weihnachten ist jedenfalls Schluss mit Einkaufsstress, Plätzchen, Lebkuchen, Gänsebraten und Glühwein! Leider und Gott sei Dank… Ob das Quintet an dem Abend Weihnachtlieder spielen wird? Schaun wir mal…. Aber sicher gibts Hardbop-Jazz, Soul und Groove von Cannonball Adderley, Lee Morgan, Tom Harrell und anderen. Die Besetzung des Quintetts heute: Max Rammler : an der Trompete und Flügelhorn, und … Andreas Röck : am Tenorsaxophon, beide keine Unbekannten in der Rheinpfalz. Und – ganz hervorragend – sie werden unterstützt von: Bertram Liebmann am Klavier, trotz seines jungen Alters bereits ein gefragter Sideman und mit eigenen Projekten in ganz Deutschland unterwegs. Ludwig Leininger am Kontrabass, seit Jahren fester Bestandteil der Münchner Jazzszene und mit namhaften Jazzgrößen auf internationalen Bühnen unterwegs. Thomas Elwenspoek am Schlagzeug, ebenfalls etablierter und gefragter Musiker, der sich schon von Max Roach und Billy Hart Tricks auf dem Schlagzeug zeigen ließ. Viel Spass mit dem „Quintet- Christmas at Rheinpfalz“",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Die Kapelle",
    "type": "concert",

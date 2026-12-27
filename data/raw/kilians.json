@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-26T10:24:04+00:00",
+ "scraped_at": "2026-12-27T10:33:51+00:00",
  "status": {
   "id": "kilians",
   "name": "Kilians Irish Pub",
   "url": "https://www.kiliansirishpub.de/de/kilians/live-music",
   "kind": "venue",
   "status": "ok",
-  "found": 6
+  "found": 5
  },
  "events": [
-  {
-   "title": "The PubRockers",
-   "type": "concert",
-   "start": "2026-12-26T21:00",
-   "end": "2026-12-27T00:30",
-   "url": "https://reservierung.heyrosi.de/event/kilians-irish-pub/the-pubrockers-kopie",
-   "venue": "Kilians Irish Pub",
-   "address": "Frauenplatz 11, 80331 München",
-   "description": "Spielen klassische Pub Songs bis hin zu modernem Pop und Rock",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "The Wondering Men",
    "type": "concert",

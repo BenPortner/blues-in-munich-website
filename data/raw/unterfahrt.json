@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-26T10:24:01+00:00",
+ "scraped_at": "2026-12-27T10:33:48+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 62
+  "found": 61
  },
  "events": [
-  {
-   "title": "AL JONES BLUES BAND",
-   "type": "concert",
-   "start": "2026-12-26T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11737",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Sold out. Einfaches kann so raffiniert sein und alles andere simpel. Blues ist Musik mit Haltung, die den direkten Weg zur Seele sucht und die Wahrheiten des Lebens unverblümt, ungeschönt und knarzig rau an- und ausspricht. Voller Leidenschaft und Inbrunst erzählt der Gitarrist und Sänger Al Jones in seinen Songs vom nicht immer einfachen Verhältnis zwischen Männern und Frauen, von Siegen und Niederlagen, von den Dingen, die uns umtreiben im täglichen Sein. Jede und Jeder mag sich wiedererkennen in dem, was dieser Blues-Heroe in seinen Texten auslebt.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "JAM SESSION",
    "type": "concert",

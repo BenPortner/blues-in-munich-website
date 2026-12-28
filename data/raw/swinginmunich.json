@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-27T10:34:38+00:00",
+ "scraped_at": "2026-12-28T12:00:17+00:00",
  "status": {
   "id": "swinginmunich",
   "name": "SwinginMunich.de",
@@ -9,59 +9,6 @@
   "found": 50
  },
  "events": [
-  {
-   "title": "Fifties Record Hop",
-   "type": "social",
-   "start": "2026-12-27T19:15",
-   "end": "2026-12-27T23:15",
-   "url": "https://swinginmunich.de/?event=fifties-record-hop-archiv-2749-2026-12-27",
-   "venue": "Vintage Club",
-   "address": "Sonnenstr. 12b / 3. OG, München, 80331",
-   "description": "You are never to old to Rock ’n’ Roll! Die 50er Jahre Traditionsveranstaltung! Seit 1972 jeden Sonntag Fifties Record Hop mit wechselnden DJs. Rock'n'Roll, Boogie Woogie, Rockabilly, Jive, Bop, Rhythm'n'Blues, Western Swing, Neoswing, Soul-Cha-Cha etc. – alles ist dabei! 19:15 – 23:15 Uhr DJ-Musik Eintritt: 10 €",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "DJ:ane",
-    "Eintritt",
-    "München",
-    "Social Dance"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "Konzert & Social Dance mit den Swing Lyons",
-   "type": "social",
-   "start": "2026-12-27T20:00",
-   "end": null,
-   "url": "https://swinginmunich.de/?event=konzert-mit-den-swing-lyons-archiv-2712-2026-12-27",
-   "venue": "Altes Kino Ebersberg",
-   "address": "Eberhardstr. 3, Ebersberg, 85560",
-   "description": "Sie kommen aus Lyon, haben den wilden Swing der 20er- bis 40er-Jahre im Gepäck – und jetzt sind sie in Ebersberg: die Swing Lyons! Zwei Gitarristen aus der französischen Metropole haben sich an der Isar niedergelassen und mit heimischen Musikern zusammengetan. Herausgekommen ist eine mitreißende deutsch-französische Gypsy-Swing-Kooperation, die das Publikum mit ihrer Energie, Lebensfreude und unverkennbarem Groove schon beim ersten Ton infiziert. Und für alle, die nach dem Konzert immer noch Luft haben, legt Simon von ichgehhopsen noch heiße Swing-Musik auf.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "DJ:ane",
-    "Ebersberg",
-    "Eintritt",
-    "Live Musik",
-    "Social Dance"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Fifties Record Hop",
    "type": "social",
@@ -122,7 +69,7 @@
    "url": "https://swinginmunich.de/?event=balboa-night-slow-balboa-weekend-archiv-2661-2027-01-09",
    "venue": "Pelkovenschlössl",
    "address": "Moosacher Sankt-Martins-Platz 2, München, 80992",
-   "description": "Anlässlich unseres \"Slow Balboa Weekends\" am 09.-10-. Januar 2027 feiern wir wieder unsere \"Balboa Night\". Mit Live-Band! Mixed music (slow+fast). Wir freuen uns auf Euch!",
+   "description": "Anlässlich unseres „Slow Balboa Weekends“ am 09.-10-. Januar 2027 feiern wir wieder unsere „Balboa Night“. Mit der Live-Band \"Champagne Lovers\"! Mixed music (slow+fast). Eintritt 22 Euro. Nur noch wenige Tickets erhältlich. www.munichbalboa.de",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -1277,6 +1224,57 @@
    "start": "2027-06-06T19:15",
    "end": "2027-06-06T23:15",
    "url": "https://swinginmunich.de/?event=fifties-record-hop-archiv-2723-2027-06-06",
+   "venue": "Vintage Club",
+   "address": "Sonnenstr. 12b / 3. OG, München, 80331",
+   "description": "Fifties Record Hop mit wechselnden DJs. Bitte den aktuellen Termin und Eintritt im Programm des Vintage Club prüfen.",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "DJ:ane",
+    "München",
+    "Social Dance"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Balboa / Shag Night @ Maratonga",
+   "type": "social",
+   "start": "2027-06-10T20:00",
+   "end": "2027-06-10T23:00",
+   "url": "https://swinginmunich.de/?event=balboa-shag-night-maratonga-6",
+   "venue": "Maratonga",
+   "address": "Innere-Wiener-Straße 19, München, 81667",
+   "description": "Balboa & Shag im Maratonga! Im UG des Hofbräukellers. Anfahrt: U4/U5 Max-Weber-Platz Zeit: 20-23 Uhr",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "DJ:ane",
+    "Eintritt",
+    "München",
+    "Social Dance"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Fifties Record Hop",
+   "type": "social",
+   "start": "2027-06-13T19:15",
+   "end": "2027-06-13T23:15",
+   "url": "https://swinginmunich.de/?event=fifties-record-hop-archiv-2723-2027-06-13",
    "venue": "Vintage Club",
    "address": "Sonnenstr. 12b / 3. OG, München, 80331",
    "description": "Fifties Record Hop mit wechselnden DJs. Bitte den aktuellen Termin und Eintritt im Programm des Vintage Club prüfen.",

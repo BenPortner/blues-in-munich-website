@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-27T10:34:16+00:00",
+ "scraped_at": "2026-12-28T11:59:42+00:00",
  "status": {
   "id": "kom-olching",
   "name": "KOM Olching",
@@ -164,7 +164,7 @@
    "url": "https://www.kom-olching.de/besucher/veranstaltungskalender/detail?simon-pearce-funny-bones-954801",
    "venue": "KOM Olching",
    "address": "Hauptstraße 68, 82140 Olching",
-   "description": "Comedy im KOM",
+   "description": "",
    "recurrence": null,
    "dates": [],
    "tags": [],

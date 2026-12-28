@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-27T10:34:14+00:00",
+ "scraped_at": "2026-12-28T11:59:40+00:00",
  "status": {
   "id": "hofspielhaus",
   "name": "Hofspielhaus",
   "url": "https://www.hofspielhaus.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 68
+  "found": 67
  },
  "events": [
-  {
-   "title": "Beatles go Christmas",
-   "type": "concert",
-   "start": "2026-12-27T18:00",
-   "end": null,
-   "url": "https://www.hofspielhaus.de/stuecke/beatles-go-christmas/",
-   "venue": "Hofspielhaus",
-   "address": "Falkenturmstraße 8, 80331 München",
-   "description": "Die ultimative Weihnachtsshow",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [
-    "Musiktheater"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Sinatra: Perfectly Frank!",
    "type": "concert",
@@ -586,7 +563,7 @@
    "id": ""
   },
   {
-   "title": "Hannah Ahrendt und Mary Mccarthy",
+   "title": "Hannah Arendt und Mary Mccarthy",
    "type": "concert",
    "start": "2027-02-03T20:00",
    "end": null,

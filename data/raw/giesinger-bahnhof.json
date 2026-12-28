@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-27T10:34:35+00:00",
+ "scraped_at": "2026-12-28T12:00:14+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 170
+  "found": 169
  },
  "events": [
-  {
-   "title": "Indischer Tanz für Kinder und Erwachsene",
-   "type": "class",
-   "start": "2026-12-27T11:00",
-   "end": "2026-12-27T12:00",
-   "url": "https://giesinger-bahnhof.de/programm/indischer-tanz-fuer-kinder-und-erwachsene-5-2026-10-18-2026-10-25-2026-11-01-2026-11-08-2026-11-15-2026-11-22-2026-11-29-2026-12-06-2026-12-13-2026-12-20-2026-12-27/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Mittwochs von 17.00 – 18.00 Uhr Sonntags von 11 – 12 Uhr · Bharatanatyam ist eine alte und klassische indische Tanzform. Wenn Ihr oder Eure Kinder interessiert sind, fragt nach einer Probestunde! · Eintritt: Teilnahmekosten bei Veranstalterin erfragen",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Kurs"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "presented Suzie Trio | Hektor & Rositha | Salewski Parlamenti",
    "type": "concert",
@@ -698,29 +675,6 @@
    "id": ""
   },
   {
-   "title": "Journaling Club",
-   "type": "concert",
-   "start": "2027-01-17T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Mitmachen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Salon Cubano",
    "type": "concert",
    "start": "2027-01-17T17:00",
@@ -733,6 +687,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Journaling Club",
+   "type": "concert",
+   "start": "2027-01-17T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Mitmachen"
    ],
    "categories": [],
    "source_id": "",
@@ -1294,29 +1271,6 @@
    "id": ""
   },
   {
-   "title": "Gitarre und Singen",
-   "type": "concert",
-   "start": "2027-01-29T18:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/gitarre-und-singen/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Gemütlicher Gitarrenabend im Open-Mic-Format · Eintritt: 7 Euro Abendkasse",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Open Mic"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "El Milongón La 143 – Tango Argentino im Kulturzentrum Giesinger Bahnhof",
    "type": "concert",
    "start": "2027-01-29T18:00",
@@ -1329,6 +1283,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Gitarre und Singen",
+   "type": "concert",
+   "start": "2027-01-29T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/gitarre-und-singen/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Gemütlicher Gitarrenabend im Open-Mic-Format · Eintritt: 7 Euro Abendkasse",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Open Mic"
    ],
    "categories": [],
    "source_id": "",

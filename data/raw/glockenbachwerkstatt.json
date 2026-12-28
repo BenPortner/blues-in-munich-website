@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-21T10:57:07+00:00",
+ "scraped_at": "2026-12-28T11:58:59+00:00",
  "status": {
   "id": "glockenbachwerkstatt",
   "name": "Glockenbachwerkstatt – Fish'n Blues",
   "url": "https://www.glockenbachwerkstatt.de/",
   "kind": "venue",
-  "status": "failed",
-  "error": "RuntimeError: adapter found no events at all — page layout may have changed"
+  "status": "ok",
+  "found": 23
  },
  "events": [
   {
@@ -333,6 +333,30 @@
    "dates": [],
    "tags": [
     "DJ",
+    "Session"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "The Admission Office",
+   "type": "concert",
+   "start": "2027-01-29T21:30",
+   "end": null,
+   "url": "https://www.glockenbachwerkstatt.de/events/the-admission-office-session-jan-27/",
+   "venue": "Glockenbachwerkstatt",
+   "address": "Blumenstraße 7, 80331 München",
+   "description": "Kneipe ab 19:00 Uhr · kostenlos",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Konzert",
     "Session"
    ],
    "categories": [],

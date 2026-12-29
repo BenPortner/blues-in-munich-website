@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-28T11:59:14+00:00",
+ "scraped_at": "2026-12-29T11:24:23+00:00",
  "status": {
   "id": "jazzbar-vogler",
   "name": "Jazzbar Vogler",
@@ -9,27 +9,6 @@
   "found": 9
  },
  "events": [
-  {
-   "title": "Ecco DiLorenzo and the Innersoul Five",
-   "type": "concert",
-   "start": "2026-12-28T19:30",
-   "end": null,
-   "url": "https://www.muenchen-online.de/veranstaltung/ecco-dilorenzo-and-the-innersoul-five-483719",
-   "venue": "Jazzbar Vogler",
-   "address": "Rumfordstr. 17, 80469 München",
-   "description": "",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Cat's Table",
    "type": "concert",
@@ -183,6 +162,27 @@
    "start": "2027-01-15T19:30",
    "end": null,
    "url": "https://www.muenchen-online.de/veranstaltung/jeni-williams-black-bohemia-488627",
+   "venue": "Jazzbar Vogler",
+   "address": "Rumfordstr. 17, 80469 München",
+   "description": "",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Joan Fort Quartet",
+   "type": "concert",
+   "start": "2027-01-21T19:30",
+   "end": null,
+   "url": "https://www.muenchen-online.de/veranstaltung/joan-fort-quartet-484261",
    "venue": "Jazzbar Vogler",
    "address": "Rumfordstr. 17, 80469 München",
    "description": "",

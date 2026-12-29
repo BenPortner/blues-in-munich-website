@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-28T12:00:14+00:00",
+ "scraped_at": "2026-12-29T11:29:35+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 169
+  "found": 168
  },
  "events": [
-  {
-   "title": "presented Suzie Trio | Hektor & Rositha | Salewski Parlamenti",
-   "type": "concert",
-   "start": "2026-12-28T20:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/presented-hector-rositha-und-lunsentrio/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Wieder FINAL COUNTDOWN mit Echokammer · Eintritt: 18 Euro nur Abendkasse",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Echokammer meets Giesinger Bahnhof"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "presented Fehlzeiten | Schnecken im Hochbeet | Lunsentrio",
    "type": "concert",
@@ -263,29 +240,6 @@
    "id": ""
   },
   {
-   "title": "Salon Cubano",
-   "type": "concert",
-   "start": "2027-01-10T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-3-2027-01-10/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Journaling Club",
    "type": "concert",
    "start": "2027-01-10T17:00",
@@ -298,6 +252,29 @@
    "dates": [],
    "tags": [
     "Mitmachen"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Salon Cubano",
+   "type": "concert",
+   "start": "2027-01-10T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-3-2027-01-10/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Tanz"
    ],
    "categories": [],
    "source_id": "",
@@ -1271,29 +1248,6 @@
    "id": ""
   },
   {
-   "title": "El Milongón La 143 – Tango Argentino im Kulturzentrum Giesinger Bahnhof",
-   "type": "concert",
-   "start": "2027-01-29T18:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/el-milongon-la-143-tango-argentino-im-kulturzentrum-giesinger-bahnhof/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Wenn du Lust auf eine richtig schöne, entspannte Milonga hast, bist du im Kulturzentrum Giesinger Bahnhof genau richtig. · Eintritt: Workshop: 30 € Milonga: 10 € Kombi-Ticket (Workshop & Milonga): 35 € Studierenden-Special (mit gültigem Ausweis) : Workshop 25 € | Milonga 8 € | Kombi-Ticket 30 €",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Gitarre und Singen",
    "type": "concert",
    "start": "2027-01-29T18:00",
@@ -1306,6 +1260,29 @@
    "dates": [],
    "tags": [
     "Open Mic"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "El Milongón La 143 – Tango Argentino im Kulturzentrum Giesinger Bahnhof",
+   "type": "concert",
+   "start": "2027-01-29T18:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/el-milongon-la-143-tango-argentino-im-kulturzentrum-giesinger-bahnhof/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Wenn du Lust auf eine richtig schöne, entspannte Milonga hast, bist du im Kulturzentrum Giesinger Bahnhof genau richtig. · Eintritt: Workshop: 30 € Milonga: 10 € Kombi-Ticket (Workshop & Milonga): 35 € Studierenden-Special (mit gültigem Ausweis) : Workshop 25 € | Milonga 8 € | Kombi-Ticket 30 €",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Tanz"
    ],
    "categories": [],
    "source_id": "",

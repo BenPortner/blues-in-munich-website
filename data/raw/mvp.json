@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-28T12:00:25+00:00",
+ "scraped_at": "2026-12-29T11:29:53+00:00",
  "status": {
   "id": "mvp",
   "name": "mvp.de (Jazz & Blues)",
@@ -9,27 +9,6 @@
   "found": 40
  },
  "events": [
-  {
-   "title": "The Queens of Soul",
-   "type": "concert",
-   "start": "2026-12-28",
-   "end": null,
-   "url": "https://www.mvp.de/muenchen/veranstaltungen/the-queens-of-soul-herkulessaal-der-residenz-muenchen/",
-   "venue": "Herkulessaal der Residenz München",
-   "address": null,
-   "description": "",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "From New Orleans to Brasil and Beyond",
    "type": "concert",
@@ -835,6 +814,27 @@
    "end": null,
    "url": "https://www.mvp.de/muenchen/veranstaltungen/los-angeles-guitar-quartet-ottobrunn/",
    "venue": "Wolf-Ferrari-Haus, Ottobrunn",
+   "address": null,
+   "description": "",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "The Airlettes - Open Air im KUBIZ Innenhof - Swing, Jazz 'n' Close Harmony",
+   "type": "concert",
+   "start": "2027-06-05",
+   "end": null,
+   "url": "https://www.mvp.de/muenchen/veranstaltungen/the-airlettes-open-air-im-kubiz-innenhof-swing-jazz-n-close-harmony-unterhaching/",
+   "venue": "KUBIZ, Unterhaching",
    "address": null,
    "description": "",
    "recurrence": null,

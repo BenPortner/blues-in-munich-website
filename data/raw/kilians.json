@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-28T11:59:16+00:00",
+ "scraped_at": "2026-12-29T11:24:25+00:00",
  "status": {
   "id": "kilians",
   "name": "Kilians Irish Pub",
@@ -9,27 +9,6 @@
   "found": 8
  },
  "events": [
-  {
-   "title": "The Wondering Men",
-   "type": "concert",
-   "start": "2026-12-28T21:00",
-   "end": "2026-12-29T00:30",
-   "url": "https://reservierung.heyrosi.de/event/kilians-irish-pub/the-wondering-men",
-   "venue": "Kilians Irish Pub",
-   "address": "Frauenplatz 11, 80331 München",
-   "description": "Street-Folk Band aus München",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Bube, Dame, Krass",
    "type": "concert",
@@ -165,6 +144,27 @@
    "venue": "Kilians Irish Pub",
    "address": "Frauenplatz 11, 80331 München",
    "description": "Oldies, Dynamic Irish and Self-Penned Songs",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "The Blackbox",
+   "type": "concert",
+   "start": "2027-01-09T21:00",
+   "end": "2027-01-10T00:30",
+   "url": "https://reservierung.heyrosi.de/event/kilians-irish-pub/the-blackbox",
+   "venue": "Kilians Irish Pub",
+   "address": "Frauenplatz 11, 80331 München",
+   "description": "The Sound of the 50s and 60s",
    "recurrence": null,
    "dates": [],
    "tags": [],

@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-28T11:59:12+00:00",
+ "scraped_at": "2026-12-29T11:24:22+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 60
+  "found": 59
  },
  "events": [
-  {
-   "title": "MUNICH LOUNGE LIZARDS",
-   "type": "concert",
-   "start": "2026-12-28T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11739",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Sold out. Die Zeit zwischen den Jahren ist eine seltsame. Irgendwie hängt immer noch die Besinnlichkeit des Weihnachtsfests in der Luft, aber es ist auch schon die Vorfreude auf die ungehemmte Silvestersause da. Die Munich Lounge Lizards unter der Ägide des Baritonsaxofonisten Michael Lutzeier werden den gemischten Gefühlen zwischen Xmas und Neujahr gerecht und spielen ein mal sanft, mal heftig swingendes Programm, das sowohl ziemlich feierlich als auch ganz schön ausgelassen tönt.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Bigband Night"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "MAX.BAB",
    "type": "concert",
@@ -275,7 +252,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11026",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Als ‘Keeper of the Flame’ bezeichnen die Amerikaner einen wie den Altsaxofonisten Jesse Davis. Der nämlich bringt mit seinen swingenden Linien die Flammen zum Tanzen, hält das Feuer des klassischen Jazz am Lodern. Davis, Jahrgang 1965, ist stark vom Sound der Stadt inspiriert, in der er aufwuchs: New Orleans. Kritiker sehen in ihm einen Erben von Cannonball Adderley oder Phil Woods.",
+   "description": "Sold out. Als ‘Keeper of the Flame’ bezeichnen die Amerikaner einen wie den Altsaxofonisten Jesse Davis. Der nämlich bringt mit seinen swingenden Linien die Flammen zum Tanzen, hält das Feuer des klassischen Jazz am Lodern. Davis, Jahrgang 1965, ist stark vom Sound der Stadt inspiriert, in der er aufwuchs: New Orleans. Kritiker sehen in ihm einen Erben von Cannonball Adderley oder Phil Woods.",
    "recurrence": null,
    "dates": [],
    "tags": [],

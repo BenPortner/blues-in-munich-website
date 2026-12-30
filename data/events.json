@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:30:11+00:00",
+  "generated_at": "2026-12-30T11:01:08+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -6914,27 +6914,6 @@
       "id": "482710393fcb"
     },
     {
-      "title": "Fish'n Blues",
-      "type": "concert",
-      "start": "2027-02-10T20:30",
-      "end": null,
-      "url": "https://www.muenchen-online.de/veranstaltung/fishn-blues-489148",
-      "venue": "Glockenbachwerkstatt",
-      "address": "Blumenstr. 7, 80331 München",
-      "description": "mit Schorsch Hampel Blues",
-      "recurrence": null,
-      "dates": [],
-      "tags": [],
-      "categories": [],
-      "source_id": "muenchen-online-jazz",
-      "source_name": "muenchen-online.de (Jazz & Co.)",
-      "school_name": null,
-      "school_url": null,
-      "artists": [],
-      "known_artists": [],
-      "id": "6c50b2415f3c"
-    },
-    {
       "title": "Schorsch Hampel",
       "type": "concert",
       "start": "2027-02-10T20:30",
@@ -9565,8 +9544,8 @@
       "url": "https://www.vintage-club.de/",
       "kind": "school",
       "status": "ok",
-      "found": 57,
-      "updated_at": "2026-12-29T11:22:51+00:00",
+      "found": 58,
+      "updated_at": "2026-12-30T10:58:49+00:00",
       "kept": 19
     },
     {
@@ -9576,7 +9555,7 @@
       "kind": "school",
       "status": "ok",
       "found": 120,
-      "updated_at": "2026-12-29T11:22:58+00:00",
+      "updated_at": "2026-12-30T10:58:55+00:00",
       "kept": 16
     },
     {
@@ -9586,7 +9565,7 @@
       "kind": "school",
       "status": "ok",
       "found": 5,
-      "updated_at": "2026-12-29T11:23:02+00:00",
+      "updated_at": "2026-12-30T10:58:59+00:00",
       "kept": 4
     },
     {
@@ -9596,7 +9575,7 @@
       "kind": "school",
       "status": "ok",
       "found": 234,
-      "updated_at": "2026-12-29T11:23:13+00:00",
+      "updated_at": "2026-12-30T10:59:04+00:00",
       "kept": 4
     },
     {
@@ -9606,7 +9585,7 @@
       "kind": "school",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-29T11:23:14+00:00",
+      "updated_at": "2026-12-30T10:59:05+00:00",
       "kept": 4
     },
     {
@@ -9616,7 +9595,7 @@
       "kind": "school",
       "status": "ok",
       "found": 12,
-      "updated_at": "2026-12-29T11:23:16+00:00",
+      "updated_at": "2026-12-30T10:59:07+00:00",
       "kept": 0
     },
     {
@@ -9626,7 +9605,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 23,
-      "updated_at": "2026-12-29T11:23:23+00:00",
+      "updated_at": "2026-12-30T10:59:14+00:00",
       "kept": 57
     },
     {
@@ -9636,7 +9615,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 11,
-      "updated_at": "2026-12-29T11:24:16+00:00",
+      "updated_at": "2026-12-30T10:59:43+00:00",
       "kept": 9
     },
     {
@@ -9646,7 +9625,7 @@
       "kind": "band",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-29T11:24:18+00:00",
+      "updated_at": "2026-12-30T10:59:46+00:00",
       "kept": 16
     },
     {
@@ -9655,8 +9634,8 @@
       "url": "https://www.unterfahrt.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 59,
-      "updated_at": "2026-12-29T11:24:22+00:00",
+      "found": 58,
+      "updated_at": "2026-12-30T10:59:49+00:00",
       "kept": 2
     },
     {
@@ -9666,7 +9645,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-12-29T11:24:23+00:00",
+      "updated_at": "2026-12-30T10:59:51+00:00",
       "kept": 0
     },
     {
@@ -9676,7 +9655,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 7,
-      "updated_at": "2026-12-29T11:24:24+00:00",
+      "updated_at": "2026-12-30T10:59:53+00:00",
       "kept": 1
     },
     {
@@ -9686,7 +9665,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 8,
-      "updated_at": "2026-12-29T11:24:25+00:00",
+      "updated_at": "2026-12-30T10:59:53+00:00",
       "kept": 0
     },
     {
@@ -9696,7 +9675,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 10,
-      "updated_at": "2026-12-29T11:24:28+00:00",
+      "updated_at": "2026-12-30T10:59:56+00:00",
       "kept": 10
     },
     {
@@ -9706,7 +9685,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 37,
-      "updated_at": "2026-12-29T11:24:31+00:00",
+      "updated_at": "2026-12-30T10:59:59+00:00",
       "kept": 28
     },
     {
@@ -9716,7 +9695,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-29T11:24:32+00:00",
+      "updated_at": "2026-12-30T10:59:59+00:00",
       "kept": 10
     },
     {
@@ -9726,7 +9705,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 32,
-      "updated_at": "2026-12-29T11:24:32+00:00",
+      "updated_at": "2026-12-30T10:59:59+00:00",
       "kept": 7
     },
     {
@@ -9734,9 +9713,9 @@
       "name": "Ackermannbogen e.V.",
       "url": "https://ackermannbogen-ev.de/programm-alles",
       "kind": "venue",
-      "status": "failed",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='ackermannbogen-ev.de', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&categories=musik%2Cmusik-gesang&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ackermannbogen-ev.de', port=443) at 0x7f6f7e38bb10>, 'Connection to ackermannbogen-ev.de timed out. (connect timeout=30.0)'))",
-      "updated_at": "2026-12-28T11:59:29+00:00",
+      "status": "ok",
+      "found": 23,
+      "updated_at": "2026-12-30T11:00:07+00:00",
       "kept": 0
     },
     {
@@ -9744,9 +9723,9 @@
       "name": "Pasinger Fabrik",
       "url": "https://www.pasinger-fabrik.de/",
       "kind": "venue",
-      "status": "failed",
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.pasinger-fabrik.de', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&categories=musik&page=1 (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
-      "updated_at": "2026-12-28T11:59:31+00:00",
+      "status": "ok",
+      "found": 38,
+      "updated_at": "2026-12-30T11:00:10+00:00",
       "kept": 6
     },
     {
@@ -9756,7 +9735,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 314,
-      "updated_at": "2026-12-29T11:27:04+00:00",
+      "updated_at": "2026-12-30T11:00:17+00:00",
       "kept": 3
     },
     {
@@ -9764,9 +9743,9 @@
       "name": "Hofspielhaus",
       "url": "https://www.hofspielhaus.de/",
       "kind": "venue",
-      "status": "failed",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hofspielhaus.de', port=443): Max retries exceeded with url: /spielplan/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hofspielhaus.de', port=443) at 0x7f6f7e51f890>, 'Connection to www.hofspielhaus.de timed out. (connect timeout=30.0)'))",
-      "updated_at": "2026-12-28T11:59:40+00:00",
+      "status": "ok",
+      "found": 73,
+      "updated_at": "2026-12-30T11:00:19+00:00",
       "kept": 1
     },
     {
@@ -9776,7 +9755,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 47,
-      "updated_at": "2026-12-29T11:29:18+00:00",
+      "updated_at": "2026-12-30T11:00:22+00:00",
       "kept": 1
     },
     {
@@ -9786,7 +9765,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 68,
-      "updated_at": "2026-12-29T11:29:20+00:00",
+      "updated_at": "2026-12-30T11:00:27+00:00",
       "kept": 27
     },
     {
@@ -9795,8 +9774,8 @@
       "url": "http://antons-online.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 3,
-      "updated_at": "2026-12-29T11:29:21+00:00",
+      "found": 2,
+      "updated_at": "2026-12-30T11:00:27+00:00",
       "kept": 2
     },
     {
@@ -9806,7 +9785,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 18,
-      "updated_at": "2026-12-29T11:29:21+00:00",
+      "updated_at": "2026-12-30T11:00:28+00:00",
       "kept": 2
     },
     {
@@ -9816,7 +9795,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 11,
-      "updated_at": "2026-12-29T11:29:22+00:00",
+      "updated_at": "2026-12-30T11:00:29+00:00",
       "kept": 11
     },
     {
@@ -9826,7 +9805,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 13,
-      "updated_at": "2026-12-29T11:29:23+00:00",
+      "updated_at": "2026-12-30T11:00:30+00:00",
       "kept": 2
     },
     {
@@ -9836,7 +9815,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 14,
-      "updated_at": "2026-12-29T11:29:26+00:00",
+      "updated_at": "2026-12-30T11:00:32+00:00",
       "kept": 0
     },
     {
@@ -9846,7 +9825,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 2,
-      "updated_at": "2026-12-29T11:29:27+00:00",
+      "updated_at": "2026-12-30T11:00:33+00:00",
       "kept": 0
     },
     {
@@ -9856,7 +9835,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-29T11:29:28+00:00",
+      "updated_at": "2026-12-30T11:00:34+00:00",
       "kept": 0
     },
     {
@@ -9865,8 +9844,8 @@
       "url": "https://www.einewelthaus.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 73,
-      "updated_at": "2026-12-29T11:29:32+00:00",
+      "found": 72,
+      "updated_at": "2026-12-30T11:00:39+00:00",
       "kept": 1
     },
     {
@@ -9876,7 +9855,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-29T11:29:33+00:00",
+      "updated_at": "2026-12-30T11:00:39+00:00",
       "kept": 1
     },
     {
@@ -9885,8 +9864,8 @@
       "url": "https://giesinger-bahnhof.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 168,
-      "updated_at": "2026-12-29T11:29:35+00:00",
+      "found": 167,
+      "updated_at": "2026-12-30T11:00:41+00:00",
       "kept": 6
     },
     {
@@ -9894,9 +9873,9 @@
       "name": "Minna Thiel",
       "url": "https://minnathiel.de/",
       "kind": "venue",
-      "status": "failed",
-      "error": "ConnectionError: HTTPSConnectionPool(host='minnathiel.de', port=443): Max retries exceeded with url: /programm/ (Caused by NewConnectionError(\"HTTPSConnection(host='minnathiel.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "updated_at": "2026-12-28T12:00:16+00:00",
+      "status": "ok",
+      "found": 0,
+      "updated_at": "2026-12-30T11:00:43+00:00",
       "kept": 0
     },
     {
@@ -9906,7 +9885,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 50,
-      "updated_at": "2026-12-29T11:29:48+00:00",
+      "updated_at": "2026-12-30T11:00:44+00:00",
       "kept": 4
     },
     {
@@ -9915,7 +9894,7 @@
       "url": "https://www.in-muenchen.de/",
       "kind": "aggregator",
       "status": "failed",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.in-muenchen.de/wp-json/wp/v2/in-event-listing?search=blues&per_page=100&page=1&_embed=wp%3Aterm&_fields=id%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded [server=cloudflare; cf-ray=a7187817ba882fa3-IAD; page: \"Attention Required! | Cloudflare\"]",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.in-muenchen.de/wp-json/wp/v2/in-event-listing?search=blues&per_page=100&page=1&_embed=wp%3Aterm&_fields=id%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded [server=cloudflare; cf-ray=a7208ae52e8b4cbe-MSP; page: \"Attention Required! | Cloudflare\"]",
       "updated_at": "2026-12-26T23:17:39+00:00",
       "kept": 88
     },
@@ -9926,7 +9905,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-12-29T11:29:53+00:00",
+      "updated_at": "2026-12-30T11:00:50+00:00",
       "kept": 5
     },
     {
@@ -9935,9 +9914,9 @@
       "url": "https://www.muenchen-online.de/jazz/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 203,
-      "updated_at": "2026-12-29T11:30:10+00:00",
-      "kept": 10
+      "found": 202,
+      "updated_at": "2026-12-30T11:01:06+00:00",
+      "kept": 9
     },
     {
       "id": "ticketmaster",
@@ -9946,7 +9925,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-29T11:30:11+00:00",
+      "updated_at": "2026-12-30T11:01:07+00:00",
       "kept": 1
     },
     {
@@ -9956,7 +9935,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 16,
-      "updated_at": "2026-12-29T11:30:11+00:00",
+      "updated_at": "2026-12-30T11:01:08+00:00",
       "kept": 12
     },
     {
@@ -9966,7 +9945,7 @@
       "kind": "manual",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-29T11:30:11+00:00",
+      "updated_at": "2026-12-30T11:01:08+00:00",
       "kept": 1
     }
   ]

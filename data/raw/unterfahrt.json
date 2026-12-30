@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-29T11:24:22+00:00",
+ "scraped_at": "2026-12-30T10:59:49+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 59
+  "found": 58
  },
  "events": [
-  {
-   "title": "MAX.BAB",
-   "type": "concert",
-   "start": "2026-12-29T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11740",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Sold out. Es ist zur schönen Tradition geworden, dass wir das Konzertjahr mit Auftritten der populären Formation max.bab würdevoll ausklingen lassen. Die wurde einst von Schülern im bayerischen Oberland gegründet. Damals war schon viel Enthusiasmus zu hören, aber noch nicht abzusehen, dass aus Amateuren handfeste Profis, ja Virtuosen werden und die Gymnasiasten später mal zur Kult-Truppe aufsteigen würden. Die Band hat sich mit einem wiedererkennbaren Sound und individueller Klasse Rezensionen eingehandelt, die vor Superlativen nur so strotzen. Immer wieder gab es Trennungsphasen, aus denen max.bab nur gestärkt hervorgingen und sich dann neu erfanden.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "MAX.BAB",
    "type": "concert",
@@ -101,7 +80,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11016",
    "venue": "Jazzclub Unterfahrt",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Das vom Trompeter Franz Weyerer geleitete Munich Uptown Jazz Orchestra orientiert sich musikalisch an der stolzen Big-Band-Geschichte, am Sound der klassischen Jazzorchester, wie sie etwa von Duke Ellington oder Thad Jones, aber auch von Kenny Clark und Francy Boland geleitet wurden. Weyerer setzt auf forschen unwiderstehlichen Swing, auf die Wirkung des großen Klangkörpers und den kreativen Input seiner handverlesenen Solisten, die allesamt zu den bekanntesten Spielern der Münchner Jazz-Szene gehören.",
+   "description": "Sold out. Das vom Trompeter Franz Weyerer geleitete Munich Uptown Jazz Orchestra orientiert sich musikalisch an der stolzen Big-Band-Geschichte, am Sound der klassischen Jazzorchester, wie sie etwa von Duke Ellington oder Thad Jones, aber auch von Kenny Clark und Francy Boland geleitet wurden. Weyerer setzt auf forschen unwiderstehlichen Swing, auf die Wirkung des großen Klangkörpers und den kreativen Input seiner handverlesenen Solisten, die allesamt zu den bekanntesten Spielern der Münchner Jazz-Szene gehören.",
    "recurrence": null,
    "dates": [],
    "tags": [
@@ -424,7 +403,7 @@
    "url": "https://www.unterfahrt.de/programm-detail.php?dateID=16668",
    "venue": "Einstein Kultur",
    "address": "Einsteinstraße 42, 81675 München",
-   "description": "Dieses Konzert der Reihe Swing Manouche findet in der Halle 4 des Einstein statt. Es muss ja nicht immer ein runder Geburtstag sein - das Event „Joyeux Anniversaire, Django!“ feiert den 117. Ehrentag eines Mannes, der wie niemand sonst geprägt hat, was wir heute unter Gipsy Jazz oder Swing Manouche verstehen. Eine französisch-italienisch-deutsche Allstar-Truppe lässt zur ungeraden Jubiläums-Sause die Korken knallen und die Saiten glühen. Joscho Stephan, Elias Prinz, Giangiacomo Rosso, Aurore Voiliqué, Timothée Weeger und Julia Hornung führen lauter Originale von Django Reinhardt auf, Arrangements, mit denen der belgische Gitarren-Virtuose berühmt wurde.",
+   "description": "Sold out. Dieses Konzert der Reihe Swing Manouche findet in der Halle 4 des Einstein statt. Es muss ja nicht immer ein runder Geburtstag sein - das Event „Joyeux Anniversaire, Django!“ feiert den 117. Ehrentag eines Mannes, der wie niemand sonst geprägt hat, was wir heute unter Gipsy Jazz oder Swing Manouche verstehen. Eine französisch-italienisch-deutsche Allstar-Truppe lässt zur ungeraden Jubiläums-Sause die Korken knallen und die Saiten glühen. Joscho Stephan, Elias Prinz, Giangiacomo Rosso, Aurore Voiliqué, Timothée Weeger und Julia Hornung führen lauter Originale von Django Reinhardt auf, Arrangements, mit denen der belgische Gitarren-Virtuose berühmt wurde.",
    "recurrence": null,
    "dates": [],
    "tags": [

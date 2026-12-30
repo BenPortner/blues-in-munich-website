@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-29T11:29:35+00:00",
+ "scraped_at": "2026-12-30T11:00:41+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 168
+  "found": 167
  },
  "events": [
-  {
-   "title": "presented Fehlzeiten | Schnecken im Hochbeet | Lunsentrio",
-   "type": "concert",
-   "start": "2026-12-29T20:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/presented-schnecken-im-hochbeet-und-salewski-parlamenti/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Wieder FINAL COUNTDOWN mit Echokammer · Eintritt: 18 Euro nur Abendkasse",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Echokammer meets Giesinger Bahnhof"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Kompania Omniglotti München",
    "type": "concert",
@@ -240,29 +217,6 @@
    "id": ""
   },
   {
-   "title": "Journaling Club",
-   "type": "concert",
-   "start": "2027-01-10T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-01-10/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Mitmachen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Salon Cubano",
    "type": "concert",
    "start": "2027-01-10T17:00",
@@ -275,6 +229,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Journaling Club",
+   "type": "concert",
+   "start": "2027-01-10T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-01-10/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Mitmachen"
    ],
    "categories": [],
    "source_id": "",
@@ -652,29 +629,6 @@
    "id": ""
   },
   {
-   "title": "Salon Cubano",
-   "type": "concert",
-   "start": "2027-01-17T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-3-2027-01-17/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Tanz"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Journaling Club",
    "type": "concert",
    "start": "2027-01-17T17:00",
@@ -687,6 +641,29 @@
    "dates": [],
    "tags": [
     "Mitmachen"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Salon Cubano",
+   "type": "concert",
+   "start": "2027-01-17T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/salon-cubano-3-2027-01-17/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "Salsa-Salon - Benefizveranstaltung · Tanzbegeisterte treffen sich jeden Sonntag im Salón Cubano. In der Saison von Oktober bis März wird zu lateinamerikanischen Rhythmen getanzt · Eintritt: Tanzkurs & Party 15 Euro | nur Party 10 Euro www.salon-cubano.org",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Tanz"
    ],
    "categories": [],
    "source_id": "",
@@ -3452,29 +3429,6 @@
    "id": ""
   },
   {
-   "title": "Journaling Club",
-   "type": "concert",
-   "start": "2027-03-21T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-03-21/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Mitmachen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Salon Cubano",
    "type": "concert",
    "start": "2027-03-21T17:00",
@@ -3487,6 +3441,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Journaling Club",
+   "type": "concert",
+   "start": "2027-03-21T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-03-21/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Mitmachen"
    ],
    "categories": [],
    "source_id": "",

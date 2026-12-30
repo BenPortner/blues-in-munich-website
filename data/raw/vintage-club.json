@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-29T11:22:51+00:00",
+ "scraped_at": "2026-12-30T10:58:49+00:00",
  "status": {
   "id": "vintage-club",
   "name": "Vintage Club",
   "url": "https://www.vintage-club.de/",
   "kind": "school",
   "status": "ok",
-  "found": 57
+  "found": 58
  },
  "events": [
   {
@@ -1166,6 +1166,27 @@
    "venue": "Vintage Club",
    "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
    "description": "Startet mit uns beschwingt ins Neue Jahr! Boogie, Swing & mehr auf der Tanzfläche – bis in die ersten Stunden des neuen Jahres! Potluck-Buffet Wie gewohnt gibt es unser traditionelles Potluck-Buffet: Jeder, der mag, steuert eine Kleinigkeit zu Essen bei und darf sich dafür nach Herzenslust am gesamten Buffet bedienen. 🕗 20:00 – 03:00 Uhr 🎵 DJ Marcus Koch 🎟 Eintritt: 22 Euro inkl. 1 Glas Mitternachts-Prosecco 📩 Anmeldung & Tischplatzreservierung: info@worldofswing.com (Die Plätze sind begrenzt – frühzeitig anmelden!) --------------------",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "🎊 Swing Meets Rhythm’n’Blues im Vintage Club 🎊",
+   "type": "social",
+   "start": "2027-01-02",
+   "end": null,
+   "url": "https://www.vintage-club.de/parties.aspx",
+   "venue": "Vintage Club",
+   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
+   "description": "Let's swing, rock & groove! ❤️ Lust auf einen Abend voller mitreißender Rhythmen, grooviger Beats und jeder Menge Tanzspaß? Dann kommt zu unserem Swing meets Rhythm ’n’ Blues-Abend im Vintage Club! Ob Swing, Rhythm ’n’ Blues oder einfach gute Musik – alle Tänzerinnen und Tänzer sind herzlich willkommen! Schnappt euch eure Tanzschuhe und feiert mit uns einen beschwingten Start ins neue Jahr! 🕺💃 🕗 20:00 – 00:00 Uhr 🎵 DJ Marcus Koch 🎟 Eintritt: 10 Euro --------------------",
    "recurrence": null,
    "dates": [],
    "tags": [],

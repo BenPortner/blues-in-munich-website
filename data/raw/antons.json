@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-29T11:29:21+00:00",
+ "scraped_at": "2026-12-30T11:00:27+00:00",
  "status": {
   "id": "antons",
   "name": "Antons",
   "url": "http://antons-online.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 3
+  "found": 2
  },
  "events": [
-  {
-   "title": "Rudi Kellerer",
-   "type": "concert",
-   "start": "2026-12-31T21:30",
-   "end": null,
-   "url": "http://antons-online.de/veranstaltungen#:~:text=Rudi%20Kellerer",
-   "venue": "Antons",
-   "address": "St.-Martin-Straße 7, 81541 München",
-   "description": "Live in Concert",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "»Sir« Oliver Mally & Peter Schneider",
    "type": "concert",

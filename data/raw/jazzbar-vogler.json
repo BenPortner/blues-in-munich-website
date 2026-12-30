@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-29T11:24:23+00:00",
+ "scraped_at": "2026-12-30T10:59:51+00:00",
  "status": {
   "id": "jazzbar-vogler",
   "name": "Jazzbar Vogler",
@@ -9,27 +9,6 @@
   "found": 9
  },
  "events": [
-  {
-   "title": "Cat's Table",
-   "type": "concert",
-   "start": "2026-12-29T19:30",
-   "end": null,
-   "url": "https://www.muenchen-online.de/veranstaltung/cats-table-483720",
-   "venue": "Jazzbar Vogler",
-   "address": "Rumfordstr. 17, 80469 München",
-   "description": "",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Karen Edwards Quartet",
    "type": "concert",
@@ -188,6 +167,30 @@
    "description": "",
    "recurrence": null,
    "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Steve Fishwick Quartet",
+   "type": "concert",
+   "start": "2027-01-27T19:30",
+   "end": null,
+   "url": "https://www.muenchen-online.de/veranstaltung/steve-fishwick-quartet-488091",
+   "venue": "Jazzbar Vogler",
+   "address": "Rumfordstr. 17, 80469 München",
+   "description": "",
+   "recurrence": null,
+   "dates": [
+    "2027-01-27",
+    "2027-01-28"
+   ],
    "tags": [],
    "categories": [],
    "source_id": "",

@@ -5,8 +5,8 @@
   "name": "Bürgersaal Fürstenried",
   "url": "https://www.buergersaal-fuerstenried.de/",
   "kind": "venue",
-  "status": "ok",
-  "found": 1
+  "status": "failed",
+  "error": "RuntimeError: adapter found no events at all — page layout may have changed"
  },
  "events": [
   {

@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-30T11:00:19+00:00",
+ "scraped_at": "2026-12-31T11:20:44+00:00",
  "status": {
   "id": "hofspielhaus",
   "name": "Hofspielhaus",
@@ -9,29 +9,6 @@
   "found": 73
  },
  "events": [
-  {
-   "title": "DER KONTRABASS",
-   "type": "concert",
-   "start": "2026-12-30T20:00",
-   "end": null,
-   "url": "https://www.hofspielhaus.de/stuecke/der-kontrabass/",
-   "venue": "Hofspielhaus – Loft",
-   "address": "Falkenturmstraße 8, 80331 München",
-   "description": "von Patrick Süskind mit Michael A. Grimm",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [
-    "Komödie"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Silvestershow: Sinatra: Perfectly Frank!",
    "type": "concert",
@@ -1599,6 +1576,29 @@
    "title": "Oh Mein Gott!",
    "type": "concert",
    "start": "2027-05-07T20:00",
+   "end": null,
+   "url": "https://www.hofspielhaus.de/stuecke/oh-mein-gott/",
+   "venue": "Hofspielhaus",
+   "address": "Falkenturmstraße 8, 80331 München",
+   "description": "Mit Heio von Stetten und Mira Huber",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [
+    "Komödie"
+   ],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Oh Mein Gott!",
+   "type": "concert",
+   "start": "2027-05-21T20:00",
    "end": null,
    "url": "https://www.hofspielhaus.de/stuecke/oh-mein-gott/",
    "venue": "Hofspielhaus",

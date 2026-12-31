@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-30T10:59:53+00:00",
+ "scraped_at": "2026-12-31T11:20:20+00:00",
  "status": {
   "id": "kilians",
   "name": "Kilians Irish Pub",
@@ -9,27 +9,6 @@
   "found": 8
  },
  "events": [
-  {
-   "title": "Bube, Dame, Krass",
-   "type": "concert",
-   "start": "2026-12-30T21:00",
-   "end": "2026-12-31T00:30",
-   "url": "https://reservierung.heyrosi.de/event/kilians-irish-pub/bube-dame-krass-kopie-2",
-   "venue": "Kilians Irish Pub",
-   "address": "Frauenplatz 11, 80331 München",
-   "description": "Small Band Big Sound",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Kilians Silvester Party mit Streidl & the Singletons und Real Deal (Eintritt 8€)",
    "type": "social",
@@ -73,7 +52,7 @@
    "id": ""
   },
   {
-   "title": "Winehausers",
+   "title": "Frank Pane´s Six String Tales",
    "type": "concert",
    "start": "2027-01-02T21:00",
    "end": "2027-01-03T00:30",
@@ -165,6 +144,27 @@
    "venue": "Kilians Irish Pub",
    "address": "Frauenplatz 11, 80331 München",
    "description": "The Sound of the 50s and 60s",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Greg Clifford",
+   "type": "concert",
+   "start": "2027-01-11T21:00",
+   "end": "2027-01-12T00:30",
+   "url": "https://reservierung.heyrosi.de/event/kilians-irish-pub/greg-clifford-2",
+   "venue": "Kilians Irish Pub",
+   "address": "Frauenplatz 11, 80331 München",
+   "description": "Singer / Songwriter from Ireland",
    "recurrence": null,
    "dates": [],
    "tags": [],

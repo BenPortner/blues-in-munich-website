@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:01:08+00:00",
+  "generated_at": "2026-12-31T11:21:35+00:00",
   "events": [
     {
       "title": "Mateo Navarro & Friends",
@@ -5687,7 +5687,7 @@
       "url": "https://www.boogie-baeren.de/training",
       "venue": "Boogie-Bären Vereinsheim (Obergeschoss)",
       "address": "Gneisenaustraße 16, 80992 München",
-      "description": "Teachers: Alice & Marcin. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
+      "description": "Teachers: Alice Damblemont, Marcin Stankiewicz. Club training for members: register for the cycle (11.01.–28.02.2027). Newcomers can try classes during the first 3 weeks of a cycle.",
       "recurrence": "Tuesdays 20:45–22:15",
       "dates": [
         "2027-01-12",
@@ -5869,7 +5869,7 @@
       "type": "concert",
       "start": "2027-01-15T20:15",
       "end": null,
-      "url": "https://village-habach.de/programm/?single=739340afb3393d61b171c7d1ecf98795",
+      "url": "https://www.village-habach.de/programm/?single=739340afb3393d61b171c7d1ecf98795",
       "venue": "Village Habach",
       "address": "Obermühle 1, 82392 Habach",
       "description": "Gefühlvoller Blues, melodiöser Soul und energiegeladener Bluesrock sind der Sound, für den MORBLUS seit 30 Jahren steht und mit der die Band internationale Erfolge feiert. Getrieben von Talent und Leidenschaft, hat der charismatischen Bandleader Roberto Morbioli seinen ganz eigenen Stil gefunden...",
@@ -6017,27 +6017,25 @@
       "id": "98f6ea7f6e56"
     },
     {
-      "title": "Stormy Wednesday",
+      "title": "Bernd Bauer Blues Band: Stormy Wednesday",
       "type": "concert",
       "start": "2027-01-20T20:00",
       "end": null,
-      "url": "https://giesinger-bahnhof.de/programm/stormy-wednesday-3-2027-01-20/",
+      "url": "https://berndbauerbluesband.de/termine/",
       "venue": "Kulturzentrum Giesinger Bahnhof",
-      "address": "Giesinger Bahnhofplatz 1, 81539 München",
-      "description": "Die akustische offene Blues Session im Giesinger Bahnhof · open session - keep the Blues alive! Gastgeber der Session ist die Bernd Bauer Blues Band, die den Abend mit einem kleinen Set eröffnen wird. Danach ist die Bühne offen für alle, die alleine oder mit anderen ihre Songs präsentieren oder einfach nur mitspielen wollen. · Eintritt: kein Eintritt - freiwillige Spende für Musiker*innen erwünscht",
+      "address": "Giesinger Bahnhofplatz 1, 81539  München",
+      "description": "Akustische offene Blues Session, Eintritt frei",
       "recurrence": null,
       "dates": [],
-      "tags": [
-        "Session"
-      ],
+      "tags": [],
       "categories": [],
-      "source_id": "giesinger-bahnhof",
-      "source_name": "Kulturzentrum Giesinger Bahnhof",
+      "source_id": "bernd-bauer-blues-band",
+      "source_name": "Bernd Bauer Blues Band",
       "school_name": null,
       "school_url": null,
       "artists": [],
       "known_artists": [],
-      "id": "1697f33faca2"
+      "id": "4a0b56d763af"
     },
     {
       "title": "Lost in Bavaria",
@@ -6118,7 +6116,7 @@
       "type": "concert",
       "start": "2027-01-22T20:15",
       "end": null,
-      "url": "https://village-habach.de/programm/?single=ed70dfed0a28191f40db988a163af514",
+      "url": "https://www.village-habach.de/programm/?single=ed70dfed0a28191f40db988a163af514",
       "venue": "Village Habach",
       "address": "Obermühle 1, 82392 Habach",
       "description": "Blues, Bluesrock Der neue Blues Caravan 2027 ist da! Seit mittlerweile zwei Jahrzehnten steht die renommierte Tour für musikalische Entdeckungen, außergewöhnliche Talente und den Beginn großer Karrieren. Auch 2027 setzt der Blues Caravan diese Erfolgsgeschichte fort und bringt drei bemerkenswert...",
@@ -6240,7 +6238,7 @@
       "type": "concert",
       "start": "2027-01-23T20:15",
       "end": null,
-      "url": "https://village-habach.de/programm/?single=4c2a1e43fb78c040dac70b178b80a8d6",
+      "url": "https://www.village-habach.de/programm/?single=4c2a1e43fb78c040dac70b178b80a8d6",
       "venue": "Village Habach",
       "address": "Obermühle 1, 82392 Habach",
       "description": "Energiegeladenen Alternative Blues Rock mit Einflüssen aus Indie, Classic Rock und Funk. Die fünfköpfige Band aus Oberbayern verbindet markante Gitarrenriffs, gefühlvolle Soli und eine charakterstarke, raue Stimme zu einem mitreißenden Livesound. Mit zahlreichen Auftritten auf Festivals, in Clu...",
@@ -6526,7 +6524,7 @@
       "type": "concert",
       "start": "2027-01-29T20:15",
       "end": null,
-      "url": "https://village-habach.de/programm/?single=1e8198f7d25cf5b734bf4c999441e19a",
+      "url": "https://www.village-habach.de/programm/?single=1e8198f7d25cf5b734bf4c999441e19a",
       "venue": "Village Habach",
       "address": "Obermühle 1, 82392 Habach",
       "description": "Klassischer Blues, kraftvoller Rock mit modernen Einflüssen Was bekommt man, wenn man eine ordentliche Portion BB King, eine Prise Gary Moore und die Energie von Joe Bonamassa mischt? Die Antwort: den unverwechselbaren, modernen und kraftvollen Sound der Sean Athens Band. Vier Musiker, die mi...",
@@ -6620,7 +6618,7 @@
       "type": "concert",
       "start": "2027-01-31T20:15",
       "end": null,
-      "url": "https://village-habach.de/programm/?single=925a74515fc3f19f3e479036a949b80f",
+      "url": "https://www.village-habach.de/programm/?single=925a74515fc3f19f3e479036a949b80f",
       "venue": "Village Habach",
       "address": "Obermühle 1, 82392 Habach",
       "description": "Feat. Gert Lange, Krissy Matthews, Frank Itt, Eddie Filipp - Special guest: Will Wilde Blues-Rock mit Soul, Psychedelic, Rhythm und Boogie vermengt City-Heat Tour 2027 Im Rahmen ihrer \"City Heat\"-Tour präsentiert die Hamburg Blues Band mit dem Hamburger Rockshouter & Bandleader Gert Lang...",
@@ -6914,6 +6912,27 @@
       "id": "482710393fcb"
     },
     {
+      "title": "Fish'n Blues",
+      "type": "concert",
+      "start": "2027-02-10T20:30",
+      "end": null,
+      "url": "https://www.muenchen-online.de/veranstaltung/fishn-blues-489148",
+      "venue": "Glockenbachwerkstatt",
+      "address": "Blumenstr. 7, 80331 München",
+      "description": "mit Schorsch Hampel Blues",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "muenchen-online-jazz",
+      "source_name": "muenchen-online.de (Jazz & Co.)",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "6c50b2415f3c"
+    },
+    {
       "title": "Schorsch Hampel",
       "type": "concert",
       "start": "2027-02-10T20:30",
@@ -6997,7 +7016,7 @@
       "type": "concert",
       "start": "2027-02-11T20:15",
       "end": null,
-      "url": "https://village-habach.de/programm/?single=b67b1eb86d5c44e0ec6ced133eda1fb7",
+      "url": "https://www.village-habach.de/programm/?single=b67b1eb86d5c44e0ec6ced133eda1fb7",
       "venue": "Village Habach",
       "address": "Obermühle 1, 82392 Habach",
       "description": "Moderner soulig-funkiger Blues Schon als Teenager war er von der Magie eines Buddy Guy, Albert King oder der Vaughan Brothers infiziert. Nachdem er viele Jahre mit dem in Texas, USA, geborenen Sänger Memo Gonzalez unterwegs war, startete er seine Solokarriere und nun zählt Kai Strauss zählt zu...",
@@ -7122,7 +7141,7 @@
       "type": "concert",
       "start": "2027-02-13T20:15",
       "end": null,
-      "url": "https://village-habach.de/programm/?single=564c2b48f910ed0b8036edb18ffc85ed",
+      "url": "https://www.village-habach.de/programm/?single=564c2b48f910ed0b8036edb18ffc85ed",
       "venue": "Village Habach",
       "address": "Obermühle 1, 82392 Habach",
       "description": "Bluesrock mit Einflüssen aus Jazz & Fusion Zwischen Bluesrock á la Joe Bonamassa und den jazzigen Einflüssen eines Oz Noy verbindet der Ausnahmegitarrist Spielfreude und Virtuosität zu einer brodelnd-treibenden Mischung, die fasziniert, fesselt und mitreißt. Bekannt als Gitarrist von „San2 & ...",
@@ -7189,27 +7208,25 @@
       "id": "7dd12368476f"
     },
     {
-      "title": "Stormy Wednesday",
+      "title": "Bernd Bauer Blues Band: Stormy Wednesday",
       "type": "concert",
       "start": "2027-02-17T20:00",
       "end": null,
-      "url": "https://giesinger-bahnhof.de/programm/stormy-wednesday-3-2027-02-17/",
+      "url": "https://berndbauerbluesband.de/termine/",
       "venue": "Kulturzentrum Giesinger Bahnhof",
-      "address": "Giesinger Bahnhofplatz 1, 81539 München",
-      "description": "Die akustische offene Blues Session im Giesinger Bahnhof · open session - keep the Blues alive! Gastgeber der Session ist die Bernd Bauer Blues Band, die den Abend mit einem kleinen Set eröffnen wird. Danach ist die Bühne offen für alle, die alleine oder mit anderen ihre Songs präsentieren oder einfach nur mitspielen wollen. · Eintritt: kein Eintritt - freiwillige Spende für Musiker*innen erwünscht",
+      "address": "Giesinger Bahnhofplatz 1, 81539  München",
+      "description": "Akustische offene Blues Session, Eintritt frei",
       "recurrence": null,
       "dates": [],
-      "tags": [
-        "Session"
-      ],
+      "tags": [],
       "categories": [],
-      "source_id": "giesinger-bahnhof",
-      "source_name": "Kulturzentrum Giesinger Bahnhof",
+      "source_id": "bernd-bauer-blues-band",
+      "source_name": "Bernd Bauer Blues Band",
       "school_name": null,
       "school_url": null,
       "artists": [],
       "known_artists": [],
-      "id": "74c4c9a55ef1"
+      "id": "24e3cad4b930"
     },
     {
       "title": "Bluesverschwörung Nr. 152",
@@ -7367,7 +7384,7 @@
       "type": "concert",
       "start": "2027-02-21T20:15",
       "end": null,
-      "url": "https://village-habach.de/programm/?single=749acc015261720a44f80eb0dc5d5cd9",
+      "url": "https://www.village-habach.de/programm/?single=749acc015261720a44f80eb0dc5d5cd9",
       "venue": "Village Habach",
       "address": "Obermühle 1, 82392 Habach",
       "description": "Meena Cryle & Chris Fillmore zählen seit vielen Jahren zu den erfolgreichsten österreichischen Musikexporten in der internationalen Blues 'n' Roots Szene und sind alte Bekannte im Village. Sie waren von Beginn an eine musikalische Einheit und dass das nach mehr als fünfzehn Jahren immer noch so ...",
@@ -7494,7 +7511,7 @@
       "type": "concert",
       "start": "2027-02-27T20:15",
       "end": null,
-      "url": "https://village-habach.de/programm/?single=8b7365c31aa31e9628d6b206981e9ba9",
+      "url": "https://www.village-habach.de/programm/?single=8b7365c31aa31e9628d6b206981e9ba9",
       "venue": "Village Habach",
       "address": "Obermühle 1, 82392 Habach",
       "description": "Blues, Bluesrock Man muss den „Blues-Hexenmeister“ Philipp „Bluedög“ Gerber nicht beschreiben, nein, man muss ihn sehen, hören und fühlen! Seine Art, die Saiten seiner Gitarre zu bearbeiten, ist legendär. Kaum einer fühlt und spürt den Blues so wie er, ein Mann, der die feinen Töne zerbrechlich ...",
@@ -7643,7 +7660,7 @@
       "type": "concert",
       "start": "2027-03-05T20:15",
       "end": null,
-      "url": "https://village-habach.de/programm/?single=623417b5aec562ac5e8ba1aeb497e45d",
+      "url": "https://www.village-habach.de/programm/?single=623417b5aec562ac5e8ba1aeb497e45d",
       "venue": "Village Habach",
       "address": "Obermühle 1, 82392 Habach",
       "description": "Blues und Bluesrock mit Einflüssen aus Soul, Jazz und Rhythm & Blues Norman Beaker gehört zu den prägenden Persönlichkeiten der britischen Blues-Szene und blickt auf eine außergewöhnliche Karriere zurück. Als Gitarrist, Sänger, Bandleader und Produzent stand er mit zahlreichen Größen des Blues u...",
@@ -7873,7 +7890,7 @@
       "type": "concert",
       "start": "2027-03-12T20:15",
       "end": null,
-      "url": "https://village-habach.de/programm/?single=f56eb306e617a2d6425f5291ebe207c3",
+      "url": "https://www.village-habach.de/programm/?single=f56eb306e617a2d6425f5291ebe207c3",
       "venue": "Village Habach",
       "address": "Obermühle 1, 82392 Habach",
       "description": "Blues Rock / Southern Rock Die ALLEN-FORRESTER BAND ist ein gemeinsames Projekt der beiden New Yorker Gitarristen Ben Forrester und Josh Allen. Geprägt von den Pionieren des Southern Rock wie der Allman Brothers Band, Lynyrd Skynyrd, Black Crowes, und Blackberry Smoke, verpassen die beiden dem...",
@@ -7998,27 +8015,25 @@
       "id": "ce835e9084b8"
     },
     {
-      "title": "Stormy Wednesday",
+      "title": "Bernd Bauer Blues Band: Stormy Wednesday",
       "type": "concert",
       "start": "2027-03-17T20:00",
       "end": null,
-      "url": "https://giesinger-bahnhof.de/programm/stormy-wednesday-3-2027-03-17/",
+      "url": "https://berndbauerbluesband.de/termine/",
       "venue": "Kulturzentrum Giesinger Bahnhof",
-      "address": "Giesinger Bahnhofplatz 1, 81539 München",
-      "description": "Die akustische offene Blues Session im Giesinger Bahnhof · open session - keep the Blues alive! Gastgeber der Session ist die Bernd Bauer Blues Band, die den Abend mit einem kleinen Set eröffnen wird. Danach ist die Bühne offen für alle, die alleine oder mit anderen ihre Songs präsentieren oder einfach nur mitspielen wollen. · Eintritt: kein Eintritt - freiwillige Spende für Musiker*innen erwünscht",
+      "address": "Giesinger Bahnhofplatz 1, 81539  München",
+      "description": "Akustische offene Blues Session, Eintritt frei",
       "recurrence": null,
       "dates": [],
-      "tags": [
-        "Session"
-      ],
+      "tags": [],
       "categories": [],
-      "source_id": "giesinger-bahnhof",
-      "source_name": "Kulturzentrum Giesinger Bahnhof",
+      "source_id": "bernd-bauer-blues-band",
+      "source_name": "Bernd Bauer Blues Band",
       "school_name": null,
       "school_url": null,
       "artists": [],
       "known_artists": [],
-      "id": "d01e098cceaf"
+      "id": "35eb4af831bf"
     },
     {
       "title": "Schorsch Hampel – Neuhausen Blues",
@@ -8236,7 +8251,7 @@
       "type": "concert",
       "start": "2027-04-04T20:15",
       "end": null,
-      "url": "https://village-habach.de/programm/?single=5bdf33e5a7bbf81a470754ae760b3c23",
+      "url": "https://www.village-habach.de/programm/?single=5bdf33e5a7bbf81a470754ae760b3c23",
       "venue": "Village Habach",
       "address": "Obermühle 1, 82392 Habach",
       "description": "Blues, Classic Rock, Garage Rock, Stoner Rock und psychedelische Elemente Die Ellis Mano Band zählt zu den herausragenden Formationen der internationalen Blues-Rock-Szene. Ihr Album „Morph“ schaffte es 2025 in die Bestenlisten der renommierten Musikmagazine eclipsed und Rocks. Als Support vo...",
@@ -8342,7 +8357,7 @@
       "type": "concert",
       "start": "2027-04-09T20:15",
       "end": null,
-      "url": "https://village-habach.de/programm/?single=6815ffb2333d886064f457e15d409bda",
+      "url": "https://www.village-habach.de/programm/?single=6815ffb2333d886064f457e15d409bda",
       "venue": "Village Habach",
       "address": "Obermühle 1, 82392 Habach",
       "description": "Blues-Rock Running Wild – Tour 2027 Sari Schorr kehrt nach Europa zurück – und sie kommt nicht leise. In diesem Herbst bringt die New Yorker Rock- und Soul-Ausnahmekünstlerin ihr explosives neues Album „Running Wild“ auf die europäischen Bühnen. Die umfangreiche Tournee steht für kompromisslose...",
@@ -8436,11 +8451,32 @@
       "id": "3ffd27ffa82d"
     },
     {
+      "title": "Bernd Bauer Blues Band: Stormy Wednesday",
+      "type": "concert",
+      "start": "2027-04-21T20:00",
+      "end": null,
+      "url": "https://berndbauerbluesband.de/termine/",
+      "venue": "Kulturzentrum Giesinger Bahnhof",
+      "address": "Giesinger Bahnhofplatz 1, 81539  München",
+      "description": "Akustische offene Blues Session, Eintritt frei",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "bernd-bauer-blues-band",
+      "source_name": "Bernd Bauer Blues Band",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "b4ab32fb58b1"
+    },
+    {
       "title": "Connor Selby (GBR)",
       "type": "concert",
       "start": "2027-04-23T20:15",
       "end": null,
-      "url": "https://village-habach.de/programm/?single=6c44cedf8a6bc09640f20651ca7ac3e8",
+      "url": "https://www.village-habach.de/programm/?single=6c44cedf8a6bc09640f20651ca7ac3e8",
       "venue": "Village Habach",
       "address": "Obermühle 1, 82392 Habach",
       "description": "Blues und Bluesrock, mit Einflüssen aus Soul, Folk und Singer-Songwriter-Traditionen. Connor Selby, ein aufstrebender Stern der internationalen Blues-Szene, der mit seiner warmen Stimme, seinem virtuosen Gitarrenspiel und seinen gefühlvollen Songs begeistert. Mit gerade einmal Mitte 20 bringt...",
@@ -8491,7 +8527,7 @@
       "type": "concert",
       "start": "2027-04-25T20:15",
       "end": null,
-      "url": "https://village-habach.de/programm/?single=b3b5c8ef0089e8b35bd82054e03d76bf",
+      "url": "https://www.village-habach.de/programm/?single=b3b5c8ef0089e8b35bd82054e03d76bf",
       "venue": "Village Habach",
       "address": "Obermühle 1, 82392 Habach",
       "description": "Blues und Rock mit deutlichen Einflüssen aus Folk- und Glam-Rock MILLER ANDERSON noch einmal im Village hautnah sehen und hören zu dürfen und damit einem echten Woodstock Veteranen direkt gegenüber zu stehen, so viele Gelegenheiten gibt es da nicht mehr …. Die versierte Slide-Arbeit und der k...",
@@ -8571,7 +8607,7 @@
       "type": "concert",
       "start": "2027-04-30T20:15",
       "end": null,
-      "url": "https://village-habach.de/programm/?single=02d8713c8feacf37a5c62b43e6e7a0d2",
+      "url": "https://www.village-habach.de/programm/?single=02d8713c8feacf37a5c62b43e6e7a0d2",
       "venue": "Village Habach",
       "address": "Obermühle 1, 82392 Habach",
       "description": "Mischung aus Blues, Classic Rock Kratziger, ergreifender Gesang und überzeugendes Songwriting á la Eric Clapton, Stevie Ray Vaughan und John Mayer. Musikalisch reicht die Spanne von treibendem Blues-Rock, über Slow Classic Blues bis zu Acoustic Country Blues. Cliff Stevens’ markante Stimme und ...",
@@ -8700,7 +8736,7 @@
       "type": "concert",
       "start": "2027-05-08T20:15",
       "end": null,
-      "url": "https://village-habach.de/programm/?single=1a484a7f15622e0d90ac55d097f7d2d2",
+      "url": "https://www.village-habach.de/programm/?single=1a484a7f15622e0d90ac55d097f7d2d2",
       "venue": "Village Habach",
       "address": "Obermühle 1, 82392 Habach",
       "description": "Grooviger Blues, soulige Balladen, fetziger Rock ’n’ Roll und jazzig angehauchter Southern Rock Die 6-köpfige Bluesrock-Band um den virtuosen Penzberger Profi-Gitarristen und Sänger RO CLAUSMAN gehört zum Feinsten, was man in diesem Genre im oberbayerischen Voralpenland hören kann. Hier jage...",
@@ -8741,6 +8777,27 @@
       "artists": [],
       "known_artists": [],
       "id": "14a3637c5bd6"
+    },
+    {
+      "title": "Bernd Bauer Blues Band: Stormy Wednesday",
+      "type": "concert",
+      "start": "2027-05-19T20:00",
+      "end": null,
+      "url": "https://berndbauerbluesband.de/termine/",
+      "venue": "Kulturzentrum Giesinger Bahnhof",
+      "address": "Giesinger Bahnhofplatz 1, 81539  München",
+      "description": "Akustische offene Blues Session, Eintritt frei",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "bernd-bauer-blues-band",
+      "source_name": "Bernd Bauer Blues Band",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "4562cc230992"
     },
     {
       "title": "Hans Theessink",
@@ -8877,7 +8934,7 @@
       "type": "concert",
       "start": "2027-06-04T20:15",
       "end": null,
-      "url": "https://village-habach.de/programm/?single=304ce296d1c331ddad936d52e95b5f71",
+      "url": "https://www.village-habach.de/programm/?single=304ce296d1c331ddad936d52e95b5f71",
       "venue": "Village Habach",
       "address": "Obermühle 1, 82392 Habach",
       "description": "Rock, Blues und Progressive Rock, mit Einflüssen aus Fusion und Instrumental Rock Eine Künstlerin, die virtuos und mitreißend zugleich ist! Yasi Hofer zählt zu den spannendsten Gitarristinnen ihrer Generation und begeistert mit ihrem unverwechselbaren Sound, der Rock, Blues und Progressive-E...",
@@ -8976,6 +9033,27 @@
         "The Robert Cray Band"
       ],
       "id": "98559b3dfe52"
+    },
+    {
+      "title": "Bernd Bauer Blues Band: Stormy Wednesday",
+      "type": "concert",
+      "start": "2027-06-16T20:00",
+      "end": null,
+      "url": "https://berndbauerbluesband.de/termine/",
+      "venue": "Kulturzentrum Giesinger Bahnhof",
+      "address": "Giesinger Bahnhofplatz 1, 81539  München",
+      "description": "Akustische offene Blues Session, Eintritt frei",
+      "recurrence": null,
+      "dates": [],
+      "tags": [],
+      "categories": [],
+      "source_id": "bernd-bauer-blues-band",
+      "source_name": "Bernd Bauer Blues Band",
+      "school_name": null,
+      "school_url": null,
+      "artists": [],
+      "known_artists": [],
+      "id": "1470e90b9002"
     },
     {
       "title": "Blue4Two",
@@ -9545,7 +9623,7 @@
       "kind": "school",
       "status": "ok",
       "found": 58,
-      "updated_at": "2026-12-30T10:58:49+00:00",
+      "updated_at": "2026-12-31T11:19:28+00:00",
       "kept": 19
     },
     {
@@ -9555,7 +9633,7 @@
       "kind": "school",
       "status": "ok",
       "found": 120,
-      "updated_at": "2026-12-30T10:58:55+00:00",
+      "updated_at": "2026-12-31T11:19:34+00:00",
       "kept": 16
     },
     {
@@ -9565,7 +9643,7 @@
       "kind": "school",
       "status": "ok",
       "found": 5,
-      "updated_at": "2026-12-30T10:58:59+00:00",
+      "updated_at": "2026-12-31T11:19:39+00:00",
       "kept": 4
     },
     {
@@ -9575,7 +9653,7 @@
       "kind": "school",
       "status": "ok",
       "found": 234,
-      "updated_at": "2026-12-30T10:59:04+00:00",
+      "updated_at": "2026-12-31T11:19:49+00:00",
       "kept": 4
     },
     {
@@ -9585,7 +9663,7 @@
       "kind": "school",
       "status": "ok",
       "found": 4,
-      "updated_at": "2026-12-30T10:59:05+00:00",
+      "updated_at": "2026-12-31T11:19:51+00:00",
       "kept": 4
     },
     {
@@ -9595,7 +9673,7 @@
       "kind": "school",
       "status": "ok",
       "found": 12,
-      "updated_at": "2026-12-30T10:59:07+00:00",
+      "updated_at": "2026-12-31T11:19:53+00:00",
       "kept": 0
     },
     {
@@ -9605,7 +9683,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 23,
-      "updated_at": "2026-12-30T10:59:14+00:00",
+      "updated_at": "2026-12-31T11:20:00+00:00",
       "kept": 57
     },
     {
@@ -9615,7 +9693,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 11,
-      "updated_at": "2026-12-30T10:59:43+00:00",
+      "updated_at": "2026-12-31T11:20:09+00:00",
       "kept": 9
     },
     {
@@ -9624,9 +9702,9 @@
       "url": "https://berndbauerbluesband.de/",
       "kind": "band",
       "status": "ok",
-      "found": 1,
-      "updated_at": "2026-12-30T10:59:46+00:00",
-      "kept": 16
+      "found": 7,
+      "updated_at": "2026-12-31T11:20:12+00:00",
+      "kept": 22
     },
     {
       "id": "unterfahrt",
@@ -9634,8 +9712,8 @@
       "url": "https://www.unterfahrt.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 58,
-      "updated_at": "2026-12-30T10:59:49+00:00",
+      "found": 57,
+      "updated_at": "2026-12-31T11:20:16+00:00",
       "kept": 2
     },
     {
@@ -9645,7 +9723,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 9,
-      "updated_at": "2026-12-30T10:59:51+00:00",
+      "updated_at": "2026-12-31T11:20:18+00:00",
       "kept": 0
     },
     {
@@ -9655,7 +9733,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 7,
-      "updated_at": "2026-12-30T10:59:53+00:00",
+      "updated_at": "2026-12-31T11:20:20+00:00",
       "kept": 1
     },
     {
@@ -9665,7 +9743,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 8,
-      "updated_at": "2026-12-30T10:59:53+00:00",
+      "updated_at": "2026-12-31T11:20:20+00:00",
       "kept": 0
     },
     {
@@ -9675,7 +9753,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 10,
-      "updated_at": "2026-12-30T10:59:56+00:00",
+      "updated_at": "2026-12-31T11:20:23+00:00",
       "kept": 10
     },
     {
@@ -9684,8 +9762,8 @@
       "url": "https://www.village-habach.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 37,
-      "updated_at": "2026-12-30T10:59:59+00:00",
+      "found": 36,
+      "updated_at": "2026-12-31T11:20:26+00:00",
       "kept": 28
     },
     {
@@ -9695,7 +9773,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-30T10:59:59+00:00",
+      "updated_at": "2026-12-31T11:20:27+00:00",
       "kept": 10
     },
     {
@@ -9705,7 +9783,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 32,
-      "updated_at": "2026-12-30T10:59:59+00:00",
+      "updated_at": "2026-12-31T11:20:28+00:00",
       "kept": 7
     },
     {
@@ -9715,7 +9793,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 23,
-      "updated_at": "2026-12-30T11:00:07+00:00",
+      "updated_at": "2026-12-31T11:20:32+00:00",
       "kept": 0
     },
     {
@@ -9725,7 +9803,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 38,
-      "updated_at": "2026-12-30T11:00:10+00:00",
+      "updated_at": "2026-12-31T11:20:34+00:00",
       "kept": 6
     },
     {
@@ -9735,7 +9813,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 314,
-      "updated_at": "2026-12-30T11:00:17+00:00",
+      "updated_at": "2026-12-31T11:20:42+00:00",
       "kept": 3
     },
     {
@@ -9745,7 +9823,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 73,
-      "updated_at": "2026-12-30T11:00:19+00:00",
+      "updated_at": "2026-12-31T11:20:44+00:00",
       "kept": 1
     },
     {
@@ -9755,7 +9833,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 47,
-      "updated_at": "2026-12-30T11:00:22+00:00",
+      "updated_at": "2026-12-31T11:20:46+00:00",
       "kept": 1
     },
     {
@@ -9765,7 +9843,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 68,
-      "updated_at": "2026-12-30T11:00:27+00:00",
+      "updated_at": "2026-12-31T11:20:48+00:00",
       "kept": 27
     },
     {
@@ -9775,7 +9853,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 2,
-      "updated_at": "2026-12-30T11:00:27+00:00",
+      "updated_at": "2026-12-31T11:20:49+00:00",
       "kept": 2
     },
     {
@@ -9785,7 +9863,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 18,
-      "updated_at": "2026-12-30T11:00:28+00:00",
+      "updated_at": "2026-12-31T11:20:49+00:00",
       "kept": 2
     },
     {
@@ -9795,7 +9873,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 11,
-      "updated_at": "2026-12-30T11:00:29+00:00",
+      "updated_at": "2026-12-31T11:20:50+00:00",
       "kept": 11
     },
     {
@@ -9805,7 +9883,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 13,
-      "updated_at": "2026-12-30T11:00:30+00:00",
+      "updated_at": "2026-12-31T11:20:51+00:00",
       "kept": 2
     },
     {
@@ -9815,7 +9893,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 14,
-      "updated_at": "2026-12-30T11:00:32+00:00",
+      "updated_at": "2026-12-31T11:20:54+00:00",
       "kept": 0
     },
     {
@@ -9825,7 +9903,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 2,
-      "updated_at": "2026-12-30T11:00:33+00:00",
+      "updated_at": "2026-12-31T11:20:56+00:00",
       "kept": 0
     },
     {
@@ -9833,8 +9911,8 @@
       "name": "Bürgersaal Fürstenried",
       "url": "https://www.buergersaal-fuerstenried.de/",
       "kind": "venue",
-      "status": "ok",
-      "found": 1,
+      "status": "failed",
+      "error": "RuntimeError: adapter found no events at all — page layout may have changed",
       "updated_at": "2026-12-30T11:00:34+00:00",
       "kept": 0
     },
@@ -9845,7 +9923,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 72,
-      "updated_at": "2026-12-30T11:00:39+00:00",
+      "updated_at": "2026-12-31T11:21:04+00:00",
       "kept": 1
     },
     {
@@ -9855,7 +9933,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 3,
-      "updated_at": "2026-12-30T11:00:39+00:00",
+      "updated_at": "2026-12-31T11:21:05+00:00",
       "kept": 1
     },
     {
@@ -9864,9 +9942,9 @@
       "url": "https://giesinger-bahnhof.de/",
       "kind": "venue",
       "status": "ok",
-      "found": 167,
-      "updated_at": "2026-12-30T11:00:41+00:00",
-      "kept": 6
+      "found": 165,
+      "updated_at": "2026-12-31T11:21:07+00:00",
+      "kept": 3
     },
     {
       "id": "minna-thiel",
@@ -9875,7 +9953,7 @@
       "kind": "venue",
       "status": "ok",
       "found": 0,
-      "updated_at": "2026-12-30T11:00:43+00:00",
+      "updated_at": "2026-12-31T11:21:08+00:00",
       "kept": 0
     },
     {
@@ -9885,7 +9963,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 50,
-      "updated_at": "2026-12-30T11:00:44+00:00",
+      "updated_at": "2026-12-31T11:21:10+00:00",
       "kept": 4
     },
     {
@@ -9894,7 +9972,7 @@
       "url": "https://www.in-muenchen.de/",
       "kind": "aggregator",
       "status": "failed",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.in-muenchen.de/wp-json/wp/v2/in-event-listing?search=blues&per_page=100&page=1&_embed=wp%3Aterm&_fields=id%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded [server=cloudflare; cf-ray=a7208ae52e8b4cbe-MSP; page: \"Attention Required! | Cloudflare\"]",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.in-muenchen.de/wp-json/wp/v2/in-event-listing?search=blues&per_page=100&page=1&_embed=wp%3Aterm&_fields=id%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded [server=cloudflare; cf-ray=a728e6316e69ebf2-SEA; page: \"Attention Required! | Cloudflare\"]",
       "updated_at": "2026-12-26T23:17:39+00:00",
       "kept": 88
     },
@@ -9905,7 +9983,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 40,
-      "updated_at": "2026-12-30T11:00:50+00:00",
+      "updated_at": "2026-12-31T11:21:16+00:00",
       "kept": 5
     },
     {
@@ -9914,9 +9992,9 @@
       "url": "https://www.muenchen-online.de/jazz/",
       "kind": "aggregator",
       "status": "ok",
-      "found": 202,
-      "updated_at": "2026-12-30T11:01:06+00:00",
-      "kept": 9
+      "found": 200,
+      "updated_at": "2026-12-31T11:21:34+00:00",
+      "kept": 10
     },
     {
       "id": "ticketmaster",
@@ -9925,7 +10003,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-30T11:01:07+00:00",
+      "updated_at": "2026-12-31T11:21:34+00:00",
       "kept": 1
     },
     {
@@ -9935,7 +10013,7 @@
       "kind": "aggregator",
       "status": "ok",
       "found": 16,
-      "updated_at": "2026-12-30T11:01:08+00:00",
+      "updated_at": "2026-12-31T11:21:35+00:00",
       "kept": 12
     },
     {
@@ -9945,7 +10023,7 @@
       "kind": "manual",
       "status": "ok",
       "found": 1,
-      "updated_at": "2026-12-30T11:01:08+00:00",
+      "updated_at": "2026-12-31T11:21:35+00:00",
       "kept": 1
     }
   ]

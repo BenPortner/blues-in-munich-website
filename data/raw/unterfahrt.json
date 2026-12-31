@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-30T10:59:49+00:00",
+ "scraped_at": "2026-12-31T11:20:16+00:00",
  "status": {
   "id": "unterfahrt",
   "name": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 58
+  "found": 57
  },
  "events": [
-  {
-   "title": "MAX.BAB",
-   "type": "concert",
-   "start": "2026-12-30T20:30",
-   "end": null,
-   "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11741",
-   "venue": "Jazzclub Unterfahrt",
-   "address": "Einsteinstraße 42, 81675 München",
-   "description": "Sold out. Es ist zur schönen Tradition geworden, dass wir das Konzertjahr mit Auftritten der populären Formation „max.bab“ würdevoll ausklingen lassen. „Kraft, Dynamik und Feinfühligkeit: wie entfesselt spielt das preisgekrönte Quartett...“, urteilte die Süddeutsche Zeitung einst. Bis sich „max.bab“ solche Presse-Elogen einfangen konnte, hat es allerdings etwas gedauert, denn das, was wir heute als Act von internationalem Format kennen, ist einst aus einer anfangs noch etwas ungelenken, aber sehr unbefangenen wie enthusiastischen Schüler-Band aus dem bayerischen Oberland hervorgegangen. Doch die wurde schnell immer professioneller, immer ausgereifter, immer wagemutiger, immer virtuoser und erspielte sich nach und nach Kultstatus. Eine ganze Reihe überragender Alben und ungezählte Konzert-Auftritte machten das Quartett zu einem Aushängeschild des deutschen, ja des europäischen Jazz.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "ERIKA STUCKY",
    "type": "concert",

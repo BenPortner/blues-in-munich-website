@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-31T11:20:44+00:00",
+ "scraped_at": "2027-01-01T11:31:44+00:00",
  "status": {
   "id": "hofspielhaus",
   "name": "Hofspielhaus",
   "url": "https://www.hofspielhaus.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 73
+  "found": 72
  },
  "events": [
-  {
-   "title": "Silvestershow: Sinatra: Perfectly Frank!",
-   "type": "concert",
-   "start": "2026-12-31T21:30",
-   "end": null,
-   "url": "https://www.hofspielhaus.de/stuecke/silvestershow-sinatra-perfectly-frank/",
-   "venue": "Hofspielhaus",
-   "address": "Falkenturmstraße 8, 80331 München",
-   "description": "",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [
-    "Musikkomödie"
-   ],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Oh Mein Gott!",
    "type": "concert",

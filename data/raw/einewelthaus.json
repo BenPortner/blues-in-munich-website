@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-31T11:21:04+00:00",
+ "scraped_at": "2027-01-01T11:32:07+00:00",
  "status": {
   "id": "einewelthaus",
   "name": "EineWeltHaus",
   "url": "https://www.einewelthaus.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 72
+  "found": 71
  },
  "events": [
-  {
-   "title": "Silvesterparty",
-   "type": "social",
-   "start": "2026-12-31T22:00",
-   "end": null,
-   "url": "https://www.einewelthaus.de/events/silvesterparty/",
-   "venue": "EineWeltHaus München",
-   "address": "Schwanthalerstr. 80, München, 80336",
-   "description": "",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Party"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Kostenloser Schnuppertag: Mimen-Schule München - Jahresatelier 2027 mit Jean-Marie Bottequin",
    "type": "workshop",

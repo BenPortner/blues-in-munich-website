@@ -1,35 +1,14 @@
 {
- "scraped_at": "2026-12-31T11:20:09+00:00",
+ "scraped_at": "2027-01-01T11:31:12+00:00",
  "status": {
   "id": "rheinpfalz-schwabing",
   "name": "Rheinpfalz Schwabing",
   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
   "kind": "venue",
   "status": "ok",
-  "found": 11
+  "found": 10
  },
  "events": [
-  {
-   "title": "Die Kapelle",
-   "type": "concert",
-   "start": "2026-12-31T20:00",
-   "end": null,
-   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
-   "venue": "Rheinpfalz Schwabing",
-   "address": "Kurfürstenstraße 35, 80801 München",
-   "description": "Es ist gar nicht so leicht, so eine „Combo“ für Silvester an Land zu ziehen, aber wir ham’s geschafft. Beitrag für die Jungs und diverse „Dreingaben“ für 30,00 €, allerdings mit einem anständigen Willkommensdrink und einer kleinen Überraschung. Gute Laune, entspannte Atmosphäre, Wahnsinns-Muusii, so lassen wir uns ins neue Jahr tragen… Aufgrund der großen Nachfrage während der letzten Tage ist die Kneipe an Silvester voll. Ihr könnt natürlich gerne spontan vorbeikommen, allerdings auf Risiko. Wir bedauern, dass wir nicht alle unterbringen können, aber es gibt ein nächtes Mal. Musik: Fetzige Classicrock-Formation mit dem großartigen Münchner Szene-Gitarristen Landy Landinger. Er hat extra für uns alle anderen Offerten ausgeschlagen, er ist einfach nur der Wahnsinn… Es gibt kein Keyboard. Dafür zwei rotzige Gitarren – irre! Bass, Schlagzeug – tight! Eine erdig raue Rockstimme – mächtig! Geschmeidige Auswahl: Rockige „kapellenversionen“ von AC/DC, über Deep Purple bis Led Zeppelin. Bitte frühzeitig kommen, wenn voll ist, ist voll… Besetzung: Ernst Harwalik – voc Landy Landinger – git Gerd Hofer – git Andi Kerker, bass Herbert Sänger – drums, vocals Das wird eine Sause, die Jungs verdienen einen vollen Hut!Genaueres folgt",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Konzert am Neujahrsabend & Session",
    "type": "concert",

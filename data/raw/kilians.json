@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-31T11:20:20+00:00",
+ "scraped_at": "2027-01-01T11:31:22+00:00",
  "status": {
   "id": "kilians",
   "name": "Kilians Irish Pub",
@@ -9,27 +9,6 @@
   "found": 8
  },
  "events": [
-  {
-   "title": "Kilians Silvester Party mit Streidl & the Singletons und Real Deal (Eintritt 8€)",
-   "type": "social",
-   "start": "2026-12-31T18:00",
-   "end": "2027-01-01T03:00",
-   "url": "https://reservierung.heyrosi.de/event/kilians-irish-pub/kilians-silvester-party-mit-streidl-the-singletons-und-real-deal-eintritt-8",
-   "venue": "Kilians Irish Pub",
-   "address": "Frauenplatz 11, 80331 München",
-   "description": "Feiern Sie den Jahreswechsel mit Live-Musik von Streidl & the Singletons und Real Deal im Kilians Irish Pub.",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Triple X",
    "type": "concert",
@@ -162,6 +141,27 @@
    "start": "2027-01-11T21:00",
    "end": "2027-01-12T00:30",
    "url": "https://reservierung.heyrosi.de/event/kilians-irish-pub/greg-clifford-2",
+   "venue": "Kilians Irish Pub",
+   "address": "Frauenplatz 11, 80331 München",
+   "description": "Singer / Songwriter from Ireland",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Greg Clifford",
+   "type": "concert",
+   "start": "2027-01-13T21:00",
+   "end": "2027-01-14T00:30",
+   "url": "https://reservierung.heyrosi.de/event/kilians-irish-pub/greg-clifford-3",
    "venue": "Kilians Irish Pub",
    "address": "Frauenplatz 11, 80331 München",
    "description": "Singer / Songwriter from Ireland",

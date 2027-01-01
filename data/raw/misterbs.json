@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-31T11:20:20+00:00",
+ "scraped_at": "2027-01-01T11:31:21+00:00",
  "status": {
   "id": "misterbs",
   "name": "Mister B's",
@@ -12,7 +12,7 @@
   {
    "title": "Paolo Ganz",
    "type": "concert",
-   "start": "2026-12-04T20:00",
+   "start": "2027-12-04T20:00",
    "end": null,
    "url": "https://mister-bs.bar/#programm",
    "venue": "Mister B's",
@@ -33,7 +33,7 @@
   {
    "title": "Claus Koch Trio",
    "type": "concert",
-   "start": "2026-12-05T20:00",
+   "start": "2027-12-05T20:00",
    "end": null,
    "url": "https://mister-bs.bar/#programm",
    "venue": "Mister B's",
@@ -75,7 +75,7 @@
   {
    "title": "Claire Jul",
    "type": "concert",
-   "start": "2026-12-11T20:00",
+   "start": "2027-12-11T20:00",
    "end": null,
    "url": "https://mister-bs.bar/#programm",
    "venue": "Mister B's",
@@ -96,7 +96,7 @@
   {
    "title": "Erich Lutz Trio",
    "type": "concert",
-   "start": "2026-12-12T20:00",
+   "start": "2027-12-12T20:00",
    "end": null,
    "url": "https://mister-bs.bar/#programm",
    "venue": "Mister B's",
@@ -117,7 +117,7 @@
   {
    "title": "EMPHASIS Quartett",
    "type": "concert",
-   "start": "2026-12-18T20:00",
+   "start": "2027-12-18T20:00",
    "end": null,
    "url": "https://mister-bs.bar/#programm",
    "venue": "Mister B's",
@@ -138,7 +138,7 @@
   {
    "title": "Baba Chera",
    "type": "concert",
-   "start": "2026-12-19T20:00",
+   "start": "2027-12-19T20:00",
    "end": null,
    "url": "https://mister-bs.bar/#programm",
    "venue": "Mister B's",

@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-31T11:19:28+00:00",
+ "scraped_at": "2027-01-01T11:30:32+00:00",
  "status": {
   "id": "vintage-club",
   "name": "Vintage Club",
   "url": "https://www.vintage-club.de/",
   "kind": "school",
   "status": "ok",
-  "found": 58
+  "found": 57
  },
  "events": [
   {
@@ -1148,27 +1148,6 @@
    "tags": [
     "course block"
    ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
-   "title": "🎊 Silvester-Party im Vintage Club 🎊",
-   "type": "social",
-   "start": "2026-12-31",
-   "end": null,
-   "url": "https://www.vintage-club.de/parties.aspx",
-   "venue": "Vintage Club",
-   "address": "Sonnenstraße 12b (Rückgebäude, 3. OG), 80331 München",
-   "description": "Startet mit uns beschwingt ins Neue Jahr! Boogie, Swing & mehr auf der Tanzfläche – bis in die ersten Stunden des neuen Jahres! Potluck-Buffet Wie gewohnt gibt es unser traditionelles Potluck-Buffet: Jeder, der mag, steuert eine Kleinigkeit zu Essen bei und darf sich dafür nach Herzenslust am gesamten Buffet bedienen. 🕗 20:00 – 03:00 Uhr 🎵 DJ Marcus Koch 🎟 Eintritt: 22 Euro inkl. 1 Glas Mitternachts-Prosecco 📩 Anmeldung & Tischplatzreservierung: info@worldofswing.com (Die Plätze sind begrenzt – frühzeitig anmelden!) --------------------",
-   "recurrence": null,
-   "dates": [],
-   "tags": [],
    "categories": [],
    "source_id": "",
    "source_name": "",

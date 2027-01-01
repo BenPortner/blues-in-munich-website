@@ -1,37 +1,14 @@
 {
- "scraped_at": "2026-12-31T11:19:34+00:00",
+ "scraped_at": "2027-01-01T11:30:38+00:00",
  "status": {
   "id": "boogie-baeren",
   "name": "Boogie-Bären München",
   "url": "https://www.boogie-baeren.de/",
   "kind": "school",
   "status": "ok",
-  "found": 120
+  "found": 119
  },
  "events": [
-  {
-   "title": "Tanz ins neue Jahr - Silvester 26/27 bei den Boogie-Bären",
-   "type": "social",
-   "start": "2026-12-31",
-   "end": null,
-   "url": "https://www.boogie-baeren.de/eventleser/silvester-2026",
-   "venue": "Boogie-Bären Vereinsheim",
-   "address": "Gneisenaustraße 16, 80992 München",
-   "description": "",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Übungsabend"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Social Dance Sunday",
    "type": "social",

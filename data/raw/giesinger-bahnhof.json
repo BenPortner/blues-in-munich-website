@@ -1,37 +1,14 @@
 {
- "scraped_at": "2027-01-01T11:32:09+00:00",
+ "scraped_at": "2027-01-02T10:42:19+00:00",
  "status": {
   "id": "giesinger-bahnhof",
   "name": "Kulturzentrum Giesinger Bahnhof",
   "url": "https://giesinger-bahnhof.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 219
+  "found": 218
  },
  "events": [
-  {
-   "title": "Mafia – Spielgruppe | «Мафия»",
-   "type": "concert",
-   "start": "2027-01-01T18:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/mafia-spielgruppe-%d0%bc%d0%b0%d1%84%d0%b8%d1%8f-3-2027-01-01/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "Du möchtest deine Kommunikationsfähigkeiten verbessern und dabei Spaß haben? Dann schließe dich unserer neuen Mafia-Spielgruppe an! Ты хочешь улучшить свои навыки коммуникации и при этом хорошо повеселиться? Тогда присоединяйся к нашему мафия-клубу!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Spieletreff"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
   {
    "title": "Obergiesinger Spieletreff",
    "type": "concert",
@@ -171,29 +148,6 @@
    "id": ""
   },
   {
-   "title": "Journaling Club",
-   "type": "concert",
-   "start": "2027-01-10T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-01-10/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Mitmachen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Salon Cubano",
    "type": "concert",
    "start": "2027-01-10T17:00",
@@ -206,6 +160,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Journaling Club",
+   "type": "concert",
+   "start": "2027-01-10T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-01-10/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Mitmachen"
    ],
    "categories": [],
    "source_id": "",
@@ -3383,29 +3360,6 @@
    "id": ""
   },
   {
-   "title": "Journaling Club",
-   "type": "concert",
-   "start": "2027-03-21T17:00",
-   "end": null,
-   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-03-21/",
-   "venue": "Kulturzentrum Giesinger Bahnhof",
-   "address": "Giesinger Bahnhofplatz 1, 81539 München",
-   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
-   "recurrence": null,
-   "dates": [],
-   "tags": [
-    "Mitmachen"
-   ],
-   "categories": [],
-   "source_id": "",
-   "source_name": "",
-   "school_name": null,
-   "school_url": null,
-   "artists": [],
-   "known_artists": [],
-   "id": ""
-  },
-  {
    "title": "Salon Cubano",
    "type": "concert",
    "start": "2027-03-21T17:00",
@@ -3418,6 +3372,29 @@
    "dates": [],
    "tags": [
     "Tanz"
+   ],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Journaling Club",
+   "type": "concert",
+   "start": "2027-03-21T17:00",
+   "end": null,
+   "url": "https://giesinger-bahnhof.de/programm/journaling-club-2027-03-21/",
+   "venue": "Kulturzentrum Giesinger Bahnhof",
+   "address": "Giesinger Bahnhofplatz 1, 81539 München",
+   "description": "\"Du liebst Journaling, Planning und Stationery, findest aber im Alltag oft nicht die Zeit dafür? Dann komm zum Journaling Club!",
+   "recurrence": null,
+   "dates": [],
+   "tags": [
+    "Mitmachen"
    ],
    "categories": [],
    "source_id": "",

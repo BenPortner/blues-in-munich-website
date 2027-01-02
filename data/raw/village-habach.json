@@ -1,12 +1,12 @@
 {
- "scraped_at": "2027-01-01T11:31:28+00:00",
+ "scraped_at": "2027-01-02T10:41:38+00:00",
  "status": {
   "id": "village-habach",
   "name": "Village Habach",
   "url": "https://www.village-habach.de/",
   "kind": "venue",
   "status": "ok",
-  "found": 36
+  "found": 37
  },
  "events": [
   {
@@ -249,6 +249,27 @@
    "venue": "Village Habach",
    "address": "Obermühle 1, 82392 Habach",
    "description": "Meena Cryle & Chris Fillmore zählen seit vielen Jahren zu den erfolgreichsten österreichischen Musikexporten in der internationalen Blues 'n' Roots Szene und sind alte Bekannte im Village. Sie waren von Beginn an eine musikalische Einheit und dass das nach mehr als fünfzehn Jahren immer noch so ...",
+   "recurrence": null,
+   "dates": [],
+   "tags": [],
+   "categories": [],
+   "source_id": "",
+   "source_name": "",
+   "school_name": null,
+   "school_url": null,
+   "artists": [],
+   "known_artists": [],
+   "id": ""
+  },
+  {
+   "title": "Mike Zito (USA)",
+   "type": "concert",
+   "start": "2027-02-26T20:15",
+   "end": null,
+   "url": "https://www.village-habach.de/programm/?single=f353d7ced7e106e6304d862577f26a34",
+   "venue": "Village Habach",
+   "address": "Obermühle 1, 82392 Habach",
+   "description": "Bluesrock, Electric Blues, Southern Rock Mike Zito hat sich als feste Größe in der zeitgenössischen Blues- und Blues-Rock-Szene etabliert. Seine raue Stimme, sein feuriges Gitarrenspiel und sein ehrliches Songwriting verschmelzen zu einer Mischung aus Texas-Blues, Southern Rock und tiefgründigem...",
    "recurrence": null,
    "dates": [],
    "tags": [],

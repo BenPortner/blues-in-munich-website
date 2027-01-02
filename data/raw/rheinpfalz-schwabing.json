@@ -5,8 +5,8 @@
   "name": "Rheinpfalz Schwabing",
   "url": "https://rheinpfalz-schwabing.de/veranstaltungen/",
   "kind": "venue",
-  "status": "ok",
-  "found": 10
+  "status": "failed",
+  "error": "ConnectionError: HTTPSConnectionPool(host='rheinpfalz-schwabing.de', port=443): Max retries exceeded with url: /veranstaltungen/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='rheinpfalz-schwabing.de', port=443): Read timed out. (read timeout=30.0)\"))"
  },
  "events": [
   {
